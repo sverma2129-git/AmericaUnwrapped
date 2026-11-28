@@ -213,5 +213,32 @@ export const TET_OFFENSIVE_STUDY_DATA: ChapterStudyData = {
         'It won the Pulitzer Prize and became one of the best-known antiwar images in the world. For many people it stood for the war’s brutality.',
       examTip: 'Exams often pair it with Nick Ut’s photograph known as Napalm Girl.',
     },
+    {
+      id: 'c7-fc4',
+      term: 'Battle of Hue (1968)',
+      definition:
+        'Twenty-six days of street fighting to retake the old city of Hue during Tet.',
+      significance:
+        'Most of the city was destroyed, and communist officials executed thousands of people.',
+      examTip: 'Use it to show the cost of Tet on both sides.',
+    },
+    {
+      id: 'c7-fc5',
+      term: 'My Lai massacre (March 1968)',
+      definition:
+        'The killing of more than 500 unarmed civilians in Son My village by U.S. soldiers.',
+      significance:
+        'When it became public in late 1969, it deepened opposition to the war.',
+      examTip: 'Note the gap between the event and the news of it.',
+    },
+    {
+      id: 'c7-fc6',
+      term: 'March 31, 1968 speech',
+      definition:
+        'Johnson’s announcement that he was cutting back the bombing and would not run for reelection.',
+      significance:
+        'It marked the turn from widening the war to looking for a way out.',
+      examTip: 'A clear result of Tet.',
+    },
   ],
 };

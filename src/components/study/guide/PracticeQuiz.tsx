@@ -26,8 +26,45 @@ type Phase = 'quiz' | 'summary';
 export default function PracticeQuiz({ items, showChapter = true }: { items: QuizItem[]; showChapter?: boolean }) {
   const { focus } = useStudyFocus();
   const pool = useMemo(() => inFocus(items, focus), [items, focus]);
-  // Restart whenever the chapter focus changes.
-  return <QuizRun key={focus ?? 'all'} pool={pool} total={items.length} showChapter={showChapter} />;
+  const [sourceOnly, setSourceOnly] = useState(false);
+  const sourcePool = useMemo(() => pool.filter((i) => i.question.imageId), [pool]);
+  const filtering = sourceOnly && sourcePool.length > 0;
+  const choices = [
+    { value: false, label: `All questions (${pool.length})` },
+    { value: true, label: `Source questions only (${sourcePool.length})` },
+  ];
+  return (
+    <div>
+      {showChapter && sourcePool.length > 0 && (
+        <fieldset className="mb-6">
+          <legend className="text-sm font-semibold text-ink">Which questions?</legend>
+          <p className="mt-1 text-sm text-ink-muted">A source question shows you a photo or document to read first.</p>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {choices.map((c) => (
+              <button
+                key={c.label}
+                type="button"
+                aria-pressed={filtering === c.value}
+                onClick={() => setSourceOnly(c.value)}
+                className={`min-h-11 cursor-pointer rounded-sm border px-4 text-sm font-semibold ${
+                  filtering === c.value ? 'border-navy bg-navy text-white' : 'border-rule-strong bg-surface text-ink hover:border-ink'
+                }`}
+              >
+                {c.label}
+              </button>
+            ))}
+          </div>
+        </fieldset>
+      )}
+      {/* Restart whenever the chapter focus or the question filter changes. */}
+      <QuizRun
+        key={`${focus ?? 'all'}-${filtering}`}
+        pool={filtering ? sourcePool : pool}
+        total={filtering ? sourcePool.length : items.length}
+        showChapter={showChapter}
+      />
+    </div>
+  );
 }
 
 function QuizRun({ pool, total, showChapter }: { pool: QuizItem[]; total: number; showChapter: boolean }) {
@@ -140,11 +177,16 @@ function QuizRun({ pool, total, showChapter }: { pool: QuizItem[]; total: number
 
       <form onSubmit={check} className="mt-8">
         <fieldset aria-labelledby={`question-${q.id}`}>
-          {(showChapter || q.imageId) && (
+          {showChapter && (
             <p className="text-sm text-ink-muted">
-              {showChapter ? `Chapter ${item.chapter.number}: ${item.chapter.title}` : 'Source-based question'}
-              {showChapter && q.imageId ? ' (source-based question)' : ''}
+              Chapter {item.chapter.number}: {item.chapter.title}
             </p>
+          )}
+          {q.imageId && (
+            <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
+              <span className="rounded-sm bg-navy px-3 py-1 text-sm font-bold text-white">Source question</span>
+              <span className="text-sm font-semibold text-ink">Look at the source first, then answer.</span>
+            </div>
           )}
           {q.imageId && <Figure key={q.imageId} imageId={q.imageId} variant="compact" className="mt-4" />}
           <h3

@@ -221,5 +221,32 @@ export const DIEN_BIEN_PHU_STUDY_DATA: ChapterStudyData = {
         'It was meant to last two years as a ceasefire line. It became a fortified Cold War border when the 1956 elections were called off.',
       examTip: 'Linked to the Demilitarized Zone (DMZ) along the Ben Hai River.',
     },
+    {
+      id: 'c1-fc4',
+      term: 'Viet Minh',
+      definition:
+        'The Vietnamese independence movement led by Ho Chi Minh that fought France from 1946 to 1954.',
+      significance:
+        'It beat France, a much better equipped army.',
+      examTip: 'Know it as the force that won at Dien Bien Phu.',
+    },
+    {
+      id: 'c1-fc5',
+      term: 'Henri Navarre',
+      definition:
+        'The French commander who built a base at Dien Bien Phu to draw the Viet Minh into a decisive battle.',
+      significance:
+        'His plan led to the defeat that ended French rule.',
+      examTip: 'Connect his gamble to the 1954 siege.',
+    },
+    {
+      id: 'c1-fc6',
+      term: 'French Indochina War (1946–1954)',
+      definition:
+        'The war France fought to take back its Vietnamese colony.',
+      significance:
+        'The United States came to pay for much of it, which began American involvement.',
+      examTip: 'Link it to the Cold War: China in 1949 and Korea in 1950.',
+    },
   ],
 };

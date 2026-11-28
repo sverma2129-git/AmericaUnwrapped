@@ -198,5 +198,32 @@ export const KENNEDY_DIEM_STUDY_DATA: ChapterStudyData = {
         'It caused serious health problems for decades, including birth defects and cancer, among Vietnamese civilians and American veterans.',
       examTip: 'Kennedy first approved spraying in late 1961.',
     },
+    {
+      id: 'c3-fc4',
+      term: 'Battle of Ap Bac (January 1963)',
+      definition:
+        'A battle in which a Viet Cong battalion of 350 men beat a much larger South Vietnamese force.',
+      significance:
+        'It showed how weak South Vietnam’s army still was.',
+      examTip: 'Use it as evidence that counterinsurgency was struggling.',
+    },
+    {
+      id: 'c3-fc5',
+      term: 'Buddhist Crisis (1963)',
+      definition:
+        'Protests that began after government troops fired on Buddhists in Hue, followed by raids on pagodas.',
+      significance:
+        'It turned many people, and then Washington, against Diem.',
+      examTip: 'It is a key cause of the coup.',
+    },
+    {
+      id: 'c3-fc6',
+      term: 'The coup of November 1963',
+      definition:
+        'South Vietnamese generals overthrew Diem and killed him and his brother Nhu.',
+      significance:
+        'Washington knew it was coming, and unstable governments followed.',
+      examTip: 'Explain the American role carefully: it signaled support.',
+    },
   ],
 };

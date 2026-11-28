@@ -241,5 +241,32 @@ export const TONKIN_STUDY_DATA: ChapterStudyData = {
         'It was Congress’s answer to the Tonkin Resolution and the Pentagon Papers. The goal was to restore its check on the president’s power to make war.',
       examTip: 'A frequent DBQ and essay topic on presidential power and congressional oversight.',
     },
+    {
+      id: 'c4-fc4',
+      term: 'USS Maddox',
+      definition:
+        'The American destroyer that fought North Vietnamese torpedo boats on August 2, 1964.',
+      significance:
+        'Its reports led to air strikes and the Gulf of Tonkin Resolution.',
+      examTip: 'Keep August 2 and August 4 separate.',
+    },
+    {
+      id: 'c4-fc5',
+      term: 'Operation Pierce Arrow',
+      definition:
+        'The air strikes on North Vietnamese naval bases that Johnson ordered after the reported August 4 attack.',
+      significance:
+        'It was a direct American strike on the North, announced on national television.',
+      examTip: 'Place it before the resolution passed.',
+    },
+    {
+      id: 'c4-fc6',
+      term: 'Captain John Herrick',
+      definition:
+        'The commander at sea who cabled Washington his doubts about the August 4 attack.',
+      significance:
+        'His warning shows doubts existed the same day Johnson announced strikes.',
+      examTip: 'Good evidence in questions about the credibility gap.',
+    },
   ],
 };

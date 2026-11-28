@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Instrument_Serif, Newsreader } from 'next/font/google';
+import { Libre_Franklin, Source_Sans_3 } from 'next/font/google';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import { CitationProvider } from '@/components/common/CitationContext';
@@ -7,20 +7,8 @@ import CitationModal from '@/components/common/CitationModal';
 import { SITE_ORIGIN, socialMeta } from '@/lib/social';
 import './globals.css';
 
-const newsreader = Newsreader({
-  subsets: ['latin'],
-  variable: '--font-newsreader',
-  style: ['normal', 'italic'],
-  axes: ['opsz'],
-  display: 'swap',
-});
-const instrument = Instrument_Serif({
-  subsets: ['latin'],
-  weight: '400',
-  style: ['normal', 'italic'],
-  variable: '--font-instrument',
-  display: 'swap',
-});
+const sourceSans = Source_Sans_3({ subsets: ['latin'], style: ['normal', 'italic'], variable: '--font-source-sans', display: 'swap' });
+const franklin = Libre_Franklin({ subsets: ['latin'], variable: '--font-franklin', display: 'swap' });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_ORIGIN),
@@ -42,7 +30,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`h-full ${newsreader.variable} ${instrument.variable}`}>
+    <html lang="en" className={`h-full ${sourceSans.variable} ${franklin.variable}`}>
       <body className="min-h-full flex flex-col bg-paper text-ink font-sans antialiased">
         <CitationProvider>
           <a

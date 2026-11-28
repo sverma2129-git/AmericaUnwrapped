@@ -170,6 +170,52 @@ export const TURNING_POINTS: TurningPoint[] = [
   },
 ];
 
+/** Short written answers for regular U.S. History classes: a paragraph each. */
+export const WRITING_PRACTICE: { question: string; chapterId: string; include: string[]; sample: string }[] = [
+  {
+    question: 'Why did the United States get involved in Vietnam?',
+    chapterId: 'french-indochina-dien-bien-phu',
+    include: ['The Cold War fear that communism would spread', 'China turning communist in 1949 and the Korean War in 1950', 'Paying for France’s war'],
+    sample:
+      'The United States got involved mainly because it feared communism would spread. After China turned communist in 1949 and the Korean War began in 1950, leaders saw Ho Chi Minh as part of a wider threat. So the United States began paying for France’s war in Vietnam.',
+  },
+  {
+    question: 'What happened in the Gulf of Tonkin, and why did it matter?',
+    chapterId: 'gulf-of-tonkin',
+    include: ['A real clash on August 2, 1964', 'A reported attack on August 4 that most likely never happened', 'The resolution that let Johnson use force'],
+    sample:
+      'North Vietnamese boats fought the USS Maddox on August 2, 1964. A second attack reported on August 4 most likely never happened. It mattered because Congress then passed the Gulf of Tonkin Resolution, which let President Johnson widen the war without declaring one.',
+  },
+  {
+    question: 'Why was it so hard for the United States to win a war of attrition?',
+    chapterId: 'americanization-attrition',
+    include: ['The goal of killing enemy soldiers faster than they could be replaced', 'The enemy choosing most of the fights', 'About 200,000 North Vietnamese reaching draft age each year'],
+    sample:
+      'The plan was to kill enemy soldiers faster than they could be replaced. It was hard because the communist side started most firefights and could slip away across the border. About 200,000 young men in the North reached draft age every year, so losses could be replaced.',
+  },
+  {
+    question: 'How could the Tet Offensive fail as a battle and still hurt the American war effort?',
+    chapterId: 'tet-offensive',
+    include: ['Communist forces were beaten back with heavy losses', 'The expected uprising did not happen', 'Americans stopped believing victory was close'],
+    sample:
+      'Tet failed as a battle because communist forces were beaten back, lost many fighters and did not set off an uprising. It still hurt the American effort because leaders had said victory was close. After seeing the attacks, many Americans stopped believing them, and Johnson began to pull back.',
+  },
+  {
+    question: 'Did Vietnamization work? Explain your answer.',
+    chapterId: 'nixon-and-vietnamization',
+    include: ['American troops came home', 'The retreat from Laos in 1971', 'The 1972 Easter Offensive and American air power'],
+    sample:
+      'Vietnamization brought American troops home, but it did not make South Vietnam able to stand alone. The 1971 push into Laos ended in a panicked retreat. In 1972 the South held key towns only with heavy American bombing.',
+  },
+  {
+    question: 'Why did South Vietnam fall so quickly in 1975?',
+    chapterId: 'the-collapse',
+    include: ['Cuts in American aid', 'No American return after the ban on military action', 'Thieu’s order to retreat from the Central Highlands'],
+    sample:
+      'South Vietnam fell quickly because it was short of money, ammunition and fuel after American aid was cut. A 1973 law kept U.S. forces from returning. Then President Thieu ordered a rushed retreat from the Central Highlands that turned into a rout, and Saigon fell on April 30, 1975.',
+  },
+];
+
 export const DBQ_PROMPTS: DbqPrompt[] = [
   {
     number: 1,

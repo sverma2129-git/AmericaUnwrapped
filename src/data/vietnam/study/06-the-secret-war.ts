@@ -210,5 +210,32 @@ export const SECRET_WAR_STUDY_DATA: ChapterStudyData = {
         'He defended the Phoenix Program before Congress in 1971. He admitted to abuses and insisted it was the most effective counterinsurgency program of the war.',
       examTip: 'A key figure in the Church Committee’s investigations of CIA secret operations.',
     },
+    {
+      id: 'c6-fc4',
+      term: 'Operation Ranch Hand (1962–1971)',
+      definition:
+        'The U.S. Air Force program that sprayed plant-killing chemicals over South Vietnam.',
+      significance:
+        'It stripped forests and crops and caused lasting harm to health and land.',
+      examTip: 'Know that Agent Orange was one of the chemicals.',
+    },
+    {
+      id: 'c6-fc5',
+      term: 'CORDS',
+      definition:
+        'The office, set up in 1967, that joined civilian and military pacification work.',
+      significance:
+        'The Phoenix Program was run through it.',
+      examTip: 'Pacification means winning control of the villages.',
+    },
+    {
+      id: 'c6-fc6',
+      term: 'Dioxin',
+      definition:
+        'A poisonous contaminant in Agent Orange that causes cancer and stays in the environment for years.',
+      significance:
+        'It is why the harm continued long after the war.',
+      examTip: 'Link it to veterans as well as Vietnamese civilians.',
+    },
   ],
 };

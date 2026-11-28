@@ -199,5 +199,32 @@ export const AFTERMATH_STUDY_DATA: ChapterStudyData = {
         'Private businesses were allowed and foreign investment was welcomed. Vietnam became one of the fastest-growing economies in Southeast Asia.',
       examTip: 'Similar to China’s economic reforms under Deng Xiaoping.',
     },
+    {
+      id: 'c11-fc4',
+      term: 'New Economic Zones',
+      definition:
+        'A program that moved people from southern cities onto undeveloped land.',
+      significance:
+        'It uprooted hundreds of thousands of families.',
+      examTip: 'One of the reasons people fled.',
+    },
+    {
+      id: 'c11-fc5',
+      term: 'The Hoa',
+      definition:
+        'Vietnam’s ethnic Chinese citizens, many of whom were forced out in 1978 and 1979.',
+      significance:
+        'They made up a large share of the boat people.',
+      examTip: 'Connect to the break with China.',
+    },
+    {
+      id: 'c11-fc6',
+      term: 'Third Indochina War',
+      definition:
+        'The fighting after 1975, when Vietnam invaded Cambodia and China invaded northern Vietnam.',
+      significance:
+        'Peace did not follow the end of the American war.',
+      examTip: 'Note that communist states fought each other.',
+    },
   ],
 };

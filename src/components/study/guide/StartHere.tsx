@@ -42,8 +42,8 @@ export default function StartHere({ counts }: { counts: Counts }) {
       href: '#presidents',
     },
     {
-      need: 'Write an essay (AP classes)',
-      what: `${counts.essays} practice prompts with sample outlines`,
+      need: 'Practice writing',
+      what: `${counts.essays} writing prompts, from one paragraph to AP essays`,
       href: '#essays',
     },
     { need: 'Look something up', what: 'Search every term in the unit', href: '#glossary' },

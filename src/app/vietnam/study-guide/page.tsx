@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ALL_CHAPTERS_STUDY_DATA } from '@/data/vietnam/studyData';
 import { VIETNAM_CHAPTERS } from '@/data/vietnam/chapters';
-import { DBQ_PROMPTS, PRESIDENCIES, TURNING_POINTS } from '@/data/vietnam/studyGuide';
+import { DBQ_PROMPTS, PRESIDENCIES, TURNING_POINTS, WRITING_PRACTICE } from '@/data/vietnam/studyGuide';
 import { buildGlossaryEntries, collectQuizItems } from '@/lib/study';
 import Figure from '@/components/common/Figure';
 import { StudyFocusProvider } from '@/components/study/guide/StudyFocus';
@@ -15,16 +15,17 @@ import TurningPointsTimeline from '@/components/study/guide/TurningPointsTimelin
 import FlashcardStudy from '@/components/study/guide/FlashcardStudy';
 import PracticeQuiz from '@/components/study/guide/PracticeQuiz';
 import DbqOutlines from '@/components/study/guide/DbqOutlines';
+import WritingPractice from '@/components/study/guide/WritingPractice';
 import Glossary from '@/components/study/guide/Glossary';
 import { socialMeta } from '@/lib/social';
 
 export const metadata: Metadata = {
   title: 'Vietnam War study guide',
   description:
-    'Review the Vietnam War unit from 1945 to 1975: the six presidents, the turning points, 70 flashcards, a 106-question practice quiz with explanations, essay outlines and a searchable glossary.',
+    'Review the Vietnam War unit from 1945 to 1975: the six presidents, the turning points, 106 flashcards, a 106-question practice quiz with explanations, writing practice and a searchable glossary.',
   ...socialMeta(
     'Vietnam War study guide',
-    'A 106-question practice quiz with explanations, flashcards, the turning points and essay outlines for the Vietnam War unit test. Free, no account.',
+    'A 106-question practice quiz with explanations, flashcards, the turning points and writing practice for the Vietnam War unit test. Free, no account.',
     'study-guide',
   ),
 };
@@ -34,7 +35,7 @@ const SECTIONS = [
   { id: 'turning-points', label: 'Turning points' },
   { id: 'flashcards', label: 'Flashcards' },
   { id: 'quiz', label: 'Practice quiz' },
-  { id: 'essays', label: 'Essays' },
+  { id: 'essays', label: 'Writing' },
   { id: 'glossary', label: 'Glossary' },
 ];
 
@@ -86,7 +87,7 @@ export default function StudyGuidePage() {
     turningPoints: TURNING_POINTS.length,
     terms: glossary.length,
     questions: quizItems.length,
-    essays: DBQ_PROMPTS.length,
+    essays: WRITING_PRACTICE.length + DBQ_PROMPTS.length,
   };
 
   return (
@@ -121,8 +122,8 @@ export default function StudyGuidePage() {
                 chapters, so any answer can be traced back to where it is taught.
               </p>
               <p className="mt-3 max-w-[60ch] text-ink-muted">
-                In a regular class? The quiz, flashcards and timeline are for you. The essay section is for AP classes,
-                so you can skip it.
+                In a regular class? Use the quiz, flashcards, timeline and short writing answers. The longer essay prompts
+                are for AP classes.
               </p>
 
               <h2 className="mt-10 font-display text-lg font-bold text-navy">What the test keeps asking</h2>
@@ -205,10 +206,12 @@ export default function StudyGuidePage() {
         </section>
 
         <section id="essays" aria-labelledby="essays-title" className="pt-16 sm:pt-24">
-          <SectionHeader id="essays" title="Essay practice">
-            For AP U.S. History classes. Three practice prompts with sample outlines, and the Vietnam questions from past AP exams. Not writing essays? Skip to the glossary.
+          <SectionHeader id="essays" title="Writing practice">
+            Start with the short answers. In an AP class, go on to the longer prompts and the Vietnam questions from past AP exams.
           </SectionHeader>
           <div className="mt-8">
+            <WritingPractice />
+            <h3 className="mb-6 mt-14 font-display text-xl font-bold text-navy">For AP classes</h3>
             <DbqOutlines />
           </div>
         </section>

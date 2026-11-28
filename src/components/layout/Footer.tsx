@@ -38,7 +38,7 @@ export default function Footer() {
               <li><Link href="/vietnam/study-guide" className={linkClass}>Study guide</Link></li>
               <li><Link href="/vietnam/study-guide#quiz" className={linkClass}>Practice quiz</Link></li>
               <li><Link href="/vietnam/study-guide#flashcards" className={linkClass}>Flashcards</Link></li>
-              <li><Link href="/vietnam/study-guide#essays" className={linkClass}>Essay practice</Link></li>
+              <li><Link href="/vietnam/study-guide#essays" className={linkClass}>Writing practice</Link></li>
             </ul>
           </nav>
         </div>

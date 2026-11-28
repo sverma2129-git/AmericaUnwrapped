@@ -7,7 +7,7 @@ import DocumentFacsimile from '@/components/common/DocumentFacsimile';
 import { imageSrc } from '@/components/common/Figure';
 import ContentsGrid from '@/components/vietnam/ContentsGrid';
 import { IMAGE_REGISTRY } from '@/data/vietnam/images';
-import { DBQ_PROMPTS, TURNING_POINTS } from '@/data/vietnam/studyGuide';
+import { DBQ_PROMPTS, TURNING_POINTS, WRITING_PRACTICE } from '@/data/vietnam/studyGuide';
 import { socialMeta } from '@/lib/social';
 
 export const metadata = {
@@ -45,10 +45,10 @@ export default function HomePage() {
       href: '/vietnam/study-guide#flashcards',
     },
     {
-      title: 'Essay practice',
-      count: `${DBQ_PROMPTS.length} prompts`,
-      detail: 'AP-style prompts with a thesis, evidence and the mistakes to avoid.',
-      action: 'Plan an essay',
+      title: 'Writing practice',
+      count: `${WRITING_PRACTICE.length + DBQ_PROMPTS.length} prompts`,
+      detail: 'Short paragraph answers with samples, plus longer prompts for AP classes.',
+      action: 'Practice writing',
       href: '/vietnam/study-guide#essays',
     },
     {
@@ -80,11 +80,10 @@ export default function HomePage() {
               className="font-display max-w-[16ch] text-hero"
               style={{ color: '#fff' }}
             >
-              Thirty years of war ended like this.
+              Why did America lose in Vietnam?
             </h1>
             <p className="mt-4 max-w-[52ch] text-lg text-white/90">
-              April 1975: a ship’s crew pushes a helicopter into the sea to make room for more evacuation flights from
-              Saigon. See how the Vietnam War came to this, through the records of the time.
+              Read what leaders said at the time, look at the photos and decide for yourself.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-4">
               <Link
@@ -97,8 +96,8 @@ export default function HomePage() {
                 Study for your test
               </Link>
             </div>
-            <p className="mt-5 text-sm text-white/75">
-              Photo: {hero.creator}, {hero.date}.{' '}
+            <p className="mt-5 max-w-[62ch] text-sm text-white/75">
+              {hero.caption} Photo: {hero.creator}, {hero.date}.{' '}
               <a href={hero.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
                 Source record
               </a>
@@ -150,7 +149,7 @@ export default function HomePage() {
         <section aria-labelledby="home-document" className="mt-20 grid gap-x-14 gap-y-8 sm:mt-24 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)]">
           <div>
             <h2 id="home-document" className="font-display text-2xl font-bold text-navy">
-              This attack probably never happened
+              Did the second Gulf of Tonkin attack happen?
             </h2>
             <p className="mt-3 max-w-[44ch] text-base text-ink-muted">
               On August 4, 1964, U.S. ships reported a second attack. Read what the commander at sea cabled home that

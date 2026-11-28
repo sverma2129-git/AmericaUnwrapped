@@ -66,16 +66,14 @@
 }
 
 /* Fonts are loaded via next/font in layout.tsx and exposed as CSS variables.
-   One text face everywhere: Newsreader, the font of the chapter story text, sets
-   body copy, labels, buttons, captions and dates. Instrument Serif is used only for
-   the big h1/h2 titles (see the end of this file). The sans and mono names are kept
-   so existing classes still work, but they all point to Newsreader. */
+   Libre Franklin: headings. Source Sans 3: every other piece of text. The serif and
+   mono names are kept so existing classes still work, but they point to Source Sans. */
 @theme inline {
-  --font-sans: var(--font-newsreader), Georgia, serif;
-  --font-display: var(--font-newsreader), Georgia, serif;
-  --font-serif: var(--font-newsreader), Georgia, serif;
-  --font-mono: var(--font-newsreader), Georgia, serif;
-  --font-type: var(--font-newsreader), Georgia, serif;
+  --font-sans: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-franklin), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-type: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {
@@ -188,14 +186,9 @@ html:has(#chapter-bar) {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.3 0 0 0 0 0.22 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
-/* Page and section titles (h1, h2) are set in Instrument Serif, a display face
-   that only works large. Smaller headings keep Newsreader. It has a single
-   weight; this rule is unlayered so it beats the weight utilities and the
-   browser never fakes a bold. */
+/* Page and section titles are heavy. Unlayered so it wins over lighter weight utilities. */
 h1.font-display,
 h2.font-display {
-  font-family: var(--font-instrument), Georgia, serif;
-  font-weight: 400;
-  font-synthesis: none;
-  letter-spacing: 0;
+  font-weight: 800;
+  letter-spacing: -0.02em;
 }

@@ -211,5 +211,32 @@ export const VIETNAMIZATION_STUDY_DATA: ChapterStudyData = {
         'It was the first large-scale use of laser-guided smart bombs. They destroyed key rail lines and bridges and stopped Hanoi’s tanks in the South.',
       examTip: 'It showed that South Vietnam could survive an invasion only with overwhelming American air power.',
     },
+    {
+      id: 'c8-fc4',
+      term: 'Cooper-Church Amendment',
+      definition:
+        'A law that banned U.S. ground troops and advisers from Cambodia and Laos.',
+      significance:
+        'Congress limited where troops could go during a war, against the president’s wishes.',
+      examTip: 'Connect it to the Cambodia invasion and the protests.',
+    },
+    {
+      id: 'c8-fc5',
+      term: 'Operation Lam Son 719 (1971)',
+      definition:
+        'A South Vietnamese push into Laos to cut the Ho Chi Minh Trail, without American ground troops.',
+      significance:
+        'The retreat showed how much the South still depended on the United States.',
+      examTip: 'The main test of Vietnamization.',
+    },
+    {
+      id: 'c8-fc6',
+      term: 'Easter Offensive (1972)',
+      definition:
+        'A large North Vietnamese invasion of the South with tanks.',
+      significance:
+        'The South held out only with massive American air power.',
+      examTip: 'Use it to judge whether Vietnamization worked.',
+    },
   ],
 };

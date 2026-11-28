@@ -200,5 +200,32 @@ export const PARIS_ACCORDS_STUDY_DATA: ChapterStudyData = {
         'Nguyen Tien Hung made them public in 1986. They showed that Thieu signed only because of promises that Congress later made impossible to keep.',
       examTip: 'It shows the gap between what a president can promise and what Congress will allow.',
     },
+    {
+      id: 'c9-fc4',
+      term: 'Nguyen Van Thieu',
+      definition:
+        'South Vietnam’s president, who rejected the October 1972 draft peace deal.',
+      significance:
+        'He objected that it let North Vietnamese troops stay in the South.',
+      examTip: 'Explain why he finally signed.',
+    },
+    {
+      id: 'c9-fc5',
+      term: 'Henry Kissinger',
+      definition:
+        'Nixon’s adviser who negotiated with Hanoi in secret talks outside Paris.',
+      significance:
+        'He reached the deal that brought American troops home.',
+      examTip: 'Pair him with Le Duc Tho.',
+    },
+    {
+      id: 'c9-fc6',
+      term: 'Nixon’s secret promises',
+      definition:
+        'Written promises to Thieu that the United States would bomb again if Hanoi broke the ceasefire.',
+      significance:
+        'Congress later made them impossible to keep.',
+      examTip: 'Link to the Case-Church Amendment.',
+    },
   ],
 };

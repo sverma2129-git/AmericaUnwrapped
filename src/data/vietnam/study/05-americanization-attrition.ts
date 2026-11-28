@@ -214,5 +214,32 @@ export const ATTRITION_STUDY_DATA: ChapterStudyData = {
         'The result was heavy civilian casualties. Millions of farmers were driven into crowded refugee slums around Saigon and Da Nang.',
       examTip: 'It turned many rural people against the South Vietnamese government and the U.S. military.',
     },
+    {
+      id: 'c5-fc4',
+      term: 'Graduated pressure',
+      definition:
+        'The idea of raising the bombing step by step until Hanoi agreed to talk, without drawing in China or the Soviet Union.',
+      significance:
+        'It explains why the bombing was limited and slow to build.',
+      examTip: 'Pair it with Operation Rolling Thunder.',
+    },
+    {
+      id: 'c5-fc5',
+      term: 'Body count',
+      definition:
+        'The number of enemy dead, used to measure whether the war was going well.',
+      significance:
+        'It encouraged inflated numbers and hid how the enemy replaced its losses.',
+      examTip: 'Use it to explain why attrition misled leaders.',
+    },
+    {
+      id: 'c5-fc6',
+      term: 'Le Duan',
+      definition:
+        'The First Secretary of the Communist Party who made Hanoi’s big war decisions by the mid-1960s.',
+      significance:
+        'He pushed for large offensives and arrested moderates who disagreed.',
+      examTip: 'Contrast him with Giap’s preference for slower guerrilla war.',
+    },
   ],
 };

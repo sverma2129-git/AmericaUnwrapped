@@ -196,5 +196,32 @@ export const MEMORY_ARGUMENT_STUDY_DATA: ChapterStudyData = {
         'It led directly to the Powell Doctrine. It reflected the military’s resolve never again to slide into a war step by step, as in Vietnam.',
       examTip: 'It sums up what U.S. military leaders agreed on after Vietnam.',
     },
+    {
+      id: 'c12-fc4',
+      term: 'Post-Revisionist school',
+      definition:
+        'Historians who use newly opened archives to study the choices Vietnamese leaders on every side made.',
+      significance:
+        'It moves past the argument over whether the war was winnable.',
+      examTip: 'Examples include Logevall, Nguyen and Asselin.',
+    },
+    {
+      id: 'c12-fc5',
+      term: 'Bao Ninh',
+      definition:
+        'A North Vietnamese veteran who wrote the novel The Sorrow of War.',
+      significance:
+        'His book shows the war as grief, not a heroic story.',
+      examTip: 'Evidence that Vietnamese also disagree about memory.',
+    },
+    {
+      id: 'c12-fc6',
+      term: 'Quagmire',
+      definition:
+        'A word for a situation that is easy to get into and very hard to get out of.',
+      significance:
+        'Orthodox historians use the idea to describe the war.',
+      examTip: 'Contrast with the Revisionist view that it could be won.',
+    },
   ],
 };

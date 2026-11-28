@@ -213,5 +213,32 @@ export const GENEVA_STUDY_DATA: ChapterStudyData = {
         'The U.S. government used it as the legal basis for protecting South Vietnam, Laos and Cambodia.',
       examTip: 'The Gulf of Tonkin Resolution cites SEATO as a treaty duty that required the U.S. to act.',
     },
+    {
+      id: 'c2-fc4',
+      term: 'Resolution 15 (January 1959)',
+      definition:
+        'The decision by Hanoi’s leaders to approve armed struggle in the South.',
+      significance:
+        'It turned a political fight against Diem into a war.',
+      examTip: 'Compare it with the 1956 elections that never happened.',
+    },
+    {
+      id: 'c2-fc5',
+      term: 'The 1956 elections',
+      definition:
+        'Nationwide votes set by the Geneva agreement to reunite Vietnam. They were never held.',
+      significance:
+        'When Diem refused them, the temporary dividing line became a lasting border.',
+      examTip: 'Give more than one reason they failed.',
+    },
+    {
+      id: 'c2-fc6',
+      term: 'Bao Dai',
+      definition:
+        'The emperor under whom Diem first served as prime minister. A rigged vote removed him in 1955.',
+      significance:
+        'His removal let Diem declare the Republic of Vietnam.',
+      examTip: 'Use him to explain how Diem gained power.',
+    },
   ],
 };

@@ -212,5 +212,32 @@ export const THE_COLLAPSE_STUDY_DATA: ChapterStudyData = {
         'On April 30, 1975, he ordered all ARVN soldiers over Saigon radio to stop fighting. The surrender spared the capital from street-by-street destruction.',
       examTip: 'He told the arriving communist officers he was ready to hand over power. They answered that he had no power left to give.',
     },
+    {
+      id: 'c10-fc4',
+      term: 'Ban Me Thuot (March 1975)',
+      definition:
+        'A town in the Central Highlands that North Vietnamese tanks captured in a surprise attack.',
+      significance:
+        'Its fall led Thieu to order the retreat that became a rout.',
+      examTip: 'The start of the final collapse.',
+    },
+    {
+      id: 'c10-fc5',
+      term: 'Phuoc Long (December 1974)',
+      definition:
+        'A province communist forces attacked to test whether America would start bombing again.',
+      significance:
+        'No response came, so Hanoi sped up its plans.',
+      examTip: 'Evidence that aid and will had run out.',
+    },
+    {
+      id: 'c10-fc6',
+      term: 'Ho Chi Minh Campaign',
+      definition:
+        'The name for the final North Vietnamese push on Saigon in April 1975.',
+      significance:
+        'It ended with tanks entering the Presidential Palace on April 30.',
+      examTip: 'Know the date.',
+    },
   ],
 };
