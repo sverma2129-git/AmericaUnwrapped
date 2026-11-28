@@ -192,3 +192,33 @@ h2.font-display {
   font-weight: 800;
   letter-spacing: -0.02em;
 }
+
+/* Press feedback: things you can click sink a little while held, then come back.
+   Unlayered so it wins over the colour-only transition utilities. */
+:where(button, summary, a[class*='rounded-sm'], label:has(> input[type='radio'])) {
+  transition-property: color, background-color, border-color, translate, scale, box-shadow;
+  transition-duration: 120ms;
+  transition-timing-function: ease-out;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Solid buttons rest on a ledge that closes up when pressed. */
+:where(button, a).bg-brand:not(:disabled) {
+  box-shadow: 0 3px 0 var(--color-brand-hover), 0 5px 10px rgb(0 0 0 / 0.18);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :where(button:not(:disabled), summary, a[class*='rounded-sm'], label:has(> input[type='radio']:not(:disabled))):active {
+    translate: 0 2px;
+    scale: 0.97;
+  }
+
+  /* Wide things (answer choices, big cards) move less so they don't wobble. */
+  :where(label:has(> input[type='radio']:not(:disabled)), a.group, summary):active {
+    scale: 0.99;
+  }
+}
+
+:where(button, a).bg-brand:not(:disabled):active {
+  box-shadow: 0 0 0 var(--color-brand-hover), 0 1px 3px rgb(0 0 0 / 0.18);
+}

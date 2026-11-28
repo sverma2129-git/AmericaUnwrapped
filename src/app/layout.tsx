@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Libre_Franklin, Source_Sans_3 } from 'next/font/google';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
+import TouchPress from '@/components/layout/TouchPress';
 import { CitationProvider } from '@/components/common/CitationContext';
 import CitationModal from '@/components/common/CitationModal';
 import { SITE_ORIGIN, socialMeta } from '@/lib/social';
@@ -49,6 +50,7 @@ export default function RootLayout({
           <Footer />
 
           <CitationModal />
+          <TouchPress />
         </CitationProvider>
       </body>
     </html>
