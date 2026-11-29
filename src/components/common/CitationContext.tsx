@@ -33,8 +33,8 @@ export function CitationProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const closeCitation = useCallback(() => {
+    // The citation stays put so the pop-up still has its text while it fades out.
     setIsOpen(false);
-    setActiveCitation(null);
   }, []);
 
   const value = useMemo(

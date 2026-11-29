@@ -22,6 +22,7 @@ export default function CitationModal() {
     if (!dialog) return;
     if (isOpen && activeCitation && !dialog.open) {
       dialog.showModal();
+      dialog.scrollTop = 0;
       document.body.style.overflow = 'hidden';
     } else if (!isOpen && dialog.open) {
       dialog.close();

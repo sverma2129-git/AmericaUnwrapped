@@ -193,6 +193,41 @@ h2.font-display {
   letter-spacing: -0.02em;
 }
 
+/* A new flashcard slides into place. */
+@keyframes card-in {
+  from { opacity: 0; translate: 1.5rem 0; }
+}
+
+/* Pop-ups (sources and enlarged photos) rise in over a fading backdrop and
+   leave the same way. Browsers without these features open them instantly. */
+@media (prefers-reduced-motion: no-preference) {
+  .card-in { animation: card-in 240ms ease-out; }
+
+  dialog {
+    opacity: 0;
+    translate: 0 1rem;
+    scale: 0.96;
+    transition:
+      opacity 220ms ease-out,
+      translate 220ms ease-out,
+      scale 220ms ease-out,
+      overlay 220ms allow-discrete,
+      display 220ms allow-discrete;
+  }
+  dialog[open] { opacity: 1; translate: 0 0; scale: 1; }
+
+  dialog::backdrop {
+    opacity: 0;
+    transition: opacity 220ms ease-out, overlay 220ms allow-discrete, display 220ms allow-discrete;
+  }
+  dialog[open]::backdrop { opacity: 1; }
+
+  @starting-style {
+    dialog[open] { opacity: 0; translate: 0 1rem; scale: 0.96; }
+    dialog[open]::backdrop { opacity: 0; }
+  }
+}
+
 /* Press feedback: things you can click sink a little while held, then come back.
    Unlayered so it wins over the colour-only transition utilities. */
 :where(button, summary, a[class*='rounded-sm'], label:has(> input[type='radio'])) {

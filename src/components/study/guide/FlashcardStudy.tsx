@@ -174,7 +174,7 @@ export default function FlashcardStudy({ entries, showChapter = true }: { entrie
             </span>
           </p>
 
-          <div className="mt-2 [perspective:1600px]">
+          <div className="mt-2">
             <button
               ref={cardRef}
               type="button"
@@ -182,8 +182,11 @@ export default function FlashcardStudy({ entries, showChapter = true }: { entrie
               aria-label={flipped ? `${card.term.term}. Showing the meaning. Press to see the term again.` : `${card.term.term}. Press to show the meaning.`}
               className="group block w-full text-left cursor-pointer rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand"
             >
+              {/* Keyed by term: the next card arrives face up. Turning the old
+                  card back would show the new card's answer on the way round. */}
+              <div key={card.term.term} className="card-in [perspective:1600px]">
               <div
-                className={`grid transition-transform duration-500 ease-[cubic-bezier(0.2,0.7,0.2,1)] [transform-style:preserve-3d] motion-reduce:transition-none ${
+                className={`grid transition-transform duration-[600ms] ease-[cubic-bezier(0.3,0.8,0.3,1)] [transform-style:preserve-3d] motion-reduce:transition-none ${
                   flipped ? '[transform:rotateY(180deg)]' : ''
                 }`}
               >
@@ -217,6 +220,7 @@ export default function FlashcardStudy({ entries, showChapter = true }: { entrie
                     </p>
                   )}
                 </div>
+              </div>
               </div>
             </button>
           </div>
