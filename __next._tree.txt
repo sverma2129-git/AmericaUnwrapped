@@ -4,4 +4,4 @@
 :HL["/AmericaUnwrapped/_next/static/media/7a01dec39b324ce3-s.p.2_7gz-nbwppeo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/AmericaUnwrapped/images/vietnam/frequent-wind-1975.jpg","image",{"fetchPriority":"high"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"H4qthoaXbfTEXtLM38c-O","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"x3FoQZdz8QtgQQZ-vT4tx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
