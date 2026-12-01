@@ -274,8 +274,9 @@ export const DESK_DECISIONS: DeskDecision[] = [
 
 export const FIGURE_SOURCES: { label: string; url: string }[] = [
   { label: 'Americans killed each year: National Archives', url: 'https://www.archives.gov/research/vietnam-war/casualty-statistics' },
-  { label: 'Troops at the end of 1966: U.S. Army Center of Military History', url: 'https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/Vietnam/' },
-  { label: 'Troops in 1965: Wikipedia, 1965 in the Vietnam War', url: 'https://en.wikipedia.org/wiki/1965_in_the_Vietnam_War' },
-  { label: 'Troops in 1967: Wikipedia, 1967 in the Vietnam War', url: 'https://en.wikipedia.org/wiki/1967_in_the_Vietnam_War' },
-  { label: 'Troops in 1968: Wikipedia, 1968 in the Vietnam War', url: 'https://en.wikipedia.org/wiki/1968_in_the_Vietnam_War' },
+  {
+    label:
+      'Troops in South Vietnam at the end of each year: Congressional Research Service report 73-184F (1973), Table II, using Defense Department figures',
+    url: 'https://digital.library.unt.edu/ark:/67531/metadc993846/',
+  },
 ];
