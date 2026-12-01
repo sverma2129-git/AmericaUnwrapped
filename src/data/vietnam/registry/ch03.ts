@@ -12,7 +12,7 @@ export const sources: SourceRegistryEntry[] = [
     text: 'US Government cannot tolerate situation in which power lies in Nhu\'s hands. Diem must be given chance to rid himself of Nhu and his coterie and replace them with best military and political personalities available. If, in spite of all of your efforts, Diem remains obdurate and refuses, then we must face the possibility that Diem himself cannot be preserved.',
     exactQuotation: 'US Government cannot tolerate situation in which power lies in Nhu\'s hands. Diem must be given chance to rid himself of Nhu and his coterie and replace them with best military and political personalities available. If, in spite of all of your efforts, Diem remains obdurate and refuses, then we must face the possibility that Diem himself cannot be preserved.',
     source: 'State Department Telegram 243 to Embassy Saigon (The Coup Cable)',
-    authorOrCreator: 'Roger Hilsman, Averell Harriman, George Ball',
+    authorOrCreator: 'Roger Hilsman (drafter); cleared by George Ball and Michael Forrestal; approved by Averell Harriman',
     institution: 'U.S. Department of State',
     date: 'August 24, 1963',
     sourceUrl: 'https://history.state.gov/historicaldocuments/frus1961-63v03/d281',

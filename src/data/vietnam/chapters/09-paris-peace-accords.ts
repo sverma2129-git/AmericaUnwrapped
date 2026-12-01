@@ -22,9 +22,9 @@ const chapter: ChapterData = {
   },
   whatHappened: {
     narrative: [
-      'Starting in 1969, Henry Kissinger held secret talks in a house outside Paris with Le Duc Tho, a member of Hanoi’s ruling Politburo. For three years, the talks were stuck on two demands neither side would drop. Washington insisted that every North Vietnamese soldier leave the South. Hanoi insisted that South Vietnam’s president, Nguyen Van Thieu, be removed before any political deal.',
+      'Henry Kissinger began secret talks with North Vietnam in 1969. From February 1970 he met in a house outside Paris with Le Duc Tho, a member of Hanoi’s ruling Politburo. For three years, the talks were stuck on two demands neither side would drop. Washington insisted that every North Vietnamese soldier leave the South. Hanoi insisted that South Vietnam’s president, Nguyen Van Thieu, be removed before any political deal.',
       'In October 1972, both sides gave ground. Hanoi dropped its demand that Thieu go right away and agreed that he could stay in charge in Saigon. In return, the United States agreed that about 150,000 to 200,000 North Vietnamese combat troops could stay where they were inside South Vietnam.[^c9-1] A few weeks before the 1972 presidential election, Kissinger told reporters that peace was at hand.',
-      'When Thieu saw the draft, he rejected it outright. Letting North Vietnamese troops stay on South Vietnamese soil, he said, was a death sentence for his country. Kissinger went back to Paris with 69 changes Thieu wanted, and the talks broke down. From December 18 to 29, 1972, Nixon ordered Operation Linebacker II, known as the Christmas Bombing. More than 20,000 tons of bombs fell on Hanoi and Haiphong.[^c9-1] Historians argue about why. The administration said the bombing forced Hanoi back to the table, but the Paris Peace Accords signed on January 27, 1973, were almost the same as the October draft. Its main effect was on Thieu. The bombing, together with Nixon’s secret written promises to bomb again if Hanoi broke the ceasefire, pushed him into signing.[^c9-2] The last U.S. combat troops left by March 29, 1973, and 591 American prisoners of war came home.[^c9-4]'
+      'When Thieu saw the draft, he rejected it outright. Letting North Vietnamese troops stay on South Vietnamese soil, he said, was a death sentence for his country. Kissinger went back to Paris with 69 changes Thieu wanted, and the talks broke down. From December 18 to 29, 1972, Nixon ordered Operation Linebacker II, known as the Christmas Bombing. More than 20,000 tons of bombs fell on Hanoi and Haiphong.[^c9-1] Historians argue about why. The administration said the bombing forced Hanoi back to the table, but the Paris Peace Accords signed on January 27, 1973, were almost the same as the October draft. Its main effect was on Thieu. The bombing, together with Nixon’s secret written promises to bomb again if Hanoi broke the ceasefire, pushed him into signing.[^c9-2] The last U.S. forces left by March 29, 1973. That spring, 591 American prisoners of war came home.[^c9-4]'
     ],
     sections: [
       { date: '1969–1972', heading: 'Secret talks outside Paris' },
@@ -35,7 +35,7 @@ const chapter: ChapterData = {
       { date: 'Oct 8, 1972', title: 'A breakthrough in Paris', detail: 'Hanoi drops its demand that Thieu go. The U.S. lets North Vietnamese troops stay in the South.' },
       { date: 'Oct 26, 1972', title: 'Kissinger says peace is near', detail: 'Days before the U.S. election, Kissinger tells reporters that peace is close.' },
       { date: 'Dec 13, 1972', title: 'The talks break down', detail: 'Hanoi rejects 69 changes demanded by Thieu and Washington, and the talks stop.' },
-      { date: 'Dec 18–29, 1972', title: 'The Christmas Bombing', detail: 'Eleven days of all-out B-52 raids on Hanoi and Haiphong. Missiles shoot down 16 B-52s.' },
+      { date: 'Dec 18–29, 1972', title: 'The Christmas Bombing', detail: 'Eleven days of all-out B-52 raids on Hanoi and Haiphong. Missiles shoot down 15 B-52s.' },
       { date: 'Jan 5, 1973', title: 'Nixon’s secret letter to Thieu', detail: 'Nixon promises to strike back quickly and hard if Hanoi breaks the peace agreement.' },
       { date: 'Jan 27, 1973', title: 'The Paris Peace Accords are signed', detail: 'All four sides sign. The U.S. agrees to pull out completely within 60 days.' },
     ],
@@ -85,7 +85,7 @@ const chapter: ChapterData = {
       blindSpot: 'That threat rested on Nixon’s personal promises, and Watergate soon wrecked his power to keep them.',
     },
     result: {
-      immediate: '591 American prisoners of war came home, and the last U.S. combat troops left on March 29, 1973.',
+      immediate: '591 American prisoners of war came home, and the last U.S. forces left on March 29, 1973.',
       counterAction: 'North and South Vietnam kept fighting over contested villages, a struggle called the war of the flags.',
     },
     unintendedConsequence:

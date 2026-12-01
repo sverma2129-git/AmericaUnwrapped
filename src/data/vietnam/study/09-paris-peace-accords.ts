@@ -14,7 +14,7 @@ export const PARIS_ACCORDS_STUDY_DATA: ChapterStudyData = {
   ],
   briefing: {
     summary:
-      'In October 1972, secret talks in Paris between Henry Kissinger and the North Vietnamese diplomat Le Duc Tho produced a breakthrough. Hanoi dropped its demand that South Vietnam’s president, Nguyen Van Thieu, be removed. In return, the U.S. agreed that 150,000 to 200,000 North Vietnamese troops could stay where they were inside South Vietnam. Weeks before the 1972 presidential election, Kissinger announced that peace was close. When Thieu saw the draft, he rejected it in anger. He said that leaving northern troops on southern soil meant surrender. Talks broke down. From December 18 to 29, 1972, Nixon ordered Operation Linebacker II, the Christmas Bombing. B-52s dropped more than 20,000 tons of bombs on Hanoi and Haiphong, the heaviest strikes of the war. When talks resumed, the final Paris Peace Accords, signed on January 27, 1973, were almost the same as the October draft. Nixon got Thieu to sign by secretly threatening to cut off all aid. In private letters, he also promised that the U.S. would hit back hard if Hanoi broke the ceasefire. The last American combat troops left by March 29, 1973, and 591 American POWs came home.',
+      'In October 1972, secret talks in Paris between Henry Kissinger and the North Vietnamese diplomat Le Duc Tho produced a breakthrough. Hanoi dropped its demand that South Vietnam’s president, Nguyen Van Thieu, be removed. In return, the U.S. agreed that 150,000 to 200,000 North Vietnamese troops could stay where they were inside South Vietnam. Weeks before the 1972 presidential election, Kissinger announced that peace was close. When Thieu saw the draft, he rejected it in anger. He said that leaving northern troops on southern soil meant surrender. Talks broke down. From December 18 to 29, 1972, Nixon ordered Operation Linebacker II, the Christmas Bombing. B-52s dropped more than 20,000 tons of bombs on Hanoi and Haiphong, the heaviest strikes of the war. When talks resumed, the final Paris Peace Accords, signed on January 27, 1973, were almost the same as the October draft. Nixon got Thieu to sign by secretly threatening to cut off all aid. In private letters, he also promised that the U.S. would hit back hard if Hanoi broke the ceasefire. The last American forces left by March 29, 1973, and 591 American POWs came home.',
     examTakeaways: [
       'The 1973 Accords let North Vietnamese troops stay inside South Vietnam, while every American combat soldier had to leave.',
       'The Christmas Bombing of December 1972 won few new terms from Hanoi. Its main purpose was to reassure Thieu and push him to sign.',
@@ -103,7 +103,7 @@ export const PARIS_ACCORDS_STUDY_DATA: ChapterStudyData = {
     },
     {
       id: 'c9-q4',
-      question: 'Who held secret talks with Henry Kissinger outside Paris starting in 1969?',
+      question: 'Who held secret talks with Henry Kissinger outside Paris starting in 1970?',
       options: [
         'Le Duan, First Secretary of the Vietnamese Workers’ Party',
         'Pham Van Dong, Hanoi’s prime minister and chief negotiator',
@@ -111,7 +111,7 @@ export const PARIS_ACCORDS_STUDY_DATA: ChapterStudyData = {
         'Vo Nguyen Giap, Hanoi’s defense minister and top general',
       ],
       correctIndex: 2,
-      rationale: 'Kissinger met Le Duc Tho in a house outside Paris. For three years the talks were stuck on two demands neither side would drop.',
+      rationale: 'Kissinger began meeting Le Duc Tho in a house outside Paris in February 1970. For years the talks were stuck on two demands neither side would drop.',
       citationRef: 'c9-1',
     },
     {
@@ -164,7 +164,7 @@ export const PARIS_ACCORDS_STUDY_DATA: ChapterStudyData = {
         'Six months',
       ],
       correctIndex: 2,
-      rationale: 'All four sides signed on January 27, 1973, and the United States agreed to pull out completely within 60 days. The last U.S. combat troops left by March 29, 1973, and 591 American prisoners of war came home.',
+      rationale: 'All four sides signed on January 27, 1973, and the United States agreed to pull out completely within 60 days. The last U.S. forces left by March 29, 1973, and 591 American prisoners of war came home.',
       citationRef: 'c9-3',
     },
   ],
@@ -174,7 +174,7 @@ export const PARIS_ACCORDS_STUDY_DATA: ChapterStudyData = {
       term: 'Le Duc Tho',
       phonetic: 'LAY DOOK TOH',
       definition:
-        'A senior member of North Vietnam’s Politburo. He led the secret talks with Henry Kissinger in Paris from 1969 to 1973.',
+        'A senior member of North Vietnam’s Politburo. He led the secret talks with Henry Kissinger in Paris from 1970 to 1973.',
       significance:
         'He and Kissinger were awarded the 1973 Nobel Peace Prize. He turned it down, saying there was still no real peace in Vietnam.',
       examTip: 'He shaped North Vietnam’s plan for the negotiations.',

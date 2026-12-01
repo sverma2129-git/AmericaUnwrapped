@@ -10,7 +10,7 @@ const PHASES: Record<Phase, { tab: string; title: string; when: string; story: s
     title: 'Years of stalled talks',
     when: 'August 1969 – September 1972',
     story:
-      'Henry Kissinger and Le Duc Tho met in secret at a house in Sainte-Gemme, outside Paris. Two demands kept them stuck. Washington wanted every North Vietnamese soldier out of the South. Hanoi wanted South Vietnam’s President Thieu removed and replaced by a coalition government before any ceasefire.',
+      'Secret talks began in August 1969. From February 1970, Henry Kissinger and Le Duc Tho met at houses outside Paris. Two demands kept them stuck. Washington wanted every North Vietnamese soldier out of the South. Hanoi wanted South Vietnam’s President Thieu removed and replaced by a coalition government before any ceasefire.',
     meaning: 'Neither side moved, and the war went on. Between 1969 and 1972, more than 20,000 more Americans died, along with hundreds of thousands of Vietnamese.',
   },
   breakthrough: {
@@ -36,7 +36,7 @@ const PHASES: Record<Phase, { tab: string; title: string; when: string; story: s
     when: 'January 27, 1973',
     story:
       'The final Accords were almost the same as the October draft. Nixon got Thieu to sign by secretly threatening to cut off all aid, while promising him in private letters that the United States would strike back hard if Hanoi broke the ceasefire. Those promises could not be kept. In June 1973 Congress passed the Case-Church Amendment, which banned U.S. military action in Indochina after August 15, 1973, and Watergate forced Nixon from office in August 1974.',
-    meaning: 'All American combat troops left within 60 days, and 591 American prisoners of war came home. North Vietnamese divisions stayed inside South Vietnam.',
+    meaning: 'The remaining American forces left within about 60 days, and 591 American prisoners of war came home. North Vietnamese divisions stayed inside South Vietnam.',
   },
 };
 

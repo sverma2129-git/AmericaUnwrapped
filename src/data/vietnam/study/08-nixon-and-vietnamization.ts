@@ -14,7 +14,7 @@ export const VIETNAMIZATION_STUDY_DATA: ChapterStudyData = {
   ],
   briefing: {
     summary:
-      'When Richard Nixon took office in 1969, he and National Security Adviser Henry Kissinger were under heavy pressure to stop American casualties. Under Vietnamization and the Nixon Doctrine, the U.S. began pulling out ground troops. Their number fell from 543,000 to 24,000 by late 1972. The fighting, and modern weapons, were handed to South Vietnam’s army, the ARVN. To destroy communist bases along the border, Nixon secretly ordered B-52s to bomb neutral Cambodia in Operation Menu. False records hid it from Congress. In April 1970, Nixon announced that ground troops were entering Cambodia, and campuses across the country went on strike. On May 4, Ohio National Guardsmen shot and killed four students at Kent State University. Congress answered with the Cooper-Church Amendment, which barred U.S. troops from Cambodia and Laos. It was the first time Congress had restricted troop deployments during a war. In 1971, the ARVN’s retreat in Operation Lam Son 719 in Laos went badly. In 1972, Hanoi launched its Easter Offensive with tanks and regular divisions. South Vietnam held with massive U.S. air support, called Operation Linebacker I. It could not have held alone.',
+      'When Richard Nixon took office in 1969, he and National Security Adviser Henry Kissinger were under heavy pressure to stop American casualties. Under Vietnamization and the Nixon Doctrine, the U.S. began pulling out ground troops. Their number fell from 543,000 to 24,000 by late 1972. The fighting, and modern weapons, were handed to South Vietnam’s army, the ARVN. To destroy communist bases along the border, Nixon secretly ordered B-52s to bomb neutral Cambodia in Operation Menu. False records hid it from Congress. In April 1970, Nixon announced that ground troops were entering Cambodia, and campuses across the country went on strike. On May 4, Ohio National Guardsmen shot and killed four students at Kent State University. Congress answered with the Cooper-Church Amendment, which cut off money for U.S. ground troops and advisers in Cambodia. A 1969 law had already barred ground troops in Laos and Thailand. In 1971, the ARVN’s retreat in Operation Lam Son 719 in Laos went badly. In 1972, Hanoi launched its Easter Offensive with tanks and regular divisions. South Vietnam held with massive U.S. air support, called Operation Linebacker I. It could not have held alone.',
     examTakeaways: [
       'Vietnamization meant handing the ground war to South Vietnam’s army while American planes and supplies kept supporting it. Nixon wanted fewer American deaths and quieter campuses.',
       'Sending troops into Cambodia in 1970 set off protests across the country. At Kent State, Ohio National Guardsmen shot and killed four students.',
@@ -46,7 +46,7 @@ export const VIETNAMIZATION_STUDY_DATA: ChapterStudyData = {
         term: 'Operation Menu (1969–1970)',
         phonetic: 'OP-uh-RAY-shun MEN-yoo',
         definition:
-          'The secret B-52 bombing of North Vietnamese bases inside neutral Cambodia. Its phases were code-named Breakfast, Lunch, Snack, Dinner and Dessert.',
+          'The secret B-52 bombing of North Vietnamese bases inside neutral Cambodia. Its phases were code-named Breakfast, Lunch, Snack, Dinner, Supper and Dessert.',
         significance:
           'Falsified flight records hid it from Congress and the public. It unsettled rural Cambodia and, some historians argue, helped the Khmer Rouge rise.',
         examTip: 'A proposed article of impeachment against Nixon in 1974 was based on it.',
@@ -66,7 +66,7 @@ export const VIETNAMIZATION_STUDY_DATA: ChapterStudyData = {
       ],
       correctIndex: 1,
       rationale:
-        'With the Cooper-Church Amendment, Congress used its control of spending to limit the president. It barred the use of funds for American ground troops, advisers and air combat support in Cambodia after June 30, 1970.',
+        'With the Cooper-Church Amendment, Congress used its control of spending to limit the president. The law, signed in January 1971, barred spending money to send American ground combat troops or advisers into Cambodia. It did not ban bombing.',
       citationRef: 'c8-1',
     },
     {
@@ -96,7 +96,7 @@ export const VIETNAMIZATION_STUDY_DATA: ChapterStudyData = {
       ],
       correctIndex: 1,
       rationale:
-        'Scholars such as Jeffrey Kimball and Frank Snepp argue that the White House tapes show Nixon and Kissinger knew South Vietnam could not survive for long. In this view, they wanted a decent interval of a year or two between the U.S. withdrawal and Saigon’s fall, so that the defeat would look like South Vietnam’s and not America’s.',
+        'Scholars such as Jeffrey Kimball argue that White House records show Nixon and Kissinger knew South Vietnam might not survive for long. In this view, they wanted a decent interval of a year or two between the U.S. withdrawal and Saigon’s fall, so that the defeat would look like South Vietnam’s and not America’s.',
       citationRef: 'c8-1',
     },
     {
@@ -215,7 +215,7 @@ export const VIETNAMIZATION_STUDY_DATA: ChapterStudyData = {
       id: 'c8-fc4',
       term: 'Cooper-Church Amendment',
       definition:
-        'A law that banned U.S. ground troops and advisers from Cambodia and Laos.',
+        'A law that cut off money for U.S. ground troops and advisers in Cambodia.',
       significance:
         'Congress limited where troops could go during a war, against the president’s wishes.',
       examTip: 'Connect it to the Cambodia invasion and the protests.',

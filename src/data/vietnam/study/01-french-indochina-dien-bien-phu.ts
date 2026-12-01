@@ -14,7 +14,7 @@ export const DIEN_BIEN_PHU_STUDY_DATA: ChapterStudyData = {
   ],
   briefing: {
     summary:
-      'After World War II, Ho Chi Minh declared Vietnam independent, but France went to war to take its colony back. After the communist victory in China in 1949 and the start of the Korean War, Washington came to see Ho as an agent of China and the Soviet Union. The U.S. ended up paying 80% of France’s military costs, about $2 billion. In 1954, the French general Navarre built a fortified base in the remote valley of Dien Bien Phu. He assumed heavy guns could not cross the mountains around it. General Giap used 250,000 porters to haul artillery up the ridges. The guns shelled the French airstrips, and the garrison surrendered on May 7, 1954.',
+      'After World War II, Ho Chi Minh declared Vietnam independent, but France went to war to take its colony back. After the communist victory in China in 1949 and the start of the Korean War, Washington came to see Ho as an agent of China and the Soviet Union. The U.S. ended up paying 80% of France’s military costs, about $2 billion. In 1954, the French general Navarre built a fortified base in the remote valley of Dien Bien Phu. He assumed heavy guns could not cross the mountains around it. General Giap’s soldiers dragged artillery up the ridges, and 250,000 porters carried supplies. The guns shelled the French airstrips, and the garrison surrendered on May 7, 1954.',
     examTakeaways: [
       'Eisenhower warned that if Indochina fell to communism, its neighbors would fall next, like a row of dominoes. This Domino Theory guided U.S. policy for years.',
       'By 1954 the United States was paying about 80% of France’s war costs. It still had no say in how France fought.',
@@ -82,7 +82,7 @@ export const DIEN_BIEN_PHU_STUDY_DATA: ChapterStudyData = {
       ],
       correctIndex: 0,
       rationale:
-        'Navarre and his artillery chief, Colonel Piroth, believed heavy guns could not cross the mountain ridges. General Giap used 250,000 civilian porters to drag 105mm howitzers up the slopes by hand. They dug the guns into hidden positions that looked down on the airstrip.',
+        'Navarre and his artillery chief, Colonel Piroth, believed heavy guns could not cross the mountain ridges. General Giap’s soldiers dragged 105mm howitzers up the slopes by hand, while some 250,000 civilian porters carried supplies. They dug the guns into hidden positions that looked down on the airstrip.',
       citationRef: 'c1-2',
     },
     {
@@ -134,7 +134,7 @@ export const DIEN_BIEN_PHU_STUDY_DATA: ChapterStudyData = {
       ],
       correctIndex: 1,
       rationale:
-        'After the communist victory in China and the start of the Korean War, Truman saw the Viet Minh as part of a communist push across Asia. He approved the first direct military aid for France in early 1950.',
+        'After the communist victory in China and the start of the Korean War, Truman saw the Viet Minh as part of a communist push across Asia. He approved the first direct military aid for France in May 1950.',
       citationRef: 'c1-1',
     },
     {
@@ -208,7 +208,7 @@ export const DIEN_BIEN_PHU_STUDY_DATA: ChapterStudyData = {
       definition:
         'A self-taught North Vietnamese general. He commanded Viet Minh forces, and later North Vietnam’s army, from 1946 into the 1970s.',
       significance:
-        'He planned the siege of Dien Bien Phu (1954) and helped direct the Tet Offensive (1968).',
+        'He planned the siege of Dien Bien Phu (1954). He argued against the 1968 Tet Offensive and was abroad when it began.',
       examTip: 'He was a leading voice for a long people’s war meant to wear down an enemy’s will to keep fighting.',
     },
     {

@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import { HISTORIOGRAPHICAL_SCHOOLS } from '@/data/vietnam/arguments';
 
-/** The four main ways historians explain the war, side by side. */
+/** Four views of the war, side by side. */
 export default function CompetingArguments() {
   const [selected, setSelected] = useState(HISTORIOGRAPHICAL_SCHOOLS[0].id);
   const school = HISTORIOGRAPHICAL_SCHOOLS.find((s) => s.id === selected) ?? HISTORIOGRAPHICAL_SCHOOLS[0];

@@ -30,7 +30,7 @@ const chapter: ChapterData = {
         kicker: '1949–1954',
         headline: 'China and Korea turn a colonial war into a Cold War front',
         body: [
-          'The communist victory in China in 1949 and the Korean War in 1950 changed how Washington saw Vietnam. Ho was no longer a nationalist fighting a colonial power; he was the leading edge of Soviet and Chinese expansion.',
+          'The communist victory in China in 1949 and the Korean War in 1950 changed how Washington saw Vietnam. To American leaders, Ho no longer looked like a nationalist fighting a colonial power. He looked like the leading edge of Soviet and Chinese expansion.',
           'So the United States started paying for France’s war, without getting any say in how France fought it.[^c1-1]',
         ],
         visual: {
@@ -71,7 +71,7 @@ const chapter: ChapterData = {
               date: 'Winter 1953–54',
               headline: 'The hills nobody thought could hold guns',
               state: 'guns',
-              body: 'French planners assumed heavy artillery could never be hauled through the jungle mountains. Giap mobilized over 250,000 civilian porters who took howitzers apart, carried them up the far side of the hills, and hid them in dug-in positions looking down on the valley.[^c1-2]',
+              body: 'French planners assumed heavy artillery could never be hauled through the jungle mountains. Giap’s soldiers dragged the guns up the far side of the hills by hand and hid them in dug-in positions looking down on the valley. Over 250,000 civilian porters carried supplies.[^c1-2]',
             },
             {
               date: 'March 13, 1954',
@@ -138,12 +138,12 @@ const chapter: ChapterData = {
     narrative: [
       'On September 2, 1945, in Hanoi’s Ba Dinh Square, Ho Chi Minh proclaimed the establishment of the Democratic Republic of Vietnam (DRV), quoting directly from the American Declaration of Independence. French colonial authorities, determined to reassert sovereignty after wartime Japanese occupation, launched a military campaign to regain control, driving Ho’s Viet Minh into the northern mountains and initiating the First Indochina War in late 1946.',
       'Between 1945 and 1949, Washington largely viewed the conflict as a regional European colonial war. However, the communist victory in China in 1949 and the outbreak of the Korean War in 1950 fundamentally altered American strategic calculations. Reframing the Viet Minh not as nationalist insurgents but as the vanguard of Sino-Soviet expansion in Southeast Asia, President Truman authorized direct military aid. By 1954, the United States was underwriting roughly 78 to 80 percent of France’s war expenditures—having committed nearly $2 billion[^c1-1]—yet Washington exercised virtually no command authority over French battlefield strategy.',
-      'In late 1953, French Commander Henri Navarre established a fortified base in the remote valley basin of Dien Bien Phu. Navarre’s operational premise was that superior French airpower, armor, and artillery in the valley would lure the Viet Minh into open ground and destroy them. French planners assumed the surrounding ring of jungle-covered mountains was impassable to heavy enemy artillery. Instead, General Vo Nguyen Giap mobilized over 250,000 civilian porters to dismantle heavy howitzers and haul them up the reverse slopes of the mountains, concealing them in dug-in caves overlooking the French garrison.[^c1-2] After a 55-day siege in which French airstrips were severed, the fortress fell on May 7, 1954, on the eve of the Geneva Conference.[^c1-3]',
+      'In late 1953, French Commander Henri Navarre established a fortified base in the remote valley basin of Dien Bien Phu. Navarre’s operational premise was that superior French airpower, armor, and artillery in the valley would lure the Viet Minh into open ground and destroy them. French planners assumed the surrounding ring of jungle-covered mountains was impassable to heavy enemy artillery. Instead, General Vo Nguyen Giap had soldiers haul heavy howitzers up the reverse slopes of the mountains and hide them in dug-in positions overlooking the French garrison, while more than 250,000 civilian porters carried supplies.[^c1-2] After a 55-day siege in which French airstrips were severed, the fortress fell on May 7, 1954, on the eve of the Geneva Conference.[^c1-3]',
     ],
     keyEvents: [
-      { date: 'Sept 2, 1945', title: 'Ho Chi Minh declares independence', detail: 'In Hanoi, Ho Chi Minh declares Vietnam independent and appeals to the Atlantic Charter.' },
-      { date: 'Dec 19, 1946', title: 'The First Indochina War begins', detail: 'Fighting in Haiphong and Hanoi drives the Viet Minh back to bases in the northern mountains.' },
-      { date: 'Jan–Feb 1950', title: 'China and the Soviets back Hanoi', detail: 'Moscow and Beijing recognize Ho’s government. Truman approves the first direct military aid for France.' },
+      { date: 'Sept 2, 1945', title: 'Ho Chi Minh declares independence', detail: 'In Hanoi, Ho Chi Minh declares Vietnam independent and reminds the Allies of their promises at Tehran and San Francisco.' },
+      { date: 'Nov–Dec 1946', title: 'The First Indochina War begins', detail: 'French forces shell Haiphong in November. After fighting breaks out in Hanoi on December 19, the Viet Minh pull back to the mountains.' },
+      { date: 'Jan–May 1950', title: 'China and the Soviets back Hanoi', detail: 'Moscow and Beijing recognize Ho’s government in January. In May, Truman approves the first direct military aid for France.' },
       { date: 'Nov 1953', title: 'Navarre builds a base at Dien Bien Phu', detail: 'French paratroopers take the remote valley and start building a fortified base.' },
       { date: 'March 13 – May 7, 1954', title: 'The siege and fall of Dien Bien Phu', detail: 'Giap’s guns in the hills wreck the French airstrips and strongpoints, and the garrison surrenders.' },
     ],

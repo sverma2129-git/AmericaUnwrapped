@@ -14,10 +14,10 @@ export const TET_OFFENSIVE_STUDY_DATA: ChapterStudyData = {
   ],
   briefing: {
     summary:
-      'In late 1967, General Westmoreland told Americans the war was being won and that the end was in sight. Early on January 30–31, 1968, during the truce for Tet, the lunar new year, more than 84,000 North Vietnamese and Viet Cong troops attacked at the same time. They hit 36 of 44 provincial capitals, five major cities and dozens of bases across South Vietnam. In Saigon, a 19-man squad blew a hole in the wall of the U.S. Embassy, and morning television showed dead Americans on the grounds. In Hue, communist forces took the old Citadel and held it for 26 days. They executed nearly 3,000 civilians before U.S. Marines retook the city. As a battle, Tet was a defeat for Hanoi. The uprising it expected never came, and the Viet Cong lost more than 40,000 experienced fighters. As politics, it destroyed the administration’s credibility. CBS anchor Walter Cronkite told viewers the war was “mired in stalemate,” and Johnson is reported to have said that losing Cronkite meant losing Middle America. On March 31, 1968, Johnson announced a partial bombing halt and withdrew from the presidential race.',
+      'In late 1967, General Westmoreland told Americans the war was being won and that the end was in sight. Early on January 30–31, 1968, during the truce for Tet, the lunar new year, more than 84,000 North Vietnamese and Viet Cong troops attacked at the same time. They hit 36 of 44 provincial capitals, five major cities and dozens of bases across South Vietnam. In Saigon, a 19-man squad blew a hole in the wall of the U.S. Embassy, and television soon showed dead Americans on the grounds. In Hue, communist forces took the old Citadel and held it for about a month. They executed many civilians before U.S. Marines and South Vietnamese troops retook the city. Estimates of those killed vary widely. As a battle, Tet was a defeat for Hanoi. The uprising it expected never came, and the Viet Cong lost many of its experienced fighters. As politics, it destroyed the administration’s credibility. CBS anchor Walter Cronkite told viewers the war was “mired in stalemate,” and Johnson is reported to have said that losing Cronkite meant losing Middle America. On March 31, 1968, Johnson announced a partial bombing halt and withdrew from the presidential race.',
     examTakeaways: [
       'Officials kept saying the war was being won. Then Americans saw fighting on the U.S. Embassy grounds on television, and many stopped trusting what they were told. People called this the credibility gap.',
-      'Tet was a military disaster for the Viet Cong, which lost more than 40,000 experienced fighters. It still broke Americans’ willingness to keep escalating.',
+      'Tet was a military disaster for the Viet Cong, which lost many of its experienced fighters. It still broke Americans’ willingness to keep escalating.',
       'Johnson’s senior advisers, the Wise Men, told him to scale back. Peace talks opened in Paris in 1968.',
     ],
     keyTerms: [
@@ -83,7 +83,7 @@ export const TET_OFFENSIVE_STUDY_DATA: ChapterStudyData = {
       ],
       correctIndex: 2,
       rationale:
-        'While they held Hue for a month, communist forces carried out organized killings of civil servants, teachers and Catholics. Retaking the city took 26 days of house-to-house fighting by U.S. Marines and ARVN troops. More than 80 percent of the old imperial capital was destroyed.',
+        'While they held Hue for a month, communist forces carried out organized killings of civil servants, teachers and Catholics. Retaking the city took weeks of house-to-house fighting by U.S. Marines and ARVN troops. More than 80 percent of the old imperial capital was destroyed.',
       citationRef: 'c7-3',
     },
     {
@@ -135,24 +135,24 @@ export const TET_OFFENSIVE_STUDY_DATA: ChapterStudyData = {
       options: [
         'The ambassador was taken hostage and held for several weeks by the attackers',
         'The embassy building was burned to the ground',
-        'Live television showed dead Americans on the embassy grounds',
+        'Television showed dead Americans on the embassy grounds',
         'It proved that China had entered the war openly',
       ],
       correctIndex: 2,
-      rationale: 'A 19-man Viet Cong commando unit blew a hole in the embassy wall. The fight was over quickly, but live television showed dead Americans on the grounds just after officials had been saying the war was being won.',
+      rationale: 'A 19-man Viet Cong commando unit blew a hole in the embassy wall. The fight was over quickly, but television showed dead Americans on the grounds just after officials had been saying the war was being won.',
       citationRef: 'c7-2',
     },
     {
       id: 'c7-q7',
       question: 'As a battle, how did the Tet Offensive turn out for the Viet Cong?',
       options: [
-        'It lost more than 40,000 experienced fighters',
+        'It lost many of its experienced fighters',
         'It took control of Saigon and Hue for good',
         'It forced the Marines out of Khe Sanh',
         'It drove South Vietnam’s army out of the cities',
       ],
       correctIndex: 0,
-      rationale: 'The mass uprising Hanoi expected never happened, and the Viet Cong lost more than 40,000 experienced fighters. From then on, soldiers drafted in the North did most of the fighting. Tet still changed how Americans saw the war.',
+      rationale: 'The mass uprising Hanoi expected never happened, and the Viet Cong lost many of its experienced fighters. From then on, soldiers drafted in the North did most of the fighting. Tet still changed how Americans saw the war.',
       citationRef: 'c7-3',
     },
     {
@@ -217,7 +217,7 @@ export const TET_OFFENSIVE_STUDY_DATA: ChapterStudyData = {
       id: 'c7-fc4',
       term: 'Battle of Hue (1968)',
       definition:
-        'Twenty-six days of street fighting to retake the old city of Hue during Tet.',
+        'About a month of street fighting to retake the old city of Hue during Tet.',
       significance:
         'Most of the city was destroyed, and communist officials executed thousands of people.',
       examTip: 'Use it to show the cost of Tet on both sides.',

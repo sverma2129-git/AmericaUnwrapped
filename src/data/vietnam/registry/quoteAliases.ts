@@ -55,7 +55,7 @@ export const quoteAliases: Record<string, ChapterCitation> = {
     marker: 1,
     citation: 'State Department Cable 243 to Embassy Saigon (The Coup Cable). FRUS 1961–1963, Vol. III, Document 281.',
     sourceType: 'PRIMARY_SOURCE',
-    authorOrInstitution: 'Roger Hilsman, Averell Harriman, George Ball',
+    authorOrInstitution: 'Roger Hilsman (drafter); cleared by George Ball and Michael Forrestal; approved by Averell Harriman',
     title: 'State Department Telegram 243 to Embassy Saigon',
     date: 'August 24, 1963',
     publicationOrArchive: 'Foreign Relations of the United States (FRUS) 1961–1963, Vol. IV',

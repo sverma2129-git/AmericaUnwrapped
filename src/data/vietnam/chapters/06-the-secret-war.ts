@@ -33,7 +33,7 @@ const chapter: ChapterData = {
     ],
   },
   washington: {
-    keyActors: ['Robert Komer', 'William Colby', 'Richard Helms', 'Ngo Dinh Diem'],
+    keyActors: ['Robert Komer', 'William Colby', 'Richard Helms', 'Nguyen Van Thieu'],
     strategicObjective:
       'Destroy the Viet Cong’s hidden government and take away the jungle cover and crops the guerrillas lived on.',
     underlyingAssumptions: [
@@ -82,7 +82,7 @@ const chapter: ChapterData = {
     unintendedConsequence:
       'Both programs hurt America’s standing around the world. Agent Orange left health damage that Vietnamese families and American veterans still live with.',
     nextDecision:
-      'How would these quiet campaigns hold up when the Tet Offensive hit the cities in 1968?',
+      'Could these quiet campaigns win the villages while the big battles went on?',
   },
   interactiveModule: {
     id: 'phoenix-analysis',
@@ -95,7 +95,7 @@ const chapter: ChapterData = {
   nextQuestion: {
     question: 'How did a battle Hanoi lost end a presidency?',
     framing:
-      'In the 1968 Tet Offensive, communist forces were pushed out of every major city they attacked and lost more than 40,000 fighters. Two months later, Lyndon Johnson announced he would not run again.',
+      'In the 1968 Tet Offensive, communist forces were pushed out of every major city they attacked and lost tens of thousands of fighters. Two months later, Lyndon Johnson announced he would not run again.',
   },
   citations: [
     CITATION_REGISTRY['c6-4'],

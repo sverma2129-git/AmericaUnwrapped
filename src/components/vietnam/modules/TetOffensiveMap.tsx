@@ -23,7 +23,7 @@ const PLACES: Place[] = [
     short: 'Saigon',
     x: 310,
     y: 390,
-    summary: 'Fighting inside the American embassy grounds, on morning television.',
+    summary: 'Fighting inside the American embassy grounds, seen on television.',
     fighting:
       'At 2:47 a.m. on January 31, 19 Viet Cong commandos blew a hole in the embassy’s outer wall with explosives. Other squads hit the Presidential Palace, the national radio station and Tan Son Nhut Air Base. Within six hours every commando at the embassy had been killed or captured.',
     hanoi: 'The attackers took none of the key government buildings, the city did not rise up, and Hanoi lost some of its best-trained fighters.',
@@ -36,11 +36,11 @@ const PLACES: Place[] = [
     short: 'Hue',
     x: 260,
     y: 110,
-    summary: 'The longest and bloodiest battle of Tet: 26 days of house-to-house fighting.',
+    summary: 'The longest and bloodiest battle of Tet: about a month of house-to-house fighting.',
     fighting:
       'Two North Vietnamese regiments took the walled Citadel in the morning fog and raised the NLF flag. U.S. Marines and South Vietnamese troops needed nearly a month to retake the city, and more than 80% of Hue was left in ruins.',
     hanoi:
-      'About 5,000 North Vietnamese and Viet Cong soldiers died. While they held the city, communist officials executed an estimated 2,800 to 3,000 government workers, teachers and others they saw as enemies.',
+      'About 5,000 North Vietnamese and Viet Cong soldiers died. While they held the city, communist forces executed government workers, teachers and others they saw as enemies. Estimates of the dead run from 2,800 to 6,000.',
     washington: 'Communist troops had taken South Vietnam’s third-largest city and held it for almost a month.',
   },
   {
@@ -182,7 +182,7 @@ export default function TetOffensiveMap() {
       <div className="max-w-[66ch]">
         <h4 className="font-display text-lg font-bold text-navy">Why Tet is a puzzle</h4>
         <p className="mt-2 text-base text-ink-muted">
-          On the battlefield, Tet was a disaster for the communist side. About 40,000 Viet Cong fighters were killed, and
+          On the battlefield, Tet was a disaster for the communist side. Tens of thousands of communist fighters were killed, and
           the uprising Hanoi expected never came. At home in the United States, the attacks on dozens of cities at once
           wrecked the story that the war was being won. Within two months, Walter Cronkite had called the war a stalemate,
           Westmoreland was on his way out of Vietnam, and Johnson had decided not to run again.

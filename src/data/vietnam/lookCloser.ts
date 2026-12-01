@@ -117,7 +117,7 @@ export const LOOK_CLOSER: Record<string, LookCloserEntry> = {
         x: 37,
         y: 46,
         label: 'The helicopter',
-        text: 'A Marine CH-53. Over two days, Marine helicopters flew about 1,000 Americans and 7,000 South Vietnamese out of Saigon.',
+        text: 'A Marine CH-53. Over two days, Marine helicopters flew 1,373 Americans and 5,595 Vietnamese and others out of Saigon.',
       },
       {
         x: 22,

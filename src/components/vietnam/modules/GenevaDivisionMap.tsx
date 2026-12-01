@@ -125,8 +125,8 @@ export default function GenevaDivisionMap() {
                   accords and that a free vote was impossible in the communist North.
                 </li>
                 <li>
-                  <span className="font-semibold text-ink">Ho would have won.</span> Eisenhower later wrote that Ho Chi Minh
-                  would probably have taken about 80% of the vote.
+                  <span className="font-semibold text-ink">Ho was popular.</span> Eisenhower later wrote that during the war with
+                  France, possibly 80% of voters would have chosen Ho Chi Minh over Emperor Bao Dai.
                 </li>
                 <li>
                   <span className="font-semibold text-ink">Hanoi was busy at home.</span> Its leaders were caught up in a

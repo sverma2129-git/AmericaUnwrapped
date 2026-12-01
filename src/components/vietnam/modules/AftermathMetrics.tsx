@@ -60,7 +60,7 @@ export default function AftermathMetrics() {
               <p className="mt-1 text-base text-ink-muted">
                 On April 4, 1995, shortly before relations with Washington were restored, Hanoi published its war dead for
                 the first time: 1.1 million soldiers killed, 600,000 wounded and about 2 million civilians killed. A 1995
-                study by Hirschman, Preston and Vu put total Vietnamese deaths at about 3.1 million.
+                study by Hirschman, Preston and Loi estimated about one million Vietnamese war deaths from 1965 to 1975, well below Hanoi’s figures.
               </p>
             </div>
           </>
@@ -71,24 +71,24 @@ export default function AftermathMetrics() {
             <div className="max-w-[62ch]">
               <h3 className="font-display text-xl font-bold text-navy">Re-education camps and the boat people</h3>
               <p className="mt-2 text-base text-ink-muted">
-                After Saigon fell, the new government sent about a million former South Vietnamese officers, officials and
+                After Saigon fell, the new government sent hundreds of thousands of former South Vietnamese officers, officials and
                 teachers to re-education.
               </p>
             </div>
             <dl className="grid gap-x-10 gap-y-6 sm:grid-cols-3">
               <div>
                 <dt className="text-sm text-ink-muted">Re-education camps</dt>
-                <dd className="mt-1 font-display text-2xl font-extrabold text-navy">About 1 million sent</dd>
+                <dd className="mt-1 font-display text-2xl font-extrabold text-navy">Hundreds of thousands</dd>
                 <dd className="mt-1 text-sm text-ink-muted">
-                  Between 100,000 and 300,000 were held for 5 to 17 years of forced labor. An estimated 10,000 to 20,000 died of
-                  hunger and disease.
+                  Estimates of how many were held run from about 200,000 to 1 million, and many scholars think 1 million is
+                  too high. Many served years of forced labor. No firm count exists of how many died.
                 </dd>
               </div>
               <div>
                 <dt className="text-sm text-ink-muted">The boat people</dt>
                 <dd className="mt-1 font-display text-2xl font-extrabold text-navy">800,000 to 2 million</dd>
                 <dd className="mt-1 text-sm text-ink-muted">
-                  Fled by sea between 1975 and 1995 in crowded wooden boats. International agencies estimate 200,000 to 500,000
+                  Fled by sea between 1975 and 1995 in crowded wooden boats. The UN refugee agency has estimated that 200,000 to 400,000
                   died at sea.
                 </dd>
               </div>

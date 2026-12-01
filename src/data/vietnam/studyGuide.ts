@@ -46,7 +46,7 @@ export const PRESIDENCIES: PresidencySummary[] = [
     name: 'John F. Kennedy (1961–1963)',
     doctrine: 'Flexible Response and fighting guerrillas',
     keyActions:
-      'Raised the number of military advisers from 900 to 16,000. Sent Special Forces (Green Berets) and approved spraying chemicals to kill jungle cover (Agent Orange, Operation Ranch Hand).',
+      'Raised the number of military advisers from 900 to 16,000. Sent Special Forces (Green Berets) and approved spraying chemicals to kill jungle cover (Operation Ranch Hand). Agent Orange came into use in 1965.',
     turningPoint:
       'The Strategic Hamlet Program failed because farmers resented it. In November 1963, the U.S. quietly approved the military coup in which President Diem was killed. Saigon’s government stayed unstable for years.',
     examPitfall:
@@ -149,7 +149,7 @@ export const TURNING_POINTS: TurningPoint[] = [
   {
     date: 'Jan 1973',
     event: 'Paris Peace Accords',
-    significance: 'All U.S. combat troops left. Hanoi kept 150,000 troops in South Vietnam.',
+    significance: 'The last U.S. forces left. Hanoi kept 150,000 troops in South Vietnam.',
     chapterId: 'paris-peace-accords',
     presidencyId: 'nixon',
   },
@@ -223,13 +223,13 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
     prompt:
       'Analyze the ways in which the Vietnam War heightened social, political, and economic tensions in the United States. Focus your answer on the period 1964 to 1975.',
     thesis:
-      'The war strained the country on all three fronts. Socially, the draft and televised combat split Americans by age and class and filled campuses with protest. Politically, the credibility gap and the Pentagon Papers destroyed trust in the president and pushed Congress to take back its war powers. Economically, paying for the war and the Great Society at the same time, without raising taxes, fed inflation.',
+      'The war strained the country on all three fronts. Socially, the draft and televised combat split Americans by age and class and filled campuses with protest. Politically, the credibility gap and the Pentagon Papers destroyed trust in the president and pushed Congress to take back its war powers. Economically, paying for the war and the Great Society at the same time, and waiting until 1968 to raise taxes, fed inflation.',
     evidence: [
       'The draft, whose burden fell hardest on working-class Americans',
       'The Tet Offensive (1968) and Walter Cronkite’s “mired in stalemate” broadcast',
       'The move into Cambodia and the Kent State shootings (1970)',
       'The Pentagon Papers (1971) and New York Times Co. v. United States',
-      'Funding the war and the Great Society without raising taxes, which fed inflation',
+      'Funding the war and the Great Society with no tax increase until 1968, which fed inflation',
       'The War Powers Act, passed over Nixon’s veto in November 1973',
     ],
     commonErrors: [

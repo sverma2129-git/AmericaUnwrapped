@@ -32,7 +32,7 @@ const STEPS: Step[] = [
     x: 340,
     y: 280,
     story:
-      'At a secret meeting at Cam Ranh, Thieu ordered General Pham Van Phu to pull the whole II Corps out of the highlands to the coast, without telling civilian officials. The retreat down Route 7B, an unpaved road with broken bridges, fell apart. North Vietnamese artillery shelled 200,000 soldiers and 400,000 civilian refugees crowded onto the road.',
+      'At a secret meeting at Cam Ranh, Thieu ordered General Pham Van Phu to pull the whole II Corps out of the highlands to the coast, without telling civilian officials. The retreat down Route 7B, an unpaved road with broken bridges, fell apart. North Vietnamese artillery shelled about 60,000 soldiers and 180,000 civilian refugees crowded onto the road.',
     supplies: 'Many soldiers left their units to get their families out, and the army came apart without fighting a major battle.',
     meaning: 'II Corps collapsed, and South Vietnam lost the Central Highlands.',
   },
@@ -65,7 +65,7 @@ const STEPS: Step[] = [
     x: 300,
     y: 395,
     story:
-      'Sixteen North Vietnamese divisions closed in on Saigon in the final push, the Ho Chi Minh Campaign. Operation Frequent Wind flew about 1,000 Americans and 7,000 South Vietnamese out by helicopter to Navy ships. At 11:30 a.m. on April 30, Tank 843 crashed through the gates of the Presidential Palace, and General Duong Van Minh surrendered.',
+      'Sixteen North Vietnamese divisions closed in on Saigon in the final push, the Ho Chi Minh Campaign. Operation Frequent Wind flew 1,373 Americans and 5,595 Vietnamese and others out by helicopter to Navy ships. At 11:30 a.m. on April 30, Tank 390 crashed through the gates of the Presidential Palace, and General Duong Van Minh surrendered.',
     supplies: 'Congress had turned down President Ford’s request for $722 million in emergency military aid. Everyone knew the Americans were not coming back.',
     meaning: 'Thirty years of war ended with South Vietnam gone and the country reunited under Hanoi.',
   },

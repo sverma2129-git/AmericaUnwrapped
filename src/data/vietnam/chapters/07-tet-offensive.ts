@@ -32,9 +32,9 @@ const chapter: ChapterData = {
   },
   whatHappened: {
     narrative: [
-      'In late 1967, North Vietnamese forces surrounded the Marine base at Khe Sanh, near the DMZ. Washington feared it could become an American Dien Bien Phu, and Westmoreland’s attention stayed fixed on it. Khe Sanh was partly a diversion. In the early hours of January 30–31, 1968, during a holiday truce for Tet, the lunar new year, communist forces attacked 36 of 44 provincial capitals, five major cities and dozens of military bases across South Vietnam.[^c7-1]',
-      'In Saigon, a 19-man Viet Cong commando unit blew a hole in the wall around the U.S. Embassy. All of the attackers were killed or captured within hours, but live television showed dead Americans on the embassy grounds. In Hue, two North Vietnamese army regiments seized the old walled Citadel. U.S. Marines and South Vietnamese troops spent 26 days retaking it room by room, and more than 80 percent of the city was destroyed. While they held Hue, communist officials executed between 2,800 and 3,000 people, including government workers, teachers, Catholics and foreigners.[^c7-3]',
-      'As a battle, Tet was a failure for Hanoi. The mass uprising its leaders expected, the *Tong Khoi Nghia*, never happened. The Viet Cong lost more than 40,000 experienced fighters, and from then on, soldiers drafted in the North did most of the fighting.[^c7-1] But in the United States, Tet shook the public’s belief that the war was being won. On February 27, 1968, CBS anchor Walter Cronkite told viewers the war was “mired in stalemate.”[^Q014] When the military asked for 206,000 more troops, Johnson’s senior civilian advisers, known as the Wise Men, told him to scale back.[^c7-2] On March 31, 1968, Johnson announced a partial halt to the bombing and said he would not run for reelection.[^c7-2]'
+      'In late 1967, North Vietnamese forces gathered near the Marine base at Khe Sanh, close to the DMZ. On January 21, 1968, they laid siege to it. Washington feared it could become an American Dien Bien Phu, and Westmoreland’s attention stayed fixed on it. Khe Sanh was partly a diversion. In the early hours of January 30–31, 1968, during a holiday truce for Tet, the lunar new year, communist forces attacked 36 of 44 provincial capitals, five major cities and dozens of military bases across South Vietnam.[^c7-1]',
+      'In Saigon, a 19-man Viet Cong commando unit blew a hole in the wall around the U.S. Embassy. All of the attackers were killed or captured within hours, but television soon showed dead Americans on the embassy grounds. In Hue, two North Vietnamese army regiments seized the old walled Citadel. U.S. Marines and South Vietnamese troops spent about a month retaking it room by room, and more than 80 percent of the city was destroyed. While they held Hue, communist forces executed many people, including government workers, teachers, Catholics and foreigners. Estimates of the dead run from 2,800 to 6,000, and historians still debate the numbers.[^c7-3]',
+      'As a battle, Tet was a failure for Hanoi. The mass uprising its leaders expected, the *Tong Khoi Nghia*, never happened. Communist forces lost tens of thousands of fighters, the Viet Cong hardest of all, and from then on, soldiers drafted in the North did most of the fighting.[^c7-1] But in the United States, Tet shook the public’s belief that the war was being won. On February 27, 1968, CBS anchor Walter Cronkite told viewers the war was “mired in stalemate.”[^Q014] When the military asked for 206,000 more troops, Johnson’s senior civilian advisers, known as the Wise Men, told him to scale back.[^c7-2] On March 31, 1968, Johnson announced a partial halt to the bombing and said he would not run for reelection.[^c7-2]'
     ],
     sections: [
       { date: 'Late 1967 – January 1968', heading: 'Khe Sanh, and then the cities' },
@@ -44,7 +44,7 @@ const chapter: ChapterData = {
     keyEvents: [
       { date: 'Jan 21, 1968', title: 'The siege of Khe Sanh begins', detail: 'Two North Vietnamese divisions surround 6,000 Marines for a 77-day artillery battle.' },
       { date: 'Jan 30–31, 1968', title: 'The Tet Offensive begins', detail: 'Attacks hit cities across the country at once. Commandos break into the U.S. Embassy grounds in Saigon.' },
-      { date: 'Jan 31 – March 2', title: 'The Battle of Hue', detail: '26 days of street fighting retake Hue. Mass graves of executed civilians are found.' },
+      { date: 'Jan 31 – March 2', title: 'The Battle of Hue', detail: 'About a month of street fighting retakes Hue. Mass graves of executed civilians are found.' },
       { date: 'Feb 27, 1968', title: 'Walter Cronkite’s broadcast', detail: 'Cronkite gives his own view that the war is stuck in a stalemate, and many Americans agree.' },
       { date: 'March 16, 1968', title: 'The My Lai massacre', detail: 'U.S. soldiers murder more than 500 unarmed civilians in Son My village. It stays secret until late 1969.' },
       { date: 'March 31, 1968', title: 'Johnson drops out', detail: 'Johnson stops bombing north of the 20th parallel and quits the presidential race.' },
@@ -96,7 +96,7 @@ const chapter: ChapterData = {
       blindSpot: 'City people in the South hid instead of joining a revolt. Americans decided their leaders had misled them about how close victory was.',
     },
     result: {
-      immediate: 'The Viet Cong lost more than 40,000 fighters. Johnson’s presidency fell apart, and American escalation stopped.',
+      immediate: 'Communist forces lost tens of thousands of fighters. Johnson’s presidency fell apart, and American escalation stopped.',
       counterAction: 'Richard Nixon won the 1968 election promising peace with honor and troop withdrawals.',
     },
     unintendedConsequence:

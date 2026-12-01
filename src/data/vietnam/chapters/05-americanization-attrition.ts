@@ -26,7 +26,7 @@ const chapter: ChapterData = {
     keyEvents: [
       { date: 'March 2, 1965', title: 'Rolling Thunder begins', detail: 'A three-year bombing campaign against North Vietnam starts.' },
       { date: 'March 8, 1965', title: 'Marines land at Da Nang', detail: '3,500 Marines arrive, the first American ground combat troops.' },
-      { date: 'July 28, 1965', title: 'Johnson sends 125,000 troops', detail: 'Johnson commits 125,000 troops and doubles the monthly draft, without declaring a national emergency.' },
+      { date: 'July 28, 1965', title: 'Johnson raises the force to 125,000', detail: 'Johnson says U.S. forces will rise from 75,000 to 125,000 and doubles the monthly draft, without declaring a national emergency.' },
       { date: 'Nov 14–18, 1965', title: 'The Battle of the Ia Drang Valley', detail: 'The first big clash between U.S. helicopter troops and North Vietnamese regulars, at landing zones X-Ray and Albany.' },
       { date: '1967', title: 'The purge in Hanoi', detail: 'Le Duan tightens his grip on power and arrests hundreds of party moderates who doubted a fast escalation.' },
       { date: 'Nov 21, 1967', title: 'Westmoreland says the end is in sight', detail: 'The U.S. commander tells Americans the enemy is running out of men.' },
@@ -46,7 +46,7 @@ const chapter: ChapterData = {
     ],
     homeFrontConstraints: [
       'Rising anti-war sentiment, draft card burnings, and the March on the Pentagon in October 1967.',
-      'Johnson paid for both the Great Society and the war without raising taxes, and prices at home began to climb.',
+      'At first Johnson paid for the Great Society and the war without raising taxes, and prices climbed. A tax increase passed in 1968.',
     ],
     primaryDocumentRef: 'cia-memo-giap-thanh-1966',
   },

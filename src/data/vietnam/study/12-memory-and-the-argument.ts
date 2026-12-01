@@ -97,7 +97,6 @@ export const MEMORY_ARGUMENT_STUDY_DATA: ChapterStudyData = {
       correctIndex: 1,
       rationale:
         'The Vietnam Syndrome is the deep reluctance that kept Americans wary of foreign wars for two decades. After the 1991 Gulf War, President George H.W. Bush declared that the country had finally put the Vietnam Syndrome behind it.',
-      citationRef: 'c12-3',
     },
     {
       id: 'c12-q4',
@@ -140,7 +139,7 @@ export const MEMORY_ARGUMENT_STUDY_DATA: ChapterStudyData = {
     },
     {
       id: 'c12-q7',
-      question: 'The war museum in Ho Chi Minh City changed its name three times as relations with the United States returned to normal. What is it called now?',
+      question: 'The war museum in Ho Chi Minh City has changed its name twice since 1975. What is it called now?',
       options: [
         'War Remnants Museum',
         'Exhibition House for US and Puppet Crimes',
@@ -148,8 +147,7 @@ export const MEMORY_ARGUMENT_STUDY_DATA: ChapterStudyData = {
         'Museum of the Republic of Vietnam',
       ],
       correctIndex: 0,
-      rationale: 'It began as the Exhibition House for US and Puppet Crimes, then became the War Crimes Museum, and is now the War Remnants Museum. The name changed as relations with the United States returned to normal in 1995.',
-      citationRef: 'c12-4',
+      rationale: 'It began as the Exhibition House for US and Puppet Crimes. It became the Exhibition House for Crimes of War and Aggression in 1990 and the War Remnants Museum in 1995.',
     },
     {
       id: 'c12-q8',
@@ -162,7 +160,6 @@ export const MEMORY_ARGUMENT_STUDY_DATA: ChapterStudyData = {
       ],
       correctIndex: 2,
       rationale: 'Bao Ninh’s novel shows the war as grief and trauma, not the heroic story the state told. Vietnamese writers like him and Duong Thu Huong have challenged the official version too.',
-      citationRef: 'c12-4',
     },
   ],
   flashcards: [

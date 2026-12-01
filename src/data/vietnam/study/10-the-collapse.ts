@@ -10,11 +10,11 @@ export const THE_COLLAPSE_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: [
     'How cuts in U.S. aid, rising prices and rationed ammunition weakened the ARVN.',
     'How General Van Tien Dung’s surprise attack on Ban Me Thuot led President Thieu to order a panicked retreat.',
-    'Why the ARVN 18th Division’s stand at Xuan Loc could not stop Tank 843 from crashing through the palace gates on April 30, 1975.',
+    'Why the ARVN 18th Division’s stand at Xuan Loc could not stop Tank 390 from crashing through the palace gates on April 30, 1975.',
   ],
   briefing: {
     summary:
-      'After American troops left in 1973, South Vietnam’s economy sank as American military spending disappeared. Congress also cut military aid from $2.3 billion to under $700 million. ARVN units had to ration artillery shells, keep helicopters on the ground for lack of spare parts, and fight short of ammunition. In December 1974, communist forces attacked Phuoc Long province to see whether the U.S. would start bombing again. When no planes came, Hanoi approved a two-year campaign planned by General Van Tien Dung. On March 10, 1975, North Vietnamese tanks took Ban Me Thuot in the Central Highlands. In a panic, President Thieu ordered the whole Central Highlands abandoned without consulting his commanders. The retreat down the dirt road Route 7B became the Column of Tears, as soldiers left their units to rescue their families. Hue fell on March 25. Da Nang fell on March 30, crowded with 300,000 refugees. The ARVN 18th Division held at Xuan Loc for two weeks, but North Vietnam sped up its plans and launched the Ho Chi Minh Campaign. On the morning of April 30, 1975, after the rooftop helicopter evacuations of Operation Frequent Wind, North Vietnamese Tank 843 crashed through the gates of the Presidential Palace in Saigon. The war was over.',
+      'After American troops left in 1973, South Vietnam’s economy sank as American military spending disappeared. Congress also cut military aid from $2.3 billion to under $700 million. ARVN units had to ration artillery shells, keep helicopters on the ground for lack of spare parts, and fight short of ammunition. In December 1974, communist forces attacked Phuoc Long province to see whether the U.S. would start bombing again. When no planes came, Hanoi approved a two-year campaign planned by General Van Tien Dung. On March 10, 1975, North Vietnamese tanks took Ban Me Thuot in the Central Highlands. In a panic, President Thieu ordered the whole Central Highlands abandoned without consulting his commanders. The retreat down the dirt road Route 7B became the Column of Tears, as soldiers left their units to rescue their families. Hue fell on March 25. Da Nang fell on March 30, crowded with 300,000 refugees. The ARVN 18th Division held at Xuan Loc for two weeks, but North Vietnam sped up its plans and launched the Ho Chi Minh Campaign. On the morning of April 30, 1975, after the rooftop helicopter evacuations of Operation Frequent Wind, North Vietnamese Tank 390 crashed through the gates of the Presidential Palace in Saigon. The war was over.',
     examTakeaways: [
       'No single cause explains the collapse. U.S. aid was cut, fuel and ammunition were rationed, Thieu gave panicked orders, and soldiers left their posts to save their families.',
       'Thieu ordered his army out of the Central Highlands in March 1975. The retreat, known as the Column of Tears, gave up two-thirds of South Vietnam in three weeks, mostly without major battles.',
@@ -37,7 +37,7 @@ export const THE_COLLAPSE_STUDY_DATA: ChapterStudyData = {
         imageId: 'frequent-wind-1975',
         phonetic: 'FREE-kwent WIND',
         definition:
-          'The emergency helicopter evacuation of more than 1,300 Americans and 5,500 South Vietnamese at risk. Helicopters flew them from the U.S. Embassy and Tan Son Nhut Air Base to aircraft carriers offshore.',
+          'The emergency helicopter evacuation of 1,373 Americans and 5,595 Vietnamese and people of other nations. Helicopters flew them from the U.S. Embassy and Tan Son Nhut Air Base to aircraft carriers offshore.',
         significance:
           'Its chaotic scenes became the last images of the American defeat. Hubert van Es photographed people climbing a ladder to a helicopter on a Saigon rooftop.',
         examTip: 'It stands for the rushed, painful end of America’s longest war of the 20th century.',
@@ -97,7 +97,7 @@ export const THE_COLLAPSE_STUDY_DATA: ChapterStudyData = {
       ],
       correctIndex: 1,
       rationale:
-        'North Vietnamese Tank 843 crashed through the gates of the Independence Palace in Saigon. Minutes later, soldiers entered the cabinet room, where South Vietnam’s last president, Duong Van Minh, surrendered without conditions. Thirty years of war were over.',
+        'North Vietnamese Tank 390 crashed through the gates of the Independence Palace in Saigon. Minutes later, soldiers entered the cabinet room, where South Vietnam’s last president, Duong Van Minh, surrendered without conditions. Thirty years of war were over.',
       citationRef: 'c10-2',
     },
     {
@@ -164,7 +164,7 @@ export const THE_COLLAPSE_STUDY_DATA: ChapterStudyData = {
         'The march of North Vietnamese prisoners back to the North',
       ],
       correctIndex: 0,
-      rationale: 'After Thieu ordered the army out of the Central Highlands, more than 200,000 soldiers and 400,000 civilians fled down an unpaved road, Route 7B, and were shelled along the way.',
+      rationale: 'After Thieu ordered the army out of the Central Highlands, about 60,000 soldiers and 180,000 civilians fled down an unpaved road, Route 7B, and were shelled along the way.',
       citationRef: 'c10-1',
     },
     {
@@ -197,7 +197,7 @@ export const THE_COLLAPSE_STUDY_DATA: ChapterStudyData = {
       term: 'The Column of Tears',
       phonetic: 'KOL-um of TEERZ',
       definition:
-        'The chaotic retreat of 200,000 ARVN soldiers and more than 400,000 civilian refugees down the dirt road Route 7B, from the Central Highlands to the coast in March 1975.',
+        'The chaotic retreat of about 60,000 ARVN soldiers and some 180,000 civilian refugees down the dirt road Route 7B, from the Central Highlands to the coast in March 1975.',
       significance:
         'North Vietnamese artillery shelled the column again and again, and only a small part of it reached the coast. It showed South Vietnam’s command falling apart.',
       examTip: 'One of the worst military and humanitarian disasters in Vietnam’s history.',

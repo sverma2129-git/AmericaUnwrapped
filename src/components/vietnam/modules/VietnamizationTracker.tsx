@@ -15,7 +15,7 @@ const DATA: Record<number, YearData> = {
   1968: {
     usTroops: 536100,
     arvnDeaths: 20800,
-    usDeaths: 16879,
+    usDeaths: 16899,
     bombs: '1,430,000 tons',
     event: 'American troop numbers peak. After Tet, General Creighton Abrams replaces Westmoreland and shifts toward protecting villages, a plan called One War.',
     debate: 'Did Abrams’ small patrols and village security turn the war around, as Lewis Sorley argues, or was South Vietnam’s government still too weak?',

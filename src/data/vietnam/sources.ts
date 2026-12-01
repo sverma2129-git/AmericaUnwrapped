@@ -67,7 +67,7 @@ export const PRIMARY_DOCUMENTS: Record<string, PrimarySourceExcerpt> = {
     isVerified: true,
     transcriptionStatus: 'source_transcription',
     title: 'State Department Cable 243 to Embassy Saigon (The Coup Cable)',
-    authorOrSpeaker: 'George Ball, Averell Harriman, and Roger Hilsman',
+    authorOrSpeaker: 'Roger Hilsman (drafter); cleared by George Ball and Michael Forrestal; approved by Averell Harriman',
     role: 'U.S. Department of State',
     side: 'washington',
     date: 'August 24, 1963',

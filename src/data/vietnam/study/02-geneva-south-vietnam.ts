@@ -14,9 +14,9 @@ export const GENEVA_STUDY_DATA: ChapterStudyData = {
   ],
   briefing: {
     summary:
-      'The 1954 Geneva Accords called for nationwide elections in July 1956 to reunite Vietnam. But neither the United States nor the new State of Vietnam signed the final statement. Prime Minister Ngo Dinh Diem had American money and help from CIA officer Edward Lansdale. He removed Emperor Bao Dai in a rigged vote and declared the Republic of Vietnam. He refused to hold the elections because he expected Ho Chi Minh to win easily. Diem’s land rules, his favoring of Catholics, and his harsh Denounce the Communists campaigns turned villages against him. Armed resistance grew in the South and organized as the National Liberation Front (the Viet Cong) in December 1960.',
+      'The 1954 Geneva Accords called for nationwide elections in July 1956 to reunite Vietnam. But neither the United States nor the new State of Vietnam signed the final statement. Prime Minister Ngo Dinh Diem had American money and help from CIA officer Edward Lansdale. He removed Emperor Bao Dai in a rigged vote and declared the Republic of Vietnam. He refused to hold the elections, saying a fair vote was impossible in the North. Diem’s land rules, his favoring of Catholics, and his harsh Denounce the Communists campaigns turned villages against him. Armed resistance grew in the South and organized as the National Liberation Front (the Viet Cong) in December 1960.',
     examTakeaways: [
-      'Diem and his American backers blocked the 1956 vote. They expected Ho Chi Minh to win as much as 80% of it.',
+      'Diem refused to hold the 1956 vote, and the United States backed him. Ho Chi Minh was widely expected to win a nationwide election.',
       'Diem lost the countryside. He gave land back to the old landlords and replaced elected village chiefs with Catholic loyalists.',
       'The National Liberation Front formed in December 1960. Its members were southerners, armed and reinforced from the North.',
     ],
@@ -68,7 +68,7 @@ export const GENEVA_STUDY_DATA: ChapterStudyData = {
       ],
       correctIndex: 1,
       rationale:
-        'President Eisenhower later wrote in his memoirs that if elections had been held in 1956, Ho Chi Minh might have won about 80% of the vote. Ho was seen as the leader who had beaten the French.',
+        'Diem said a fair vote was impossible in the communist North, but Ho was widely seen as the likely winner. Eisenhower later wrote that during the French war, possibly 80% would have chosen Ho over Bao Dai.',
       citationRef: 'c2-1',
     },
     {
@@ -144,15 +144,15 @@ export const GENEVA_STUDY_DATA: ChapterStudyData = {
     },
     {
       id: 'c2-q7',
-      question: 'What did President Eisenhower later write in his memoirs about a fair nationwide election in 1956?',
+      question: 'What did President Eisenhower later write about an election held during the war with France?',
       options: [
-        'Ho Chi Minh would have won about 80 percent',
-        'Diem would have won in a landslide',
+        'Ho Chi Minh might have won about 80 percent',
+        'Bao Dai would have won in a landslide',
         'The vote would have been too close to call',
         'The Soviet Union would have blocked the vote',
       ],
       correctIndex: 0,
-      rationale: 'Eisenhower wrote that Ho Chi Minh would probably have won about 80 percent of the vote. Diem refused to talk with Hanoi about the election, and it was never held.',
+      rationale: 'Eisenhower wrote that possibly 80 percent would have voted for Ho Chi Minh over Emperor Bao Dai. He was describing the war years, not the 1956 election Diem refused to hold.',
       citationRef: 'c2-1',
     },
     {

@@ -147,12 +147,12 @@ export const ATTRITION_STUDY_DATA: ChapterStudyData = {
       question: 'What did President Johnson announce on July 28, 1965?',
       options: [
         'He asked Congress to declare war on North Vietnam that week',
-        'He sent 125,000 more troops and doubled the monthly draft',
+        'He raised troops to 125,000 and doubled the draft',
         'He stopped the bombing to open peace talks in Geneva',
         'He ordered all U.S. troops home by the end of 1966',
       ],
       correctIndex: 1,
-      rationale: 'Johnson committed 125,000 troops and doubled the monthly draft, without declaring a national emergency. The war grew quickly, but he did not ask Congress for a declaration of war.',
+      rationale: 'Johnson said U.S. forces would rise from 75,000 to 125,000 and doubled the monthly draft, without declaring a national emergency. The war grew quickly, but he did not ask Congress for a declaration of war.',
       citationRef: 'c5-2',
     },
     {
@@ -192,7 +192,7 @@ export const ATTRITION_STUDY_DATA: ChapterStudyData = {
         'A four-star U.S. Army general who commanded U.S. forces in Vietnam from 1964 to 1968. He backed search-and-destroy tactics, body counts and attrition.',
       significance:
         'He assumed American technology and resources would force North Vietnam to give up. He was replaced after the 1968 Tet Offensive.',
-      examTip: 'In November 1967, shortly before Tet, he told Americans he could see light at the end of the tunnel.',
+      examTip: 'In November 1967, shortly before Tet, he told Americans the end was coming into view. In a private cable that month, he wrote of showing the public light at the end of the tunnel.',
     },
     {
       id: 'c5-fc2',

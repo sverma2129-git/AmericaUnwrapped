@@ -14,7 +14,7 @@ export const KENNEDY_DIEM_STUDY_DATA: ChapterStudyData = {
   ],
   briefing: {
     summary:
-      'President John F. Kennedy did not want to send large numbers of regular troops. He tried to beat the Viet Cong with Flexible Response: Green Berets, helicopters, chemical defoliants such as Agent Orange, and the Strategic Hamlet Program, which moved farmers into fortified villages. In January 1963, at the Battle of Ap Bac, 350 Viet Cong guerrillas beat 1,500 South Vietnamese (ARVN) troops who had American armored vehicles and helicopters. That spring, Diem’s government banned Buddhist flags and crushed protests. The monk Thich Quang Duc burned himself to death in Saigon in protest. The Kennedy administration decided Diem could not lead and sent Cable 243, which signaled support for a coup. On November 1–2, 1963, ARVN generals overthrew and killed Diem and his brother Nhu. A series of unstable military governments followed.',
+      'President John F. Kennedy did not want to send large numbers of regular troops. He tried to beat the Viet Cong with Flexible Response: Green Berets, helicopters, chemicals that strip leaves from trees, and the Strategic Hamlet Program, which moved farmers into fortified villages. In January 1963, at the Battle of Ap Bac, 350 Viet Cong guerrillas beat 1,500 South Vietnamese (ARVN) troops who had American armored vehicles and helicopters. That spring, Diem’s government banned Buddhist flags and crushed protests. The monk Thich Quang Duc burned himself to death in Saigon in protest. The Kennedy administration decided Diem could not lead and sent Cable 243, which signaled support for a coup. On November 1–2, 1963, ARVN generals overthrew and killed Diem and his brother Nhu. A series of unstable military governments followed.',
     examTakeaways: [
       'Under Kennedy, American military advisers in South Vietnam went from about 900 to more than 16,000. Many of them fought in combat.',
       'In June 1963 the monk Thich Quang Duc burned himself to death on a Saigon street to protest Diem’s treatment of Buddhists. Photos of it turned world opinion against Diem.',
@@ -81,7 +81,7 @@ export const KENNEDY_DIEM_STUDY_DATA: ChapterStudyData = {
       ],
       correctIndex: 1,
       rationale:
-        'On June 11, 1963, the 66-year-old Buddhist monk Thich Quang Duc set himself on fire to protest Diem’s treatment of Buddhists. Malcolm Browne’s photograph, which won a Pulitzer Prize, shocked people around the world. It helped convince the White House that Diem could no longer lead.',
+        'On June 11, 1963, the 66-year-old Buddhist monk Thich Quang Duc set himself on fire to protest Diem’s treatment of Buddhists. Malcolm Browne’s photograph, named World Press Photo of the Year, shocked people around the world. It helped convince the White House that Diem could no longer lead.',
       citationRef: 'c3-2',
     },
     {
@@ -196,7 +196,7 @@ export const KENNEDY_DIEM_STUDY_DATA: ChapterStudyData = {
         'A chemical that kills plants. It contained toxic dioxin. U.S. Air Force planes sprayed it in Operation Ranch Hand to strip away jungle cover and destroy enemy food crops.',
       significance:
         'It caused serious health problems for decades, including birth defects and cancer, among Vietnamese civilians and American veterans.',
-      examTip: 'Kennedy first approved spraying in late 1961.',
+      examTip: 'Kennedy approved spraying in late 1961. Agent Orange itself was used from 1965.',
     },
     {
       id: 'c3-fc4',
