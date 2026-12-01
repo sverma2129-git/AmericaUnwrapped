@@ -28,6 +28,7 @@ export default function HomePage() {
   const quizCount = collectQuizQuestions(VIETNAM_CHAPTERS, ALL_CHAPTERS_STUDY_DATA).length;
   const termCount = buildGlossary(ALL_CHAPTERS_STUDY_DATA).length;
   const hero = IMAGE_REGISTRY['frequent-wind-1975'];
+  const deskPhoto = IMAGE_REGISTRY['lbj-march-31-1968'];
 
   const studyTools = [
     {
@@ -112,6 +113,42 @@ export default function HomePage() {
         timeline. Want the whole story? Twelve chapters follow the war from 1945 to 1975. Free, with no account. Quotations have footnotes
         naming their sources, and every image links to its archive record.
       </p>
+
+      {/* The simulation: the whole photograph is one link. */}
+      <section aria-labelledby="home-desk" className="mt-10 sm:mt-12">
+        <Link
+          href="/vietnam/presidents-desk"
+          aria-label="Play the simulation: the President’s desk"
+          aria-describedby="home-desk-detail"
+          className="group zoom-card relative isolate flex min-h-[28rem] flex-col justify-end overflow-hidden rounded-sm"
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={imageSrc(deskPhoto.file)}
+            alt=""
+            loading="lazy"
+            className="absolute inset-0 -z-10 h-full w-full object-cover object-[center_30%]"
+          />
+          <span className="absolute inset-0 -z-10 bg-gradient-to-t from-black/90 via-black/55 to-black/10" />
+          <div className="p-5 sm:p-10">
+            <h2 id="home-desk" className="font-display max-w-[18ch] text-3xl" style={{ color: '#fff' }}>
+              You’re the president. What now?
+            </h2>
+            <span id="home-desk-detail" className="mt-3 block max-w-[48ch] text-lg text-white/90">
+              Make Lyndon Johnson’s Vietnam decisions from 1965 to 1968, then compare your war with the real one.
+            </span>
+            <span className="mt-5 inline-block rounded-sm bg-brand px-6 py-3 text-base font-semibold text-white group-hover:bg-brand-hover">
+              Play the simulation
+            </span>
+          </div>
+        </Link>
+        <p className="mt-2 text-sm text-ink-muted">
+          {deskPhoto.caption} Photo: {deskPhoto.creator}, {deskPhoto.date}.{' '}
+          <a href={deskPhoto.sourceUrl} target="_blank" rel="noopener noreferrer" className={textLink}>
+            Source record
+          </a>
+        </p>
+      </section>
 
       <section aria-labelledby="study-title" className="mt-10 rounded-sm bg-parchment px-5 py-10 sm:mt-12 sm:px-10 sm:py-12">
         <h2 id="study-title" className="font-display text-2xl font-bold text-navy">
