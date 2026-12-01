@@ -63,17 +63,17 @@ export default function HomePage() {
   return (
     <>
       {/* The opening: one photograph, full width */}
-      <section aria-labelledby="home-title" className="relative isolate">
+      <section aria-labelledby="home-title" className="relative isolate overflow-hidden">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={imageSrc(hero.file)}
           alt={hero.alt}
           fetchPriority="high"
-          className="h-[80vh] min-h-[34rem] w-full object-cover object-[center_30%]"
+          className="hero-zoom h-[80vh] min-h-[34rem] w-full object-cover object-[center_30%]"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
         <div className="absolute inset-x-0 bottom-0">
-          <div className="mx-auto max-w-6xl px-4 pb-8 sm:px-6 sm:pb-10 lg:px-8">
+          <div className="hero-rise mx-auto max-w-6xl px-4 pb-8 sm:px-6 sm:pb-10 lg:px-8">
             {/* color is set inline because the base heading style is navy */}
             <h1
               id="home-title"

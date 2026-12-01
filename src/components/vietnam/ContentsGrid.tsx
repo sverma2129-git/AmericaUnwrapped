@@ -79,9 +79,13 @@ export default function ContentsGrid() {
                   <li key={ch.id}>
                     <Link
                       href={`/vietnam/${ch.id}`}
-                      className="group flex h-full flex-col overflow-hidden rounded-sm border border-rule bg-surface hover:border-rule-strong hover:bg-parchment-light"
+                      className="zoom-card group flex h-full flex-col overflow-hidden rounded-sm border border-rule bg-surface hover:border-rule-strong hover:bg-parchment-light"
                     >
-                      {ch.leadImageId && <Thumb imageId={ch.leadImageId} className="aspect-[16/9] w-full" />}
+                      {ch.leadImageId && (
+                        <span className="block overflow-hidden">
+                          <Thumb imageId={ch.leadImageId} className="aspect-[16/9] w-full" />
+                        </span>
+                      )}
                       <span className="flex flex-1 flex-col p-4">
                         <span className="flex items-center justify-between gap-3">
                           <span className="flex items-center gap-2">

@@ -198,6 +198,45 @@ h2.font-display {
   from { opacity: 0; translate: 1.5rem 0; }
 }
 
+/* Page header photos drift closer while their titles rise. */
+@keyframes hero-zoom { from { scale: 1; } to { scale: 1.12; } }
+@keyframes hero-rise { from { opacity: 0; translate: 0 1.5rem; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-zoom { animation: hero-zoom 14s ease-out forwards; }
+  .hero-rise { animation: hero-rise 700ms ease-out 150ms backwards; }
+
+  /* Chapter card photos move closer under the pointer. */
+  .zoom-card img { transition: scale 600ms ease-out; }
+  .zoom-card:hover img,
+  .zoom-card:focus-visible img { scale: 1.08; }
+  .zoom-card { transition: box-shadow 250ms ease-out; }
+  .zoom-card:hover { box-shadow: 0 12px 28px rgb(0 0 0 / 0.16); }
+
+  /* Photos and documents come forward as they scroll into view. Browsers
+     without scroll-driven animation simply show them. */
+  @supports (animation-timeline: view()) {
+    main figure {
+      animation: photo-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+  }
+}
+
+@keyframes photo-reveal { from { opacity: 0.1; scale: 0.92; } }
+
+/* The President's desk: memos are dealt onto the desk and the signature stamp lands. */
+@keyframes desk-deal { from { opacity: 0; translate: 3rem -1.5rem; } }
+@keyframes desk-stamp { from { opacity: 0; scale: 2.6; } }
+
+.desk-stamp { rotate: -10deg; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .desk-deal { animation: desk-deal 500ms cubic-bezier(0.2, 0.8, 0.3, 1) backwards; }
+  .desk-stamp { animation: desk-stamp 320ms cubic-bezier(0.5, 0, 0.8, 0.6) 450ms backwards; }
+}
+
 /* Pop-ups (sources and enlarged photos) rise in over a fading backdrop and
    leave the same way. Browsers without these features open them instantly. */
 @media (prefers-reduced-motion: no-preference) {

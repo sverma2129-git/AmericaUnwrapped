@@ -3,6 +3,8 @@ import Link from 'next/link';
 import ChapterIndex from '@/components/vietnam/ChapterIndex';
 import { CHAPTER_COUNT, VIETNAM_CHAPTERS } from '@/data/vietnam/chapters';
 import { socialMeta } from '@/lib/social';
+import PhotoHero from '@/components/common/PhotoHero';
+import { UNIT_HERO } from '@/data/vietnam/heroes';
 
 export const metadata = {
   title: 'The Vietnam War, 1945–1975',
@@ -16,14 +18,15 @@ export const metadata = {
 export default function VietnamHubPage() {
   const first = VIETNAM_CHAPTERS[0];
   return (
-    <div className="mx-auto max-w-6xl px-4 pb-20 pt-10 sm:px-6 sm:pt-14 lg:px-8">
-      <header className="grid gap-x-14 gap-y-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-end">
-        <div>
-          <h1 className="font-display text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">The Vietnam War</h1>
-          <p className="mt-4 max-w-[30ch] font-serif text-xl leading-snug text-ink">
-            From Ho Chi Minh’s appeal to Truman in 1945 to the last helicopter out of Saigon in 1975.
-          </p>
-        </div>
+    <div className="pb-20">
+      <PhotoHero photo={UNIT_HERO}>
+        <h1 className="font-display text-3xl font-extrabold tracking-tight text-white">The Vietnam War</h1>
+        <p className="mt-3 max-w-[30ch] font-serif text-xl leading-snug text-white">
+          From Ho Chi Minh’s appeal to Truman in 1945 to the last helicopter out of Saigon in 1975.
+        </p>
+      </PhotoHero>
+      <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 lg:px-8">
+      <div>
         <div>
           <p className="max-w-[56ch] text-base text-ink-muted">
             Read the {CHAPTER_COUNT} chapters in order, or jump to the one your class is on. Each chapter starts with one
@@ -44,10 +47,11 @@ export default function VietnamHubPage() {
             </Link>
           </div>
         </div>
-      </header>
+      </div>
 
       <h2 className="sr-only">The chapters</h2>
       <ChapterIndex />
+      </div>
     </div>
   );
 }

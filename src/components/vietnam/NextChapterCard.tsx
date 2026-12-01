@@ -21,9 +21,13 @@ export default function NextChapterCard({ next }: { next?: ChapterData }) {
   return (
     <Link
       href={`/vietnam/${next.id}`}
-      className="group grid overflow-hidden rounded-sm bg-parchment sm:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]"
+      className="zoom-card group grid overflow-hidden rounded-sm bg-parchment sm:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]"
     >
-      {next.leadImageId && <Thumb imageId={next.leadImageId} className="aspect-[4/3] h-full w-full sm:aspect-auto" />}
+      {next.leadImageId && (
+        <span className="block overflow-hidden">
+          <Thumb imageId={next.leadImageId} className="aspect-[4/3] h-full w-full sm:aspect-auto" />
+        </span>
+      )}
       <span className="flex flex-col justify-center p-6 sm:p-10">
         <span className="text-sm text-ink-muted">
           Next: Chapter {next.number}, {next.timeframe}

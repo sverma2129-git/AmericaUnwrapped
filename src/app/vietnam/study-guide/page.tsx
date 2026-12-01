@@ -18,6 +18,8 @@ import DbqOutlines from '@/components/study/guide/DbqOutlines';
 import WritingPractice from '@/components/study/guide/WritingPractice';
 import Glossary from '@/components/study/guide/Glossary';
 import { socialMeta } from '@/lib/social';
+import PhotoHero from '@/components/common/PhotoHero';
+import { STUDY_HERO } from '@/data/vietnam/heroes';
 
 export const metadata: Metadata = {
   title: 'Vietnam War study guide',
@@ -92,6 +94,12 @@ export default function StudyGuidePage() {
 
   return (
     <StudyFocusProvider chapters={chapterRefs}>
+      <PhotoHero photo={STUDY_HERO}>
+        <h1 className="font-display text-3xl font-extrabold tracking-tight text-white">Vietnam War study guide</h1>
+        <p className="mt-3 max-w-[40ch] font-serif text-xl leading-snug text-white">
+          Thirty years and six presidents, from Ho Chi Minh’s declaration of independence in 1945 to the fall of Saigon in 1975.
+        </p>
+      </PhotoHero>
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 text-ink">
         {/* Orient: what the unit is, what the test asks, where to begin */}
         <header className="pt-8 pb-12 sm:pt-12 sm:pb-16">
@@ -111,12 +119,6 @@ export default function StudyGuidePage() {
 
           <div className="mt-6 grid gap-10 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-14">
             <div>
-              <h1 className="font-display text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">
-                Vietnam War study guide
-              </h1>
-              <p className="mt-4 max-w-[34ch] font-serif text-lg sm:text-xl leading-snug text-ink">
-                Thirty years and six presidents, from Ho Chi Minh’s declaration of independence in 1945 to the fall of Saigon in 1975.
-              </p>
               <p className="mt-4 max-w-[60ch] text-ink-muted">
                 Built for U.S. History and AP U.S. History (Period 8). Everything here comes from the {counts.chapters}{' '}
                 chapters, so any answer can be traced back to where it is taught.

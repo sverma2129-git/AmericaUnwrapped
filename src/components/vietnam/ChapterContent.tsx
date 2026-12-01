@@ -19,6 +19,8 @@ import Disclosure from '@/components/common/Disclosure';
 import PersonalStoryCard from './PersonalStoryCard';
 import Figure from '@/components/common/Figure';
 import ChapterStudy from '@/components/study/ChapterStudy';
+import PhotoHero from '@/components/common/PhotoHero';
+import { CHAPTER_HEROES } from '@/data/vietnam/heroes';
 
 interface ChapterContentProps {
   chapter: ChapterData;
@@ -52,21 +54,24 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
   gallery.slice(0, photoSlots.length).forEach((id, k) => photoAt.set(photoSlots[k], id));
   const leftover = gallery.slice(photoSlots.length);
 
+  const hero = CHAPTER_HEROES[chapter.id];
+  // The lead image appears below only when the header shows a different one, or it has details to look into.
+  const showLead = Boolean(chapter.leadImageId) && (chapter.leadImageId !== hero.imageId || chapter.leadImageId! in LOOK_CLOSER);
+
   return (
     <article className="pb-20">
       {/* Title */}
-      <header
-        className={`mx-auto max-w-6xl px-4 pt-10 sm:px-6 sm:pt-14 lg:px-8 ${
-          portraitLead ? 'lg:grid lg:grid-cols-[minmax(0,1fr)_24rem] lg:items-start lg:gap-x-14' : ''
+      <PhotoHero photo={hero} kicker={`Chapter ${chapter.number}, ${chapter.timeframe}`}>
+        <h1 className="font-display text-3xl font-extrabold tracking-tight text-white">{chapter.title}</h1>
+        <p className="mt-3 max-w-[40ch] font-serif text-xl leading-snug text-white">{study?.bigQuestion ?? chapter.subtitle}</p>
+      </PhotoHero>
+      <div
+        className={`mx-auto max-w-6xl px-4 pt-6 sm:px-6 lg:px-8 ${
+          showLead && portraitLead ? 'lg:grid lg:grid-cols-[minmax(0,1fr)_24rem] lg:items-start lg:gap-x-14' : ''
         }`}
       >
         <div className="max-w-4xl">
-          <p className="text-sm text-ink-muted">
-            Chapter {chapter.number}, {chapter.timeframe}
-          </p>
-          <h1 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">{chapter.title}</h1>
-          <p className="mt-4 max-w-[40ch] font-serif text-xl leading-snug text-ink">{study?.bigQuestion ?? chapter.subtitle}</p>
-          {study?.whyItMatters && <p className="mt-4 max-w-[62ch] text-base text-ink-muted">{study.whyItMatters}</p>}
+          {study?.whyItMatters && <p className="max-w-[62ch] text-base text-ink-muted">{study.whyItMatters}</p>}
           <nav aria-label="In this chapter" className="mt-6">
             <ul className="flex flex-wrap gap-2 text-sm">
               {[
@@ -90,12 +95,12 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
           </nav>
           <CopyLinkButton className="mt-5" />
         </div>
-        {chapter.leadImageId && (
+        {showLead && chapter.leadImageId && (
           <div className={portraitLead ? 'mt-10 lg:mt-0' : 'mt-10'}>
-            <Figure imageId={chapter.leadImageId} priority />
+            <Figure imageId={chapter.leadImageId} />
           </div>
         )}
-      </header>
+      </div>
 
       {/* Read */}
       <div className="mx-auto mt-16 grid max-w-6xl gap-x-14 gap-y-12 px-4 sm:px-6 lg:grid-cols-[minmax(0,1fr)_18rem] lg:px-8">

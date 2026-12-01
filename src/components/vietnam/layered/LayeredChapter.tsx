@@ -20,6 +20,9 @@ import { CourseProvider, CourseToggle } from './CourseContext';
 import CourseTasks, { CourseObjectives } from './CourseTasks';
 import { EvidenceLocker, HistoriansDisagree } from './EvidenceParts';
 import Figure from '@/components/common/Figure';
+import PhotoHero from '@/components/common/PhotoHero';
+import { CHAPTER_HEROES } from '@/data/vietnam/heroes';
+import { LOOK_CLOSER } from '@/data/vietnam/lookCloser';
 
 interface LayeredChapterProps {
   chapter: ChapterData;
@@ -49,16 +52,20 @@ export default function LayeredChapter({ chapter }: LayeredChapterProps) {
     { id: 'test', label: 'For the test' },
   ];
 
+  const hero = CHAPTER_HEROES[chapter.id];
+  // The lead image appears below only when the header shows a different one, or it has details to look into.
+  const showLead = Boolean(chapter.leadImageId) && (chapter.leadImageId !== hero.imageId || chapter.leadImageId! in LOOK_CLOSER);
+
   return (
     <CourseProvider>
-      <article className="mx-auto max-w-6xl px-4 pb-20 pt-10 sm:px-6 sm:pt-14 lg:px-8">
-        <header className="max-w-4xl">
-          <p className="text-sm text-ink-muted">
-            Chapter {chapter.number}, {chapter.timeframe}
-          </p>
-          <h1 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">{chapter.title}</h1>
-          <p className="mt-4 max-w-[40ch] font-serif text-xl leading-snug text-ink">{study?.bigQuestion ?? chapter.subtitle}</p>
-          {study?.whyItMatters && <p className="mt-4 max-w-[62ch] text-base text-ink-muted">{study.whyItMatters}</p>}
+      <article className="pb-20">
+        <PhotoHero photo={hero} kicker={`Chapter ${chapter.number}, ${chapter.timeframe}`}>
+          <h1 className="font-display text-3xl font-extrabold tracking-tight text-white">{chapter.title}</h1>
+          <p className="mt-3 max-w-[40ch] font-serif text-xl leading-snug text-white">{study?.bigQuestion ?? chapter.subtitle}</p>
+        </PhotoHero>
+        <div className="mx-auto max-w-6xl px-4 pt-6 sm:px-6 lg:px-8">
+        <div className="max-w-4xl">
+          {study?.whyItMatters && <p className="max-w-[62ch] text-base text-ink-muted">{study.whyItMatters}</p>}
           <nav aria-label="In this chapter" className="mt-6">
             <ul className="flex flex-wrap gap-x-5 gap-y-1 text-sm">
               {sections.map((s) => (
@@ -71,9 +78,9 @@ export default function LayeredChapter({ chapter }: LayeredChapterProps) {
             </ul>
           </nav>
           <CopyLinkButton className="mt-5" />
-        </header>
+        </div>
 
-        {chapter.leadImageId && <Figure imageId={chapter.leadImageId} priority className="mt-10" />}
+        {showLead && chapter.leadImageId && <Figure imageId={chapter.leadImageId} className="mt-10" />}
 
         {/* The short version: what to know, and the dates */}
         <section aria-labelledby="brief-title" className="mt-16 rounded-sm bg-parchment p-6 sm:p-8">
@@ -244,6 +251,7 @@ export default function LayeredChapter({ chapter }: LayeredChapterProps) {
         <section aria-label="Next chapter" className="mt-20">
           <NextChapterCard next={getAdjacentChapters(chapter).next} />
         </section>
+        </div>
       </article>
     </CourseProvider>
   );
