@@ -72,7 +72,7 @@ export const DESK_DECISIONS: DeskDecision[] = [
     options: [
       {
         id: 'bomb',
-        label: 'Start steady bombing of the North',
+        label: 'Start steady bombing of North Vietnam',
         detail: 'A campaign with no set end date.',
         johnson: true,
         estimate: 'This follows history. The air bases used for bombing will need guards, and the first guards will be U.S. Marines.',
@@ -81,7 +81,7 @@ export const DESK_DECISIONS: DeskDecision[] = [
       {
         id: 'once',
         label: 'Strike back once, then stop',
-        detail: 'Answer this attack and wait.',
+        detail: 'Answer the attack at Pleiku and wait.',
         estimate: 'You might avoid a wider war for now. Our guess is that South Vietnam keeps losing ground, and the same choice returns within months.',
         forces: [],
       },

@@ -16,6 +16,16 @@ interface Answer {
 }
 
 type Phase = 'quiz' | 'summary';
+type Mode = 'quick' | 'all' | 'source';
+
+/** How many questions the quick review asks. */
+const QUICK_SIZE = 10;
+
+/** An even spread of n items across the list, so a short review covers every part of the unit. */
+function spreadPick<T>(list: T[], n: number): T[] {
+  if (list.length <= n) return list;
+  return Array.from({ length: n }, (_, k) => list[Math.floor(((k + 0.5) * list.length) / n)]);
+}
 
 /**
  * The unit practice test. A question is answered, then checked; the answer and
@@ -26,41 +36,49 @@ type Phase = 'quiz' | 'summary';
 export default function PracticeQuiz({ items, showChapter = true }: { items: QuizItem[]; showChapter?: boolean }) {
   const { focus } = useStudyFocus();
   const pool = useMemo(() => inFocus(items, focus), [items, focus]);
-  const [sourceOnly, setSourceOnly] = useState(false);
+  const [mode, setMode] = useState<Mode>('all');
   const sourcePool = useMemo(() => pool.filter((i) => i.question.imageId), [pool]);
-  const filtering = sourceOnly && sourcePool.length > 0;
-  const choices = [
-    { value: false, label: `All questions (${pool.length})` },
-    { value: true, label: `Source questions only (${sourcePool.length})` },
+  const quickPool = useMemo(() => spreadPick(pool, QUICK_SIZE), [pool]);
+  const choices: { mode: Mode; label: string; size: number }[] = [
+    { mode: 'quick', label: `Quick review (${quickPool.length})`, size: quickPool.length },
+    { mode: 'all', label: `All questions (${pool.length})`, size: pool.length },
+    { mode: 'source', label: `Source questions (${sourcePool.length})`, size: sourcePool.length },
   ];
+  const active = choices.find((c) => c.mode === mode && c.size > 0)?.mode ?? 'all';
+  const run = active === 'quick' ? quickPool : active === 'source' ? sourcePool : pool;
   return (
     <div>
-      {showChapter && sourcePool.length > 0 && (
+      {showChapter && pool.length > QUICK_SIZE && (
         <fieldset className="mb-6">
           <legend className="text-sm font-semibold text-ink">Which questions?</legend>
-          <p className="mt-1 text-sm text-ink-muted">A source question shows you a photo or document to read first.</p>
+          <ul className="mt-1 space-y-0.5 text-sm text-ink-muted">
+            <li>Short on time? Quick review picks {QUICK_SIZE} questions from across the unit, about ten minutes.</li>
+            {sourcePool.length > 0 && <li>A source question shows you a photo or document to read first, like the AP exam.</li>}
+          </ul>
           <div className="mt-3 flex flex-wrap gap-2">
-            {choices.map((c) => (
-              <button
-                key={c.label}
-                type="button"
-                aria-pressed={filtering === c.value}
-                onClick={() => setSourceOnly(c.value)}
-                className={`min-h-11 cursor-pointer rounded-sm border px-4 text-sm font-semibold ${
-                  filtering === c.value ? 'border-navy bg-navy text-white' : 'border-rule-strong bg-surface text-ink hover:border-ink'
-                }`}
-              >
-                {c.label}
-              </button>
-            ))}
+            {choices
+              .filter((c) => c.size > 0)
+              .map((c) => (
+                <button
+                  key={c.mode}
+                  type="button"
+                  aria-pressed={active === c.mode}
+                  onClick={() => setMode(c.mode)}
+                  className={`min-h-11 cursor-pointer rounded-sm border px-4 text-sm font-semibold ${
+                    active === c.mode ? 'border-navy bg-navy text-white' : 'border-rule-strong bg-surface text-ink hover:border-ink'
+                  }`}
+                >
+                  {c.label}
+                </button>
+              ))}
           </div>
         </fieldset>
       )}
-      {/* Restart whenever the chapter focus or the question filter changes. */}
+      {/* Restart whenever the chapter focus or the question set changes. */}
       <QuizRun
-        key={`${focus ?? 'all'}-${filtering}`}
-        pool={filtering ? sourcePool : pool}
-        total={filtering ? sourcePool.length : items.length}
+        key={`${focus ?? 'all'}-${active}`}
+        pool={run}
+        total={active === 'all' ? items.length : run.length}
         showChapter={showChapter}
       />
     </div>

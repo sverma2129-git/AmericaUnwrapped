@@ -116,7 +116,7 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
               const sec = sections?.[idx];
               const photo = photoAt.get(idx);
               return (
-                <div key={idx}>
+                <div key={idx} id={`story-${idx + 1}`}>
                   {sec && (
                     <>
                       {sec.date && <p className="font-mono text-xs font-semibold tabular-nums text-brand">{sec.date}</p>}

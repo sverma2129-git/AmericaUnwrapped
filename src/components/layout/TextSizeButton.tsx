@@ -87,6 +87,9 @@ export default function TextSizeButton() {
           <span className="text-xs">A</span>
           <span className="text-lg">A</span>
         </span>
+        <span aria-hidden="true" className="ml-1.5 hidden text-sm font-medium sm:inline">
+          Text size
+        </span>
       </button>
 
       <div

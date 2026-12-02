@@ -39,12 +39,12 @@ export function FocusSelect({ className = '' }: { className?: string }) {
   const { chapters, focus, setFocus } = useStudyFocus();
   return (
     <label className={`flex items-center gap-2 ${className}`}>
-      <span className="sr-only lg:not-sr-only text-sm text-ink-muted whitespace-nowrap">Study</span>
+      <span className="text-sm text-ink-muted whitespace-nowrap sm:sr-only lg:not-sr-only">Study</span>
       <select
         id={FOCUS_SELECT_ID}
         value={focus ?? ''}
         onChange={(e) => setFocus(e.target.value ? Number(e.target.value) : null)}
-        className="h-9 max-w-[7.5rem] sm:max-w-[10rem] lg:max-w-[16rem] truncate rounded-sm border border-rule-strong bg-surface pl-2.5 pr-7 text-sm font-medium text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+        className="h-9 min-w-0 flex-1 truncate sm:max-w-[10rem] sm:flex-none lg:max-w-[16rem] rounded-sm border border-rule-strong bg-surface pl-2.5 pr-7 text-sm font-medium text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
       >
         <option value="">All chapters</option>
         {chapters.map((c) => (

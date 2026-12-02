@@ -3,6 +3,7 @@ import { Newsreader } from 'next/font/google';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import TouchPress from '@/components/layout/TouchPress';
+import HashScroll from '@/components/layout/HashScroll';
 import { CitationProvider } from '@/components/common/CitationContext';
 import CitationModal from '@/components/common/CitationModal';
 import { SITE_ORIGIN, socialMeta } from '@/lib/social';
@@ -59,6 +60,7 @@ export default function RootLayout({
 
           <CitationModal />
           <TouchPress />
+          <HashScroll />
         </CitationProvider>
       </body>
     </html>

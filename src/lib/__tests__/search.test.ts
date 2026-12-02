@@ -31,6 +31,22 @@ describe('search ranking', () => {
     expect(top('gulf of tonkin')[0].u).toBe('/vietnam/gulf-of-tonkin');
   });
 
+  it('lands on the August 4 part of the Gulf of Tonkin story', () => {
+    // Either part dated August 4 is the right place: the night itself, or the two nights compared.
+    expect(['/vietnam/gulf-of-tonkin#beat-august-4', '/vietnam/gulf-of-tonkin#beat-two-nights']).toContain(top('august 4')[0].u);
+  });
+
+  it('links story parts to anchors that exist', () => {
+    for (const chapter of VIETNAM_CHAPTERS) {
+      const parts = index.filter((e) => e.u.startsWith(`/vietnam/${chapter.id}#`));
+      expect(parts.length).toBeGreaterThan(0);
+    }
+  });
+
+  it('never runs two pieces together without a full stop', () => {
+    for (const e of index) expect(e.s).not.toMatch(/[a-z] (How|Why|What|Did|Could|Can) /);
+  });
+
   it('matches names without accents or dashes', () => {
     expect(normalize('Điện Biên – Phủ')).toBe('dien bien   phu');
     expect(top('cooper church').length).toBeGreaterThan(0);

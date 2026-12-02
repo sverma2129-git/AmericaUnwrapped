@@ -129,7 +129,10 @@ export function searchEntries(entries: SearchEntry[], query: string, limit = 12)
     }
     if (title.startsWith(phrase)) score += 8;
     else if (title.includes(phrase)) score += 5;
-    if (body.includes(phrase)) score += 3;
+    // The whole query as written counts for a lot, so "august 4" beats a page that only mentions August.
+    if (body.includes(phrase)) score += tokens.length > 1 ? 12 : 3;
+    // A part of the story dated with the query, like "Night of August 4, 1964", is the best place to land.
+    if (tokens.length > 1 && normalize(entry.k).includes(phrase)) score += 10;
     if (entry.k.startsWith('Chapter')) score += 4;
     hits.push({ entry, score, snippet: [], order });
   });

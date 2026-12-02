@@ -22,7 +22,7 @@ export default function ChapterInfobox({ chapter }: { chapter: ChapterData }) {
 
   const rows: { label: string; value: string }[] = [
     { label: 'Years', value: chapter.timeframe },
-    { label: 'Chapter', value: `${chapter.number} of ${CHAPTER_COUNT}${part ? `, ${part.title}` : ''}` },
+    { label: 'Chapter', value: `${chapter.number} of ${CHAPTER_COUNT}${part ? `, in Part ${part.number}: ${part.title}` : ''}` },
     { label: 'Reading', value: `About ${storyMinutes(chapter)} minutes` },
     washington.length ? { label: 'Washington', value: washington.join(', ') } : null,
     hanoi.length ? { label: 'Hanoi', value: hanoi.join(', ') } : null,

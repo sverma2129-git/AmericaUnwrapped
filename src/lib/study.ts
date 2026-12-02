@@ -85,6 +85,29 @@ export function collectQuizItems(chapters: ChapterData[], studyData: Record<stri
   return chapters.flatMap((c) => (studyData[c.id]?.quiz ?? []).map((question) => ({ question, chapter: chapterRef(c) })));
 }
 
+/** Field names in a story visual that hold ids or settings, not words a student reads. */
+const NON_TEXT_KEYS = new Set(['kind', 'citationId', 'quoteCitationId', 'checkId', 'state', 'scene', 'imageId', 'low', 'high']);
+
+/**
+ * Every sentence a student reads inside a story visual (map steps, the night's
+ * steps, comparisons, debates), for reading time and search.
+ */
+export function visualText(visual: unknown): string[] {
+  const out: string[] = [];
+  const walk = (value: unknown, key?: string) => {
+    if (key && NON_TEXT_KEYS.has(key)) return;
+    if (typeof value === 'string') {
+      if (value.includes(' ')) out.push(value);
+    } else if (Array.isArray(value)) {
+      value.forEach((v) => walk(v));
+    } else if (value && typeof value === 'object') {
+      for (const [k, v] of Object.entries(value)) walk(v, k);
+    }
+  };
+  walk(visual);
+  return out;
+}
+
 /** A careful reading pace for history text, in words per minute. */
 const WORDS_PER_MINUTE = 180;
 
@@ -95,7 +118,7 @@ const WORDS_PER_MINUTE = 180;
 export function storyMinutes(chapter: ChapterData): number {
   const text =
     chapter.layout === 'layered' && chapter.story
-      ? chapter.story.beats.flatMap((b) => [b.headline, ...b.body])
+      ? chapter.story.beats.flatMap((b) => [b.headline, ...b.body, ...visualText(b.visual)])
       : chapter.whatHappened.narrative;
   const words = text.join(' ').replace(/\[\^[^\]]+\]/g, '').split(/\s+/).filter(Boolean).length;
   return Math.max(1, Math.ceil(words / WORDS_PER_MINUTE));

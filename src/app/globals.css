@@ -178,6 +178,12 @@
 html:has(#study-sections) {
   scroll-padding-top: 7.25rem;
 }
+/* On phones the study guide bar has a second row for the chapter picker. */
+@media (max-width: 639px) {
+  html:has(#study-sections) {
+    scroll-padding-top: 10rem;
+  }
+}
 /* Chapters: the site header and the chapter bar. */
 html:has(#chapter-bar) {
   scroll-padding-top: 7.5rem;

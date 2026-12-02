@@ -71,6 +71,9 @@ export default function NightScrolly({ steps }: { steps: NightStep[] }) {
               <Clock place="Gulf of Tonkin" time={step.localTime} />
               <Clock place="Washington" time={step.washingtonTime} />
             </div>
+            <p className="mt-2 text-xs text-ink-muted">
+              Washington is 11 hours behind the Gulf, so the same moment reads earlier there.
+            </p>
             <div className="mt-3 bg-parchment rounded-sm min-h-[24vh] lg:min-h-[32vh] flex items-center">
               {quote ? (
                 <figure className="p-4 sm:p-6">

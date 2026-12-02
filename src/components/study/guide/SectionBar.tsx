@@ -16,6 +16,7 @@ export interface SectionLink {
 export default function SectionBar({ sections }: { sections: SectionLink[] }) {
   const [active, setActive] = useState<string | null>(null);
   const navRef = useRef<HTMLElement>(null);
+  const barRef = useRef<HTMLDivElement>(null);
 
   // On narrow screens the links scroll sideways; keep the current one visible.
   useEffect(() => {
@@ -31,7 +32,7 @@ export default function SectionBar({ sections }: { sections: SectionLink[] }) {
   useEffect(() => {
     const onScroll = () => {
       // The section whose top has passed a line just under the two sticky bars.
-      const line = 140;
+      const line = (barRef.current?.getBoundingClientRect().bottom ?? 124) + 16;
       let current: string | null = null;
       for (const s of sections) {
         const el = document.getElementById(s.id);
@@ -45,9 +46,14 @@ export default function SectionBar({ sections }: { sections: SectionLink[] }) {
   }, [sections]);
 
   return (
-    <div className="sticky top-14 z-30 -mx-4 sm:-mx-6 lg:-mx-8 border-b border-rule bg-paper">
-      <div className="flex items-center gap-3 px-4 sm:px-6 lg:px-8">
-        <nav ref={navRef} id="study-sections" aria-label="Study guide sections" className="min-w-0 flex-1 overflow-x-auto [scrollbar-width:none]">
+    <div ref={barRef} className="sticky top-14 z-30 -mx-4 sm:-mx-6 lg:-mx-8 border-b border-rule bg-paper">
+      <div className="flex flex-col px-4 sm:flex-row sm:items-center sm:gap-3 sm:px-6 lg:px-8">
+        <nav
+          ref={navRef}
+          id="study-sections"
+          aria-label="Study guide sections"
+          className="min-w-0 flex-1 overflow-x-auto [scrollbar-width:none] max-sm:[mask-image:linear-gradient(to_right,black_85%,transparent)]"
+        >
           <ul className="flex gap-1 py-2">
             {sections.map((s) => {
               const current = s.id === active;
@@ -67,7 +73,7 @@ export default function SectionBar({ sections }: { sections: SectionLink[] }) {
             })}
           </ul>
         </nav>
-        <FocusSelect className="shrink-0 py-2" />
+        <FocusSelect className="shrink-0 border-t border-rule py-2 sm:border-t-0" />
       </div>
     </div>
   );

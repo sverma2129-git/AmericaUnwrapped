@@ -93,7 +93,10 @@ export default function HomePage() {
               >
                 Read the story
               </Link>
-              <Link href="/vietnam/study-guide" className="text-base font-semibold text-white underline underline-offset-4">
+              <Link
+                href="/vietnam/study-guide"
+                className="rounded-sm border border-white/80 px-6 py-3 text-base font-semibold text-white hover:bg-white/10"
+              >
                 Study for your test
               </Link>
             </div>
@@ -158,9 +161,6 @@ export default function HomePage() {
             <h2 id="study-title" className="font-display text-2xl font-bold text-navy">
               Studying for a test?
             </h2>
-            <Link href="/teachers" className={`${textLink} text-sm`}>
-              Teaching this unit? Get the links for your class
-            </Link>
           </div>
           <p className="mt-2 max-w-[58ch] text-base text-ink-muted">
             Start here. Everything in the study guide comes from the twelve chapters, and each question shows which chapter
@@ -181,6 +181,11 @@ export default function HomePage() {
             </li>
           ))}
         </ul>
+        <p className="mt-4 text-sm">
+          <Link href="/teachers" className={textLink}>
+            Teaching this unit? Get the links for your class
+          </Link>
+        </p>
       </section>
 
       {featured?.featuredDocument && (

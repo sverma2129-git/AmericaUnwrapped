@@ -322,7 +322,7 @@ export default function PresidentsDesk() {
           ))}
 
           <div className="-mx-4 mt-8 bg-navy px-4 py-6 sm:mx-0 sm:rounded-sm sm:px-6">
-            <h2 className="text-sm font-bold text-white">On your desk. Tap each memo to read it.</h2>
+            <h2 className="text-sm font-bold text-white">Advice on your desk. Tap a memo to read it, then choose below.</h2>
             <div className="mt-4 grid items-start gap-4 sm:grid-cols-2">
               {decision.advice.map((memo, i) => (
                 <details
@@ -366,14 +366,17 @@ export default function PresidentsDesk() {
               ))}
             </div>
           </fieldset>
-          <button
-            type="button"
-            onClick={sign}
-            disabled={!selected}
-            className={`${primary} mt-5 disabled:cursor-not-allowed disabled:opacity-50`}
-          >
-            Sign the order
-          </button>
+          <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2">
+            <button
+              type="button"
+              onClick={sign}
+              disabled={!selected}
+              className={`${primary} disabled:cursor-not-allowed disabled:bg-rule-strong disabled:text-ink`}
+            >
+              Sign the order
+            </button>
+            {!selected && <p className="text-sm text-ink-muted">Pick an order above to sign it.</p>}
+          </div>
         </>
       ) : (
         chosen && (
