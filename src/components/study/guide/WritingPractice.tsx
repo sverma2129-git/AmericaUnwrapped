@@ -12,7 +12,7 @@ export default function WritingPractice() {
     <div>
       <h3 className="font-display text-lg font-bold text-navy">Short answers</h3>
       <p className="mt-1 max-w-[62ch] text-ink-muted">
-        For any U.S. History class. Write one paragraph on paper, then open the sample and compare.
+        Write a paragraph, then compare it with the sample.
       </p>
       <ol className="mt-5 grid gap-4 md:grid-cols-2">
         {WRITING_PRACTICE.map((item) => {

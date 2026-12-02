@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import ChapterIndex from '@/components/vietnam/ChapterIndex';
-import { CHAPTER_COUNT, VIETNAM_CHAPTERS } from '@/data/vietnam/chapters';
+import { VIETNAM_CHAPTERS } from '@/data/vietnam/chapters';
 import { socialMeta } from '@/lib/social';
 import PhotoHero from '@/components/common/PhotoHero';
 import { UNIT_HERO } from '@/data/vietnam/heroes';
@@ -28,11 +28,7 @@ export default function VietnamHubPage() {
       <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 lg:px-8">
       <div>
         <div>
-          <p className="max-w-[56ch] text-base text-ink-muted">
-            Read the {CHAPTER_COUNT} chapters in order, or jump to the one your class is on. Each chapter starts with one
-            question and answers it from the record.
-          </p>
-          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             <Link
               href={`/vietnam/${first.id}`}
               className="rounded-sm bg-brand px-5 py-3 text-sm font-semibold text-white hover:bg-brand-hover"

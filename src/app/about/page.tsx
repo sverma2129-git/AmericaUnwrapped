@@ -33,8 +33,7 @@ export default function AboutPage() {
       <header>
         <h1 className="font-display text-2xl font-extrabold tracking-tight text-navy sm:text-3xl">About Us</h1>
         <p className="mt-4 max-w-[44ch] font-serif text-xl leading-snug text-ink">
-          America Unwrapped is a history site for high school students. This page explains how it’s written and where it comes from,
-          so you can decide how far to trust it.
+          How America Unwrapped is written, and where its facts and images come from.
         </p>
       </header>
 
@@ -58,7 +57,7 @@ export default function AboutPage() {
         </p>
         <p>
           Other questions are still argued by serious historians: whether the war could have been won, or whether
-          Kennedy meant to pull out. For those, we show you the evidence each side uses and leave the judgment to you.
+          Kennedy meant to pull out. For those, we show the evidence each side uses.
         </p>
         <p>
           Washington, Hanoi and Saigon get the same hard look. We judge people by what they knew at the time, not by

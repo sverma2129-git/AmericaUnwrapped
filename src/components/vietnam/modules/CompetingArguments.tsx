@@ -12,10 +12,6 @@ export default function CompetingArguments() {
     <div className="rounded-sm bg-surface p-5 sm:p-8">
       <div className="max-w-[62ch]">
         <h3 className="font-display text-xl font-bold text-navy">Four ways historians explain the war</h3>
-        <p className="mt-2 text-base text-ink-muted">
-          Each generation of historians brought new records and new questions. Pick a school to see what it argues, what it
-          leans on, and where its critics push back.
-        </p>
       </div>
 
       <div role="tablist" aria-label="Schools of thought" className="mt-6 grid grid-cols-2 gap-2 md:grid-cols-4">

@@ -57,11 +57,11 @@ const chapter: ChapterData = {
         visual: {
           kind: 'night',
           question: 'What did Washington know, and when?',
-          instruction: 'Scroll through the night and watch both clocks.',
+          instruction: '',
           takeaway:
             'Doubts from the scene reached Washington about ten hours before the president announced air strikes. The commander reported no visual sightings, and the pilot overhead saw no enemy boats.',
           caption:
-            'Scenes are illustrations, not plotted data. Gulf time is 11 hours ahead of Washington. The cable and broadcast times are from the records; the first three times are approximate.',
+            'The cable and broadcast times are from the records; the first three times are approximate.',
           citationId: 'c4-1',
           steps: [
             {
@@ -137,7 +137,7 @@ const chapter: ChapterData = {
               ],
             },
           ],
-          takeaway: 'One clash was real. The second, which led Congress to act, most likely was not.',
+          takeaway: '',
           citationId: 'c4-1',
         },
         checkId: 'c4-q1',

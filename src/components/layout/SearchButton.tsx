@@ -147,8 +147,7 @@ export default function SearchButton() {
 
             {entries && trimmed === '' && (
               <div className="px-3 py-3">
-                <p className="text-sm text-ink-muted">Try one of these, or type your own.</p>
-                <ul className="mt-3 flex flex-wrap gap-2">
+                <ul className="flex flex-wrap gap-2">
                   {SUGGESTIONS.map((s) => (
                     <li key={s}>
                       <button

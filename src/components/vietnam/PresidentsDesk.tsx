@@ -201,20 +201,18 @@ export default function PresidentsDesk() {
         <PhotoHero width="max-w-3xl" photo={{ imageId: 'lbj-march-31-1968', focus: 'center 30%' }}>
           <h1 className={heading}>The President’s desk</h1>
           <p className="mt-3 max-w-[40ch] font-serif text-xl leading-snug text-white">
-            It is 1965. You are President Lyndon Johnson, and Vietnam will not wait.
+            It is 1965. You are President Lyndon Johnson.
           </p>
           <button type="button" onClick={begin} className={`${primary} mt-5`}>
-            Sit down at the desk
+            Start
           </button>
         </PhotoHero>
         <div className={`${column} mt-8`}>
           <p className="max-w-[60ch] text-lg text-ink">
-            Make up to four real decisions, from 1965 to 1968. Hear the advice, sign your order and see how your road
-            compares with Johnson’s. It takes about five minutes.
+            Four decisions, 1965 to 1968. About five minutes.
           </p>
           <p className="mt-4 max-w-[60ch] text-sm text-ink-soft">
-            The history is from the record. What would have happened on any other road is unknown, so results for your
-            own choices are estimates made with a simple rule, explained at the end.
+            Results for choices Johnson didn’t make are estimates, explained at the end.
           </p>
         </div>
       </div>
@@ -280,9 +278,6 @@ export default function PresidentsDesk() {
           <li>Our rule assumes deaths rise and fall with the size of the U.S. force. Real wars are not that tidy.</li>
           <li>North Vietnam, South Vietnam, China and the Soviet Union would all have reacted to your choices.</li>
         </ul>
-        <p className="mt-5 max-w-[62ch] text-lg font-semibold text-ink">
-          Talk about it: which choice was hardest, and what would you need to know to be sure?
-        </p>
 
         <div className="mt-6 flex flex-wrap items-center gap-4">
           <button type="button" onClick={begin} className={primary}>

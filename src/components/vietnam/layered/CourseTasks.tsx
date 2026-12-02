@@ -7,7 +7,7 @@ import { isVerbatimQuotation } from '@/lib/citations';
 import CitationMarker from '@/components/common/CitationMarker';
 import Icon from '@/components/common/Icon';
 import InlineCheck from './InlineCheck';
-import { COURSE_LABEL, CourseToggle, useCourse } from './CourseContext';
+import { COURSE_LABEL, useCourse } from './CourseContext';
 
 const MIN_WORDS = 15;
 const wordCount = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
@@ -239,14 +239,8 @@ function Task({ task }: { task: CourseTask }) {
 /** Activities for the student's course; asks them to choose a course first. */
 export default function CourseTasks({ tasks }: { tasks: Record<CourseId, CourseTask[]> }) {
   const { course } = useCourse();
-  if (!course) {
-    return (
-      <div className="bg-parchment rounded-sm p-6 max-w-3xl">
-        <p className="text-sm text-ink mb-3">Which course are you studying for? The activities are different for each.</p>
-        <CourseToggle />
-      </div>
-    );
-  }
+  // The course picker sits above this; nothing to show until a course is chosen.
+  if (!course) return null;
   return (
     <div className="space-y-12">
       <p className="text-sm text-ink-muted">

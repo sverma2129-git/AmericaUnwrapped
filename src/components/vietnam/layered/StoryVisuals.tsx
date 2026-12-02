@@ -105,7 +105,7 @@ function Compare({ visual }: { visual: Extract<StoryVisual, { kind: 'compare' }>
     <ModuleFrame
       question={visual.question}
       takeaway={visual.takeaway}
-      caption="Compiled from the sources cited in each row."
+      caption=""
       citationId={visual.citationId}
     >
       <div className="overflow-x-auto">

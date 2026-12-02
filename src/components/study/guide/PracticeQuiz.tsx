@@ -51,10 +51,6 @@ export default function PracticeQuiz({ items, showChapter = true }: { items: Qui
       {showChapter && pool.length > QUICK_SIZE && (
         <fieldset className="mb-6">
           <legend className="text-sm font-semibold text-ink">Which questions?</legend>
-          <ul className="mt-1 space-y-0.5 text-sm text-ink-muted">
-            <li>Short on time? Quick review picks {QUICK_SIZE} questions from across the unit, about ten minutes.</li>
-            {sourcePool.length > 0 && <li>A source question shows you a photo or document to read first, like the AP exam.</li>}
-          </ul>
           <div className="mt-3 flex flex-wrap gap-2">
             {choices
               .filter((c) => c.size > 0)
@@ -203,7 +199,6 @@ function QuizRun({ pool, total, showChapter }: { pool: QuizItem[]; total: number
           {q.imageId && (
             <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
               <span className="rounded-sm bg-navy px-3 py-1 text-sm font-bold text-white">Source question</span>
-              <span className="text-sm font-semibold text-ink">Look at the source first, then answer.</span>
             </div>
           )}
           {q.imageId && <Figure key={q.imageId} imageId={q.imageId} variant="compact" className="mt-4" />}

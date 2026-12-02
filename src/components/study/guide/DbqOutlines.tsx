@@ -11,7 +11,7 @@ export default function DbqOutlines() {
       <div>
         <h3 className="font-display text-lg font-bold text-navy">Practice prompts</h3>
         <p className="mt-1 max-w-[62ch] text-ink-muted">
-          Write your own thesis and list your evidence first. Then open the outline and compare.
+          Write your thesis and evidence, then compare with the outline.
         </p>
         <ol className="mt-5 space-y-2">
           {DBQ_PROMPTS.map((dbq) => (
@@ -62,8 +62,7 @@ export default function DbqOutlines() {
       <aside className="self-start rounded-sm bg-parchment p-5 sm:p-6">
         <h3 className="font-display text-lg font-bold text-navy">Vietnam on past AP exams</h3>
         <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-          These are real exam questions, described in our own words. College Board owns the exact wording and keeps older
-          exams in AP Classroom, so ask your teacher for the originals and their scoring guidelines.
+          Described in our own words. Your teacher can get the originals from AP Classroom.
         </p>
         <ul className="mt-4 space-y-4">
           {PAST_AP_QUESTIONS.map((q) => (

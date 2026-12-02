@@ -46,8 +46,7 @@ export default function TeachersPage() {
           History classes.
         </p>
         <p className="mt-4 max-w-[62ch] text-base text-ink-muted">
-          It’s free and runs in a web browser. There are no ads, accounts or tracking, so students can open a link and
-          start.
+          Free. No ads, accounts or tracking.
         </p>
       </header>
 
@@ -56,7 +55,7 @@ export default function TeachersPage() {
           Post it for your class
         </h2>
         <p className="mt-2 max-w-[60ch] text-base text-ink-muted">
-          Each button copies the note and its link. Paste it into Google Classroom or wherever your class looks.
+          Each button copies a note and link to paste into Google Classroom.
         </p>
         <ul className="mt-6 grid gap-6 sm:grid-cols-2">
           {NOTES.map((note) => (
@@ -74,8 +73,7 @@ export default function TeachersPage() {
           Chapter by chapter
         </h2>
         <p className="mt-2 max-w-[62ch] text-base text-ink-muted">
-          Reading times are estimates for the story text alone, at a careful pace. Allow extra time for the sources, maps
-          and practice questions.
+          Reading times cover the story only.
         </p>
         <ol className="mt-8 divide-y divide-rule border-y border-rule">
           {VIETNAM_CHAPTERS.map((chapter) => {

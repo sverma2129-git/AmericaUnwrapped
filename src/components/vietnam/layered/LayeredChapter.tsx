@@ -31,7 +31,6 @@ interface LayeredChapterProps {
   nextChapterTitle?: string;
 }
 
-const NUMBER_WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
 
 /**
  * The scrollytelling chapter. It shares its header, section names and ending
@@ -45,7 +44,6 @@ export default function LayeredChapter({ chapter }: LayeredChapterProps) {
   const questions = new Map(study?.quiz.map((q) => [q.id, q]));
   const doc = chapter.featuredDocument;
   const docInStory = doc?.afterBeatId && beats.some((b) => b.id === doc.afterBeatId);
-  const partsWord = NUMBER_WORDS[beats.length] ?? String(beats.length);
 
   const sections = [
     { id: 'story', label: 'The story' },
@@ -117,9 +115,7 @@ export default function LayeredChapter({ chapter }: LayeredChapterProps) {
         </section>
 
         <section id="story" aria-labelledby="story-title" className="mt-20">
-          <SectionHead id="story-title" title="What happened">
-            The story in {partsWord} short parts. A few end with a question to check yourself.
-          </SectionHead>
+          <SectionHead id="story-title" title="What happened" />
 
           <div className="mt-10 space-y-20 sm:space-y-24">
             {beats.map((beat) => {
@@ -161,9 +157,7 @@ export default function LayeredChapter({ chapter }: LayeredChapterProps) {
         </section>
 
         <section id="sources" aria-labelledby="sources-title" className="mt-24">
-          <SectionHead id="sources-title" title="Sources">
-            Every claim in the story comes from something in this section.
-          </SectionHead>
+          <SectionHead id="sources-title" title="Sources" />
 
           {doc && !docInStory && <DocumentFacsimile doc={doc} className="mt-8" />}
 
@@ -175,17 +169,17 @@ export default function LayeredChapter({ chapter }: LayeredChapterProps) {
 
           <div className="mt-10 space-y-2 rounded-sm bg-parchment p-2">
             {story?.evidence && story.evidence.length > 0 && (
-              <Disclosure title="Read the sources yourself" detail={`${story.evidence.length} quotations from the original sources, each with a question to think about`}>
+              <Disclosure title="Read the sources yourself" detail={`${story.evidence.length} quotations`}>
                 <EvidenceLocker citationIds={story.evidence} />
               </Disclosure>
             )}
 
-            <Disclosure title="How each side saw it" detail="What Washington and Hanoi each wanted and assumed, what they argued about, and the pressures at home">
+            <Disclosure title="How each side saw it" detail="Washington and Hanoi">
               <DualPerspectiveViewer washington={chapter.washington} hanoi={chapter.hanoi} />
             </Disclosure>
 
             {chapter.primaryDocuments.length > 0 && (
-              <Disclosure title="Read the documents" detail={`${chapter.primaryDocuments.length} primary sources, with context and limitations`}>
+              <Disclosure title="Read the documents" detail={`${chapter.primaryDocuments.length} ${chapter.primaryDocuments.length === 1 ? 'document' : 'documents'}`}>
                 <div className="space-y-8">
                   {chapter.primaryDocuments.map((d) => (
                     <DocumentInspector key={d.id} document={d} />
@@ -194,12 +188,12 @@ export default function LayeredChapter({ chapter }: LayeredChapterProps) {
               </Disclosure>
             )}
 
-            <Disclosure title="Cause and effect" detail="The decision, the assumption behind it, and what it led to">
+            <Disclosure title="Cause and effect">
               <CausalFlowViewer causalChain={chapter.causalChain} showHeading={false} />
             </Disclosure>
 
             {chapter.citations.length > 0 && (
-              <Disclosure title="Works cited" detail={`${chapter.citations.length} works cited in this chapter`}>
+              <Disclosure title="Works cited" detail={`${chapter.citations.length} ${chapter.citations.length === 1 ? 'source' : 'sources'}`}>
                 <ol className="max-w-3xl space-y-4">
                   {chapter.citations.map((c) => (
                     <li key={c.id} className="flex gap-3 text-sm">
@@ -218,11 +212,7 @@ export default function LayeredChapter({ chapter }: LayeredChapterProps) {
         </section>
 
         <section id="test" aria-labelledby="test-title" className="mt-24 rounded-sm bg-parchment p-5 sm:p-10">
-          <SectionHead id="test-title" title="Study for the test">
-            {story?.tasks
-              ? 'Pick your course for activities written for it. Nothing you type leaves this page.'
-              : 'Pick a tool. Your progress on the flashcards stays on this device.'}
-          </SectionHead>
+          <SectionHead id="test-title" title="Study for the test" />
 
           {story?.tasks && (
             <div className="mt-6 flex flex-wrap items-center gap-3">

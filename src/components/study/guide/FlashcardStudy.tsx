@@ -200,7 +200,7 @@ export default function FlashcardStudy({ entries, showChapter = true }: { entrie
                   )}
                   <p className="font-display text-xl sm:text-2xl font-bold leading-tight text-navy">{card.term.term}</p>
                   {card.term.phonetic && <p className="mt-2 text-sm text-ink-muted">Say it: {card.term.phonetic}</p>}
-                  <p className="mt-6 text-sm text-ink-soft">Think of what it means, then tap the card or press Space.</p>
+                  <p className="mt-6 text-sm text-ink-soft">Tap to flip</p>
                 </div>
                 {/* Back: meaning, significance, exam tip */}
                 <div
@@ -259,7 +259,7 @@ export default function FlashcardStudy({ entries, showChapter = true }: { entrie
             </div>
           </div>
           <p className="mt-3 text-sm text-ink-soft">
-            Keys: Space flips the card, left and right arrows move. Cards you mark “Still learning” are saved in this browser only.
+            Space flips the card. Arrow keys move.
           </p>
         </div>
       ) : (

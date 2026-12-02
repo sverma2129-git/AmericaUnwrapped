@@ -31,17 +31,17 @@ export default function ModuleFrame({
       <h3 className="font-display text-lg sm:text-xl font-semibold text-ink">{question}</h3>
       {instruction && <p className="mt-1 text-sm text-ink-muted">{instruction}</p>}
       <div className="mt-5">{children}</div>
-      {(takeaway || caption) && (
+      {(takeaway || caption || citationId) && (
         <figcaption className="mt-6 space-y-2 max-w-3xl">
           {takeaway && (
             <p className="font-serif text-lg leading-snug text-ink">{takeaway}</p>
           )}
-          {caption && (
+          {(caption || citationId) && (
             <p className="text-xs text-ink-soft">
               {caption}
               {citationId && (
                 <>
-                  {' '}Source: <CitationMarker id={citationId} />
+                  {caption ? ' ' : ''}Source: <CitationMarker id={citationId} />
                 </>
               )}
             </p>

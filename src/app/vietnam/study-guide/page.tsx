@@ -67,13 +67,13 @@ const BIG_IDEAS: { question: string; topics: { label: string; chapterId: string 
   },
 ];
 
-function SectionHeader({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
+function SectionHeader({ id, title, children }: { id: string; title: string; children?: React.ReactNode }) {
   return (
     <header>
       <h2 id={`${id}-title`} className="font-display text-2xl font-bold tracking-tight text-navy">
         {title}
       </h2>
-      <p className="mt-2 max-w-[62ch] text-base text-ink-muted">{children}</p>
+      {children && <p className="mt-2 max-w-[62ch] text-base text-ink-muted">{children}</p>}
     </header>
   );
 }
@@ -96,9 +96,6 @@ export default function StudyGuidePage() {
     <StudyFocusProvider chapters={chapterRefs}>
       <PhotoHero photo={STUDY_HERO}>
         <h1 className="font-display text-3xl font-extrabold tracking-tight text-white">Vietnam War study guide</h1>
-        <p className="mt-3 max-w-[40ch] font-serif text-xl leading-snug text-white">
-          Thirty years and six presidents, from Ho Chi Minh’s declaration of independence in 1945 to the fall of Saigon in 1975.
-        </p>
       </PhotoHero>
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 text-ink">
         {/* Orient: what the unit is, what the test asks, where to begin */}
@@ -119,16 +116,7 @@ export default function StudyGuidePage() {
 
           <div className="mt-6 grid gap-10 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-14">
             <div>
-              <p className="mt-4 max-w-[60ch] text-ink-muted">
-                Built for U.S. History and AP U.S. History (Period 8). Everything here comes from the {counts.chapters}{' '}
-                chapters, so any answer can be traced back to where it is taught.
-              </p>
-              <p className="mt-3 max-w-[60ch] text-ink-muted">
-                In a regular class? Use the quiz, flashcards, timeline and short writing answers. The longer essay prompts
-                are for AP classes.
-              </p>
-
-              <h2 className="mt-10 font-display text-lg font-bold text-navy">What the test keeps asking</h2>
+              <h2 className="mt-4 font-display text-lg font-bold text-navy">What the test keeps asking</h2>
               <ul className="mt-3 grid gap-3 sm:grid-cols-2">
                 {BIG_IDEAS.map((idea) => (
                   <li key={idea.question} className="rounded-sm bg-parchment px-4 py-3">
@@ -163,19 +151,14 @@ export default function StudyGuidePage() {
 
         {/* Understand */}
         <section id="presidents" aria-labelledby="presidents-title" className="pt-14 sm:pt-20">
-          <SectionHeader id="presidents" title="The presidents">
-            Six presidents dealt with Vietnam, and Truman and Eisenhower share a tab here. Pick one to see what he decided and the mistake students make most often about those years.
-          </SectionHeader>
+          <SectionHeader id="presidents" title="The presidents" />
           <div className="mt-8">
             <PresidentsExplorer presidencies={PRESIDENCIES} />
           </div>
         </section>
 
         <section id="turning-points" aria-labelledby="turning-points-title" className="pt-16 sm:pt-24">
-          <SectionHeader id="turning-points" title="Turning points">
-            The {counts.turningPoints} events that changed the war’s direction, in order and grouped by who was president.
-            Filled dots mark the ones that come up most on tests.
-          </SectionHeader>
+          <SectionHeader id="turning-points" title="Turning points" />
           <div className="mt-10">
             <TurningPointsTimeline />
           </div>
@@ -183,9 +166,7 @@ export default function StudyGuidePage() {
 
         {/* Remember */}
         <section id="flashcards" aria-labelledby="flashcards-title" className="pt-16 sm:pt-24">
-          <SectionHeader id="flashcards" title="Flashcards">
-            {counts.terms} key terms. Look at the term, say what it means out loud, then flip the card to check yourself.
-          </SectionHeader>
+          <SectionHeader id="flashcards" title="Flashcards" />
           <div className="mt-6">
             <FlashcardStudy entries={glossary} />
           </div>
@@ -195,10 +176,7 @@ export default function StudyGuidePage() {
         <section id="quiz" aria-labelledby="quiz-title" className="pt-16 sm:pt-24">
           <div className="-mx-4 sm:mx-0 bg-parchment px-4 py-10 sm:rounded-sm sm:px-10 sm:py-12">
             <SectionHeader id="quiz" title="Practice quiz">
-              {counts.questions} multiple-choice questions, each with an explanation after you answer. {sourceBased} are
-              source-based, like the AP exam: you read a photo or document first. Every question names its chapter, and
-              the results list which chapters to reread. Your teacher writes your test, so pick the chapters your class
-              covered and use these to check what you know.
+              {counts.questions} questions. {sourceBased} start with a photo or document, like the AP exam.
             </SectionHeader>
             <CopyLinkButton anchor="quiz" label="Copy link to the quiz" className="mt-4" />
             <div className="mt-8">
@@ -208,9 +186,7 @@ export default function StudyGuidePage() {
         </section>
 
         <section id="essays" aria-labelledby="essays-title" className="pt-16 sm:pt-24">
-          <SectionHeader id="essays" title="Writing practice">
-            Start with the short answers. In an AP class, go on to the longer prompts and the Vietnam questions from past AP exams.
-          </SectionHeader>
+          <SectionHeader id="essays" title="Writing practice" />
           <div className="mt-8">
             <WritingPractice />
             <h3 className="mb-6 mt-14 font-display text-xl font-bold text-navy">For AP classes</h3>
@@ -220,9 +196,7 @@ export default function StudyGuidePage() {
 
         {/* Look up */}
         <section id="glossary" aria-labelledby="glossary-title" className="pt-16 sm:pt-24 pb-20">
-          <SectionHeader id="glossary" title="Glossary">
-            Every key term in the unit, grouped by chapter. Search it when you just need a quick answer.
-          </SectionHeader>
+          <SectionHeader id="glossary" title="Glossary" />
           <div className="mt-6">
             <Glossary entries={glossary} />
           </div>

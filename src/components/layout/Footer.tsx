@@ -12,9 +12,6 @@ export default function Footer() {
             <Link href="/" className="font-display text-lg font-bold tracking-tight text-navy">
               America Unwrapped
             </Link>
-            <p className="mt-3 max-w-sm text-sm leading-relaxed text-ink-muted">
-              American history for high school students, told through the documents.
-            </p>
           </div>
 
           <nav aria-labelledby="footer-read">

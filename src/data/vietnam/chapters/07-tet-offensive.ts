@@ -109,7 +109,7 @@ const chapter: ChapterData = {
     type: 'tet-offensive-map',
     title: 'Tet 1968 on the map',
     prompt:
-      'Find where the attacks hit, from Saigon to Hue to Khe Sanh. Then compare Hanoi’s plan with what happened and with Washington’s response.',
+      'Where the attacks hit, from Saigon to Hue to Khe Sanh.',
   },
   primaryDocuments: [PRIMARY_DOCUMENTS['tet-politburo-directive']],
   nextQuestion: {

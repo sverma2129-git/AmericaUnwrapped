@@ -198,7 +198,7 @@ export const DIEN_BIEN_PHU_STUDY_DATA: ChapterStudyData = {
       definition:
         'A Vietnamese nationalist and communist leader. He founded the Viet Minh in 1941 and declared the Democratic Republic of Vietnam in 1945.',
       significance:
-        'He joined the fight against colonial rule to communist organization, and led the movement that defeated France and then outlasted the United States.',
+        'He linked the fight against colonial rule to communist organization, and led the movement that defeated France and then outlasted the United States.',
       examTip: 'He quoted the American Declaration of Independence in his 1945 independence speech.',
     },
     {

@@ -55,7 +55,7 @@ const chapter: ChapterData = {
         visual: {
           kind: 'siege',
           question: 'Why did a fortress built to win a battle become a trap?',
-          instruction: 'Scroll to follow the 55-day siege.',
+          instruction: '',
           takeaway:
             'The French held the valley, but Giap held the hills around it. Once the guns closed the airstrip, the garrison could not be resupplied or rescued.',
           caption: 'Schematic map. Positions are approximate and not to scale.',

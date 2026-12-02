@@ -153,14 +153,6 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
         </section>
 
         <aside aria-label="The chapter at a glance" className="space-y-10 lg:sticky lg:top-32 lg:self-start">
-          {study?.briefing && (
-            <section aria-labelledby="brief-title" className="rounded-sm bg-parchment p-5">
-              <h2 id="brief-title" className="text-sm font-bold text-ink">
-                The short version
-              </h2>
-              <p className="mt-2 text-sm leading-relaxed text-ink-muted">{study.briefing.summary}</p>
-            </section>
-          )}
           {chapter.whatHappened.keyEvents && chapter.whatHappened.keyEvents.length > 0 && (
             <section aria-labelledby="dates-title" className="px-1">
               <h2 id="dates-title" className="text-sm font-bold text-ink">
@@ -185,14 +177,12 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
         <h2 id="explore-title" className={h2}>
           {chapter.interactiveModule.title}
         </h2>
-        <p className="mt-2 max-w-[62ch] text-base text-ink-muted">{chapter.interactiveModule.prompt}</p>
         <div className="mt-8">
           <InteractiveModuleWrapper type={chapter.interactiveModule.type} />
         </div>
 
         <div className="mt-20">
           <h2 className={h2}>How one decision played out</h2>
-          <p className="mt-2 max-w-[62ch] text-base text-ink-muted">Follow one decision from this chapter to a result nobody planned.</p>
           <div className="mt-8">
             <CausalFlowViewer causalChain={chapter.causalChain} showHeading={false} />
           </div>
@@ -206,7 +196,6 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
             <h2 id="study-title" className={h2}>
               Study for the test
             </h2>
-            <p className="mt-2 max-w-[62ch] text-base text-ink-muted">Pick a tool. Your progress on the flashcards stays on this device.</p>
             <div className="mt-8">
               <ChapterStudy
                 chapter={ref}
@@ -225,13 +214,12 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
         <h2 id="sources-title" className={h2}>
           Sources
         </h2>
-        <p className="mt-2 max-w-[62ch] text-base text-ink-muted">Every claim in this chapter comes from something here.</p>
         <div className="mt-6 space-y-2 rounded-sm bg-parchment p-2">
-          <Disclosure title="What each side wanted" detail="Washington and Hanoi, judged by the same questions">
+          <Disclosure title="What each side wanted" detail="Washington and Hanoi">
             <DualPerspectiveViewer washington={chapter.washington} hanoi={chapter.hanoi} />
           </Disclosure>
           {chapter.primaryDocuments.length > 0 && (
-            <Disclosure title="Read the documents" detail={`${chapter.primaryDocuments.length} primary sources, with context and limits`}>
+            <Disclosure title="Read the documents" detail={`${chapter.primaryDocuments.length} ${chapter.primaryDocuments.length === 1 ? 'document' : 'documents'}`}>
               <div className="space-y-8 pt-2">
                 {chapter.primaryDocuments.map((doc) => (
                   <DocumentInspector key={doc.id} document={doc} />
@@ -240,7 +228,7 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
             </Disclosure>
           )}
           {chapter.citations.length > 0 && (
-            <Disclosure title="Works cited" detail={`${chapter.citations.length} books, articles and records`}>
+            <Disclosure title="Works cited" detail={`${chapter.citations.length} ${chapter.citations.length === 1 ? 'source' : 'sources'}`}>
               <ol className="max-w-3xl space-y-4 pt-2">
                 {chapter.citations.map((c) => (
                   <li key={c.id} className="flex gap-3 text-sm">

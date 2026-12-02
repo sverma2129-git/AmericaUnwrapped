@@ -25,11 +25,11 @@ export default function ContentsGrid() {
     <div>
       {/* Progress and where to pick up */}
       <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-        <p className="text-sm text-ink-muted" aria-live="polite">
-          {readCount === 0
-            ? 'Start at Chapter 1, or jump to the one your class is on.'
-            : `You’ve read ${readCount} of ${VIETNAM_CHAPTERS.length} chapters on this device.`}
-        </p>
+        {readCount > 0 && (
+          <p className="text-sm text-ink-muted" aria-live="polite">
+            You’ve read {readCount} of {VIETNAM_CHAPTERS.length} chapters.
+          </p>
+        )}
         {readCount > 0 && nextUp && (
           <Link href={`/vietnam/${nextUp.id}`} className="rounded-sm bg-brand px-4 py-2 text-sm font-semibold text-white hover:bg-brand-hover">
             Continue with Chapter {nextUp.number}

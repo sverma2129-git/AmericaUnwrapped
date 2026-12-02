@@ -83,9 +83,6 @@ export default function HomePage() {
             >
               Why did America lose in Vietnam?
             </h1>
-            <p className="mt-4 max-w-[52ch] text-lg text-white/90">
-              Read what leaders said at the time, look at the photos and decide for yourself.
-            </p>
             <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-4">
               <Link
                 href={`/vietnam/${firstChapter.id}`}
@@ -112,11 +109,7 @@ export default function HomePage() {
 
     <div className="mx-auto max-w-6xl px-4 pb-24 pt-12 sm:px-6 sm:pt-16 lg:px-8">
       <p className="max-w-[36ch] font-display text-2xl font-semibold leading-snug text-ink">
-        Have a test coming up? Start with the study guide. Want the whole story? Twelve chapters follow the war from 1945 to 1975.
-      </p>
-      <p className="mt-4 max-w-[60ch] text-base text-ink-muted">
-        {quizCount} practice questions, {termCount} flashcards and a timeline. Free, with no account. Quotations have footnotes
-        naming their sources, and every image links to its archive record.
+        Twelve chapters, 1945 to 1975, and a study guide with {quizCount} practice questions. Free, no account.
       </p>
 
       {/* The simulation: the whole photograph is one link. */}
@@ -140,7 +133,7 @@ export default function HomePage() {
               You’re the president. What now?
             </h2>
             <span id="home-desk-detail" className="mt-3 block max-w-[48ch] text-lg text-white/90">
-              Make Lyndon Johnson’s Vietnam decisions from 1965 to 1968, then compare your war with the real one.
+              Lyndon Johnson’s Vietnam decisions, 1965 to 1968.
             </span>
             <span className="mt-5 inline-block rounded-sm bg-brand px-6 py-3 text-base font-semibold text-white group-hover:bg-brand-hover">
               Play the simulation
@@ -162,10 +155,6 @@ export default function HomePage() {
               Studying for a test?
             </h2>
           </div>
-          <p className="mt-2 max-w-[58ch] text-base text-ink-muted">
-            Start here. Everything in the study guide comes from the twelve chapters, and each question shows which chapter
-            to reread if you miss it. Your teacher writes your test, so use these to check what you know.
-          </p>
         </div>
         <ul className="mt-8 grid border-t border-rule sm:grid-cols-2 lg:grid-cols-4">
           {studyTools.map((tool) => (
@@ -183,7 +172,7 @@ export default function HomePage() {
         </ul>
         <p className="mt-4 text-sm">
           <Link href="/teachers" className={textLink}>
-            Teaching this unit? Get the links for your class
+            For teachers
           </Link>
         </p>
       </section>
@@ -195,8 +184,7 @@ export default function HomePage() {
               Did the second Gulf of Tonkin attack happen?
             </h2>
             <p className="mt-3 max-w-[44ch] text-base text-ink-muted">
-              On August 4, 1964, U.S. ships reported a second attack. Read what the commander at sea cabled home that
-              day, then see how it helped lead America into war.
+              On August 4, 1964, U.S. ships reported a second attack. This is what the commander at sea cabled home.
             </p>
             <p className="mt-4">
               <Link href={`/vietnam/${featured.id}`} className={textLink}>
@@ -211,11 +199,8 @@ export default function HomePage() {
       <section aria-labelledby="contents-title" className="mt-20 border-t-2 border-ink pt-5 sm:mt-28">
         <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
           <h2 id="contents-title" className="font-display text-2xl font-bold text-navy">
-            The story in four parts
+            The chapters
           </h2>
-          <Link href="/vietnam" className={`${textLink} text-sm`}>
-            All chapters, with their questions
-          </Link>
         </div>
         <div className="mt-6">
           <ContentsGrid />
