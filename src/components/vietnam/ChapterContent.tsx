@@ -20,6 +20,7 @@ import PersonalStoryCard from './PersonalStoryCard';
 import Figure from '@/components/common/Figure';
 import ChapterStudy from '@/components/study/ChapterStudy';
 import PhotoHero from '@/components/common/PhotoHero';
+import ChapterInfobox from './ChapterInfobox';
 import { CHAPTER_HEROES } from '@/data/vietnam/heroes';
 
 interface ChapterContentProps {
@@ -65,15 +66,13 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
         <h1 className="font-display text-3xl font-extrabold tracking-tight text-white">{chapter.title}</h1>
         <p className="mt-3 max-w-[40ch] font-serif text-xl leading-snug text-white">{study?.bigQuestion ?? chapter.subtitle}</p>
       </PhotoHero>
-      <div
-        className={`mx-auto max-w-6xl px-4 pt-6 sm:px-6 lg:px-8 ${
-          showLead && portraitLead ? 'lg:grid lg:grid-cols-[minmax(0,1fr)_24rem] lg:items-start lg:gap-x-14' : ''
-        }`}
-      >
-        <div className="max-w-4xl">
-          {study?.whyItMatters && <p className="max-w-[62ch] text-base text-ink-muted">{study.whyItMatters}</p>}
-          <nav aria-label="In this chapter" className="mt-6">
-            <ul className="flex flex-wrap gap-2 text-sm">
+      <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 lg:grid lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start lg:gap-x-14 lg:px-8">
+        <div>
+          {study?.whyItMatters && (
+            <p className="max-w-[40ch] font-display text-lg font-semibold leading-snug text-ink sm:text-xl">{study.whyItMatters}</p>
+          )}
+          <nav aria-label="In this chapter" className="mt-7">
+            <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
               {[
                 { id: 'story', label: 'Read the story' },
                 { id: 'explore', label: 'Explore' },
@@ -85,7 +84,7 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
                   const item = s as { id: string; label: string };
                   return (
                     <li key={item.id}>
-                      <a href={`#${item.id}`} className="inline-block rounded-sm bg-parchment px-3 py-1.5 font-medium text-ink hover:bg-brand hover:text-white">
+                      <a href={`#${item.id}`} className="font-medium text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-brand hover:decoration-brand">
                         {item.label}
                       </a>
                     </li>
@@ -95,8 +94,12 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
           </nav>
           <CopyLinkButton className="mt-5" />
         </div>
-        {showLead && chapter.leadImageId && (
-          <div className={portraitLead ? 'mt-10 lg:mt-0' : 'mt-10'}>
+        <div className="mt-8 space-y-8 lg:mt-1">
+          <ChapterInfobox chapter={chapter} />
+          {showLead && portraitLead && chapter.leadImageId && <Figure imageId={chapter.leadImageId} />}
+        </div>
+        {showLead && !portraitLead && chapter.leadImageId && (
+          <div className="mt-10 lg:col-span-2">
             <Figure imageId={chapter.leadImageId} />
           </div>
         )}

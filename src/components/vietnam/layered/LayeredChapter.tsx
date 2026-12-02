@@ -21,6 +21,7 @@ import CourseTasks, { CourseObjectives } from './CourseTasks';
 import { EvidenceLocker, HistoriansDisagree } from './EvidenceParts';
 import Figure from '@/components/common/Figure';
 import PhotoHero from '@/components/common/PhotoHero';
+import ChapterInfobox from '../ChapterInfobox';
 import { CHAPTER_HEROES } from '@/data/vietnam/heroes';
 import { LOOK_CLOSER } from '@/data/vietnam/lookCloser';
 
@@ -63,21 +64,28 @@ export default function LayeredChapter({ chapter }: LayeredChapterProps) {
           <h1 className="font-display text-3xl font-extrabold tracking-tight text-white">{chapter.title}</h1>
           <p className="mt-3 max-w-[40ch] font-serif text-xl leading-snug text-white">{study?.bigQuestion ?? chapter.subtitle}</p>
         </PhotoHero>
-        <div className="mx-auto max-w-6xl px-4 pt-6 sm:px-6 lg:px-8">
-        <div className="max-w-4xl">
-          {study?.whyItMatters && <p className="max-w-[62ch] text-base text-ink-muted">{study.whyItMatters}</p>}
-          <nav aria-label="In this chapter" className="mt-6">
-            <ul className="flex flex-wrap gap-x-5 gap-y-1 text-sm">
-              {sections.map((s) => (
-                <li key={s.id}>
-                  <a href={`#${s.id}`} className="font-medium text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-brand hover:decoration-brand">
-                    {s.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-          <CopyLinkButton className="mt-5" />
+        <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 lg:px-8">
+        <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start lg:gap-x-14">
+          <div>
+            {study?.whyItMatters && (
+              <p className="max-w-[40ch] font-display text-lg font-semibold leading-snug text-ink sm:text-xl">{study.whyItMatters}</p>
+            )}
+            <nav aria-label="In this chapter" className="mt-7">
+              <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
+                {sections.map((s) => (
+                  <li key={s.id}>
+                    <a href={`#${s.id}`} className="font-medium text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-brand hover:decoration-brand">
+                      {s.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+            <CopyLinkButton className="mt-5" />
+          </div>
+          <div className="mt-8 lg:mt-1">
+            <ChapterInfobox chapter={chapter} />
+          </div>
         </div>
 
         {showLead && chapter.leadImageId && <Figure imageId={chapter.leadImageId} className="mt-10" />}

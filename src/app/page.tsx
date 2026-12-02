@@ -107,15 +107,17 @@ export default function HomePage() {
         </div>
       </section>
 
-    <div className="mx-auto max-w-6xl px-4 pb-20 pt-8 sm:px-6 lg:px-8">
-      <p className="max-w-[70ch] text-base text-ink-muted">
-        Have a test coming up? Start with the study guide: {quizCount} practice questions, {termCount} flashcards and a
-        timeline. Want the whole story? Twelve chapters follow the war from 1945 to 1975. Free, with no account. Quotations have footnotes
+    <div className="mx-auto max-w-6xl px-4 pb-24 pt-12 sm:px-6 sm:pt-16 lg:px-8">
+      <p className="max-w-[36ch] font-display text-2xl font-semibold leading-snug text-ink">
+        Have a test coming up? Start with the study guide. Want the whole story? Twelve chapters follow the war from 1945 to 1975.
+      </p>
+      <p className="mt-4 max-w-[60ch] text-base text-ink-muted">
+        {quizCount} practice questions, {termCount} flashcards and a timeline. Free, with no account. Quotations have footnotes
         naming their sources, and every image links to its archive record.
       </p>
 
       {/* The simulation: the whole photograph is one link. */}
-      <section aria-labelledby="home-desk" className="mt-10 sm:mt-12">
+      <section aria-labelledby="home-desk" className="mt-14 sm:mt-20">
         <Link
           href="/vietnam/presidents-desk"
           aria-label="Play the simulation: the President’s desk"
@@ -150,28 +152,27 @@ export default function HomePage() {
         </p>
       </section>
 
-      <section aria-labelledby="study-title" className="mt-10 rounded-sm bg-parchment px-5 py-10 sm:mt-12 sm:px-10 sm:py-12">
-        <h2 id="study-title" className="font-display text-2xl font-bold text-navy">
-          Studying for a test?
-        </h2>
-        <p className="mt-2 max-w-[56ch] text-base text-ink-muted">
-          Start here. Everything in the study guide comes from the twelve chapters, and each question shows which chapter
-          to reread if you miss it. Your teacher writes your test, so use these to check what you know.
-        </p>
-        <p className="mt-3 text-base">
-          <Link href="/teachers" className={textLink}>
-            Teaching this unit? Get the links for your class
-          </Link>
-        </p>
-        <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <section aria-labelledby="study-title" className="mt-20 sm:mt-28">
+        <div className="border-t-2 border-ink pt-5">
+          <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2">
+            <h2 id="study-title" className="font-display text-2xl font-bold text-navy">
+              Studying for a test?
+            </h2>
+            <Link href="/teachers" className={`${textLink} text-sm`}>
+              Teaching this unit? Get the links for your class
+            </Link>
+          </div>
+          <p className="mt-2 max-w-[58ch] text-base text-ink-muted">
+            Start here. Everything in the study guide comes from the twelve chapters, and each question shows which chapter
+            to reread if you miss it. Your teacher writes your test, so use these to check what you know.
+          </p>
+        </div>
+        <ul className="mt-8 grid border-t border-rule sm:grid-cols-2 lg:grid-cols-4">
           {studyTools.map((tool) => (
-            <li key={tool.title}>
-              <Link
-                href={tool.href}
-                className="group flex h-full flex-col rounded-sm border border-rule bg-surface p-5 hover:border-brand-rule hover:bg-brand-tint"
-              >
-                <span className="font-mono text-xs text-ink-muted">{tool.count}</span>
-                <span className="mt-2 font-display text-xl font-bold leading-snug text-navy">{tool.title}</span>
+            <li key={tool.title} className="border-b border-rule sm:odd:pr-6 sm:even:pl-6 lg:border-b-0 lg:border-l lg:pl-6 lg:pr-6 lg:first:border-l-0 lg:first:pl-0 lg:last:pr-0">
+              <Link href={tool.href} className="group flex h-full flex-col py-6">
+                <span className="text-sm text-ink-soft">{tool.count}</span>
+                <span className="mt-2 font-display text-xl font-bold leading-snug text-navy group-hover:text-brand">{tool.title}</span>
                 <span className="mt-2 flex-1 text-sm text-ink-muted">{tool.detail}</span>
                 <span className="mt-5 text-sm font-semibold text-brand underline decoration-brand-rule underline-offset-4 group-hover:decoration-brand">
                   {tool.action}
@@ -183,7 +184,7 @@ export default function HomePage() {
       </section>
 
       {featured?.featuredDocument && (
-        <section aria-labelledby="home-document" className="mt-20 grid gap-x-14 gap-y-8 sm:mt-24 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)]">
+        <section aria-labelledby="home-document" className="mt-20 grid gap-x-14 gap-y-8 border-t-2 border-ink pt-5 sm:mt-28 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)]">
           <div>
             <h2 id="home-document" className="font-display text-2xl font-bold text-navy">
               Did the second Gulf of Tonkin attack happen?
@@ -202,7 +203,7 @@ export default function HomePage() {
         </section>
       )}
 
-      <section aria-labelledby="contents-title" className="mt-20 sm:mt-24">
+      <section aria-labelledby="contents-title" className="mt-20 border-t-2 border-ink pt-5 sm:mt-28">
         <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
           <h2 id="contents-title" className="font-display text-2xl font-bold text-navy">
             The story in four parts

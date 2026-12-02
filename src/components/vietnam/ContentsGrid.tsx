@@ -6,17 +6,9 @@ import { CHAPTER_PARTS, VIETNAM_CHAPTERS } from '@/data/vietnam/chapters';
 import { useReadChapters } from '@/lib/readingProgress';
 import { Thumb } from '@/components/common/Figure';
 
-/** Small mono pill for a time period, e.g. 1965–1967. */
-export function PeriodBadge({ children, tone = 'plain' }: { children: React.ReactNode; tone?: 'plain' | 'navy' }) {
-  return (
-    <span
-      className={`inline-block rounded-sm px-1.5 py-0.5 font-mono text-xs tabular-nums ${
-        tone === 'navy' ? 'bg-navy text-white' : 'border border-rule bg-surface text-ink-muted'
-      }`}
-    >
-      {children}
-    </span>
-  );
+/** A time period set as plain, quiet text, e.g. 1965–1967. */
+export function PeriodBadge({ children }: { children: React.ReactNode; tone?: 'plain' | 'navy' }) {
+  return <span className="text-sm tabular-nums text-ink-soft">{children}</span>;
 }
 
 /**
@@ -66,38 +58,34 @@ export default function ContentsGrid() {
       <div className="mt-14 space-y-14">
         {CHAPTER_PARTS.map((part) => (
           <section key={part.number} id={`part-${part.number}`} aria-labelledby={`part-title-${part.number}`}>
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-navy pb-3">
+            <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1 border-t border-rule-strong pt-4">
               <h3 id={`part-title-${part.number}`} className="font-display text-xl font-bold text-navy">
                 Part {part.number}: {part.title}
               </h3>
-              <PeriodBadge tone="navy">{part.years}</PeriodBadge>
+              <PeriodBadge>{part.years}</PeriodBadge>
             </div>
-            <ol className={`mt-6 grid gap-5 sm:grid-cols-2 ${part.chapters.length === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}>
+            <ol className={`mt-7 grid gap-x-6 gap-y-10 sm:grid-cols-2 ${part.chapters.length === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}>
               {part.chapters.map((ch) => {
                 const done = read.includes(ch.id);
                 return (
                   <li key={ch.id}>
                     <Link
                       href={`/vietnam/${ch.id}`}
-                      className="zoom-card group flex h-full flex-col overflow-hidden rounded-sm border border-rule bg-surface hover:border-rule-strong hover:bg-parchment-light"
+                      className="zoom-photo group flex h-full flex-col"
                     >
                       {ch.leadImageId && (
-                        <span className="block overflow-hidden">
+                        <span className="block overflow-hidden rounded-sm">
                           <Thumb imageId={ch.leadImageId} className="aspect-[16/9] w-full" />
                         </span>
                       )}
-                      <span className="flex flex-1 flex-col p-4">
-                        <span className="flex items-center justify-between gap-3">
-                          <span className="flex items-center gap-2">
-                            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-brand font-mono text-xs font-bold text-white">
-                              {ch.number}
-                            </span>
-                            <PeriodBadge>{ch.timeframe}</PeriodBadge>
-                          </span>
-                          {done && <span className="font-mono text-xs font-semibold text-success">Read ✓</span>}
+                      <span className="flex flex-1 flex-col pt-3">
+                        <span className="flex items-baseline gap-2 text-sm text-ink-soft">
+                          <span className="font-semibold tabular-nums text-brand">Chapter {ch.number}</span>
+                          <PeriodBadge>{ch.timeframe}</PeriodBadge>
+                          {done && <span className="ml-auto text-xs font-semibold text-success">Read ✓</span>}
                         </span>
-                        <span className="mt-3 font-display text-xl font-bold leading-snug text-navy group-hover:text-brand">{ch.title}</span>
-                        {ch.isLandmark && <span className="mt-2 text-sm font-medium text-brand">A turning point</span>}
+                        <span className="mt-1.5 font-display text-xl font-bold leading-snug text-navy group-hover:text-brand">{ch.title}</span>
+                        {ch.isLandmark && <span className="mt-1.5 text-sm text-ink-muted">A turning point</span>}
                       </span>
                     </Link>
                   </li>

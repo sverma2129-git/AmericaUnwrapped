@@ -41,21 +41,21 @@
   --color-terrain-line: #CDBFA4;
   --color-water: #7FA6C4;
 
-  /* One type scale for the whole site (14, 16, 18, 19, 23, 30, 44 px).
+  /* One type scale for the whole site (15, 17, 19, 20, 24, 31, 46 px).
      Nothing else is allowed: no arbitrary text-[...] sizes. */
-  --text-xs: 0.875rem;
+  --text-xs: 0.9375rem;
   --text-xs--line-height: 1.4;
-  --text-sm: 1rem;
+  --text-sm: 1.0625rem;
   --text-sm--line-height: 1.5;
-  --text-base: 1.125rem;
+  --text-base: 1.1875rem;
   --text-base--line-height: 1.55;
-  --text-lg: 1.1875rem;
+  --text-lg: 1.25rem;
   --text-lg--line-height: 1.6;
-  --text-xl: 1.4375rem;
+  --text-xl: 1.5rem;
   --text-xl--line-height: 1.25;
-  --text-2xl: 1.875rem;
+  --text-2xl: 1.9375rem;
   --text-2xl--line-height: 1.15;
-  --text-3xl: 2.75rem;
+  --text-3xl: 2.875rem;
   --text-3xl--line-height: 1.05;
   /* Home page headline over the opening photograph only. */
   --text-hero: clamp(2.75rem, 7vw, 4.5rem);
@@ -65,15 +65,16 @@
   --radius-sm: 0.1875rem;
 }
 
-/* Fonts are loaded via next/font in layout.tsx and exposed as CSS variables.
-   Libre Franklin: headings. Source Sans 3: every other piece of text. The serif and
-   mono names are kept so existing classes still work, but they point to Source Sans. */
+/* One family for everything: Newsreader, a free serif drawn for reading on screens.
+   Headlines and text use the same face; its optical size adjusts the letterforms to
+   each size. The sans, serif, mono and type names are kept so existing classes still
+   work, and all of them point to Newsreader. */
 @theme inline {
-  --font-sans: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-franklin), ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-type: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-newsreader), Georgia, 'Times New Roman', serif;
+  --font-display: var(--font-newsreader), Georgia, 'Times New Roman', serif;
+  --font-serif: var(--font-newsreader), Georgia, 'Times New Roman', serif;
+  --font-mono: var(--font-newsreader), Georgia, 'Times New Roman', serif;
+  --font-type: var(--font-newsreader), Georgia, 'Times New Roman', serif;
 }
 
 @layer base {
@@ -94,6 +95,16 @@
     html { scroll-behavior: auto; }
   }
 
+  /* The text size control. Everything is sized in rem, so this scales the whole site. */
+  html[data-text='large'] { font-size: 112.5%; }
+  html[data-text='larger'] { font-size: 125%; }
+
+  /* On phones the top bar keeps its normal size so the name and buttons all fit. */
+  @media (max-width: 639px) {
+    html[data-text='large'] .header-fit { zoom: 0.889; }
+    html[data-text='larger'] .header-fit { zoom: 0.8; }
+  }
+
   body {
     background-color: var(--color-paper);
     color: var(--color-ink);
@@ -102,6 +113,7 @@
     font-size: var(--text-base);
     line-height: var(--text-base--line-height);
     font-optical-sizing: auto;
+    font-variant-numeric: lining-nums;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -189,8 +201,8 @@ html:has(#chapter-bar) {
 /* Page and section titles are heavy. Unlayered so it wins over lighter weight utilities. */
 h1.font-display,
 h2.font-display {
-  font-weight: 800;
-  letter-spacing: -0.02em;
+  font-weight: 600;
+  letter-spacing: -0.015em;
 }
 
 /* A new flashcard slides into place. */
@@ -206,10 +218,13 @@ h2.font-display {
   .hero-zoom { animation: hero-zoom 14s ease-out forwards; }
   .hero-rise { animation: hero-rise 700ms ease-out 150ms backwards; }
 
-  /* Chapter card photos move closer under the pointer. */
-  .zoom-card img { transition: scale 600ms ease-out; }
+  /* Photos on cards move closer under the pointer. */
+  .zoom-card img,
+  .zoom-photo img { transition: scale 600ms ease-out; }
   .zoom-card:hover img,
-  .zoom-card:focus-visible img { scale: 1.08; }
+  .zoom-card:focus-visible img,
+  .zoom-photo:hover img,
+  .zoom-photo:focus-visible img { scale: 1.06; }
   .zoom-card { transition: box-shadow 250ms ease-out; }
   .zoom-card:hover { box-shadow: 0 12px 28px rgb(0 0 0 / 0.16); }
 

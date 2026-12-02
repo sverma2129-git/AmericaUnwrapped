@@ -4,6 +4,8 @@ import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { CHAPTER_PARTS } from '@/data/vietnam/chapters';
+import SearchButton from './SearchButton';
+import TextSizeButton from './TextSizeButton';
 
 const NAV = [
   { label: 'Study guide', href: '/vietnam/study-guide' },
@@ -52,11 +54,12 @@ export default function Header() {
 
   return (
     <header ref={headerRef} className="sticky top-0 z-40 border-b border-rule bg-paper">
-      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8">
-        <Link href="/" className="whitespace-nowrap font-display text-sm font-extrabold tracking-tight text-navy hover:text-brand sm:text-lg">
+      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:gap-6 sm:px-6 lg:px-8">
+        <Link href="/" className="header-fit min-w-0 truncate whitespace-nowrap font-display text-sm font-extrabold tracking-tight text-navy hover:text-brand sm:text-lg">
           America Unwrapped
         </Link>
 
+        <div className="flex shrink-0 items-center gap-2 sm:gap-6">
         <nav aria-label="Main" className="flex items-center gap-3 sm:gap-7">
           <button
             ref={buttonRef}
@@ -64,7 +67,7 @@ export default function Header() {
             aria-expanded={open}
             aria-controls="site-contents"
             onClick={() => setOpen((v) => !v)}
-            className={`${linkClass(inChapters || open)} inline-flex cursor-pointer gap-1 sm:gap-1.5`}
+            className={`${linkClass(inChapters || open)} header-fit inline-flex cursor-pointer gap-1 sm:gap-1.5`}
           >
             Chapters
             <svg aria-hidden="true" viewBox="0 0 12 12" className={`hidden h-3 w-3 sm:block ${open ? 'rotate-180' : ''}`}>
@@ -78,17 +81,27 @@ export default function Header() {
                 key={item.href}
                 href={item.href}
                 aria-current={active ? 'page' : undefined}
-                className={`${linkClass(active)} ${item.href === '/about' ? 'hidden sm:inline-flex' : 'inline-flex'}`}
+                className={`${linkClass(active)} hidden sm:inline-flex`}
               >
                 {item.label}
               </Link>
             );
           })}
         </nav>
+        <div className="flex items-center">
+          <SearchButton />
+          <TextSizeButton />
+        </div>
+        </div>
       </div>
 
       <div id="site-contents" hidden={!open} className="border-t border-rule bg-paper">
         <div className="mx-auto max-w-6xl px-4 pb-8 pt-6 sm:px-6 lg:px-8">
+          <p className="mb-5 sm:hidden">
+            <Link href="/vietnam/study-guide" className="font-display text-base font-bold text-brand underline decoration-brand-rule underline-offset-4">
+              Study guide: quiz, flashcards, timeline
+            </Link>
+          </p>
           <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
             <p className="font-display text-base font-bold text-navy">The Vietnam War, 1945–1975</p>
             <Link href="/vietnam" className="text-sm font-medium text-brand underline decoration-brand-rule underline-offset-4 hover:decoration-brand">
