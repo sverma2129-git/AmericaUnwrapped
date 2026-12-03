@@ -7,8 +7,14 @@ import { CHAPTER_PARTS } from '@/data/vietnam/chapters';
 import SearchButton from './SearchButton';
 import TextSizeButton from './TextSizeButton';
 
-const NAV = [
+// Inside the Vietnam unit the header carries its chapters and study guide;
+// on the rest of the site it links to the units.
+const UNIT_NAV = [
   { label: 'Study guide', href: '/vietnam/study-guide' },
+  { label: 'About', href: '/about' },
+];
+const SITE_NAV = [
+  { label: 'For teachers', href: '/teachers' },
   { label: 'About', href: '/about' },
 ];
 
@@ -48,6 +54,8 @@ export default function Header() {
     };
   }, [open]);
 
+  const inUnit = pathname === '/vietnam' || pathname.startsWith('/vietnam/');
+  const nav = inUnit ? UNIT_NAV : SITE_NAV;
   const inChapters = pathname === '/vietnam' || (pathname.startsWith('/vietnam/') && !pathname.startsWith('/vietnam/study-guide'));
   const linkClass = (active: boolean) =>
     `relative items-center whitespace-nowrap py-1 text-sm font-medium ${active ? 'text-ink' : 'text-ink-muted hover:text-ink'}`;
@@ -55,12 +63,21 @@ export default function Header() {
   return (
     <header ref={headerRef} className="sticky top-0 z-40 border-b border-rule bg-paper">
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:gap-6 sm:px-6 lg:px-8">
-        <Link href="/" className="header-fit min-w-0 truncate whitespace-nowrap font-display text-sm font-extrabold tracking-tight text-navy hover:text-brand sm:text-lg">
-          America Unwrapped
-        </Link>
+        <div className="flex min-w-0 items-baseline gap-2">
+          <Link href="/" className="header-fit min-w-0 truncate whitespace-nowrap font-display text-sm font-extrabold tracking-tight text-navy hover:text-brand sm:text-lg">
+            America Unwrapped
+          </Link>
+          {inUnit && (
+            <Link href="/vietnam" className="hidden whitespace-nowrap text-sm font-medium text-ink-muted hover:text-brand md:inline">
+              <span aria-hidden="true" className="mr-2 text-rule-strong">/</span>
+              The Vietnam War
+            </Link>
+          )}
+        </div>
 
         <div className="flex shrink-0 items-center gap-2 sm:gap-6">
         <nav aria-label="Main" className="flex items-center gap-3 sm:gap-7">
+          {inUnit ? (
           <button
             ref={buttonRef}
             type="button"
@@ -74,7 +91,12 @@ export default function Header() {
               <path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" />
             </svg>
           </button>
-          {NAV.map((item) => {
+          ) : (
+            <Link href="/vietnam" className={`${linkClass(false)} header-fit inline-flex`}>
+              Vietnam<span className="hidden sm:inline">&nbsp;War</span>
+            </Link>
+          )}
+          {nav.map((item) => {
             const active = pathname.startsWith(item.href);
             return (
               <Link

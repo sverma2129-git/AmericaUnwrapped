@@ -23,6 +23,7 @@ function sentences(parts: string[]): string {
 }
 
 const PAGES: SearchEntry[] = [
+  { t: 'The Vietnam War, 1945–1975', k: 'Unit', u: '/vietnam', s: 'Why did America lose in Vietnam? All 12 chapters, the study guide and the simulation.' },
   {
     t: 'The President’s desk',
     k: 'Simulation',

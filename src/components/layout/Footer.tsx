@@ -14,28 +14,27 @@ export default function Footer() {
             </Link>
           </div>
 
-          <nav aria-labelledby="footer-read">
-            <h2 id="footer-read" className="text-sm font-bold text-ink">
-              Read
+          <nav aria-labelledby="footer-vietnam">
+            <h2 id="footer-vietnam" className="text-sm font-bold text-ink">
+              The Vietnam War
             </h2>
             <ul className="mt-3 space-y-2 text-sm">
-              <li><Link href="/vietnam" className={linkClass}>The Vietnam War, all {CHAPTER_COUNT} chapters</Link></li>
+              <li><Link href="/vietnam" className={linkClass}>All {CHAPTER_COUNT} chapters</Link></li>
               <li><Link href={`/vietnam/${VIETNAM_CHAPTERS[0].id}`} className={linkClass}>Start at Chapter 1</Link></li>
-              <li><Link href="/teachers" className={linkClass}>For teachers</Link></li>
-              <li><Link href="/about" className={linkClass}>About Us</Link></li>
-              <li><Link href="/about#image-credits" className={linkClass}>Image credits</Link></li>
+              <li><Link href="/vietnam/study-guide" className={linkClass}>Study guide</Link></li>
+              <li><Link href="/vietnam/presidents-desk" className={linkClass}>The President’s desk</Link></li>
             </ul>
           </nav>
 
-          <nav aria-labelledby="footer-study">
-            <h2 id="footer-study" className="text-sm font-bold text-ink">
-              Study
+          <nav aria-labelledby="footer-site">
+            <h2 id="footer-site" className="text-sm font-bold text-ink">
+              Site
             </h2>
             <ul className="mt-3 space-y-2 text-sm">
-              <li><Link href="/vietnam/study-guide" className={linkClass}>Study guide</Link></li>
-              <li><Link href="/vietnam/study-guide#quiz" className={linkClass}>Practice quiz</Link></li>
-              <li><Link href="/vietnam/study-guide#flashcards" className={linkClass}>Flashcards</Link></li>
-              <li><Link href="/vietnam/study-guide#essays" className={linkClass}>Writing practice</Link></li>
+              <li><Link href="/" className={linkClass}>All units</Link></li>
+              <li><Link href="/teachers" className={linkClass}>For teachers</Link></li>
+              <li><Link href="/about" className={linkClass}>About Us</Link></li>
+              <li><Link href="/about#image-credits" className={linkClass}>Image credits</Link></li>
             </ul>
           </nav>
         </div>

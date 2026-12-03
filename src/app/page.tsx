@@ -1,212 +1,147 @@
 import React from 'react';
 import Link from 'next/link';
-import { VIETNAM_CHAPTERS, getChapter } from '@/data/vietnam/chapters';
-import { ALL_CHAPTERS_STUDY_DATA } from '@/data/vietnam/studyData';
-import { buildGlossary, collectQuizQuestions } from '@/lib/study';
-import DocumentFacsimile from '@/components/common/DocumentFacsimile';
 import { imageSrc } from '@/components/common/Figure';
-import ContentsGrid from '@/components/vietnam/ContentsGrid';
 import { IMAGE_REGISTRY } from '@/data/vietnam/images';
-import { DBQ_PROMPTS, TURNING_POINTS, WRITING_PRACTICE } from '@/data/vietnam/studyGuide';
+import { SITE_SPAN, UNITS } from '@/data/units';
 import { socialMeta } from '@/lib/social';
 
 export const metadata = {
-  title: { absolute: 'America Unwrapped: the Vietnam War for high school students' },
-  description:
-    'The Vietnam War from 1945 to 1975 in twelve chapters, told through the cables, letters and photographs of the time, with a study guide for the unit test.',
+  title: { absolute: 'America Unwrapped: U.S. history for high school students' },
+  description: 'Free U.S. history units for high school students, built from the records of the time, each with a study guide.',
   ...socialMeta(
-    'America Unwrapped: the Vietnam War',
-    'The Vietnam War from 1945 to 1975 in twelve chapters, told through the cables, letters and photographs of the time, with a study guide for the unit test.',
+    'America Unwrapped',
+    'Free U.S. history units for high school students, built from the records of the time, each with a study guide.',
   ),
 };
 
 const textLink = 'font-medium text-brand underline decoration-brand-rule underline-offset-4 hover:decoration-brand';
 
+/** Where a year falls on the home page timeline, as a percentage. */
+const at = (year: number) => ((year - SITE_SPAN.from) / (SITE_SPAN.to - SITE_SPAN.from)) * 100;
+
+const TICKS = [
+  { year: 1776, wide: false },
+  { year: 1850, wide: true },
+  { year: 1900, wide: false },
+  { year: 1950, wide: true },
+  { year: 2001, wide: false },
+];
+
 export default function HomePage() {
-  const firstChapter = VIETNAM_CHAPTERS[0];
-  const featured = getChapter('gulf-of-tonkin');
-  const quizCount = collectQuizQuestions(VIETNAM_CHAPTERS, ALL_CHAPTERS_STUDY_DATA).length;
-  const termCount = buildGlossary(ALL_CHAPTERS_STUDY_DATA).length;
-  const hero = IMAGE_REGISTRY['frequent-wind-1975'];
-  const deskPhoto = IMAGE_REGISTRY['lbj-march-31-1968'];
-
-  const studyTools = [
-    {
-      title: 'Practice quiz',
-      count: `${quizCount} questions`,
-      detail: 'Answer, then read why. Retry the ones you miss.',
-      action: 'Start the quiz',
-      href: '/vietnam/study-guide#quiz',
-    },
-    {
-      title: 'Flashcards',
-      count: `${termCount} terms`,
-      detail: 'Flip, sort into Got it and Still learning, and come back to the hard ones.',
-      action: 'Study the cards',
-      href: '/vietnam/study-guide#flashcards',
-    },
-    {
-      title: 'Writing practice',
-      count: `${WRITING_PRACTICE.length + DBQ_PROMPTS.length} prompts`,
-      detail: 'Short paragraph answers with samples, plus longer prompts for AP classes.',
-      action: 'Practice writing',
-      href: '/vietnam/study-guide#essays',
-    },
-    {
-      title: 'Presidents and turning points',
-      count: `${TURNING_POINTS.length} turning points`,
-      detail: 'Six presidents in order, and the events that changed the war.',
-      action: 'See the timeline',
-      href: '/vietnam/study-guide#presidents',
-    },
-  ];
-
   return (
-    <>
-      {/* The opening: one photograph, full width */}
-      <section aria-labelledby="home-title" className="relative isolate overflow-hidden">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={imageSrc(hero.file)}
-          alt={hero.alt}
-          fetchPriority="high"
-          className="hero-zoom h-[80vh] min-h-[34rem] w-full object-cover object-[center_30%]"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
-        <div className="absolute inset-x-0 bottom-0">
-          <div className="hero-rise mx-auto max-w-6xl px-4 pb-8 sm:px-6 sm:pb-10 lg:px-8">
-            {/* color is set inline because the base heading style is navy */}
-            <h1
-              id="home-title"
-              className="font-display max-w-[16ch] text-hero"
-              style={{ color: '#fff' }}
+    <div className="mx-auto max-w-6xl px-4 pb-24 pt-14 sm:px-6 sm:pt-20 lg:px-8">
+      <header>
+        <h1 className="font-display max-w-[18ch] text-hero text-navy">U.S. history for high school students</h1>
+        <p className="mt-5 max-w-[48ch] text-lg text-ink-muted">
+          Each unit is built from the records of the time and has a study guide for the test. Free, with no ads and no
+          accounts.
+        </p>
+      </header>
+
+      {/* The span of American history, with each live unit placed on it */}
+      <section aria-labelledby="span-title" className="mt-16 sm:mt-20">
+        <h2 id="span-title" className="sr-only">
+          Units on the timeline
+        </h2>
+        <div className="relative h-16">
+          <div className="absolute inset-x-0 top-7 h-px bg-rule-strong" />
+          {TICKS.map((t) => (
+            <div
+              key={t.year}
+              className={`absolute top-5 ${t.wide ? 'hidden sm:block' : ''}`}
+              style={{ left: `${at(t.year)}%` }}
             >
-              Why did America lose in Vietnam?
-            </h1>
-            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-4">
-              <Link
-                href={`/vietnam/${firstChapter.id}`}
-                className="rounded-sm bg-brand px-6 py-3 text-base font-semibold text-white hover:bg-brand-hover"
+              <div className="h-4 w-px bg-rule-strong" />
+              <span
+                className={`absolute top-6 whitespace-nowrap text-sm tabular-nums text-ink-soft ${
+                  t.year === SITE_SPAN.from ? 'left-0' : t.year === SITE_SPAN.to ? 'right-0' : '-translate-x-1/2'
+                }`}
               >
-                Read the story
-              </Link>
-              <Link
-                href="/vietnam/study-guide"
-                className="rounded-sm border border-white/80 px-6 py-3 text-base font-semibold text-white hover:bg-white/10"
-              >
-                Study for your test
-              </Link>
+                {t.year}
+              </span>
             </div>
-            <p className="mt-5 max-w-[62ch] text-sm text-white/75">
-              {hero.caption} Photo: {hero.creator}, {hero.date}.{' '}
-              <a href={hero.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
-                Source record
-              </a>
-            </p>
-          </div>
-        </div>
-      </section>
-
-    <div className="mx-auto max-w-6xl px-4 pb-24 pt-12 sm:px-6 sm:pt-16 lg:px-8">
-      <p className="max-w-[36ch] font-display text-2xl font-semibold leading-snug text-ink">
-        Twelve chapters, 1945 to 1975, and a study guide with {quizCount} practice questions. Free, no account.
-      </p>
-
-      {/* The simulation: the whole photograph is one link. */}
-      <section aria-labelledby="home-desk" className="mt-14 sm:mt-20">
-        <Link
-          href="/vietnam/presidents-desk"
-          aria-label="Play the simulation: the President’s desk"
-          aria-describedby="home-desk-detail"
-          className="group zoom-card relative isolate flex min-h-[28rem] flex-col justify-end overflow-hidden rounded-sm"
-        >
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={imageSrc(deskPhoto.file)}
-            alt=""
-            loading="lazy"
-            className="absolute inset-0 -z-10 h-full w-full object-cover object-[center_30%]"
-          />
-          <span className="absolute inset-0 -z-10 bg-gradient-to-t from-black/90 via-black/55 to-black/10" />
-          <div className="p-5 sm:p-10">
-            <h2 id="home-desk" className="font-display max-w-[18ch] text-3xl" style={{ color: '#fff' }}>
-              You’re the president. What now?
-            </h2>
-            <span id="home-desk-detail" className="mt-3 block max-w-[48ch] text-lg text-white/90">
-              Lyndon Johnson’s Vietnam decisions, 1965 to 1968.
-            </span>
-            <span className="mt-5 inline-block rounded-sm bg-brand px-6 py-3 text-base font-semibold text-white group-hover:bg-brand-hover">
-              Play the simulation
-            </span>
-          </div>
-        </Link>
-        <p className="mt-2 text-sm text-ink-muted">
-          {deskPhoto.caption} Photo: {deskPhoto.creator}, {deskPhoto.date}.{' '}
-          <a href={deskPhoto.sourceUrl} target="_blank" rel="noopener noreferrer" className={textLink}>
-            Source record
-          </a>
-        </p>
-      </section>
-
-      <section aria-labelledby="study-title" className="mt-20 sm:mt-28">
-        <div className="border-t-2 border-ink pt-5">
-          <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2">
-            <h2 id="study-title" className="font-display text-2xl font-bold text-navy">
-              Studying for a test?
-            </h2>
-          </div>
-        </div>
-        <ul className="mt-8 grid border-t border-rule sm:grid-cols-2 lg:grid-cols-4">
-          {studyTools.map((tool) => (
-            <li key={tool.title} className="border-b border-rule sm:odd:pr-6 sm:even:pl-6 lg:border-b-0 lg:border-l lg:pl-6 lg:pr-6 lg:first:border-l-0 lg:first:pl-0 lg:last:pr-0">
-              <Link href={tool.href} className="group flex h-full flex-col py-6">
-                <span className="text-sm text-ink-soft">{tool.count}</span>
-                <span className="mt-2 font-display text-xl font-bold leading-snug text-navy group-hover:text-brand">{tool.title}</span>
-                <span className="mt-2 flex-1 text-sm text-ink-muted">{tool.detail}</span>
-                <span className="mt-5 text-sm font-semibold text-brand underline decoration-brand-rule underline-offset-4 group-hover:decoration-brand">
-                  {tool.action}
-                </span>
-              </Link>
-            </li>
           ))}
-        </ul>
-        <p className="mt-4 text-sm">
-          <Link href="/teachers" className={textLink}>
-            For teachers
-          </Link>
-        </p>
+          {UNITS.map((u) => (
+            <Link
+              key={u.id}
+              href={u.href}
+              aria-label={`${u.title}, ${u.from} to ${u.to}`}
+              className="group absolute top-5 h-4 rounded-sm bg-brand hover:bg-brand-hover"
+              style={{ left: `${at(u.from)}%`, width: `${at(u.to) - at(u.from)}%` }}
+            >
+              <span className="absolute bottom-full left-1/2 mb-1.5 -translate-x-1/2 whitespace-nowrap text-sm font-semibold text-brand">
+                {u.title.replace(/^The /, '')}
+              </span>
+            </Link>
+          ))}
+        </div>
       </section>
 
-      {featured?.featuredDocument && (
-        <section aria-labelledby="home-document" className="mt-20 grid gap-x-14 gap-y-8 border-t-2 border-ink pt-5 sm:mt-28 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)]">
-          <div>
-            <h2 id="home-document" className="font-display text-2xl font-bold text-navy">
-              Did the second Gulf of Tonkin attack happen?
-            </h2>
-            <p className="mt-3 max-w-[44ch] text-base text-ink-muted">
-              On August 4, 1964, U.S. ships reported a second attack. This is what the commander at sea cabled home.
-            </p>
-            <p className="mt-4">
-              <Link href={`/vietnam/${featured.id}`} className={textLink}>
-                Read Chapter {featured.number}, {featured.title}
-              </Link>
-            </p>
-          </div>
-          <DocumentFacsimile doc={featured.featuredDocument} />
-        </section>
-      )}
+      <section aria-labelledby="units-title" className="mt-14 border-t-2 border-ink pt-5">
+        <h2 id="units-title" className="font-display text-2xl font-bold text-navy">
+          Units
+        </h2>
+        <ul className="mt-8 space-y-16">
+          {UNITS.map((u) => {
+            const photo = IMAGE_REGISTRY[u.imageId];
+            return (
+              <li key={u.id} className="grid gap-x-12 gap-y-6 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:items-center">
+                <figure>
+                  <Link href={u.href} className="zoom-photo block overflow-hidden rounded-sm" tabIndex={-1} aria-hidden="true">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={imageSrc(photo.file)} alt="" className="aspect-[16/10] w-full object-cover object-[center_30%]" />
+                  </Link>
+                  <figcaption className="mt-2 text-sm text-ink-muted">
+                    {photo.caption} Photo: {photo.creator}, {photo.date}.{' '}
+                    <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer" className={textLink}>
+                      Source record
+                    </a>
+                  </figcaption>
+                </figure>
+                <div>
+                  <p className="text-sm tabular-nums text-ink-soft">
+                    {u.from}–{u.to}
+                  </p>
+                  <h3 className="mt-1 font-display text-3xl font-semibold text-navy">
+                    <Link href={u.href} className="hover:text-brand">
+                      {u.title}
+                    </Link>
+                  </h3>
+                  <p className="mt-3 font-display text-xl leading-snug text-ink">{u.question}</p>
+                  <p className="mt-3 text-base text-ink-muted">
+                    {u.chapters} chapters, a study guide and a simulation.
+                  </p>
+                  <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+                    <Link
+                      href={u.startHref}
+                      className="rounded-sm bg-brand px-5 py-3 text-base font-semibold text-white hover:bg-brand-hover"
+                    >
+                      Start reading
+                    </Link>
+                    <Link href={u.studyHref} className={textLink}>
+                      Study guide
+                    </Link>
+                    <Link href={u.href} className={textLink}>
+                      All chapters
+                    </Link>
+                  </div>
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
 
-      <section aria-labelledby="contents-title" className="mt-20 border-t-2 border-ink pt-5 sm:mt-28">
-        <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
-          <h2 id="contents-title" className="font-display text-2xl font-bold text-navy">
-            The chapters
-          </h2>
-        </div>
-        <div className="mt-6">
-          <ContentsGrid />
-        </div>
+      <section aria-label="More" className="mt-20 grid gap-8 border-t border-rule pt-8 sm:grid-cols-2">
+        <Link href="/teachers" className="group">
+          <span className="font-display text-xl font-bold text-navy group-hover:text-brand">For teachers</span>
+          <span className="mt-1 block text-base text-ink-muted">Links to post for your class, and what each chapter covers.</span>
+        </Link>
+        <Link href="/about" className="group">
+          <span className="font-display text-xl font-bold text-navy group-hover:text-brand">About</span>
+          <span className="mt-1 block text-base text-ink-muted">How the site is written, and where the facts and images come from.</span>
+        </Link>
       </section>
     </div>
-    </>
   );
 }
