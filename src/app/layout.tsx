@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   ...socialMeta(
     'America Unwrapped',
     'Free U.S. history for high school students, told through the original records: the Vietnam War in 12 chapters, with a study guide for the unit test.',
+    'home',
   ),
   title: {
     template: '%s | America Unwrapped',

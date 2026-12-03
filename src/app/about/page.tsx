@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   ...socialMeta(
     'About Us',
     'How America Unwrapped is written: where the facts come from, when we use quotation marks, and how we handle questions historians still argue about.',
+    'home',
   ),
 };
 

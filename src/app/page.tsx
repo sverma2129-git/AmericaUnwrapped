@@ -11,6 +11,7 @@ export const metadata = {
   ...socialMeta(
     'America Unwrapped',
     'Free U.S. history units for high school students, built from the records of the time, each with a study guide.',
+    'home',
   ),
 };
 
