@@ -1,29 +1,46 @@
-2:"$Sreact.fragment"
-3:"/AmericaUnwrapped/_next/static/chunks/3qfy96eoyh-ek.js"
-4:"/AmericaUnwrapped/_next/static/chunks/0au_girat0mee.js"
-5:"/AmericaUnwrapped/_next/static/chunks/23i9-hbcfdttv.js"
-6:"/AmericaUnwrapped/_next/static/chunks/08l0okqmy2jrv.js"
-7:I[39756,["$3","$4","$5","$6"],"default"]
-8:I[37457,["$3","$4","$5","$6"],"default"]
-d:I[22016,["$3","$4","$5","$6"],""]
-e:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
-f:"$Sreact.suspense"
-12:"ViewportBoundary"
-13:I[97367,["$3","$4","$5","$6"],"$12"]
-14:"MetadataBoundary"
-15:I[97367,["$3","$4","$5","$6"],"$14"]
-16:I[27201,["$3","$4","$5","$6"],"IconMark"]
-a:X
-a:C
-b:X
-c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"max-w-xl mx-auto px-6 py-24 text-center space-y-4","children":[["$","meta",null,{"httpEquiv":"refresh","content":"0; url=/AmericaUnwrapped/vietnam"}],["$","h1",null,{"className":"font-display text-xl font-bold text-navy","children":"This page has moved"}],["$","p",null,{"className":"text-sm text-ink-muted","children":["The Vietnam War experience now lives at"," ",["$","$Ld",null,{"href":"/vietnam","className":"text-brand underline","children":"Explore history"}],"."]}]]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$b"}}]]
-1:[["children",{"s":"vietnam-war","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Moved to Explore history | America Unwrapped"}],["$","meta","1",{"name":"description","content":"American history for high school students, told through the documents: the Vietnam War in 12 chapters, with a study guide for the unit test."}],["$","meta","2",{"name":"robots","content":"noindex"}],["$","meta","3",{"property":"og:title","content":"America Unwrapped"}],["$","meta","4",{"property":"og:description","content":"Free U.S. history for high school students, told through the original records: the Vietnam War in 12 chapters, with a study guide for the unit test."}],["$","meta","5",{"property":"og:site_name","content":"America Unwrapped"}],["$","meta","6",{"property":"og:locale","content":"en_US"}],["$","meta","7",{"property":"og:image","content":"https://sverma2129-git.github.io/AmericaUnwrapped/og/site.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"America Unwrapped. America Unwrapped"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"America Unwrapped"}],["$","meta","14",{"name":"twitter:description","content":"Free U.S. history for high school students, told through the original records: the Vietnam War in 12 chapters, with a study guide for the unit test."}],["$","meta","15",{"name":"twitter:image","content":"https://sverma2129-git.github.io/AmericaUnwrapped/og/site.jpg"}],["$","link","16",{"rel":"icon","href":"/AmericaUnwrapped/favicon.ico?favicon.0-nz1rl1qp_9m.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","17",{"rel":"icon","href":"/AmericaUnwrapped/icon.svg?icon.3t506p_2hjlrb.svg","sizes":"any","type":"image/svg+xml"}],["$","link","18",{"rel":"apple-touch-icon","href":"/AmericaUnwrapped/apple-icon.png?apple-icon.3rxojth0r--az.png","sizes":"180x180","type":"image/png"}],["$","$L16","19",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$b"}},"a":"$@18","u":"$@19","b":"YLWDtJQQJ1K1aG2cBMvqq"}
-10:null
-19:true
-b:300
-b:C
-18:0
-9:"$undefined"
-17:"$undefined"
-11:"$undefined"
+1:"$Sreact.fragment"
+2:"/AmericaUnwrapped/_next/static/chunks/3qfy96eoyh-ek.js"
+3:"/AmericaUnwrapped/_next/static/chunks/2t6xc99moic9v.js"
+4:"/AmericaUnwrapped/_next/static/chunks/2-g5_t7-zbckz.js"
+5:"/AmericaUnwrapped/_next/static/chunks/08l0okqmy2jrv.js"
+6:"CitationProvider"
+7:I[36162,["$2","$3","$4","$5"],"$6"]
+8:I[3374,["$2","$3","$4","$5"],"default"]
+9:I[39756,["$2","$3","$4","$5"],"default"]
+a:I[37457,["$2","$3","$4","$5"],"default"]
+b:I[22016,["$2","$3","$4","$5"],""]
+:HL["/AmericaUnwrapped/_next/static/chunks/2wp9z8v-o3jl-.css","style"]
+13:X
+17:X
+17:C
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L19","p":"$@1a","v":null,"s":"$13"}}]]
+14:[["children",{"s":"vietnam-war","h":96,"d":{"r":"$L15","p":"$@16","v":"$17","s":"$13"},"c":"$Q18"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/AmericaUnwrapped/_next/static/chunks/2wp9z8v-o3jl-.css","precedence":"next"}],["$","script","script-0",{"src":"/AmericaUnwrapped/_next/static/chunks/3qfy96eoyh-ek.js","async":true}],["$","script","script-1",{"src":"/AmericaUnwrapped/_next/static/chunks/2t6xc99moic9v.js","async":true}],["$","script","script-2",{"src":"/AmericaUnwrapped/_next/static/chunks/2-g5_t7-zbckz.js","async":true}],["$","script","script-3",{"src":"/AmericaUnwrapped/_next/static/chunks/08l0okqmy2jrv.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"h-full vuDVhG_variable","children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var s=localStorage.getItem('america-unwrapped:text-size');if(s==='large'||s==='larger')document.documentElement.dataset.text=s}catch(e){}"}}]}],["$","body",null,{"className":"min-h-full flex flex-col bg-paper text-ink font-sans antialiased","children":["$","$L7",null,{"children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-brand focus:text-white focus:rounded-sm","children":"Skip to main content"}],["$","$L8",null,{}],["$","main",null,{"id":"main-content","className":"flex-1","children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","footer",null,{"role":"contentinfo","className":"mt-24 bg-parchment text-ink","children":["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-14 lg:px-8","children":[["$","div",null,{"className":"grid gap-10 md:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)_minmax(0,1fr)]","children":[["$","div",null,{"children":["$","$Lb",null,{"href":"/","className":"font-display text-lg font-bold tracking-tight text-navy","children":"America Unwrapped"}]}],["$","nav",null,{"aria-labelledby":"footer-vietnam","children":[["$","h2",null,{"id":"footer-vietnam","className":"text-sm font-bold text-ink","children":"The Vietnam War"}],["$","ul",null,{"className":"mt-3 space-y-2 text-sm","children":[["$","li",null,{"children":["$","$Lb",null,{"href":"/vietnam","className":"text-ink-muted hover:text-brand","children":["All ",12," chapters"]}]}],["$","li",null,{"children":["$","$Lb",null,{"href":"/vietnam/french-indochina-dien-bien-phu","className":"text-ink-muted hover:text-brand","children":"Start at Chapter 1"}]}],["$","li",null,{"children":["$","$Lb",null,{"href":"/vietnam/study-guide","className":"text-ink-muted hover:text-brand","children":"Study guide"}]}],["$","li",null,{"children":["$","$Lb",null,{"href":"/vietnam/presidents-desk","className":"text-ink-muted hover:text-brand","children":"The President’s desk"}]}]]}]]}],["$","nav",null,{"aria-labelledby":"footer-site","children":[["$","h2",null,{"id":"footer-site","className":"text-sm font-bold text-ink","children":"Site"}],["$","ul",null,{"className":"mt-3 space-y-2 text-sm","children":[["$","li",null,{"children":["$","$Lb",null,{"href":"/","className":"text-ink-muted hover:text-brand","children":"All units"}]}],["$","li",null,{"children":["$","$Lb",null,{"href":"/teachers","className":"text-ink-muted hover:text-brand","children":"For teachers"}]}],"$Lc","$Ld"]}]]}]]}],"$Le"]}]}],"$Lf","$L10","$L11"]}]}]]}]]}],"p":"$@12","v":null,"s":"$13"},"c":"$Q14"},"h":{"r":"$L1b","p":"$@1c","v":null,"s":"$13"}},"a":"$@1d","u":"$@1e","b":"WS7vsjkcP54WV8vlI0Wc_"}
+1f:I[99942,["$2","$3","$4","$5"],"default"]
+20:I[33407,["$2","$3","$4","$5"],"default"]
+21:I[65704,["$2","$3","$4","$5"],"default"]
+22:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
+23:"$Sreact.suspense"
+25:"ViewportBoundary"
+26:I[97367,["$2","$3","$4","$5"],"$25"]
+27:"MetadataBoundary"
+28:I[97367,["$2","$3","$4","$5"],"$27"]
+29:I[27201,["$2","$3","$4","$5"],"IconMark"]
+c:["$","li",null,{"children":["$","$Lb",null,{"href":"/about","className":"text-ink-muted hover:text-brand","children":"About Us"}]}]
+d:["$","li",null,{"children":["$","$Lb",null,{"href":"/about#image-credits","className":"text-ink-muted hover:text-brand","children":"Image credits"}]}]
+e:["$","div",null,{"className":"mt-12 flex flex-col gap-2 text-sm text-ink-soft sm:flex-row sm:items-center sm:justify-between","children":[["$","p",null,{"children":["© ",2026," America Unwrapped. No ads, no tracking, no accounts."]}],["$","a",null,{"href":"https://github.com/sverma2129-git/AmericaUnwrapped/issues","className":"underline underline-offset-2 hover:text-brand","children":"Found a mistake? Tell us."}]]}]
+f:["$","$L1f",null,{}]
+10:["$","$L20",null,{}]
+11:["$","$L21",null,{}]
+15:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}]
+19:["$","$1","c",{"children":[["$","div",null,{"className":"max-w-xl mx-auto px-6 py-24 text-center space-y-4","children":[["$","meta",null,{"httpEquiv":"refresh","content":"0; url=/AmericaUnwrapped/vietnam"}],["$","h1",null,{"className":"font-display text-xl font-bold text-navy","children":"This page has moved"}],["$","p",null,{"className":"text-sm text-ink-muted","children":["The Vietnam War experience now lives at"," ",["$","$Lb",null,{"href":"/vietnam","className":"text-brand underline","children":"Explore history"}],"."]}]]}],null,["$","$L22",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]]}]
+1b:["$","$1","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Moved to Explore history | America Unwrapped"}],["$","meta","1",{"name":"description","content":"American history for high school students, told through the documents: the Vietnam War in 12 chapters, with a study guide for the unit test."}],["$","meta","2",{"name":"robots","content":"noindex"}],["$","meta","3",{"property":"og:title","content":"America Unwrapped"}],["$","meta","4",{"property":"og:description","content":"Free U.S. history for high school students, told through the original records: the Vietnam War in 12 chapters, with a study guide for the unit test."}],["$","meta","5",{"property":"og:site_name","content":"America Unwrapped"}],["$","meta","6",{"property":"og:locale","content":"en_US"}],["$","meta","7",{"property":"og:image","content":"https://sverma2129-git.github.io/AmericaUnwrapped/og/site.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"America Unwrapped. America Unwrapped"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"America Unwrapped"}],["$","meta","14",{"name":"twitter:description","content":"Free U.S. history for high school students, told through the original records: the Vietnam War in 12 chapters, with a study guide for the unit test."}],["$","meta","15",{"name":"twitter:image","content":"https://sverma2129-git.github.io/AmericaUnwrapped/og/site.jpg"}],["$","link","16",{"rel":"icon","href":"/AmericaUnwrapped/favicon.ico?favicon.0-nz1rl1qp_9m.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","17",{"rel":"icon","href":"/AmericaUnwrapped/icon.svg?icon.3t506p_2hjlrb.svg","sizes":"any","type":"image/svg+xml"}],["$","link","18",{"rel":"apple-touch-icon","href":"/AmericaUnwrapped/apple-icon.png?apple-icon.3rxojth0r--az.png","sizes":"180x180","type":"image/png"}],["$","$L29","19",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+24:null
+1e:true
+13:300
+13:C
+1d:0
+16:"$undefined"
+1c:"$undefined"
+1a:"$undefined"
+12:"$undefined"
