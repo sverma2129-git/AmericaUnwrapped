@@ -32,10 +32,6 @@ export default function HomePage() {
     <div className="mx-auto max-w-6xl px-4 pb-24 pt-14 sm:px-6 sm:pt-20 lg:px-8">
       <header>
         <h1 className="font-display max-w-[18ch] text-hero text-navy">U.S. history for high school students</h1>
-        <p className="mt-5 max-w-[48ch] text-lg text-ink-muted">
-          Each unit is built from the records of the time and has a study guide for the test. Free, with no ads and no
-          accounts.
-        </p>
       </header>
 
       {/* The span of American history, with each live unit placed on it */}

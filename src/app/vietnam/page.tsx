@@ -109,12 +109,8 @@ export default function VietnamUnitPage() {
       </section>
 
     <div className="mx-auto max-w-6xl px-4 pb-24 pt-12 sm:px-6 sm:pt-16 lg:px-8">
-      <p className="max-w-[36ch] font-display text-2xl font-semibold leading-snug text-ink">
-        Twelve chapters, 1945 to 1975, and a study guide with {quizCount} practice questions. Free, no account.
-      </p>
-
       {/* The simulation: the whole photograph is one link. */}
-      <section aria-labelledby="unit-desk" className="mt-14 sm:mt-20">
+      <section aria-labelledby="unit-desk">
         <Link
           href="/vietnam/presidents-desk"
           aria-label="Play the simulation: the President’s desk"
