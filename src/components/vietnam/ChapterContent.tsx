@@ -12,6 +12,7 @@ import CausalFlowViewer from './CausalFlowViewer';
 import DualPerspectiveViewer from './DualPerspectiveViewer';
 import DocumentInspector from './DocumentInspector';
 import NextChapterCard from './NextChapterCard';
+import ReportMistakeLink from '@/components/common/ReportMistakeLink';
 import CitationMarker from '@/components/common/CitationMarker';
 import CitedParagraph from '@/components/common/CitedParagraph';
 import DocumentFacsimile from '@/components/common/DocumentFacsimile';
@@ -248,6 +249,11 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
       {/* Next */}
       <section aria-label="Next chapter" className="mx-auto mt-20 max-w-6xl px-4 sm:px-6 lg:px-8">
         <NextChapterCard next={next} />
+        <p className="mt-6 text-sm text-ink-muted">
+          <ReportMistakeLink className="underline decoration-rule-strong underline-offset-4 hover:text-brand">
+            Found a mistake in this chapter? Tell us.
+          </ReportMistakeLink>
+        </p>
       </section>
     </article>
   );

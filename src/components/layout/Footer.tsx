@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { CHAPTER_COUNT, VIETNAM_CHAPTERS } from '@/data/vietnam/chapters';
+import ReportMistakeLink from '@/components/common/ReportMistakeLink';
 
 const linkClass = 'text-ink-muted hover:text-brand';
 
@@ -41,9 +42,9 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col gap-2 text-sm text-ink-soft sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} America Unwrapped. No ads, no tracking, no accounts.</p>
-          <a href="https://github.com/sverma2129-git/AmericaUnwrapped/issues" className="underline underline-offset-2 hover:text-brand">
+          <ReportMistakeLink className="underline underline-offset-2 hover:text-brand">
             Found a mistake? Tell us.
-          </a>
+          </ReportMistakeLink>
         </div>
       </div>
     </footer>

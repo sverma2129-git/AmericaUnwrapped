@@ -10,6 +10,7 @@ import { splitTakeaway } from '@/lib/takeaways';
 import Disclosure from '@/components/common/Disclosure';
 import ChapterStudy from '@/components/study/ChapterStudy';
 import NextChapterCard from '../NextChapterCard';
+import ReportMistakeLink from '@/components/common/ReportMistakeLink';
 import DualPerspectiveViewer from '../DualPerspectiveViewer';
 import DocumentInspector from '../DocumentInspector';
 import CausalFlowViewer from '../CausalFlowViewer';
@@ -248,6 +249,11 @@ export default function LayeredChapter({ chapter }: LayeredChapterProps) {
 
         <section aria-label="Next chapter" className="mt-20">
           <NextChapterCard next={getAdjacentChapters(chapter).next} />
+          <p className="mt-6 text-sm text-ink-muted">
+            <ReportMistakeLink className="underline decoration-rule-strong underline-offset-4 hover:text-brand">
+              Found a mistake in this chapter? Tell us.
+            </ReportMistakeLink>
+          </p>
         </section>
         </div>
       </article>
