@@ -5,7 +5,7 @@ export const TONKIN_STUDY_DATA: ChapterStudyData = {
   bigQuestion:
     'How did an attack that most likely never happened lead America into war?',
   whyItMatters:
-    'Congress voted 504 to 2 to let Johnson use force. For nine years that resolution did the work of a declaration of war.',
+    'Congress voted 504 to 2 to let Johnson use force. Until Congress repealed it in 1971, that resolution did the work of a declaration of war.',
   whatYouWillLearn: [
     'Why the August 2 battle was a real fight in daylight, while the August 4 “attack” came from false radar and sonar readings.',
     'How secret OPLAN 34A raids and DeSoto patrols put American destroyers in the middle of the fighting.',

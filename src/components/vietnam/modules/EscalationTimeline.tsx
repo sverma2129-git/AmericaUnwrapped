@@ -68,7 +68,7 @@ export default function EscalationTimeline() {
               className={`cursor-pointer rounded-sm px-3 py-3 text-left ${selected ? 'bg-brand text-white' : 'bg-parchment text-ink hover:bg-brand-tint'}`}
             >
               <span className="block text-sm font-bold">{y}</span>
-              <span className={`block text-xs tabular-nums ${selected ? 'text-white/85' : 'text-ink-muted'}`}>{d.advisers.toLocaleString()} advisers</span>
+              <span className={`block text-xs tabular-nums ${selected ? 'text-white' : 'text-ink-muted'}`}>{d.advisers.toLocaleString()} advisers</span>
             </button>
           );
         })}

@@ -12,7 +12,7 @@ export default function NextChapterCard({ next }: { next?: ChapterData }) {
   if (!next) {
     return (
       <Link href="/vietnam/study-guide" className="group block rounded-sm bg-brand p-8 text-white sm:p-12">
-        <p className="text-sm text-white/80">You have reached the end of the unit</p>
+        <p className="text-sm text-white">You have reached the end of the unit</p>
         <p className="mt-2 font-display text-2xl font-extrabold group-hover:underline">Go to the study guide</p>
       </Link>
     );

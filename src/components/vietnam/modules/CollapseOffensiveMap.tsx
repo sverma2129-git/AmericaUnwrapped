@@ -97,7 +97,7 @@ export default function CollapseOffensiveMap() {
               onClick={() => setStep(i)}
               className={`w-full cursor-pointer rounded-sm px-3 py-2.5 text-left ${i === step ? 'bg-brand text-white' : 'bg-parchment text-ink hover:bg-brand-tint'}`}
             >
-              <span className={`block text-xs tabular-nums ${i === step ? 'text-white/85' : 'text-ink-muted'}`}>{s.date.split(',')[0]}</span>
+              <span className={`block text-xs tabular-nums ${i === step ? 'text-white' : 'text-ink-muted'}`}>{s.date.split(',')[0]}</span>
               <span className="block text-sm font-semibold">{s.place}</span>
             </button>
           </li>

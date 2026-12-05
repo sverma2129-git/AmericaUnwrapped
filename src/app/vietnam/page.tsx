@@ -75,7 +75,7 @@ export default function VietnamUnitPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
         <div className="absolute inset-x-0 bottom-0">
           <div className="hero-rise mx-auto max-w-6xl px-4 pb-8 sm:px-6 sm:pb-10 lg:px-8">
-            <p className="mb-3 text-base font-semibold text-white/85">The Vietnam War, 1945–1975</p>
+            <p className="mb-3 text-base font-semibold text-white">The Vietnam War, 1945–1975</p>
             {/* color is set inline because the base heading style is navy */}
             <h1
               id="unit-title"
@@ -98,7 +98,7 @@ export default function VietnamUnitPage() {
                 Study for your test
               </Link>
             </div>
-            <p className="mt-5 max-w-[62ch] text-sm text-white/75">
+            <p className="mt-5 max-w-[62ch] text-sm text-white">
               {hero.caption} Photo: {hero.creator}, {hero.date}.{' '}
               <a href={hero.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
                 Source record

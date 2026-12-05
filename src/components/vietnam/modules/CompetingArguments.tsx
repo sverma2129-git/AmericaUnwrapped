@@ -26,7 +26,7 @@ export default function CompetingArguments() {
               onClick={() => setSelected(s.id)}
               className={`cursor-pointer rounded-sm px-3 py-3 text-left ${on ? 'bg-brand text-white' : 'bg-parchment text-ink hover:bg-brand-tint'}`}
             >
-              <span className={`block text-xs ${on ? 'text-white/85' : 'text-ink-muted'}`}>{s.era.split(',')[0]}</span>
+              <span className={`block text-xs ${on ? 'text-white' : 'text-ink-muted'}`}>{s.era.split(',')[0]}</span>
               <span className="block text-sm font-semibold">{s.name}</span>
             </button>
           );

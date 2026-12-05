@@ -69,7 +69,7 @@ export default function ParisAccordsTimeline() {
                 onClick={() => setPhase(key)}
                 className={`w-full cursor-pointer rounded-sm px-3 py-3 text-left ${on ? 'bg-brand text-white' : 'bg-parchment text-ink hover:bg-brand-tint'}`}
               >
-                <span className={`block text-xs tabular-nums ${on ? 'text-white/85' : 'text-ink-muted'}`}>Step {i + 1}</span>
+                <span className={`block text-xs tabular-nums ${on ? 'text-white' : 'text-ink-muted'}`}>Step {i + 1}</span>
                 <span className="block text-sm font-semibold">{PHASES[key].tab}</span>
               </button>
             </li>
