@@ -2,5 +2,5 @@
 :HL["/AmericaUnwrapped/_next/static/media/61e56fd33ece1ad8-s.p.0op912u62qdhl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/AmericaUnwrapped/_next/static/media/cf9a11b6772b9533-s.p.1elj1f4z6aq4a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":"about","h":64,"c":"$Q2"}]]
-0:{"b":"p5du_3yCKuI2fsXF9HRly","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+1:[["children",{"s":"about","h":96,"c":"$Q2"}]]
+0:{"b":"I8ggCYpA5QQFQ43EKEsUh","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
