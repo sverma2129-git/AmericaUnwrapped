@@ -1,8 +1,8 @@
-import { ChapterData } from '@/types/vietnam';
+import { ChapterFile } from '@/types/vietnam';
 import { PRIMARY_DOCUMENTS } from '../sources';
 import { CITATION_REGISTRY } from '../sourceRegistry';
 
-const chapter: ChapterData = {
+const chapter: ChapterFile = {
   id: 'french-indochina-dien-bien-phu',
   number: 1,
   timeframe: '1945–1954',

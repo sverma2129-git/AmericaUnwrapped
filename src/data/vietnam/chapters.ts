@@ -26,7 +26,9 @@ export const VIETNAM_CHAPTERS: ChapterData[] = [
   chapter10,
   chapter11,
   chapter12,
-].sort((a, b) => a.number - b.number);
+]
+  .sort((a, b) => a.number - b.number)
+  .map((c) => ({ ...c, unit: 'vietnam' }));
 
 export const CHAPTER_COUNT = VIETNAM_CHAPTERS.length;
 

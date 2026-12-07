@@ -1,8 +1,8 @@
 import React from 'react';
 import Link from 'next/link';
 import { imageSrc } from '@/components/common/Figure';
-import { IMAGE_REGISTRY } from '@/data/vietnam/images';
-import { SITE_SPAN, UNITS } from '@/data/units';
+import { IMAGE_REGISTRY } from '@/data/site/images';
+import { SITE_SPAN, UNITS, chapterCount, chapterHref, studyGuideHref, unitHref } from '@/data/units';
 import { socialMeta } from '@/lib/social';
 
 export const metadata = {
@@ -61,7 +61,7 @@ export default function HomePage() {
           {UNITS.map((u) => (
             <Link
               key={u.id}
-              href={u.href}
+              href={unitHref(u.id)}
               aria-label={`${u.title}, ${u.from} to ${u.to}`}
               className="group absolute top-5 h-4 rounded-sm bg-brand hover:bg-brand-hover"
               style={{ left: `${at(u.from)}%`, width: `${at(u.to) - at(u.from)}%` }}
@@ -80,13 +80,13 @@ export default function HomePage() {
         </h2>
         <ul className="mt-8 space-y-16">
           {UNITS.map((u) => {
-            const photo = IMAGE_REGISTRY[u.imageId];
+            const photo = IMAGE_REGISTRY[u.photo.imageId];
             return (
               <li key={u.id} className="grid gap-x-12 gap-y-6 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:items-center">
                 <figure>
-                  <Link href={u.href} className="zoom-photo block overflow-hidden rounded-sm" tabIndex={-1} aria-hidden="true">
+                  <Link href={unitHref(u.id)} className="zoom-photo block overflow-hidden rounded-sm" tabIndex={-1} aria-hidden="true">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={imageSrc(photo.file)} alt="" className="aspect-[16/10] w-full object-cover object-[center_30%]" />
+                    <img src={imageSrc(photo)} alt="" className="aspect-[16/10] w-full object-cover" style={{ objectPosition: u.photo.focus }} />
                   </Link>
                   <figcaption className="mt-2 text-sm text-ink-muted">
                     {photo.caption} Photo: {photo.creator}, {photo.date}.{' '}
@@ -100,25 +100,25 @@ export default function HomePage() {
                     {u.from}–{u.to}
                   </p>
                   <h3 className="mt-1 font-display text-3xl font-semibold text-navy">
-                    <Link href={u.href} className="hover:text-brand">
+                    <Link href={unitHref(u.id)} className="hover:text-brand">
                       {u.title}
                     </Link>
                   </h3>
                   <p className="mt-3 font-display text-xl leading-snug text-ink">{u.question}</p>
                   <p className="mt-3 text-base text-ink-muted">
-                    {u.chapters} chapters, a study guide and a simulation.
+                    {chapterCount(u.chapters.length)}, a study guide{u.simulation ? ' and a simulation' : ''}.
                   </p>
                   <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
                     <Link
-                      href={u.startHref}
+                      href={chapterHref(u.chapters[0])}
                       className="rounded-sm bg-brand px-5 py-3 text-base font-semibold text-white hover:bg-brand-hover"
                     >
                       Start reading
                     </Link>
-                    <Link href={u.studyHref} className={textLink}>
+                    <Link href={studyGuideHref(u.id)} className={textLink}>
                       Study guide
                     </Link>
-                    <Link href={u.href} className={textLink}>
+                    <Link href={unitHref(u.id)} className={textLink}>
                       All chapters
                     </Link>
                   </div>

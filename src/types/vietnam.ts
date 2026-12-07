@@ -312,7 +312,8 @@ export interface ChapterStory {
   tasks?: Record<CourseId, CourseTask[]>;
 }
 
-export interface ChapterData {
+/** A chapter as written in its data file. */
+export interface ChapterFile {
   id: string;
   number: number;
   timeframe: string;
@@ -347,10 +348,16 @@ export interface ChapterData {
     sections?: { date?: string; heading: string }[];
     keyEvents: { date: string; title: string; detail: string }[];
   };
+  /**
+   * Names of the two sides compared in the chapter. The first side is stored in
+   * `washington` and the second in `hanoi`. Defaults to Washington and Hanoi.
+   */
+  sideLabels?: [string, string];
   washington: SidePerspective;
   hanoi: SidePerspective;
   causalChain: CausalStep;
-  interactiveModule: {
+  /** The standard layout's interactive module. Layered chapters tell the story in beats instead. */
+  interactiveModule?: {
     id: string;
     type:
       | 'dien-bien-phu-map'
@@ -382,7 +389,8 @@ export interface TimelineEventItem {
   dateStr: string;
   title: string;
   summary: string;
-  theater: 'washington' | 'hanoi' | 'saigon' | 'battlefield' | 'diplomacy';
+  /** Where the event happened, such as 'washington' or 'battlefield'. */
+  theater: string;
   chapterRef: string;
 }
 
@@ -395,4 +403,10 @@ export interface HistoriographicalSchool {
   strengths: string[];
   blindSpotsOrCritiques: string[];
   primaryEvidenceEmphasized: string;
+}
+
+/** A chapter once its unit has collected it: the same data plus the unit it belongs to. */
+export interface ChapterData extends ChapterFile {
+  /** The unit's id, which is also the first part of the chapter's address. */
+  unit: string;
 }

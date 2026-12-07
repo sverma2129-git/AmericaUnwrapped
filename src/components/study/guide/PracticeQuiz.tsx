@@ -2,6 +2,7 @@
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
+import { chapterHref } from '@/lib/unitPaths';
 import Figure from '@/components/common/Figure';
 import Icon from '@/components/common/Icon';
 import { useCitation } from '@/components/common/CitationContext';
@@ -401,7 +402,7 @@ function QuizSummary({
           <ul className="mt-3 space-y-2">
             {toReread.map(({ chapter, right, total }) => (
               <li key={chapter.id} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-3">
-                <Link href={`/vietnam/${chapter.id}`} className="font-semibold text-ink underline decoration-rule-strong underline-offset-4 hover:text-brand hover:decoration-brand">
+                <Link href={chapterHref(chapter)} className="font-semibold text-ink underline decoration-rule-strong underline-offset-4 hover:text-brand hover:decoration-brand">
                   Chapter {chapter.number}: {chapter.title}
                 </Link>
                 <span className="text-sm tabular-nums text-ink-muted">

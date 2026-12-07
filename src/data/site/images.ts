@@ -1,0 +1,22 @@
+// Every image on the site, from every unit. Components look images up here by
+// id; each unit keeps its own registry and folder under public/images.
+import { IMAGE_REGISTRY as VIETNAM_IMAGES, type ImageRecord } from '@/data/vietnam/images';
+import { IMAGE_REGISTRY as WATERGATE_IMAGES } from '@/data/watergate/images';
+import { mergeById } from './merge';
+
+export { RIGHTS_LABEL } from '@/data/vietnam/images';
+export type { ImageRecord, ImageRights } from '@/data/vietnam/images';
+
+/** An image plus the folder under public/images that holds its file. */
+export interface SiteImage extends ImageRecord {
+  dir: string;
+}
+
+function inFolder(dir: string, registry: Record<string, ImageRecord>): Record<string, SiteImage> {
+  return Object.fromEntries(Object.entries(registry).map(([id, image]) => [id, { ...image, dir }]));
+}
+
+export const IMAGE_REGISTRY: Record<string, SiteImage> = mergeById('image', [
+  inFolder('vietnam', VIETNAM_IMAGES),
+  inFolder('watergate', WATERGATE_IMAGES),
+]);

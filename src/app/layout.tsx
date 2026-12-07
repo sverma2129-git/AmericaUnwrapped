@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Newsreader } from 'next/font/google';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
+import { unitNav } from '@/data/units';
 import TouchPress from '@/components/layout/TouchPress';
 import HashScroll from '@/components/layout/HashScroll';
 import { CitationProvider } from '@/components/common/CitationContext';
@@ -51,7 +52,7 @@ export default function RootLayout({
             Skip to main content
           </a>
 
-          <Header />
+          <Header units={unitNav()} />
 
           <main id="main-content" className="flex-1">
             {children}

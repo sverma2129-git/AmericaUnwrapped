@@ -1,19 +1,11 @@
 import React from 'react';
-import { IMAGE_REGISTRY, RIGHTS_LABEL } from '@/data/vietnam/images';
-import { LOOK_CLOSER } from '@/data/vietnam/lookCloser';
+import { IMAGE_REGISTRY, RIGHTS_LABEL } from '@/data/site/images';
+import { LOOK_CLOSER } from '@/data/site/lookCloser';
 import PhotoViewer from './PhotoViewer';
 import LookCloser from './LookCloser';
+import { imageSrc, thumbSrc } from '@/lib/imagePaths';
 
-/** Path to a registered image file. Raw <img> src needs the deploy base path added by hand. */
-export function imageSrc(file: string): string {
-  return `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/images/vietnam/${file}`;
-}
-
-/** Path to a small copy of a registered image (public/images/thumbs/{sm,md}/name.jpg). */
-export function thumbSrc(file: string, size: 'sm' | 'md'): string {
-  const stem = file.replace(/\.[^.]+$/, '');
-  return `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/images/thumbs/${size}/${stem}.jpg`;
-}
+export { imageSrc, thumbSrc };
 
 /**
  * A registered image without its caption, cropped to fill its box. Used on

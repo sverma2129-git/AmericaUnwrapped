@@ -1,11 +1,21 @@
 import React from 'react';
-import { DBQ_PROMPTS, PAST_AP_QUESTIONS, PAST_AP_QUESTIONS_URL } from '@/data/vietnam/studyGuide';
+import type { DbqPrompt, PastExamQuestion } from '@/types/studyGuide';
 
 /**
  * AP-style writing practice. Outlines start closed so the student drafts a
  * thesis first and only then compares it with the sample.
  */
-export default function DbqOutlines() {
+export default function DbqOutlines({
+  heading,
+  prompts,
+  pastQuestions,
+  pastQuestionsUrl,
+}: {
+  heading: string;
+  prompts: DbqPrompt[];
+  pastQuestions: PastExamQuestion[];
+  pastQuestionsUrl?: string;
+}) {
   return (
     <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-16">
       <div>
@@ -14,7 +24,7 @@ export default function DbqOutlines() {
           Write your thesis and evidence, then compare with the outline.
         </p>
         <ol className="mt-5 space-y-2">
-          {DBQ_PROMPTS.map((dbq) => (
+          {prompts.map((dbq) => (
             <li key={dbq.number}>
               <details className="group py-5">
                 <summary className="grid cursor-pointer list-none grid-cols-[1fr_auto] gap-x-4 gap-y-1 sm:flex sm:items-start [&::-webkit-details-marker]:hidden">
@@ -59,13 +69,14 @@ export default function DbqOutlines() {
         </ol>
       </div>
 
+      {pastQuestions.length > 0 && (
       <aside className="self-start rounded-sm bg-parchment p-5 sm:p-6">
-        <h3 className="font-display text-lg font-bold text-navy">Vietnam on past AP exams</h3>
+        <h3 className="font-display text-lg font-bold text-navy">{heading}</h3>
         <p className="mt-2 text-sm leading-relaxed text-ink-muted">
           Described in our own words. Your teacher can get the originals from AP Classroom.
         </p>
         <ul className="mt-4 space-y-4">
-          {PAST_AP_QUESTIONS.map((q) => (
+          {pastQuestions.map((q) => (
             <li key={q.exam}>
               <p className="font-semibold text-ink">
                 {q.exam}: {q.question}
@@ -74,15 +85,18 @@ export default function DbqOutlines() {
             </li>
           ))}
         </ul>
+        {pastQuestionsUrl && (
         <a
-          href={PAST_AP_QUESTIONS_URL}
+          href={pastQuestionsUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="mt-4 inline-block text-sm font-semibold text-brand underline decoration-brand-rule underline-offset-2 hover:decoration-brand"
         >
           College Board: past exam questions (recent years)
         </a>
+        )}
       </aside>
+      )}
     </div>
   );
 }

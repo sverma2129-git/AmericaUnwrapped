@@ -1,8 +1,8 @@
 import React from 'react';
-import { CHAPTER_COUNT, getChapterPart } from '@/data/vietnam/chapters';
-import { ALL_CHAPTERS_STUDY_DATA } from '@/data/vietnam/studyData';
 import { storyMinutes } from '@/lib/study';
 import type { ChapterData } from '@/types/vietnam';
+import type { ChapterStudyData } from '@/types/study';
+import type { ChapterPlace } from '@/data/units';
 
 /** First few names from a list, without repeats, for a compact row. */
 function names(...lists: string[][]): string[] {
@@ -13,19 +13,19 @@ function names(...lists: string[][]): string[] {
  * The chapter at a glance, set like an encyclopedia infobox: a title bar and a
  * few ruled rows of plain facts. Everything comes from the chapter's own data.
  */
-export default function ChapterInfobox({ chapter }: { chapter: ChapterData }) {
-  const part = getChapterPart(chapter);
-  const study = ALL_CHAPTERS_STUDY_DATA[chapter.id];
+export default function ChapterInfobox({ chapter, study, place }: { chapter: ChapterData; study?: ChapterStudyData; place: ChapterPlace }) {
+  const { part } = place;
+  const [firstSide, secondSide] = chapter.sideLabels ?? ['Washington', 'Hanoi'];
   const washington = names(chapter.washington.keyActors).slice(0, 3);
   const hanoi = names(chapter.hanoi.keyActors).filter((n) => !washington.includes(n)).slice(0, 3);
   const terms = (study?.briefing.keyTerms ?? []).map((t) => t.term.replace(/\s*\([^)]*\)\s*$/, '')).slice(0, 3);
 
   const rows: { label: string; value: string }[] = [
     { label: 'Years', value: chapter.timeframe },
-    { label: 'Chapter', value: `${chapter.number} of ${CHAPTER_COUNT}${part ? `, in Part ${part.number}: ${part.title}` : ''}` },
+    { label: 'Chapter', value: `${chapter.number} of ${place.count}${part ? `, in Part ${part.number}: ${part.title}` : ''}` },
     { label: 'Reading', value: `About ${storyMinutes(chapter)} minutes` },
-    washington.length ? { label: 'Washington', value: washington.join(', ') } : null,
-    hanoi.length ? { label: 'Hanoi', value: hanoi.join(', ') } : null,
+    washington.length ? { label: firstSide, value: washington.join(', ') } : null,
+    hanoi.length ? { label: secondSide, value: hanoi.join(', ') } : null,
     terms.length ? { label: 'Key terms', value: terms.join(', ') } : null,
   ].filter((r): r is { label: string; value: string } => r !== null);
 

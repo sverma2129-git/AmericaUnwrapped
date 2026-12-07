@@ -8,12 +8,9 @@
 import fs from 'fs';
 import path from 'path';
 import { describe, expect, it } from 'vitest';
-import {
-  CITATION_REGISTRY,
-  INTEGRITY_AUDIT_SUMMARY,
-  SOURCE_REGISTRY,
-} from '@/data/vietnam/sourceRegistry';
-import { VIETNAM_CHAPTERS } from '@/data/vietnam/chapters';
+import { INTEGRITY_AUDIT_SUMMARY, SOURCE_REGISTRY as VIETNAM_SOURCES } from '@/data/vietnam/sourceRegistry';
+import { CITATION_REGISTRY, SOURCE_REGISTRY } from '@/data/site/sources';
+import { UNITS } from '@/data/units';
 import { CANONICAL_SOURCE_TYPES, CANONICAL_VERIFICATION_CATEGORIES } from '@/lib/citations';
 
 const SRC_DIR = path.resolve(__dirname, '../..');
@@ -99,7 +96,7 @@ describe('CITATION_REGISTRY', () => {
   });
 
   it('resolves every chapter citation reference', () => {
-    for (const chapter of VIETNAM_CHAPTERS) {
+    for (const chapter of UNITS.flatMap((u) => u.chapters)) {
       chapter.citations.forEach((citation, idx) => {
         expect(citation, `${chapter.id} citations[${idx}]`).toBeDefined();
       });
@@ -109,10 +106,10 @@ describe('CITATION_REGISTRY', () => {
 
 describe('INTEGRITY_AUDIT_SUMMARY', () => {
   const count = (category: string) =>
-    SOURCE_REGISTRY.filter((e) => e.verificationCategory === category).length;
+    VIETNAM_SOURCES.filter((e) => e.verificationCategory === category).length;
 
   it('matches the registry contents', () => {
-    expect(INTEGRITY_AUDIT_SUMMARY.totalItemsTracked).toBe(SOURCE_REGISTRY.length);
+    expect(INTEGRITY_AUDIT_SUMMARY.totalItemsTracked).toBe(VIETNAM_SOURCES.length);
     expect(INTEGRITY_AUDIT_SUMMARY.verifiedExactQuotations).toBe(count('VERIFIED_QUOTATION'));
     expect(INTEGRITY_AUDIT_SUMMARY.verifiedParaphrases).toBe(count('VERIFIED_PARAPHRASE'));
     expect(INTEGRITY_AUDIT_SUMMARY.unverifiableItems).toBe(count('UNVERIFIABLE'));

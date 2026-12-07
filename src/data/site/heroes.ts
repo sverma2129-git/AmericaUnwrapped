@@ -1,0 +1,8 @@
+// The photo across the top of each chapter, from every unit, by chapter id.
+import { CHAPTER_HEROES as VIETNAM_HEROES, type HeroPhoto } from '@/data/vietnam/heroes';
+import { CHAPTER_HEROES as WATERGATE_HEROES } from '@/data/watergate/heroes';
+import { mergeById } from './merge';
+
+export type { HeroPhoto } from '@/data/vietnam/heroes';
+
+export const CHAPTER_HEROES: Record<string, HeroPhoto> = mergeById('chapter hero', [VIETNAM_HEROES, WATERGATE_HEROES]);

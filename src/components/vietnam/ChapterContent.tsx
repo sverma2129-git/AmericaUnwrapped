@@ -3,10 +3,10 @@
 import CopyLinkButton from '@/components/common/CopyLinkButton';
 import React from 'react';
 import { ChapterData } from '@/types/vietnam';
-import { ALL_CHAPTERS_STUDY_DATA } from '@/data/vietnam/studyData';
-import { getAdjacentChapters } from '@/data/vietnam/chapters';
-import { LOOK_CLOSER } from '@/data/vietnam/lookCloser';
-import { IMAGE_REGISTRY } from '@/data/vietnam/images';
+import type { ChapterStudyData } from '@/types/study';
+import type { ChapterPlace } from '@/data/units';
+import { LOOK_CLOSER } from '@/data/site/lookCloser';
+import { IMAGE_REGISTRY } from '@/data/site/images';
 import InteractiveModuleWrapper from './InteractiveModuleWrapper';
 import CausalFlowViewer from './CausalFlowViewer';
 import DualPerspectiveViewer from './DualPerspectiveViewer';
@@ -22,12 +22,12 @@ import Figure from '@/components/common/Figure';
 import ChapterStudy from '@/components/study/ChapterStudy';
 import PhotoHero from '@/components/common/PhotoHero';
 import ChapterInfobox from './ChapterInfobox';
-import { CHAPTER_HEROES } from '@/data/vietnam/heroes';
+import { CHAPTER_HEROES } from '@/data/site/heroes';
 
 interface ChapterContentProps {
   chapter: ChapterData;
-  nextChapterId?: string;
-  nextChapterTitle?: string;
+  study?: ChapterStudyData;
+  place: ChapterPlace;
 }
 
 const h2 = 'font-display text-2xl font-extrabold tracking-tight text-navy';
@@ -38,10 +38,8 @@ const h2 = 'font-display text-2xl font-extrabold tracking-tight text-navy';
  * Explore: the interactive and one decision traced to its result. Study: a
  * tabbed band with everything for the test. Sources fold away at the end.
  */
-export default function ChapterContent({ chapter }: ChapterContentProps) {
-  const study = ALL_CHAPTERS_STUDY_DATA[chapter.id];
-  const { next } = getAdjacentChapters(chapter);
-  const ref = { id: chapter.id, number: chapter.number, title: chapter.title };
+export default function ChapterContent({ chapter, study, place }: ChapterContentProps) {
+  const ref = { unit: chapter.unit, id: chapter.id, number: chapter.number, title: chapter.title };
   const narrative = chapter.whatHappened.narrative;
   const sections = chapter.whatHappened.sections;
   const lead = chapter.leadImageId ? IMAGE_REGISTRY[chapter.leadImageId] : undefined;
@@ -96,7 +94,7 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
           <CopyLinkButton className="mt-5" />
         </div>
         <div className="mt-8 space-y-8 lg:mt-1">
-          <ChapterInfobox chapter={chapter} />
+          <ChapterInfobox chapter={chapter} study={study} place={place} />
           {showLead && portraitLead && chapter.leadImageId && <Figure imageId={chapter.leadImageId} />}
         </div>
         {showLead && !portraitLead && chapter.leadImageId && (
@@ -175,14 +173,18 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
 
       {/* Explore */}
       <section id="explore" aria-labelledby="explore-title" className="mx-auto mt-24 max-w-6xl px-4 sm:px-6 lg:px-8">
-        <h2 id="explore-title" className={h2}>
-          {chapter.interactiveModule.title}
-        </h2>
-        <div className="mt-8">
-          <InteractiveModuleWrapper type={chapter.interactiveModule.type} />
-        </div>
+        {chapter.interactiveModule && (
+          <>
+            <h2 id="explore-title" className={h2}>
+              {chapter.interactiveModule.title}
+            </h2>
+            <div className="mt-8">
+              <InteractiveModuleWrapper type={chapter.interactiveModule.type} />
+            </div>
+          </>
+        )}
 
-        <div className="mt-20">
+        <div className={chapter.interactiveModule ? 'mt-20' : ''}>
           <h2 className={h2}>How one decision played out</h2>
           <div className="mt-8">
             <CausalFlowViewer causalChain={chapter.causalChain} showHeading={false} />
@@ -216,8 +218,8 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
           Sources
         </h2>
         <div className="mt-6 space-y-2 rounded-sm bg-parchment p-2">
-          <Disclosure title="What each side wanted" detail="Washington and Hanoi">
-            <DualPerspectiveViewer washington={chapter.washington} hanoi={chapter.hanoi} />
+          <Disclosure title="What each side wanted" detail={(chapter.sideLabels ?? ['Washington', 'Hanoi']).join(' and ')}>
+            <DualPerspectiveViewer washington={chapter.washington} hanoi={chapter.hanoi} labels={chapter.sideLabels} />
           </Disclosure>
           {chapter.primaryDocuments.length > 0 && (
             <Disclosure title="Read the documents" detail={`${chapter.primaryDocuments.length} ${chapter.primaryDocuments.length === 1 ? 'document' : 'documents'}`}>
@@ -248,7 +250,7 @@ export default function ChapterContent({ chapter }: ChapterContentProps) {
 
       {/* Next */}
       <section aria-label="Next chapter" className="mx-auto mt-20 max-w-6xl px-4 sm:px-6 lg:px-8">
-        <NextChapterCard next={next} />
+        <NextChapterCard next={place.next} studyHref={place.studyHref} />
         <p className="mt-6 text-sm text-ink-muted">
           <ReportMistakeLink className="underline decoration-rule-strong underline-offset-4 hover:text-brand">
             Found a mistake in this chapter? Tell us.

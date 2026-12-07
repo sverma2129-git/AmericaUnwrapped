@@ -61,6 +61,8 @@ export function filterGlossary(terms: KeyTerm[], query: string): KeyTerm[] {
 
 /** The chapter a study item comes from, for labels, filters and links. */
 export interface ChapterRef {
+  /** The unit's id, for the chapter's address. */
+  unit: string;
   id: string;
   number: number;
   title: string;
@@ -77,7 +79,7 @@ export interface GlossaryEntry {
 }
 
 function chapterRef(c: ChapterData): ChapterRef {
-  return { id: c.id, number: c.number, title: c.title };
+  return { unit: c.unit, id: c.id, number: c.number, title: c.title };
 }
 
 /** Every quiz question in chapter order, with the chapter it belongs to. */

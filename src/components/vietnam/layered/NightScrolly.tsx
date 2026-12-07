@@ -2,7 +2,7 @@
 
 import React from 'react';
 import type { NightStep } from '@/types/vietnam';
-import { CITATION_REGISTRY } from '@/data/vietnam/sourceRegistry';
+import { CITATION_REGISTRY } from '@/data/site/sources';
 import { isVerbatimQuotation } from '@/lib/citations';
 import CitationMarker from '@/components/common/CitationMarker';
 import ScrollSteps from './ScrollSteps';

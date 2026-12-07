@@ -5,6 +5,8 @@ import CitedParagraph from '@/components/common/CitedParagraph';
 interface DualPerspectiveViewerProps {
   washington: SidePerspective;
   hanoi: SidePerspective;
+  /** Names of the two sides, in order. */
+  labels?: [string, string];
 }
 
 function Side({ place, people, side }: { place: string; people: string; side: SidePerspective }) {
@@ -52,12 +54,12 @@ function Side({ place, people, side }: { place: string; people: string; side: Si
   );
 }
 
-/** Washington and Hanoi side by side, judged by the same questions. */
-export default function DualPerspectiveViewer({ washington, hanoi }: DualPerspectiveViewerProps) {
+/** The chapter's two sides next to each other, judged by the same questions. */
+export default function DualPerspectiveViewer({ washington, hanoi, labels = ['Washington', 'Hanoi'] }: DualPerspectiveViewerProps) {
   return (
     <div className="grid gap-x-12 gap-y-12 pt-8 md:grid-cols-2">
-      <Side place="Washington" people="Who decided" side={washington} />
-      <Side place="Hanoi" people="Who decided" side={hanoi} />
+      <Side place={labels[0]} people="Who decided" side={washington} />
+      <Side place={labels[1]} people="Who decided" side={hanoi} />
     </div>
   );
 }

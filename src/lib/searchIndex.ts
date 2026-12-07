@@ -1,7 +1,6 @@
-import { VIETNAM_CHAPTERS } from '@/data/vietnam/chapters';
-import { ALL_CHAPTERS_STUDY_DATA } from '@/data/vietnam/studyData';
-import { VIETNAM_TIMELINE } from '@/data/vietnam/timeline';
-import { buildGlossaryEntries, visualText } from '@/lib/study';
+import type { UnitContent } from '@/types/unit';
+import { UNITS, chapterCount, chapterHref, studyGuideHref, unitHref } from '@/data/units';
+import { buildGlossaryEntries, splitPresidencyName, visualText } from '@/lib/study';
 import type { SearchEntry } from '@/lib/search';
 
 /** Plain text for matching and showing: no footnote markers, no italics marks. */
@@ -22,25 +21,34 @@ function sentences(parts: string[]): string {
     .join(' ');
 }
 
-const PAGES: SearchEntry[] = [
-  { t: 'The Vietnam War, 1945–1975', k: 'Unit', u: '/vietnam', s: 'Why did America lose in Vietnam? All 12 chapters, the study guide and the simulation.' },
-  {
-    t: 'The President’s desk',
-    k: 'Simulation',
-    u: '/vietnam/presidents-desk',
-    s: 'Play Lyndon Johnson and make four Vietnam War decisions from 1965 to 1968, then compare your road with what happened.',
-  },
-  {
-    t: 'Study guide',
-    k: 'Page',
-    u: '/vietnam/study-guide',
-    s: 'Practice quiz, flashcards, glossary, writing practice, presidents and turning points for the Vietnam War unit test.',
-  },
-  { t: 'Practice quiz', k: 'Study guide', u: '/vietnam/study-guide#quiz', s: 'Answer practice questions, then read why. A quick review of ten questions, or all of them.' },
-  { t: 'Flashcards', k: 'Study guide', u: '/vietnam/study-guide#flashcards', s: 'Flip cards and sort them into Got it and Still learning.' },
-  { t: 'Glossary', k: 'Study guide', u: '/vietnam/study-guide#glossary', s: 'Every key term in the unit, with definitions.' },
-  { t: 'Writing practice', k: 'Study guide', u: '/vietnam/study-guide#essays', s: 'Short paragraph answers with samples, plus longer prompts for AP classes. Essay, DBQ.' },
-  { t: 'Presidents and turning points', k: 'Study guide', u: '/vietnam/study-guide#presidents', s: 'Truman, Eisenhower, Kennedy, Johnson, Nixon and Ford, and the events that changed the war.' },
+/** The unit's own pages: the unit, its simulation and the parts of its study guide. */
+function unitPages(unit: UnitContent): SearchEntry[] {
+  const study = studyGuideHref(unit.id);
+  const { guide, simulation } = unit;
+  const presidents = guide.presidencies.map((p) => splitPresidencyName(p.name).name).join(', ');
+  return [
+    {
+      t: `${unit.title}, ${unit.from}–${unit.to}`,
+      k: 'Unit',
+      u: unitHref(unit.id),
+      s: `${unit.question} ${unit.chapters.length === 1 ? 'The chapter' : `All ${chapterCount(unit.chapters.length)}`}, the study guide${simulation ? ' and the simulation' : ''}.`,
+    },
+    ...(simulation ? [{ t: simulation.label, k: 'Simulation', u: simulation.href, s: simulation.detail }] : []),
+    {
+      t: `${unit.shortTitle} study guide`,
+      k: 'Page',
+      u: study,
+      s: `Practice quiz, flashcards, glossary, writing practice, presidents and turning points for the ${unit.shortTitle} unit test.`,
+    },
+    { t: 'Practice quiz', k: `${unit.shortTitle} study guide`, u: `${study}#quiz`, s: 'Answer practice questions, then read why. A quick review of ten questions, or all of them.' },
+    { t: 'Flashcards', k: `${unit.shortTitle} study guide`, u: `${study}#flashcards`, s: 'Flip cards and sort them into Got it and Still learning.' },
+    { t: 'Glossary', k: `${unit.shortTitle} study guide`, u: `${study}#glossary`, s: 'Every key term in the unit, with definitions.' },
+    { t: 'Writing practice', k: `${unit.shortTitle} study guide`, u: `${study}#essays`, s: 'Short paragraph answers with samples, plus longer prompts for AP classes. Essay, DBQ.' },
+    { t: 'Presidents and turning points', k: `${unit.shortTitle} study guide`, u: `${study}#presidents`, s: `${guide.presidentsDetail} ${presidents}.` },
+  ];
+}
+
+const SITE_PAGES: SearchEntry[] = [
   { t: 'For teachers', k: 'Page', u: '/teachers', s: 'Links to post for your class, reading times and what each chapter asks.' },
   { t: 'About this site', k: 'Page', u: '/about', s: 'How the site is written, where the facts come from, quotations, sources and photo credits.' },
 ];
@@ -52,11 +60,18 @@ const PAGES: SearchEntry[] = [
  */
 export function buildSearchIndex(): SearchEntry[] {
   const entries: SearchEntry[] = [];
-  const chapterById = new Map(VIETNAM_CHAPTERS.map((c) => [c.id, c]));
+  for (const unit of UNITS) entries.push(...unitEntries(unit));
+  return [...entries, ...UNITS.flatMap(unitPages), ...SITE_PAGES];
+}
 
-  for (const chapter of VIETNAM_CHAPTERS) {
-    const study = ALL_CHAPTERS_STUDY_DATA[chapter.id];
-    const base = `/vietnam/${chapter.id}`;
+/** A unit's chapters, their parts, key terms and timeline events. */
+function unitEntries(unit: UnitContent): SearchEntry[] {
+  const entries: SearchEntry[] = [];
+  const chapterById = new Map(unit.chapters.map((c) => [c.id, c]));
+
+  for (const chapter of unit.chapters) {
+    const study = unit.study[chapter.id];
+    const base = chapterHref(chapter);
     entries.push({
       t: chapter.title,
       k: `Chapter ${chapter.number}`,
@@ -94,24 +109,24 @@ export function buildSearchIndex(): SearchEntry[] {
     }
   }
 
-  for (const { term, chapter } of buildGlossaryEntries(VIETNAM_CHAPTERS, ALL_CHAPTERS_STUDY_DATA)) {
+  for (const { term, chapter } of buildGlossaryEntries(unit.chapters, unit.study)) {
     entries.push({
       t: term.term,
       k: `Term, Chapter ${chapter.number}`,
-      u: `/vietnam/${chapter.id}`,
+      u: chapterHref(chapter),
       s: plain(sentences([term.definition, term.significance, term.examTip ?? ''])),
     });
   }
 
-  for (const event of VIETNAM_TIMELINE) {
+  for (const event of unit.timeline) {
     const chapter = chapterById.get(event.chapterRef);
     entries.push({
       t: event.title,
       k: `Timeline, ${event.dateStr}`,
-      u: chapter ? `/vietnam/${chapter.id}` : '/vietnam/study-guide',
+      u: chapter ? chapterHref(chapter) : studyGuideHref(unit.id),
       s: plain(sentences([event.dateStr, event.summary])),
     });
   }
 
-  return [...entries, ...PAGES];
+  return entries;
 }

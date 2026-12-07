@@ -1,0 +1,8 @@
+// "Look closer" details for images, from every unit.
+import { LOOK_CLOSER as VIETNAM_LOOK_CLOSER, type LookCloserEntry } from '@/data/vietnam/lookCloser';
+import { LOOK_CLOSER as WATERGATE_LOOK_CLOSER } from '@/data/watergate/lookCloser';
+import { mergeById } from './merge';
+
+export type { LookCloserEntry, LookCloserSpot } from '@/data/vietnam/lookCloser';
+
+export const LOOK_CLOSER: Record<string, LookCloserEntry> = mergeById('look-closer', [VIETNAM_LOOK_CLOSER, WATERGATE_LOOK_CLOSER]);

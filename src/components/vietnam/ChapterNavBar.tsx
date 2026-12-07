@@ -2,8 +2,7 @@
 
 import React, { useEffect, useRef } from 'react';
 import Link from 'next/link';
-import { getAdjacentChapters, getChapterPart } from '@/data/vietnam/chapters';
-import { ChapterData } from '@/types/vietnam';
+import type { ChapterPlace, ChapterRef } from '@/data/units';
 import { markChapterRead } from '@/lib/readingProgress';
 
 /**
@@ -11,9 +10,8 @@ import { markChapterRead } from '@/lib/readingProgress';
  * previous chapters, and a thin line showing how far through the chapter you
  * have read. The full table of contents lives in the site header.
  */
-export default function ChapterNavBar({ currentChapter }: { currentChapter: ChapterData }) {
-  const { prev, next } = getAdjacentChapters(currentChapter);
-  const part = getChapterPart(currentChapter);
+export default function ChapterNavBar({ chapter: currentChapter, place }: { chapter: ChapterRef; place: ChapterPlace }) {
+  const { prev, next, part } = place;
   const barRef = useRef<HTMLDivElement>(null);
   const chapterId = currentChapter.id;
 
@@ -51,16 +49,16 @@ export default function ChapterNavBar({ currentChapter }: { currentChapter: Chap
         </p>
         <div className="flex shrink-0 items-center gap-5 font-medium">
           {prev && (
-            <Link href={`/vietnam/${prev.id}`} className="text-ink-muted hover:text-brand" aria-label={`Previous: Chapter ${prev.number}, ${prev.title}`}>
+            <Link href={prev.href} className="text-ink-muted hover:text-brand" aria-label={`Previous: Chapter ${prev.number}, ${prev.title}`}>
               Previous
             </Link>
           )}
           {next ? (
-            <Link href={`/vietnam/${next.id}`} className="text-ink hover:text-brand" aria-label={`Next: Chapter ${next.number}, ${next.title}`}>
+            <Link href={next.href} className="text-ink hover:text-brand" aria-label={`Next: Chapter ${next.number}, ${next.title}`}>
               Next chapter
             </Link>
           ) : (
-            <Link href="/vietnam/study-guide" className="text-brand hover:text-brand-hover">
+            <Link href={place.studyHref} className="text-brand hover:text-brand-hover">
               Study guide
             </Link>
           )}

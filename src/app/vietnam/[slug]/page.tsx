@@ -1,68 +1,14 @@
-import React from 'react';
-import { notFound } from 'next/navigation';
-import { Metadata } from 'next';
-import { VIETNAM_CHAPTERS, getAdjacentChapters, getChapter } from '@/data/vietnam/chapters';
-import ChapterNavBar from '@/components/vietnam/ChapterNavBar';
-import ChapterContent from '@/components/vietnam/ChapterContent';
-import LayeredChapter from '@/components/vietnam/layered/LayeredChapter';
-import { socialMeta } from '@/lib/social';
+import ChapterPage, { chapterMetadata, chapterParams, type ChapterParams } from '@/components/unit/ChapterPage';
+import { VIETNAM_UNIT } from '@/data/vietnam/unit';
 
-interface ChapterPageProps {
-  params: Promise<{ slug: string }>;
+export function generateStaticParams() {
+  return chapterParams(VIETNAM_UNIT);
 }
 
-export async function generateStaticParams() {
-  return VIETNAM_CHAPTERS.map((chapter) => ({
-    slug: chapter.id,
-  }));
+export function generateMetadata({ params }: { params: ChapterParams }) {
+  return chapterMetadata(VIETNAM_UNIT, params);
 }
 
-export async function generateMetadata({ params }: ChapterPageProps): Promise<Metadata> {
-  const { slug } = await params;
-  const chapter = getChapter(slug);
-
-  if (!chapter) {
-    return {
-      title: 'Chapter Not Found',
-    };
-  }
-
-  const title = `Chapter ${chapter.number}: ${chapter.title}`;
-  return {
-    title,
-    description: chapter.summary,
-    ...socialMeta(title, chapter.subtitle, chapter.id),
-  };
-}
-
-export default async function ChapterPage({ params }: ChapterPageProps) {
-  const { slug } = await params;
-  const chapter = getChapter(slug);
-
-  if (!chapter) {
-    notFound();
-  }
-
-  const { next: nextChapter } = getAdjacentChapters(chapter);
-
-  return (
-    <div className="min-h-screen bg-paper text-ink">
-      <ChapterNavBar currentChapter={chapter} />
-      <div className="w-full">
-        {chapter.layout === 'layered' && chapter.story ? (
-          <LayeredChapter
-            chapter={chapter}
-            nextChapterId={nextChapter?.id}
-            nextChapterTitle={nextChapter?.title}
-          />
-        ) : (
-          <ChapterContent
-            chapter={chapter}
-            nextChapterId={nextChapter?.id}
-            nextChapterTitle={nextChapter?.title}
-          />
-        )}
-      </div>
-    </div>
-  );
+export default function Page({ params }: { params: ChapterParams }) {
+  return <ChapterPage unit={VIETNAM_UNIT} params={params} />;
 }

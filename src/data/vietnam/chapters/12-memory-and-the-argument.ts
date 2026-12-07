@@ -1,7 +1,7 @@
-import { ChapterData } from '@/types/vietnam';
+import { ChapterFile } from '@/types/vietnam';
 import { PRIMARY_DOCUMENTS } from '../sources';
 
-const chapter: ChapterData = {
+const chapter: ChapterFile = {
   id: 'memory-and-the-argument',
   number: 12,
   timeframe: '1975 to today',

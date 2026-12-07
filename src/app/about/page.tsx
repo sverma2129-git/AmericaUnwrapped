@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Thumb } from '@/components/common/Figure';
-import { IMAGE_REGISTRY, RIGHTS_LABEL } from '@/data/vietnam/images';
+import { IMAGE_REGISTRY, RIGHTS_LABEL } from '@/data/site/images';
 import { socialMeta } from '@/lib/social';
 
 export const metadata: Metadata = {

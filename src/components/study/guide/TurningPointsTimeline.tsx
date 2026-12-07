@@ -1,19 +1,27 @@
 import React from 'react';
 import Link from 'next/link';
-import { PRESIDENCIES, TURNING_POINTS } from '@/data/vietnam/studyGuide';
-import { getChapter } from '@/data/vietnam/chapters';
+import type { PresidencySummary, TurningPoint } from '@/types/studyGuide';
 import { splitPresidencyName } from '@/lib/study';
+
+/** A link to the chapter that teaches something, when there is one. */
+export type ChapterLink = { href: string; number: number; title: string } | undefined;
 
 /**
  * The eleven turning points on one vertical line, grouped under the
  * presidency each happened in, so the timeline reads as a progression
  * through administrations rather than a list of dates.
  */
-export default function TurningPointsTimeline() {
-  const groups = PRESIDENCIES.map((p) => ({
+export default function TurningPointsTimeline({
+  presidencies,
+  turningPoints,
+}: {
+  presidencies: PresidencySummary[];
+  turningPoints: (TurningPoint & { chapter: ChapterLink })[];
+}) {
+  const groups = presidencies.map((p) => ({
     ...p,
     ...splitPresidencyName(p.name),
-    events: TURNING_POINTS.filter((tp) => tp.presidencyId === p.id),
+    events: turningPoints.filter((tp) => tp.presidencyId === p.id),
   })).filter((g) => g.events.length > 0);
 
   return (
@@ -36,7 +44,7 @@ export default function TurningPointsTimeline() {
 
           <ol>
             {g.events.map((tp) => {
-              const chapter = getChapter(tp.chapterId);
+              const { chapter } = tp;
               return (
                 <li key={tp.event} className="grid grid-cols-[1fr] sm:grid-cols-[7rem_1fr] sm:gap-x-8">
                   <div className="hidden sm:block pt-0.5 text-right">
@@ -57,7 +65,7 @@ export default function TurningPointsTimeline() {
                     <p className="mt-1 max-w-[62ch] font-serif text-base leading-relaxed text-ink-muted">{tp.significance}</p>
                     {chapter && (
                       <Link
-                        href={`/vietnam/${chapter.id}`}
+                        href={chapter.href}
                         className="mt-2 inline-block text-sm font-semibold text-ink underline decoration-rule-strong underline-offset-4 hover:decoration-brand hover:text-brand"
                       >
                         Chapter {chapter.number}: {chapter.title}

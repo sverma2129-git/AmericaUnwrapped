@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useId, useState } from 'react';
-import type { LookCloserEntry } from '@/data/vietnam/lookCloser';
+import type { LookCloserEntry } from '@/data/site/lookCloser';
 import PhotoViewer from './PhotoViewer';
 
 /**

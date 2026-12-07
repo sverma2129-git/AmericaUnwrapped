@@ -1,11 +1,8 @@
 'use client';
 
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { IMAGE_REGISTRY, RIGHTS_LABEL } from '@/data/vietnam/images';
-
-function src(file: string) {
-  return `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/images/vietnam/${file}`;
-}
+import { IMAGE_REGISTRY, RIGHTS_LABEL } from '@/data/site/images';
+import { imageSrc as src } from '@/lib/imagePaths';
 
 /** Every enlargeable photo on the page, in reading order. */
 function photoIdsOnPage(): string[] {
@@ -67,7 +64,7 @@ export default function PhotoViewer({ imageId, className = '', priority = false 
       >
         {/* eslint-disable-next-line @next/next/no-img-element -- static export: files are served as-is from /public */}
         <img
-          src={src(image.file)}
+          src={src(image)}
           width={image.width}
           height={image.height}
           alt={image.alt}
@@ -107,7 +104,7 @@ export default function PhotoViewer({ imageId, className = '', priority = false 
 
           <div className="flex min-h-0 flex-1 items-center justify-center py-4">
             {/* eslint-disable-next-line @next/next/no-img-element -- static export */}
-            <img src={src(shown.file)} alt={shown.alt} className="max-h-full max-w-full object-contain" />
+            <img src={src(shown)} alt={shown.alt} className="max-h-full max-w-full object-contain" />
           </div>
 
           <div className="grid gap-4 border-t border-ink pt-4 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-start">

@@ -2,7 +2,7 @@
 
 import React from 'react';
 import type { FeaturedDocument } from '@/types/vietnam';
-import { CITATION_REGISTRY, SOURCE_REGISTRY } from '@/data/vietnam/sourceRegistry';
+import { CITATION_REGISTRY, SOURCE_REGISTRY } from '@/data/site/sources';
 import { isVerbatimQuotation } from '@/lib/citations';
 import { useCitation } from './CitationContext';
 
@@ -48,7 +48,7 @@ export default function DocumentFacsimile({ doc, className = '' }: { doc: Featur
             ))}
           </dl>
           <hr className="my-5 border-t border-dashed border-rule" />
-          <blockquote lang="en" className="typed text-ink">
+          <blockquote lang="en" className="typed whitespace-pre-line text-ink">
             {citation.exactQuotation}
           </blockquote>
         </div>

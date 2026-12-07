@@ -3,26 +3,28 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { CHAPTER_PARTS } from '@/data/vietnam/chapters';
+import type { UnitNav } from '@/data/units';
+import { chapterHref } from '@/lib/unitPaths';
 import SearchButton from './SearchButton';
 import TextSizeButton from './TextSizeButton';
 
-// Inside the Vietnam unit the header carries its chapters and study guide;
-// on the rest of the site it links to the units.
-const UNIT_NAV = [
-  { label: 'Study guide', href: '/vietnam/study-guide' },
-  { label: 'About', href: '/about' },
-];
+// Inside a unit the header carries its chapters and study guide; on the rest
+// of the site it links to the units.
 const SITE_NAV = [
   { label: 'For teachers', href: '/teachers' },
   { label: 'About', href: '/about' },
 ];
 
+/** The unit a page belongs to, from its address. */
+function unitAt(pathname: string, units: UnitNav[]): UnitNav | undefined {
+  return units.find((u) => pathname === u.href || pathname.startsWith(`${u.href}/`));
+}
+
 /**
- * The masthead. One menu, "Chapters", opens the table of contents in its four
- * parts; everything else is a plain link.
+ * The masthead. Inside a unit, one menu, "Chapters", opens the unit's table of
+ * contents in its parts; everything else is a plain link.
  */
-export default function Header() {
+export default function Header({ units }: { units: UnitNav[] }) {
   const pathname = usePathname() ?? '/';
   const [open, setOpen] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
@@ -54,9 +56,16 @@ export default function Header() {
     };
   }, [open]);
 
-  const inUnit = pathname === '/vietnam' || pathname.startsWith('/vietnam/');
-  const nav = inUnit ? UNIT_NAV : SITE_NAV;
-  const inChapters = pathname === '/vietnam' || (pathname.startsWith('/vietnam/') && !pathname.startsWith('/vietnam/study-guide'));
+  const unit = unitAt(pathname, units);
+  const nav = unit
+    ? [
+        { label: 'Study guide', href: unit.studyHref },
+        { label: 'About', href: '/about' },
+      ]
+    : SITE_NAV;
+  const inChapters = Boolean(unit) && !pathname.startsWith(unit!.studyHref);
+  // With one unit the header names it; with more, it points to the list of units.
+  const onlyUnit = units.length === 1 ? units[0] : undefined;
   const linkClass = (active: boolean) =>
     `relative items-center whitespace-nowrap py-1 text-sm font-medium ${active ? 'text-ink' : 'text-ink-muted hover:text-ink'}`;
 
@@ -67,17 +76,17 @@ export default function Header() {
           <Link href="/" className="header-fit min-w-0 truncate whitespace-nowrap font-display text-sm font-extrabold tracking-tight text-navy hover:text-brand sm:text-lg">
             America Unwrapped
           </Link>
-          {inUnit && (
-            <Link href="/vietnam" className="hidden whitespace-nowrap text-sm font-medium text-ink-muted hover:text-brand md:inline">
+          {unit && (
+            <Link href={unit.href} className="hidden whitespace-nowrap text-sm font-medium text-ink-muted hover:text-brand md:inline">
               <span aria-hidden="true" className="mr-2 text-rule-strong">/</span>
-              The Vietnam War
+              {unit.title}
             </Link>
           )}
         </div>
 
         <div className="flex shrink-0 items-center gap-2 sm:gap-6">
         <nav aria-label="Main" className="flex items-center gap-3 sm:gap-7">
-          {inUnit ? (
+          {unit ? (
           <button
             ref={buttonRef}
             type="button"
@@ -92,8 +101,8 @@ export default function Header() {
             </svg>
           </button>
           ) : (
-            <Link href="/vietnam" className={`${linkClass(false)} header-fit inline-flex`}>
-              Vietnam<span className="hidden sm:inline">&nbsp;War</span>
+            <Link href={onlyUnit ? onlyUnit.href : '/#units-title'} className={`${linkClass(false)} header-fit inline-flex`}>
+              {onlyUnit ? <ShortName name={onlyUnit.shortTitle} /> : 'Units'}
             </Link>
           )}
           {nav.map((item) => {
@@ -117,32 +126,35 @@ export default function Header() {
         </div>
       </div>
 
+      {unit && (
       <div id="site-contents" hidden={!open} className="border-t border-rule bg-paper">
         <div className="mx-auto max-w-6xl px-4 pb-8 pt-6 sm:px-6 lg:px-8">
           <p className="mb-5 sm:hidden">
-            <Link href="/vietnam/study-guide" className="font-display text-base font-bold text-brand underline decoration-brand-rule underline-offset-4">
+            <Link href={unit.studyHref} className="font-display text-base font-bold text-brand underline decoration-brand-rule underline-offset-4">
               Study guide: quiz, flashcards, timeline
             </Link>
           </p>
           <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-            <p className="font-display text-base font-bold text-navy">The Vietnam War, 1945–1975</p>
-            <Link href="/vietnam" className="text-sm font-medium text-brand underline decoration-brand-rule underline-offset-4 hover:decoration-brand">
+            <p className="font-display text-base font-bold text-navy">
+              {unit.title}, {unit.years}
+            </p>
+            <Link href={unit.href} className="text-sm font-medium text-brand underline decoration-brand-rule underline-offset-4 hover:decoration-brand">
               About this unit
             </Link>
           </div>
           <div className="mt-5 grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4">
-            {CHAPTER_PARTS.map((part) => (
+            {unit.parts.map((part) => (
               <section key={part.number} aria-labelledby={`menu-part-${part.number}`}>
                 <h2 id={`menu-part-${part.number}`} className="text-sm font-bold text-ink">
                   {part.title} <span className="font-normal text-ink-soft">{part.years}</span>
                 </h2>
                 <ol className="mt-2 space-y-1.5">
                   {part.chapters.map((ch) => {
-                    const here = pathname === `/vietnam/${ch.id}`;
+                    const here = pathname === chapterHref(ch);
                     return (
                       <li key={ch.id}>
                         <Link
-                          href={`/vietnam/${ch.id}`}
+                          href={chapterHref(ch)}
                           aria-current={here ? 'page' : undefined}
                           className="grid grid-cols-[1.5rem_minmax(0,1fr)] text-sm leading-snug text-ink hover:text-brand aria-[current=page]:text-brand"
                         >
@@ -161,6 +173,19 @@ export default function Header() {
           </p>
         </div>
       </div>
+      )}
     </header>
+  );
+}
+
+/** "Vietnam War" on wide screens, "Vietnam" on phones, so the header fits. */
+function ShortName({ name }: { name: string }) {
+  const [first, ...rest] = name.split(' ');
+  if (!rest.length) return <>{name}</>;
+  return (
+    <>
+      {first}
+      <span className="hidden sm:inline">&nbsp;{rest.join(' ')}</span>
+    </>
   );
 }

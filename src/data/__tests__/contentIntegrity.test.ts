@@ -1,22 +1,26 @@
 import { describe, expect, it } from 'vitest';
-import { CHAPTER_COUNT, CHAPTER_PARTS, VIETNAM_CHAPTERS, getAdjacentChapters } from '@/data/vietnam/chapters';
-import { ALL_CHAPTERS_STUDY_DATA } from '@/data/vietnam/studyData';
-import { CITATION_REGISTRY } from '@/data/vietnam/sourceRegistry';
-import { TURNING_POINTS } from '@/data/vietnam/studyGuide';
+import { CHAPTER_COUNT, VIETNAM_CHAPTERS, getAdjacentChapters } from '@/data/vietnam/chapters';
+import { UNITS, unitParts } from '@/data/units';
+import { STUDY_DATA as ALL_CHAPTERS_STUDY_DATA } from '@/data/site/study';
+import { CITATION_REGISTRY } from '@/data/site/sources';
 import { isVerbatimQuotation } from '@/lib/citations';
 import { fleschKincaidGrade } from '@/lib/readability';
 import fs from 'fs';
 import path from 'path';
-import { IMAGE_REGISTRY, RIGHTS_LABEL } from '@/data/vietnam/images';
-import { LOOK_CLOSER } from '@/data/vietnam/lookCloser';
+import { IMAGE_REGISTRY, RIGHTS_LABEL } from '@/data/site/images';
+import { LOOK_CLOSER } from '@/data/site/lookCloser';
+
+/** Every chapter on the site, from every unit. */
+const ALL_CHAPTERS = UNITS.flatMap((u) => u.chapters);
 
 describe('chapters', () => {
   it('have unique ids and contiguous numbers starting at 1', () => {
-    const ids = VIETNAM_CHAPTERS.map((c) => c.id);
+    const ids = ALL_CHAPTERS.map((c) => c.id);
     expect(new Set(ids).size).toBe(ids.length);
-    expect(VIETNAM_CHAPTERS.map((c) => c.number)).toEqual(
-      Array.from({ length: CHAPTER_COUNT }, (_, i) => i + 1)
-    );
+    for (const unit of UNITS) {
+      expect(unit.chapters.map((c) => c.number), unit.id).toEqual(Array.from({ length: unit.chapters.length }, (_, i) => i + 1));
+    }
+    expect(VIETNAM_CHAPTERS.length).toBe(CHAPTER_COUNT);
   });
 
   it('link to adjacent chapters with no link past either end', () => {
@@ -26,7 +30,7 @@ describe('chapters', () => {
   });
 
   it('quote personal stories only from verified verbatim quotations', () => {
-    for (const chapter of VIETNAM_CHAPTERS) {
+    for (const chapter of ALL_CHAPTERS) {
       const id = chapter.personalStory?.quoteCitationId;
       if (!id) continue;
       const citation = CITATION_REGISTRY[id];
@@ -36,7 +40,7 @@ describe('chapters', () => {
   });
 
   it('each have study data', () => {
-    for (const chapter of VIETNAM_CHAPTERS) {
+    for (const chapter of ALL_CHAPTERS) {
       expect(ALL_CHAPTERS_STUDY_DATA[chapter.id], chapter.id).toBeDefined();
       expect(ALL_CHAPTERS_STUDY_DATA[chapter.id].chapterId).toBe(chapter.id);
     }
@@ -61,13 +65,15 @@ describe('quiz questions', () => {
 
 describe('study guide turning points', () => {
   it('link to existing chapters', () => {
-    const ids = new Set(VIETNAM_CHAPTERS.map((c) => c.id));
-    for (const tp of TURNING_POINTS) expect(ids, tp.event).toContain(tp.chapterId);
+    for (const unit of UNITS) {
+      const ids = new Set(unit.chapters.map((c) => c.id));
+      for (const tp of unit.guide.turningPoints) expect(ids, tp.event).toContain(tp.chapterId);
+    }
   });
 });
 
 describe('layered chapter stories', () => {
-  const layered = VIETNAM_CHAPTERS.filter((c) => c.layout === 'layered');
+  const layered = ALL_CHAPTERS.filter((c) => c.layout === 'layered');
   const markers = (text: string) => [...text.matchAll(/\[\^([a-zA-Z0-9_-]+)\]/g)].map((m) => m[1]);
 
   it('exist for every chapter set to the layered layout', () => {
@@ -132,7 +138,7 @@ describe('layered chapter stories', () => {
 
 describe('landmark quotes', () => {
   it('cite a verified verbatim quotation whose text matches exactly', () => {
-    for (const chapter of VIETNAM_CHAPTERS) {
+    for (const chapter of ALL_CHAPTERS) {
       const moment = chapter.landmarkMoment;
       if (!moment?.quoteCitationId) continue;
       const citation = CITATION_REGISTRY[moment.quoteCitationId];
@@ -143,7 +149,7 @@ describe('landmark quotes', () => {
 });
 
 describe('quiz answer patterns', () => {
-  const questions = VIETNAM_CHAPTERS.flatMap((c) => ALL_CHAPTERS_STUDY_DATA[c.id].quiz);
+  const questions = ALL_CHAPTERS.flatMap((c) => ALL_CHAPTERS_STUDY_DATA[c.id].quiz);
 
   it('have four distinct options and a valid answer', () => {
     for (const q of questions) {
@@ -177,7 +183,7 @@ describe('layered story reading level', () => {
   };
 
   it('stays at a high-school reading level', () => {
-    for (const chapter of VIETNAM_CHAPTERS.filter((c) => c.layout === 'layered')) {
+    for (const chapter of ALL_CHAPTERS.filter((c) => c.layout === 'layered')) {
       const beats = chapter.story!.beats;
       expect(fleschKincaidGrade(beats.flatMap(storyText).join(' ')), chapter.id).toBeLessThanOrEqual(10.5);
       for (const beat of beats) {
@@ -188,12 +194,12 @@ describe('layered story reading level', () => {
 });
 
 describe('image registry', () => {
-  const dir = path.resolve(__dirname, '../../../public/images/vietnam');
+  const imagesRoot = path.resolve(__dirname, '../../../public/images');
   const records = Object.entries(IMAGE_REGISTRY);
 
   it.each(records)('%s has a file, a description and a traceable source', (key, image) => {
     expect(image.id).toBe(key);
-    expect(fs.existsSync(path.join(dir, image.file)), image.file).toBe(true);
+    expect(fs.existsSync(path.join(imagesRoot, image.dir, image.file)), image.file).toBe(true);
     expect(image.width).toBeGreaterThan(0);
     expect(image.height).toBeGreaterThan(0);
     expect(image.alt.length).toBeGreaterThanOrEqual(20);
@@ -206,14 +212,17 @@ describe('image registry', () => {
   });
 
   it('has no image file without a registry entry', () => {
-    const registered = new Set(records.map(([, image]) => image.file));
-    const orphans = fs.readdirSync(dir).filter((file) => !registered.has(file));
+    const registered = new Set(records.map(([, image]) => `${image.dir}/${image.file}`));
+    const dirs = new Set(records.map(([, image]) => image.dir));
+    const orphans = [...dirs].flatMap((dir) =>
+      fs.readdirSync(path.join(imagesRoot, dir)).map((file) => `${dir}/${file}`).filter((file) => !registered.has(file))
+    );
     expect(orphans).toEqual([]);
   });
 
   it('is the only source of images used by chapters, flashcards and quizzes', () => {
     const used: string[] = [];
-    for (const chapter of VIETNAM_CHAPTERS) {
+    for (const chapter of ALL_CHAPTERS) {
       if (chapter.leadImageId) used.push(chapter.leadImageId);
       used.push(...(chapter.galleryImageIds ?? []));
       for (const beat of chapter.story?.beats ?? []) {
@@ -230,7 +239,7 @@ describe('image registry', () => {
   });
 
   it('gives every chapter a lead image', () => {
-    for (const chapter of VIETNAM_CHAPTERS) expect(chapter.leadImageId, chapter.id).toBeTruthy();
+    for (const chapter of ALL_CHAPTERS) expect(chapter.leadImageId, chapter.id).toBeTruthy();
   });
 });
 
@@ -256,7 +265,7 @@ function shortStudyText(chapterId: string): string[] {
 
 describe('plain wording', () => {
   it('keeps jargon out of chapter titles, summaries and study text', () => {
-    for (const chapter of VIETNAM_CHAPTERS) {
+    for (const chapter of ALL_CHAPTERS) {
       const texts = [
         chapter.title,
         chapter.subtitle,
@@ -274,7 +283,7 @@ describe('plain wording', () => {
 
   it('keeps the first things a student reads at grade 11 or below', () => {
     const tooHard: string[] = [];
-    for (const chapter of VIETNAM_CHAPTERS) {
+    for (const chapter of ALL_CHAPTERS) {
       const s = ALL_CHAPTERS_STUDY_DATA[chapter.id];
       const parts = {
         summary: chapter.summary,
@@ -291,7 +300,7 @@ describe('plain wording', () => {
   });
 
   it('writes chapter and module titles without ampersands or colon subtitles', () => {
-    for (const chapter of VIETNAM_CHAPTERS) {
+    for (const chapter of ALL_CHAPTERS) {
       for (const title of [chapter.title, chapter.interactiveModule?.title ?? '']) {
         expect(title.includes('&'), `${chapter.id}: ${title}`).toBe(false);
         expect(title.includes(':'), `${chapter.id}: ${title}`).toBe(false);
@@ -319,13 +328,15 @@ describe('look closer details', () => {
 
 describe('editorial design rules', () => {
   it('puts every chapter in exactly one part, in order', () => {
-    const ids = CHAPTER_PARTS.flatMap((p) => p.chapters.map((c) => c.id));
-    expect(ids).toEqual(VIETNAM_CHAPTERS.map((c) => c.id));
-    for (const part of CHAPTER_PARTS) expect(part.chapters.length, part.title).toBeGreaterThan(0);
+    for (const unit of UNITS) {
+      const parts = unitParts(unit);
+      expect(parts.flatMap((p) => p.chapters.map((c) => c.id)), unit.id).toEqual(unit.chapters.map((c) => c.id));
+      for (const part of parts) expect(part.chapters.length, part.title).toBeGreaterThan(0);
+    }
   });
 
   it('shows a featured document only for a verified verbatim quotation', () => {
-    for (const chapter of VIETNAM_CHAPTERS) {
+    for (const chapter of ALL_CHAPTERS) {
       const doc = chapter.featuredDocument;
       if (!doc) continue;
       const citation = CITATION_REGISTRY[doc.citationId];
@@ -336,7 +347,7 @@ describe('editorial design rules', () => {
   });
 
   it('gives every story paragraph its own heading when a chapter has headings', () => {
-    for (const chapter of VIETNAM_CHAPTERS) {
+    for (const chapter of ALL_CHAPTERS) {
       const sections = chapter.whatHappened.sections;
       if (!sections) continue;
       expect(sections.length, chapter.id).toBe(chapter.whatHappened.narrative.length);
@@ -345,7 +356,7 @@ describe('editorial design rules', () => {
   });
 
   it('keeps the story text free of raw markdown and em dashes', () => {
-    for (const chapter of VIETNAM_CHAPTERS) {
+    for (const chapter of ALL_CHAPTERS) {
       for (const p of chapter.whatHappened.narrative) {
         expect(p.includes('**'), chapter.id).toBe(false);
         if (chapter.layout !== 'layered') expect(p.includes('—'), `${chapter.id}: ${p.slice(0, 60)}`).toBe(false);
@@ -361,14 +372,16 @@ describe('editorial design rules', () => {
     const verified = Object.values(CITATION_REGISTRY)
       .filter(isVerbatimQuotation)
       .map((c) => c.exactQuotation as string);
-    const dataDir = path.resolve(__dirname, '../vietnam');
-    const files = [
-      ...fs.readdirSync(path.join(dataDir, 'chapters')).map((f) => path.join(dataDir, 'chapters', f)),
-      ...fs.readdirSync(path.join(dataDir, 'study')).map((f) => path.join(dataDir, 'study', f)),
-      path.join(dataDir, 'studyGuide.ts'),
-      path.join(dataDir, 'timeline.ts'),
-      path.join(dataDir, 'arguments.ts'),
-    ];
+    const files = UNITS.flatMap((unit) => {
+      const dataDir = path.resolve(__dirname, '..', unit.id);
+      return [
+        ...fs.readdirSync(path.join(dataDir, 'chapters')).map((f) => path.join(dataDir, 'chapters', f)),
+        ...fs.readdirSync(path.join(dataDir, 'study')).map((f) => path.join(dataDir, 'study', f)),
+        ...['studyGuide.ts', 'timeline.ts', 'arguments.ts', 'unit.ts', 'images.ts']
+          .map((f) => path.join(dataDir, f))
+          .filter((f) => fs.existsSync(f)),
+      ];
+    });
     const unverified: string[] = [];
     for (const file of files) {
       for (const line of fs.readFileSync(file, 'utf8').split('\n')) {
@@ -383,7 +396,7 @@ describe('editorial design rules', () => {
   });
 
   it('uses no HTML entities or straight quotes in chapter text', () => {
-    for (const chapter of VIETNAM_CHAPTERS) {
+    for (const chapter of ALL_CHAPTERS) {
       const text = JSON.stringify(chapter);
       expect(/&[a-z]+;/.test(text), chapter.id).toBe(false);
     }

@@ -1,8 +1,8 @@
-import { ChapterData } from '@/types/vietnam';
+import { ChapterFile } from '@/types/vietnam';
 import { PRIMARY_DOCUMENTS } from '../sources';
 import { CITATION_REGISTRY } from '../sourceRegistry';
 
-const chapter: ChapterData = {
+const chapter: ChapterFile = {
   id: 'nixon-and-vietnamization',
   number: 8,
   timeframe: '1969–1972',

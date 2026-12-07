@@ -1,0 +1,7 @@
+// Study data (big question, takeaways, key terms, quiz) for every chapter on the site, by chapter id.
+import type { ChapterStudyData } from '@/types/study';
+import { ALL_CHAPTERS_STUDY_DATA as VIETNAM_STUDY } from '@/data/vietnam/studyData';
+import { WATERGATE_STUDY_DATA } from '@/data/watergate/studyData';
+import { mergeById } from './merge';
+
+export const STUDY_DATA: Record<string, ChapterStudyData> = mergeById('chapter study', [VIETNAM_STUDY, WATERGATE_STUDY_DATA]);

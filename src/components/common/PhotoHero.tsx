@@ -1,7 +1,7 @@
 import React from 'react';
 import { imageSrc } from '@/components/common/Figure';
-import { IMAGE_REGISTRY, RIGHTS_LABEL } from '@/data/vietnam/images';
-import type { HeroPhoto } from '@/data/vietnam/heroes';
+import { IMAGE_REGISTRY, RIGHTS_LABEL } from '@/data/site/images';
+import type { HeroPhoto } from '@/data/site/heroes';
 
 /**
  * A full-width archive photo with the page title over it, and the photo's
@@ -25,7 +25,7 @@ export default function PhotoHero({
       <div className="relative overflow-hidden bg-navy">
         {/* eslint-disable-next-line @next/next/no-img-element -- static export: files are served as-is from /public */}
         <img
-          src={imageSrc(image.file)}
+          src={imageSrc(image)}
           alt={image.alt}
           fetchPriority="high"
           className="hero-zoom absolute inset-0 h-full w-full object-cover"

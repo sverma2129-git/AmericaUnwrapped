@@ -1,13 +1,13 @@
 import React from 'react';
 import Link from 'next/link';
-import { getChapter } from '@/data/vietnam/chapters';
-import { WRITING_PRACTICE } from '@/data/vietnam/studyGuide';
+import type { WritingPrompt } from '@/types/studyGuide';
+import type { ChapterLink } from './TurningPointsTimeline';
 
 /**
  * Paragraph-length writing practice for regular classes. The sample answer starts
  * closed so the student writes first and then compares.
  */
-export default function WritingPractice() {
+export default function WritingPractice({ prompts }: { prompts: (WritingPrompt & { chapter: ChapterLink })[] }) {
   return (
     <div>
       <h3 className="font-display text-lg font-bold text-navy">Short answers</h3>
@@ -15,14 +15,14 @@ export default function WritingPractice() {
         Write a paragraph, then compare it with the sample.
       </p>
       <ol className="mt-5 grid gap-4 md:grid-cols-2">
-        {WRITING_PRACTICE.map((item) => {
-          const chapter = getChapter(item.chapterId);
+        {prompts.map((item) => {
+          const { chapter } = item;
           return (
             <li key={item.question} className="rounded-sm border border-rule bg-surface p-5">
               <p className="font-display text-base font-semibold leading-snug text-ink">{item.question}</p>
               {chapter && (
                 <p className="mt-1 text-sm">
-                  <Link href={`/vietnam/${chapter.id}`} className="text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-brand">
+                  <Link href={chapter.href} className="text-ink-muted underline decoration-rule-strong underline-offset-4 hover:text-brand">
                     Chapter {chapter.number}: {chapter.title}
                   </Link>
                 </p>

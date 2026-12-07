@@ -1,5 +1,5 @@
 import { ChapterCitation, SourceClassificationType, VerificationCategory } from '@/types/vietnam';
-import { CITATION_REGISTRY } from '@/data/vietnam/sourceRegistry';
+import { CITATION_REGISTRY } from '@/data/site/sources';
 
 export const CANONICAL_SOURCE_TYPES: ReadonlySet<string> = new Set<SourceClassificationType>([
   'PRIMARY_SOURCE',

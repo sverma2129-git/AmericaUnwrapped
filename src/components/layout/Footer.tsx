@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { CHAPTER_COUNT, VIETNAM_CHAPTERS } from '@/data/vietnam/chapters';
+import { UNITS, chapterCount, chapterHref, studyGuideHref, unitHref } from '@/data/units';
 import ReportMistakeLink from '@/components/common/ReportMistakeLink';
 
 const linkClass = 'text-ink-muted hover:text-brand';
@@ -15,17 +15,21 @@ export default function Footer() {
             </Link>
           </div>
 
-          <nav aria-labelledby="footer-vietnam">
-            <h2 id="footer-vietnam" className="text-sm font-bold text-ink">
-              The Vietnam War
-            </h2>
-            <ul className="mt-3 space-y-2 text-sm">
-              <li><Link href="/vietnam" className={linkClass}>All {CHAPTER_COUNT} chapters</Link></li>
-              <li><Link href={`/vietnam/${VIETNAM_CHAPTERS[0].id}`} className={linkClass}>Start at Chapter 1</Link></li>
-              <li><Link href="/vietnam/study-guide" className={linkClass}>Study guide</Link></li>
-              <li><Link href="/vietnam/presidents-desk" className={linkClass}>The President’s desk</Link></li>
-            </ul>
-          </nav>
+          {UNITS.map((unit) => (
+            <nav key={unit.id} aria-labelledby={`footer-${unit.id}`}>
+              <h2 id={`footer-${unit.id}`} className="text-sm font-bold text-ink">
+                {unit.title}
+              </h2>
+              <ul className="mt-3 space-y-2 text-sm">
+                <li><Link href={unitHref(unit.id)} className={linkClass}>{unit.chapters.length === 1 ? 'The chapter' : `All ${chapterCount(unit.chapters.length)}`}</Link></li>
+                <li><Link href={chapterHref(unit.chapters[0])} className={linkClass}>Start at Chapter 1</Link></li>
+                <li><Link href={studyGuideHref(unit.id)} className={linkClass}>Study guide</Link></li>
+                {unit.simulation && (
+                  <li><Link href={unit.simulation.href} className={linkClass}>{unit.simulation.label}</Link></li>
+                )}
+              </ul>
+            </nav>
+          ))}
 
           <nav aria-labelledby="footer-site">
             <h2 id="footer-site" className="text-sm font-bold text-ink">

@@ -1,8 +1,8 @@
 import React from 'react';
 import CopyLinkButton from '@/components/common/CopyLinkButton';
 import type { ChapterData } from '@/types/vietnam';
-import { ALL_CHAPTERS_STUDY_DATA } from '@/data/vietnam/studyData';
-import { getAdjacentChapters } from '@/data/vietnam/chapters';
+import type { ChapterStudyData } from '@/types/study';
+import type { ChapterPlace } from '@/data/units';
 import CitedParagraph from '@/components/common/CitedParagraph';
 import CitationMarker from '@/components/common/CitationMarker';
 import DocumentFacsimile from '@/components/common/DocumentFacsimile';
@@ -23,13 +23,13 @@ import { EvidenceLocker, HistoriansDisagree } from './EvidenceParts';
 import Figure from '@/components/common/Figure';
 import PhotoHero from '@/components/common/PhotoHero';
 import ChapterInfobox from '../ChapterInfobox';
-import { CHAPTER_HEROES } from '@/data/vietnam/heroes';
-import { LOOK_CLOSER } from '@/data/vietnam/lookCloser';
+import { CHAPTER_HEROES } from '@/data/site/heroes';
+import { LOOK_CLOSER } from '@/data/site/lookCloser';
 
 interface LayeredChapterProps {
   chapter: ChapterData;
-  nextChapterId?: string;
-  nextChapterTitle?: string;
+  study?: ChapterStudyData;
+  place: ChapterPlace;
 }
 
 
@@ -38,8 +38,7 @@ interface LayeredChapterProps {
  * with the standard chapter; the story itself is told in short parts with maps
  * and timelines that change as you scroll.
  */
-export default function LayeredChapter({ chapter }: LayeredChapterProps) {
-  const study = ALL_CHAPTERS_STUDY_DATA[chapter.id];
+export default function LayeredChapter({ chapter, study, place }: LayeredChapterProps) {
   const story = chapter.story;
   const beats = story?.beats ?? [];
   const questions = new Map(study?.quiz.map((q) => [q.id, q]));
@@ -83,7 +82,7 @@ export default function LayeredChapter({ chapter }: LayeredChapterProps) {
             <CopyLinkButton className="mt-5" />
           </div>
           <div className="mt-8 lg:mt-1">
-            <ChapterInfobox chapter={chapter} />
+            <ChapterInfobox chapter={chapter} study={study} place={place} />
           </div>
         </div>
 
@@ -175,8 +174,8 @@ export default function LayeredChapter({ chapter }: LayeredChapterProps) {
               </Disclosure>
             )}
 
-            <Disclosure title="How each side saw it" detail="Washington and Hanoi">
-              <DualPerspectiveViewer washington={chapter.washington} hanoi={chapter.hanoi} />
+            <Disclosure title="How each side saw it" detail={(chapter.sideLabels ?? ['Washington', 'Hanoi']).join(' and ')}>
+              <DualPerspectiveViewer washington={chapter.washington} hanoi={chapter.hanoi} labels={chapter.sideLabels} />
             </Disclosure>
 
             {chapter.primaryDocuments.length > 0 && (
@@ -237,7 +236,7 @@ export default function LayeredChapter({ chapter }: LayeredChapterProps) {
           {study && (
             <div className="mt-12">
               <ChapterStudy
-                chapter={{ id: chapter.id, number: chapter.number, title: chapter.title }}
+                chapter={{ unit: chapter.unit, id: chapter.id, number: chapter.number, title: chapter.title }}
                 takeaways={[]}
                 keyTerms={study.briefing.keyTerms}
                 quiz={study.quiz ?? []}
@@ -248,7 +247,7 @@ export default function LayeredChapter({ chapter }: LayeredChapterProps) {
         </section>
 
         <section aria-label="Next chapter" className="mt-20">
-          <NextChapterCard next={getAdjacentChapters(chapter).next} />
+          <NextChapterCard next={place.next} studyHref={place.studyHref} />
           <p className="mt-6 text-sm text-ink-muted">
             <ReportMistakeLink className="underline decoration-rule-strong underline-offset-4 hover:text-brand">
               Found a mistake in this chapter? Tell us.

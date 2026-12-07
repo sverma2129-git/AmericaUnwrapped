@@ -1,33 +1,8 @@
 // Static content for the /vietnam/study-guide cheat sheet and DBQ outlines.
 
-export interface PresidencySummary {
-  id: string;
-  name: string;
-  doctrine: string;
-  keyActions: string;
-  turningPoint: string;
-  examPitfall: string;
-}
+import type { DbqPrompt, PastExamQuestion, PresidencySummary, TurningPoint, WritingPrompt } from '@/types/studyGuide';
 
-export interface TurningPoint {
-  date: string;
-  event: string;
-  significance: string;
-  chapterId: string;
-  /** The presidency the event falls under (an id from PRESIDENCIES). */
-  presidencyId: string;
-  /** Rendered with emphasis as a landmark exam topic. */
-  highlight?: boolean;
-}
-
-export interface DbqPrompt {
-  number: number;
-  theme: string;
-  prompt: string;
-  thesis: string;
-  evidence: string[];
-  commonErrors: string[];
-}
+export type { DbqPrompt, PastExamQuestion, PresidencySummary, TurningPoint, WritingPrompt };
 
 export const PRESIDENCIES: PresidencySummary[] = [
   {
@@ -171,7 +146,7 @@ export const TURNING_POINTS: TurningPoint[] = [
 ];
 
 /** Short written answers for regular U.S. History classes: a paragraph each. */
-export const WRITING_PRACTICE: { question: string; chapterId: string; include: string[]; sample: string }[] = [
+export const WRITING_PRACTICE: WritingPrompt[] = [
   {
     question: 'Why did the United States get involved in Vietnam?',
     chapterId: 'french-indochina-dien-bien-phu',
@@ -286,12 +261,6 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
  * keeps exams older than three years in AP Classroom for teachers, so the
  * original wording could not be checked against a public official file.
  */
-export interface PastExamQuestion {
-  exam: string;
-  question: string;
-  summary: string;
-}
-
 export const PAST_AP_QUESTIONS: PastExamQuestion[] = [
   {
     exam: '2008 AP U.S. History Exam',

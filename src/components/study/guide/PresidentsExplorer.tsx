@@ -1,11 +1,8 @@
 'use client';
 
 import React, { useRef, useState } from 'react';
-import type { PresidencySummary } from '@/data/vietnam/studyGuide';
+import type { PresidencySummary } from '@/types/studyGuide';
 import { splitPresidencyName } from '@/lib/study';
-
-const UNIT_START = 1945;
-const UNIT_END = 1975;
 
 /**
  * The five presidencies on one proportional 1945–1975 bar. Each segment is a
@@ -13,7 +10,15 @@ const UNIT_END = 1975;
  * choosing it opens what the president did, the turning point and the
  * mistake students make about him.
  */
-export default function PresidentsExplorer({ presidencies }: { presidencies: PresidencySummary[] }) {
+export default function PresidentsExplorer({
+  presidencies,
+  from: UNIT_START,
+  to: UNIT_END,
+}: {
+  presidencies: PresidencySummary[];
+  from: number;
+  to: number;
+}) {
   const [activeId, setActiveId] = useState(presidencies[0]?.id);
   const tabRefs = useRef<Record<string, HTMLButtonElement | null>>({});
   const rows = presidencies.map((p) => ({ ...p, ...splitPresidencyName(p.name) }));
@@ -33,7 +38,7 @@ export default function PresidentsExplorer({ presidencies }: { presidencies: Pre
 
   return (
     <div>
-      <div role="tablist" aria-label="Presidents, 1945 to 1975" className="flex flex-col md:flex-row md:items-stretch gap-px md:gap-1">
+      <div role="tablist" aria-label={`Presidents, ${UNIT_START} to ${UNIT_END}`} className="flex flex-col md:flex-row md:items-stretch gap-px md:gap-1">
         {rows.map((r, i) => {
           const selected = r.id === active.id;
           const years = Math.max(r.end - r.start, 0.7);

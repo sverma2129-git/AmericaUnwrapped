@@ -2,7 +2,8 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { CHAPTER_PARTS, VIETNAM_CHAPTERS } from '@/data/vietnam/chapters';
+import type { PartRef } from '@/data/units';
+import { chapterHref } from '@/lib/unitPaths';
 import { useReadChapters } from '@/lib/readingProgress';
 import { Thumb } from '@/components/common/Figure';
 
@@ -16,10 +17,11 @@ export function PeriodBadge({ children }: { children: React.ReactNode; tone?: 'p
  * of the story and how much of each the student has read; below it, each part
  * gets a divider and a row of chapter cards with photo, period and progress.
  */
-export default function ContentsGrid() {
+export default function ContentsGrid({ parts }: { parts: PartRef[] }) {
   const read = useReadChapters();
-  const readCount = VIETNAM_CHAPTERS.filter((c) => read.includes(c.id)).length;
-  const nextUp = VIETNAM_CHAPTERS.find((c) => !read.includes(c.id));
+  const chapters = parts.flatMap((p) => p.chapters);
+  const readCount = chapters.filter((c) => read.includes(c.id)).length;
+  const nextUp = chapters.find((c) => !read.includes(c.id));
 
   return (
     <div>
@@ -27,19 +29,23 @@ export default function ContentsGrid() {
       <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
         {readCount > 0 && (
           <p className="text-sm text-ink-muted" aria-live="polite">
-            You’ve read {readCount} of {VIETNAM_CHAPTERS.length} chapters.
+            You’ve read {readCount} of {chapters.length} chapters.
           </p>
         )}
         {readCount > 0 && nextUp && (
-          <Link href={`/vietnam/${nextUp.id}`} className="rounded-sm bg-brand px-4 py-2 text-sm font-semibold text-white hover:bg-brand-hover">
+          <Link href={chapterHref(nextUp)} className="rounded-sm bg-brand px-4 py-2 text-sm font-semibold text-white hover:bg-brand-hover">
             Continue with Chapter {nextUp.number}
           </Link>
         )}
       </div>
 
       {/* The rail: one segment per part, one notch per chapter */}
-      <ol aria-label="The four parts of the story" className="mt-5 grid grid-cols-4 gap-1.5">
-        {CHAPTER_PARTS.map((part) => (
+      <ol
+        aria-label="The parts of the story"
+        className="mt-5 grid gap-1.5"
+        style={{ gridTemplateColumns: `repeat(${parts.length}, minmax(0, 1fr))` }}
+      >
+        {parts.map((part) => (
           <li key={part.number}>
             <a href={`#part-${part.number}`} className="group block">
               <span className="flex gap-0.5" aria-hidden="true">
@@ -56,7 +62,7 @@ export default function ContentsGrid() {
 
       {/* Parts and chapter cards */}
       <div className="mt-14 space-y-14">
-        {CHAPTER_PARTS.map((part) => (
+        {parts.map((part) => (
           <section key={part.number} id={`part-${part.number}`} aria-labelledby={`part-title-${part.number}`}>
             <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1 border-t border-rule-strong pt-4">
               <h3 id={`part-title-${part.number}`} className="font-display text-xl font-bold text-navy">
@@ -70,7 +76,7 @@ export default function ContentsGrid() {
                 return (
                   <li key={ch.id}>
                     <Link
-                      href={`/vietnam/${ch.id}`}
+                      href={chapterHref(ch)}
                       className="zoom-photo group flex h-full flex-col"
                     >
                       {ch.leadImageId && (
