@@ -2,8 +2,9 @@
 import type { ChapterCitation, SourceRegistryEntry } from '@/types/vietnam';
 import * as vietnam from '@/data/vietnam/sourceRegistry';
 import * as watergate from '@/data/watergate/sourceRegistry';
+import * as reagan from '@/data/reagan/sourceRegistry';
 import { mergeById } from './merge';
 
-export const SOURCE_REGISTRY: SourceRegistryEntry[] = [...vietnam.SOURCE_REGISTRY, ...watergate.SOURCE_REGISTRY];
+export const SOURCE_REGISTRY: SourceRegistryEntry[] = [...vietnam.SOURCE_REGISTRY, ...watergate.SOURCE_REGISTRY, ...reagan.SOURCE_REGISTRY];
 
-export const CITATION_REGISTRY: Record<string, ChapterCitation> = mergeById('citation', [vietnam.CITATION_REGISTRY, watergate.CITATION_REGISTRY]);
+export const CITATION_REGISTRY: Record<string, ChapterCitation> = mergeById('citation', [vietnam.CITATION_REGISTRY, watergate.CITATION_REGISTRY, reagan.CITATION_REGISTRY]);

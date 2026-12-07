@@ -4,11 +4,12 @@ import type { ChapterData } from '@/types/vietnam';
 import type { UnitContent } from '@/types/unit';
 import { VIETNAM_UNIT } from '@/data/vietnam/unit';
 import { WATERGATE_UNIT } from '@/data/watergate/unit';
+import { REAGAN_UNIT } from '@/data/reagan/unit';
 import { STUDY_DATA } from '@/data/site/study';
 import { chapterCount, chapterHref, studyGuideHref, unitHref } from '@/lib/unitPaths';
 
 /** Every live unit, in the order of the history they cover. */
-export const UNITS: UnitContent[] = [VIETNAM_UNIT, WATERGATE_UNIT];
+export const UNITS: UnitContent[] = [VIETNAM_UNIT, WATERGATE_UNIT, REAGAN_UNIT];
 
 /** The span of American history the site will cover, for the timeline on the home page. */
 export const SITE_SPAN = { from: 1776, to: 2001 };

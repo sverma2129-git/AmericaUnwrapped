@@ -37,7 +37,7 @@ export default function StartHere({ counts }: { counts: Counts }) {
     },
     { need: 'Memorize the vocabulary', what: `${counts.terms} flashcards you can shuffle and sort`, href: '#flashcards' },
     {
-      need: 'Learn the whole war',
+      need: 'Learn the whole story',
       what: `The presidents, then ${counts.turningPoints} turning points in order`,
       href: '#presidents',
     },

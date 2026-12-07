@@ -2,6 +2,7 @@
 // id; each unit keeps its own registry and folder under public/images.
 import { IMAGE_REGISTRY as VIETNAM_IMAGES, type ImageRecord } from '@/data/vietnam/images';
 import { IMAGE_REGISTRY as WATERGATE_IMAGES } from '@/data/watergate/images';
+import { IMAGE_REGISTRY as REAGAN_IMAGES } from '@/data/reagan/images';
 import { mergeById } from './merge';
 
 export { RIGHTS_LABEL } from '@/data/vietnam/images';
@@ -19,4 +20,5 @@ function inFolder(dir: string, registry: Record<string, ImageRecord>): Record<st
 export const IMAGE_REGISTRY: Record<string, SiteImage> = mergeById('image', [
   inFolder('vietnam', VIETNAM_IMAGES),
   inFolder('watergate', WATERGATE_IMAGES),
+  inFolder('reagan', REAGAN_IMAGES),
 ]);

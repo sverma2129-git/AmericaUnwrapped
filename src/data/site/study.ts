@@ -2,6 +2,7 @@
 import type { ChapterStudyData } from '@/types/study';
 import { ALL_CHAPTERS_STUDY_DATA as VIETNAM_STUDY } from '@/data/vietnam/studyData';
 import { WATERGATE_STUDY_DATA } from '@/data/watergate/studyData';
+import { REAGAN_STUDY_DATA } from '@/data/reagan/studyData';
 import { mergeById } from './merge';
 
-export const STUDY_DATA: Record<string, ChapterStudyData> = mergeById('chapter study', [VIETNAM_STUDY, WATERGATE_STUDY_DATA]);
+export const STUDY_DATA: Record<string, ChapterStudyData> = mergeById('chapter study', [VIETNAM_STUDY, WATERGATE_STUDY_DATA, REAGAN_STUDY_DATA]);

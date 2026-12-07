@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 # America Unwrapped
 
-Digital history publication for high-school U.S. History and APUSH students (currently two units: the Vietnam War, 1945–1975, and Watergate and the 1970s, 1972–1981, each with chapters and a study guide). Next.js 16 (App Router), React 19, Tailwind 4, TypeScript. Deployed as a static export to GitHub Pages: https://sverma2129-git.github.io/AmericaUnwrapped/ (page URLs have no trailing slash).
+Digital history publication for high-school U.S. History and APUSH students (currently three units: the Vietnam War, 1945–1975; Watergate and the 1970s, 1972–1981; and Reagan and the end of the Cold War, 1981–1991; each with chapters and a study guide). Next.js 16 (App Router), React 19, Tailwind 4, TypeScript. Deployed as a static export to GitHub Pages: https://sverma2129-git.github.io/AmericaUnwrapped/ (page URLs have no trailing slash).
 
 ## Commands
 
@@ -19,7 +19,7 @@ Digital history publication for high-school U.S. History and APUSH students (cur
 
 ## Architecture
 
-- **Units.** Each unit defines a `UnitContent` (`src/types/unit.ts`) in `src/data/<unit>/unit.ts` and is listed in `UNITS` in `src/data/units.ts`, which also holds the cross-unit lookups (`unitParts`, `chapterPlace`, `unitNav`). The pages are shared: `src/components/unit/{UnitPage,ChapterPage,StudyGuidePage}.tsx`; each unit's route files under `src/app/<unit>/` are thin wrappers. Chapter ids, image ids and citation ids must be unique across the site: `src/data/site/` merges every unit's registries, and components read from there. Build addresses with `src/lib/unitPaths.ts` (`chapterHref` etc.), never by hand. `src/data/units.ts` is for server code; client components get unit data as props. A unit's images live in `public/images/<unit>/`.
+- **Units.** Each unit defines a `UnitContent` (`src/types/unit.ts`) in `src/data/<unit>/unit.ts` and is listed in `UNITS` in `src/data/units.ts`, which also holds the cross-unit lookups (`unitParts`, `chapterPlace`, `unitNav`). The pages are shared: `src/components/unit/{UnitPage,ChapterPage,StudyGuidePage}.tsx`; each unit's route files under `src/app/<unit>/` are thin wrappers. Chapter ids, image ids and citation ids must be unique across the site: `src/data/site/` merges every unit's registries, and components read from there. Build addresses with `src/lib/unitPaths.ts` (`chapterHref` etc.), never by hand. `src/data/units.ts` is for server code; client components get unit data as props. A unit's images live in `public/images/<unit>/`, and each needs small (320px) and medium (800px) copies in `public/images/thumbs/{sm,md}/`.
 - **Routes** (`src/app/`): `/`, `/about`, `/vietnam` (unit page and chapter index), `/vietnam/[slug]` (one static page per chapter via `generateStaticParams`), `/vietnam/study-guide`. `/vietnam-war` is a legacy meta-refresh redirect.
 - **Two chapter layouts.** `src/app/vietnam/[slug]/page.tsx` renders `layered/LayeredChapter` when a chapter has `layout: 'layered'` and a `story` (scrollytelling beats, currently Chapters 1 and 4), otherwise `ChapterContent` (the standard layout: short version, narrative, sources, practice).
 - **Data is the content.** Each chapter has three files, aggregated by top-level files that must stay thin:
