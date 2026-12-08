@@ -1,0 +1,25 @@
+import { TimelineEventItem } from '@/types/vietnam';
+
+export const CIVIL_WAR_TIMELINE: TimelineEventItem[] = [
+  { id: 't-1845-texas', year: 1845, dateStr: 'December 1845', title: 'Texas becomes a state', summary: 'The annexation of Texas sharpens tension with Mexico.', theater: 'washington', chapterRef: 'cw-expansion' },
+  { id: 't-1846-war', year: 1846, dateStr: 'May 13, 1846', title: 'War with Mexico', summary: 'The United States declares war after fighting in disputed land.', theater: 'washington', chapterRef: 'cw-expansion' },
+  { id: 't-1848-treaty', year: 1848, dateStr: 'February 2, 1848', title: 'Treaty of Guadalupe Hidalgo', summary: 'Mexico gives up California and much of the Southwest.', theater: 'washington', chapterRef: 'cw-expansion' },
+  { id: 't-1850-compromise', year: 1850, dateStr: '1850', title: 'Compromise of 1850', summary: 'Congress admits California and passes a strict fugitive slave law.', theater: 'washington', chapterRef: 'cw-slavery-west' },
+  { id: 't-1854-kansas', year: 1854, dateStr: 'May 30, 1854', title: 'Kansas-Nebraska Act', summary: 'Settlers will decide about slavery, and fighting follows.', theater: 'washington', chapterRef: 'cw-slavery-west' },
+  { id: 't-1857-scott', year: 1857, dateStr: 'March 6, 1857', title: 'Dred Scott ruling', summary: 'The Supreme Court says Congress cannot ban slavery in a territory.', theater: 'washington', chapterRef: 'cw-slavery-west' },
+  { id: 't-1859-brown', year: 1859, dateStr: 'October 16, 1859', title: 'Harpers Ferry', summary: 'John Brown raids a federal arsenal.', theater: 'washington', chapterRef: 'cw-secession' },
+  { id: 't-1860-election', year: 1860, dateStr: 'November 1860', title: 'Lincoln wins', summary: 'A Republican takes the presidency.', theater: 'washington', chapterRef: 'cw-secession' },
+  { id: 't-1860-secession', year: 1860, dateStr: 'December 20, 1860', title: 'South Carolina secedes', summary: 'Six more states follow by spring.', theater: 'washington', chapterRef: 'cw-secession' },
+  { id: 't-1861-sumter', year: 1861, dateStr: 'April 12, 1861', title: 'Fort Sumter', summary: 'The Confederacy fires on the fort and the war begins.', theater: 'washington', chapterRef: 'cw-war-begins' },
+  { id: 't-1861-bull-run', year: 1861, dateStr: 'July 21, 1861', title: 'First Bull Run', summary: 'A Confederate win shows the war will be long.', theater: 'washington', chapterRef: 'cw-war-begins' },
+  { id: 't-1862-antietam', year: 1862, dateStr: 'September 17, 1862', title: 'Antietam', summary: 'One day of fighting ends Lee’s invasion of Maryland.', theater: 'washington', chapterRef: 'cw-war-begins' },
+  { id: 't-1863-emancipation', year: 1863, dateStr: 'January 1, 1863', title: 'Emancipation Proclamation', summary: 'People enslaved in rebel areas are declared free.', theater: 'washington', chapterRef: 'cw-emancipation' },
+  { id: 't-1863-colored-troops', year: 1863, dateStr: 'May 22, 1863', title: 'Colored Troops organized', summary: 'The War Department sets up Black regiments.', theater: 'washington', chapterRef: 'cw-emancipation' },
+  { id: 't-1863-gettysburg', year: 1863, dateStr: 'July 1–3, 1863', title: 'Gettysburg', summary: 'Lee’s second invasion of the North fails.', theater: 'washington', chapterRef: 'cw-turning-point' },
+  { id: 't-1863-vicksburg', year: 1863, dateStr: 'July 4, 1863', title: 'Vicksburg falls', summary: 'The Union gains the Mississippi River.', theater: 'washington', chapterRef: 'cw-turning-point' },
+  { id: 't-1863-address', year: 1863, dateStr: 'November 19, 1863', title: 'Gettysburg Address', summary: 'Lincoln ties the war to liberty and equality.', theater: 'washington', chapterRef: 'cw-turning-point' },
+  { id: 't-1864-atlanta', year: 1864, dateStr: 'September 2, 1864', title: 'Atlanta falls', summary: 'Sherman takes the city.', theater: 'washington', chapterRef: 'cw-victory' },
+  { id: 't-1865-appomattox', year: 1865, dateStr: 'April 9, 1865', title: 'Appomattox', summary: 'Lee surrenders to Grant.', theater: 'washington', chapterRef: 'cw-victory' },
+  { id: 't-1865-lincoln', year: 1865, dateStr: 'April 14, 1865', title: 'Lincoln is shot', summary: 'John Wilkes Booth attacks him at Ford’s Theatre.', theater: 'washington', chapterRef: 'cw-victory' },
+  { id: 't-1865-thirteenth', year: 1865, dateStr: 'December 6, 1865', title: '13th Amendment', summary: 'Slavery ends across the country.', theater: 'washington', chapterRef: 'cw-victory' },
+];

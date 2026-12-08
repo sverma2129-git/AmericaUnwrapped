@@ -28,6 +28,24 @@ const TICKS = [
   { year: 2001, wide: false },
 ];
 
+/** Room one unit's name needs on a phone, as a percentage of the timeline's width. */
+const LABEL_ROOM = 22;
+
+/** Units close enough that their names would collide share one label. */
+function labelGroups() {
+  const groups: { units: typeof UNITS; from: number; to: number }[] = [];
+  for (const unit of [...UNITS].sort((a, b) => a.from - b.from)) {
+    const last = groups.at(-1);
+    if (last && (at(unit.from) + at(unit.to)) / 2 - (at(last.from) + at(last.to)) / 2 < LABEL_ROOM) {
+      last.units.push(unit);
+      last.to = Math.max(last.to, unit.to);
+    } else {
+      groups.push({ units: [unit], from: unit.from, to: unit.to });
+    }
+  }
+  return groups;
+}
+
 export default function HomePage() {
   return (
     <div className="mx-auto max-w-6xl px-4 pb-24 pt-14 sm:px-6 sm:pt-20 lg:px-8">
@@ -63,14 +81,31 @@ export default function HomePage() {
               key={u.id}
               href={unitHref(u.id)}
               aria-label={`${u.title}, ${u.from} to ${u.to}`}
-              className="group absolute top-5 h-4 rounded-sm bg-brand hover:bg-brand-hover"
+              className="absolute top-5 h-4 rounded-sm border-x border-paper bg-brand hover:bg-brand-hover"
               style={{ left: `${at(u.from)}%`, width: `${at(u.to) - at(u.from)}%` }}
-            >
-              <span className="absolute bottom-full left-1/2 mb-1.5 -translate-x-1/2 whitespace-nowrap text-sm font-semibold text-brand">
-                {u.title.replace(/^The /, '')}
-              </span>
-            </Link>
+            />
           ))}
+          {labelGroups().map((g, index) => {
+            const middle = (at(g.from) + at(g.to)) / 2;
+            // A label near the right end lines up with the end of its bars instead of centering.
+            const nearEnd = middle > 100 - LABEL_ROOM;
+            return (
+              <p
+                key={g.from}
+                className={`absolute bottom-full whitespace-nowrap text-sm font-semibold text-brand ${index % 2 ? 'mb-1 sm:-mb-4' : '-mb-4'} ${nearEnd ? '' : '-translate-x-1/2'}`}
+                style={nearEnd ? { right: `${100 - at(g.to)}%` } : { left: `${middle}%` }}
+              >
+                {g.units.map((u, i) => (
+                  <React.Fragment key={u.id}>
+                    {i > 0 && ', '}
+                    <Link href={unitHref(u.id)} className="hover:underline">
+                      {u.shortTitle}
+                    </Link>
+                  </React.Fragment>
+                ))}
+              </p>
+            );
+          })}
         </div>
       </section>
 
