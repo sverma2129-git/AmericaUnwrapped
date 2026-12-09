@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcivil-war\u002F[slug]","\u002Freagan\u002F[slug]","\u002Freconstruction\u002F[slug]","\u002Fvietnam\u002F[slug]","\u002Fwatergate\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
