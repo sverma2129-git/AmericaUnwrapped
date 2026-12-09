@@ -9,7 +9,7 @@ const chapter: ChapterFile = {
   title: 'The Reagan revolution begins',
   subtitle: 'A new plan, a shooting, a strike and a tax cut in one year',
   summary:
-    'Ronald Reagan took office in January 1981 and said government was the problem. He asked Congress to cut taxes and spending. In March he was shot and survived. In August he fired striking air traffic controllers and signed a large tax cut. In one year, he changed what Americans expected from Washington.',
+    'Ronald Reagan took office in January 1981 and said government was the problem. He asked Congress to cut taxes and spending. In March he was shot and survived. In August he fired striking air traffic controllers and signed a large tax cut. In one year, he made tax cuts the center of his plan and showed he would not back down from a union.',
   isLandmark: true,
   layout: 'layered',
   sideLabels: ['The White House', 'Critics'],

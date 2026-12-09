@@ -1,0 +1,121 @@
+import { ChapterStudyData } from '@/types/study';
+
+export const FARMING_STUDY_DATA: ChapterStudyData = {
+  chapterId: 'west-farming',
+  bigQuestion: 'Why did farmers feel cheated?',
+  whyItMatters: 'Farm protest set up the politics of the 1890s.',
+  whatYouWillLearn: ['What made Plains farming hard.', 'Why prices and debt mattered.', 'How farmers organized.'],
+  briefing: {
+    summary: 'Plains farmers broke thick sod and faced drought and pests. Barbed wire and dryland methods helped. Farm prices fell sharply between 1870 and 1890. In 1877 the Supreme Court let Illinois limit grain storage charges. By 1890 the Southern Alliance claimed over a million members.',
+    examTakeaways: [
+      'The land: sod, drought and pests.',
+      'The squeeze: falling prices and debt.',
+      'The response: Alliances and calls for regulation.',
+    ],
+    keyTerms: [
+      {
+        id: 'we-sod',
+        term: 'Sod house',
+        imageId: 'sod-house-family',
+        definition: 'A house built from blocks of grassy soil.',
+        significance: 'Wood was scarce on the Plains.',
+        examTip: 'Use it to show how settlers adapted.',
+      },
+      {
+        id: 'we-dryland',
+        term: 'Dryland farming',
+        definition: 'Farming that saves moisture in dry country.',
+        significance: 'It helped some farms survive.',
+        examTip: 'It did not end the risk of drought.',
+      },
+      {
+        id: 'we-alliance',
+        term: 'Farmers’ Alliance',
+        definition: 'A farmers’ organization of the 1880s.',
+        significance: 'It gave farmers a shared voice.',
+        examTip: 'It led toward the Populists.',
+      },
+      {
+        id: 'we-munn',
+        term: 'Munn v. Illinois',
+        imageId: 'grange-print',
+        definition: 'The 1877 ruling letting a state limit warehouse charges.',
+        significance: 'It supported regulation.',
+        examTip: 'Link it to Granger laws.',
+      },
+    ],
+  },
+  quiz: [
+    {
+      id: 'we7-q1',
+      question: 'What did homesteaders have to do before planting?',
+      options: [
+        'Pay a yearly rent to a Native nation',
+        'Break the thick prairie sod',
+        'Clear a dense pine forest by hand',
+        'Build a canal to the Pacific',
+      ],
+      correctIndex: 1,
+      rationale: 'The sod was tough to turn.',
+      citationRef: 'we7-1',
+    },
+    {
+      id: 'we7-q2',
+      question: 'What does dryland farming try to save?',
+      options: ['Moisture in the soil', 'The seed money of eastern banks', 'Firewood', 'Space on freight trains'],
+      correctIndex: 0,
+      rationale: 'Water was scarce.',
+      citationRef: 'we7-2',
+    },
+    {
+      id: 'we7-q3',
+      question: 'What happened to farm prices from 1870 to 1890?',
+      options: [
+        'They doubled',
+        'They stayed exactly the same for twenty years',
+        'They fell sharply',
+        'They were fixed by the Constitution',
+      ],
+      correctIndex: 2,
+      rationale: 'The index dropped from 112 to 71.',
+      citationRef: 'we7-4',
+    },
+    {
+      id: 'we7-q4',
+      question: 'What did Munn v. Illinois allow?',
+      options: [
+        'Railroads to take any farm they wanted',
+        'Farmers to print their own money',
+        'The army to run all warehouses',
+        'A state to limit warehouse charges',
+      ],
+      correctIndex: 3,
+      rationale: 'The Court upheld the law.',
+      citationRef: 'we7-5',
+    },
+    {
+      id: 'we7-q5',
+      question: 'Why did farmers form Alliances?',
+      options: [
+        'To sell their land to miners',
+        'To act together on shared problems',
+        'To end public schooling',
+        'To stop all use of barbed wire',
+      ],
+      correctIndex: 1,
+      rationale: 'Organizing gave them strength.',
+      citationRef: 'we7-4',
+    },
+  ],
+  flashcards: [
+    {
+      id: 'we7-fc1',
+      term: 'Sod',
+      definition: 'Soil held together by thick grass roots.',
+      significance: 'It had to be broken before planting.',
+    },
+    { id: 'we7-fc2', term: 'Debt', definition: 'Money owed.', significance: 'Falling prices made it harder to repay.' },
+    { id: 'we7-fc3', term: 'Regulate', definition: 'To set rules for a business.', significance: 'Farmers asked states to do this.' },
+    { id: 'we7-fc4', term: '1877', definition: 'The year of Munn v. Illinois.', significance: 'It was also the year Reconstruction ended.' },
+  ],
+};

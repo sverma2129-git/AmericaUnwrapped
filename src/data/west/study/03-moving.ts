@@ -1,0 +1,112 @@
+import { ChapterStudyData } from '@/types/study';
+
+export const MOVING_STUDY_DATA: ChapterStudyData = {
+  chapterId: 'west-moving',
+  bigQuestion: 'What pulled people west?',
+  whyItMatters: 'Government land and rail laws shaped who moved and who profited.',
+  whatYouWillLearn: ['What the Homestead Act offered.', 'Why Exodusters moved.', 'How mining became big business.'],
+  briefing: {
+    summary: 'The 1862 Homestead Act offered 160 acres for a small fee and five years of living there. Congress also backed a Pacific railroad, finished in 1869. Black Southerners moved to Kansas, many in 1879. Silver drew miners to Nevada, where large companies took control.',
+    examTakeaways: [
+      'The land: 160 acres under the Homestead Act.',
+      'The rails: land grants and bonds, finished in 1869.',
+      'The pattern: rushes turned into company business.',
+    ],
+    keyTerms: [
+      {
+        id: 'we-homestead',
+        term: 'Homestead Act',
+        imageId: 'sod-house-family',
+        definition: 'The 1862 law offering public land to settlers.',
+        significance: 'It drew many families west.',
+        examTip: 'Pair it with the Pacific Railway Act.',
+      },
+      {
+        id: 'we-railway-act',
+        term: 'Pacific Railway Act',
+        definition: 'The 1862 law backing a railroad to the Pacific.',
+        significance: 'It gave land and bonds to companies.',
+        examTip: 'A key example of federal aid to business.',
+      },
+      {
+        id: 'we-exodusters',
+        term: 'Exodusters',
+        imageId: 'nicodemus-town',
+        definition: 'Black Southerners who moved to Kansas around 1879.',
+        significance: 'They sought land and safety.',
+        examTip: 'Link them to the end of Reconstruction.',
+      },
+      {
+        id: 'we-comstock',
+        term: 'Comstock Lode',
+        imageId: 'comstock-town',
+        definition: 'A great silver strike in Nevada.',
+        significance: 'It drew a rush and then large companies.',
+        examTip: 'Use it for the mining boom pattern.',
+      },
+    ],
+  },
+  quiz: [
+    {
+      id: 'we3-q1',
+      question: 'What did a homesteader have to do to keep the land?',
+      options: [
+        'Serve in the army for five years in the West',
+        'Live on it for five years',
+        'Pay its full market price in gold',
+        'Build a railroad station on it',
+      ],
+      correctIndex: 1,
+      rationale: 'Residence was required.',
+      citationRef: 'we3-1',
+    },
+    {
+      id: 'we3-q2',
+      question: 'How did Congress help build the Pacific railroad?',
+      options: [
+        'With land grants and bonds',
+        'By drafting soldiers to lay all the track',
+        'By banning other railroads',
+        'By selling shares to foreign kings only',
+      ],
+      correctIndex: 0,
+      rationale: 'The 1862 law gave both.',
+      citationRef: 'we3-2',
+    },
+    {
+      id: 'we3-q3',
+      question: 'Where did many Exodusters go?',
+      options: ['Oregon', 'The far north of New England', 'Kansas', 'The islands of the Caribbean'],
+      correctIndex: 2,
+      rationale: 'Kansas was the main goal.',
+      citationRef: 'we3-4',
+    },
+    {
+      id: 'we3-q4',
+      question: 'Why were they called Exodusters?',
+      options: [
+        'They worked as dusters in large hotels',
+        'They came from a town named Exodus',
+        'They left dust behind their wagons',
+        'After the Exodus in the Bible',
+      ],
+      correctIndex: 3,
+      rationale: 'The name recalls a flight to freedom.',
+      citationRef: 'we3-4',
+    },
+    {
+      id: 'we3-q5',
+      question: 'Who came to control the Comstock mines?',
+      options: ['Single miners with pans', 'Bankers and large companies', 'The Sioux nation', 'Homesteaders from Kansas'],
+      correctIndex: 1,
+      rationale: 'Deep mining took large sums.',
+      citationRef: 'we3-5',
+    },
+  ],
+  flashcards: [
+    { id: 'we3-fc1', term: 'Public land', definition: 'Land owned by the government.', significance: 'The Homestead Act gave it to settlers.' },
+    { id: 'we3-fc2', term: 'Bond', definition: 'A promise to repay borrowed money.', significance: 'Bonds helped pay for the railroad.' },
+    { id: 'we3-fc3', term: 'Nicodemus', definition: 'A Black settlement in Kansas.', significance: 'It grew until the railroad passed it by.' },
+    { id: 'we3-fc4', term: 'Boomtown', definition: 'A town that grows very fast.', significance: 'Mining strikes made many.' },
+  ],
+};

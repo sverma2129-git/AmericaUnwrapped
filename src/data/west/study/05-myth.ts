@@ -1,0 +1,127 @@
+import { ChapterStudyData } from '@/types/study';
+
+export const MYTH_STUDY_DATA: ChapterStudyData = {
+  chapterId: 'west-myth',
+  bigQuestion: 'How did the West become a legend?',
+  whyItMatters: 'The legend still shapes how people picture American history.',
+  whatYouWillLearn: ['How the West was pictured.', 'What Turner argued.', 'What the legend left out.'],
+  briefing: {
+    summary: 'Twain told comic western tales in 1872. Bierstadt painted grand, idealized views. Buffalo Bill opened his Wild West show in 1883. In 1893 Turner argued that the frontier had shaped American character and democracy. Later historians noted whom he left out.',
+    examTakeaways: [
+      'The image: books, paintings and shows.',
+      'The theory: Turner’s frontier thesis of 1893.',
+      'The limit: many peoples were missing from the story.',
+    ],
+    keyTerms: [
+      {
+        id: 'we-frontier',
+        term: 'Frontier',
+        definition: 'The edge of settlement, as Americans then described it.',
+        significance: 'Turner built a theory on it.',
+        examTip: 'Note that others already lived beyond it.',
+      },
+      {
+        id: 'we-turner',
+        term: 'Frontier thesis',
+        imageId: 'frederick-turner',
+        definition: 'Turner’s claim that the frontier shaped the nation.',
+        significance: 'It guided historians for years.',
+        examTip: 'Know one criticism.',
+      },
+      {
+        id: 'we-wild-west',
+        term: 'Wild West show',
+        imageId: 'wild-west-poster',
+        definition: 'A traveling show of riding, shooting and mock battles.',
+        significance: 'It spread the legend widely.',
+        examTip: 'Buffalo Bill’s began in 1883.',
+      },
+      {
+        id: 'we-bierstadt',
+        term: 'Albert Bierstadt',
+        imageId: 'bierstadt-rockies',
+        definition: 'A painter of grand western scenes.',
+        significance: 'His work shaped how the land was pictured.',
+        examTip: 'His views were idealized.',
+      },
+    ],
+  },
+  quiz: [
+    {
+      id: 'we5-q1',
+      question: 'What was Roughing It?',
+      options: [
+        'A government report on western railroads',
+        'Twain’s comic account of the West',
+        'A painting of the Rocky Mountains',
+        'A traveling show with horses',
+      ],
+      correctIndex: 1,
+      rationale: 'It was published in 1872.',
+      citationRef: 'we5-1',
+    },
+    {
+      id: 'we5-q2',
+      question: 'How did Bierstadt’s paintings show the wilderness?',
+      options: [
+        'In an idealized way',
+        'As crowded with factories and smoke',
+        'As a flat and empty desert only',
+        'Without any mountains',
+      ],
+      correctIndex: 0,
+      rationale: 'A museum describes the view as idealistic.',
+      citationRef: 'we5-2',
+    },
+    {
+      id: 'we5-q3',
+      question: 'What did Buffalo Bill’s show include?',
+      options: [
+        'Lectures on tariffs',
+        'Classical music by a full orchestra',
+        'Mock battles and stagecoach attacks',
+        'Demonstrations of new factory machines',
+      ],
+      correctIndex: 2,
+      rationale: 'Action drew the crowds.',
+      citationRef: 'we5-3',
+    },
+    {
+      id: 'we5-q4',
+      question: 'What did Turner say the frontier shaped?',
+      options: [
+        'The weather of the Great Plains',
+        'The price of wheat in Europe',
+        'The laws of China',
+        'American character and democracy',
+      ],
+      correctIndex: 3,
+      rationale: 'That is the heart of his thesis.',
+      citationRef: 'we5-4',
+    },
+    {
+      id: 'we5-q5',
+      question: 'What did Turner say in 1893 about the frontier?',
+      options: ['It would last forever', 'It had gone', 'It had never existed at all', 'It had moved to Africa'],
+      correctIndex: 1,
+      rationale: 'He said its going closed a period.',
+      citationRef: 'WE10',
+    },
+  ],
+  flashcards: [
+    {
+      id: 'we5-fc1',
+      term: 'Buffalo Bill',
+      definition: 'The show name of William Cody.',
+      significance: 'He turned western life into entertainment.',
+    },
+    { id: 'we5-fc2', term: '1893', definition: 'The year of Turner’s paper.', significance: 'He read it in Chicago.' },
+    {
+      id: 'we5-fc3',
+      term: 'Idealize',
+      definition: 'To show something as better than it is.',
+      significance: 'Many western paintings did this.',
+    },
+    { id: 'we5-fc4', term: 'Census', definition: 'An official count of people.', significance: 'Turner started from a census statement.' },
+  ],
+};

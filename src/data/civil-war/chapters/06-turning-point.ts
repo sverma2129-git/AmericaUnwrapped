@@ -9,7 +9,7 @@ const chapter: ChapterFile = {
   title: 'Gettysburg, Vicksburg and the home front',
   subtitle: 'Two Union victories, a draft that set off riots and a short speech',
   summary:
-    'In July 1863, the Union won at Gettysburg and took Vicksburg on the Mississippi River. At home, the war changed daily life. A draft set off deadly riots in New York. Women took on new work, including care for the wounded. That November, Lincoln spoke at Gettysburg about what the war meant.',
+    'In July 1863, the Union won at Gettysburg and took Vicksburg on the Mississippi River. A draft set off deadly riots in New York. Women took on new work, including care for the wounded. That November, Lincoln spoke at Gettysburg about what the war meant.',
   layout: 'layered',
   sideLabels: ['The battlefield', 'The home front'],
   story: {

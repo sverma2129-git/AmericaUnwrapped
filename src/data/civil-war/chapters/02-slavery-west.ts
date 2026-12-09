@@ -105,7 +105,7 @@ const chapter: ChapterFile = {
         },
         {
           label: 'The split was too deep',
-          claim: 'The two sides disagreed on a basic question of human freedom, so no law could settle it.',
+          claim: 'The two sides disagreed on whether people could be owned, so no law could settle it.',
           evidence: ['Douglass showed that for enslaved people nothing had been settled.[^CW07]', 'The Court ruled that Congress could not even ban slavery in a territory.[^cw2-4]'],
         },
       ],

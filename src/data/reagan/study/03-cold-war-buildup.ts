@@ -3,7 +3,7 @@ import { ChapterStudyData } from '@/types/study';
 export const BUILDUP_STUDY_DATA: ChapterStudyData = {
   chapterId: 'reagan-cold-war-buildup',
   bigQuestion: 'Did a hard line make the world safer?',
-  whyItMatters: 'Reagan’s first term raised the stakes of the Cold War. Knowing that low point helps explain how fast things changed later.',
+  whyItMatters: 'Reagan’s first term raised the stakes of the Cold War. Relations with the Soviets sank to their lowest point in years, which is why the thaw that began in 1985 stood out.',
   whatYouWillLearn: [
     'Why Reagan called the Soviet Union an evil empire.',
     'What the Strategic Defense Initiative was.',

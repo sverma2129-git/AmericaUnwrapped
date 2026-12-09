@@ -1,0 +1,120 @@
+import { ChapterStudyData } from '@/types/study';
+
+export const TRIBES_STUDY_DATA: ChapterStudyData = {
+  chapterId: 'west-tribes',
+  bigQuestion: 'What did expansion cost Native nations?',
+  whyItMatters: 'Two events anchor this chapter: the Dawes Act of 1887 and the killing of more than 250 Lakotas at Wounded Knee in 1890.',
+  whatYouWillLearn: ['How war and the loss of bison hit the Plains.', 'What the Dawes Act did.', 'How Native people held on.'],
+  briefing: {
+    summary: 'Soldiers massacred a village at Sand Creek in 1864. The bison were nearly wiped out. Gold in the Black Hills broke a treaty and led to war. The Dawes Act of 1887 divided tribal land. In 1890 soldiers killed more than 250 Lakotas at Wounded Knee.',
+    examTakeaways: [
+      'The force: war, massacre and the loss of the bison.',
+      'The policy: the Dawes Act and boarding schools.',
+      'The survival: many kept their cultures and identities.',
+    ],
+    keyTerms: [
+      {
+        id: 'we-dawes',
+        term: 'Dawes Act',
+        definition: 'The 1887 law dividing tribal land into plots.',
+        significance: 'It led to large land loss.',
+        examTip: 'It aimed at assimilation.',
+      },
+      {
+        id: 'we-assimilation',
+        term: 'Assimilation',
+        imageId: 'carlisle-students',
+        definition: 'Making a group take on another group’s ways.',
+        significance: 'It guided federal Indian policy.',
+        examTip: 'Boarding schools are the key example.',
+      },
+      {
+        id: 'we-wounded-knee',
+        term: 'Wounded Knee',
+        definition: 'The 1890 massacre of Lakotas in South Dakota.',
+        significance: 'It is often seen as the end of the Plains wars.',
+        examTip: 'Link it to fear of the Ghost Dance.',
+      },
+      {
+        id: 'we-bighorn',
+        term: 'Little Bighorn',
+        definition: 'The 1876 Native victory over Custer.',
+        significance: 'It brought a harsh army response.',
+        examTip: 'Victory did not stop the loss of land.',
+      },
+    ],
+  },
+  quiz: [
+    {
+      id: 'we6-q1',
+      question: 'What happened at Sand Creek in 1864?',
+      options: [
+        'A treaty gave the tribes more hunting land',
+        'Volunteers massacred Cheyennes and Arapahos',
+        'Gold miners built the first town in Colorado',
+        'The army signed a lasting peace',
+      ],
+      correctIndex: 1,
+      rationale: 'Most victims were women, children and elders.',
+      citationRef: 'we6-1',
+    },
+    {
+      id: 'we6-q2',
+      question: 'What broke the 1868 treaty in the Black Hills?',
+      options: [
+        'Miners rushing for gold',
+        'A new canal dug by the Sioux nation',
+        'The end of the railroads',
+        'A decision by China',
+      ],
+      correctIndex: 0,
+      rationale: 'Miners moved onto the land.',
+      citationRef: 'we6-3',
+    },
+    {
+      id: 'we6-q3',
+      question: 'What were the Nez Perce trying to reach in 1877?',
+      options: ['Mexico City', 'The coast of California by ship', 'Canada', 'Washington, to run for Congress'],
+      correctIndex: 2,
+      rationale: 'They headed north.',
+      citationRef: 'we6-4',
+    },
+    {
+      id: 'we6-q4',
+      question: 'What did the Dawes Act do?',
+      options: [
+        'Returned all taken land to the tribes',
+        'Banned settlers from reservations',
+        'Created the first national parks',
+        'Split tribal land into individual plots',
+      ],
+      correctIndex: 3,
+      rationale: 'Allotment was its core.',
+      citationRef: 'we6-5',
+    },
+    {
+      id: 'we6-q5',
+      question: 'What did boarding schools forbid?',
+      options: ['Learning to read', 'Native languages and religions', 'Farm and trade classes', 'Wearing shoes'],
+      correctIndex: 1,
+      rationale: 'They aimed to erase Native ways.',
+      citationRef: 'we6-6',
+    },
+  ],
+  flashcards: [
+    { id: 'we6-fc1', term: 'Allotment', definition: 'Giving out land in individual plots.', significance: 'The Dawes Act used it.' },
+    {
+      id: 'we6-fc2',
+      term: 'Ghost Dance',
+      definition: 'A religious movement hoping for a renewed world.',
+      significance: 'Officials wrongly saw it as a war dance.',
+    },
+    { id: 'we6-fc3', term: 'Chief Joseph', definition: 'A Nez Perce leader.', significance: 'He surrendered in 1877.' },
+    {
+      id: 'we6-fc4',
+      term: 'Bison',
+      definition: 'The large animal many Plains nations relied on.',
+      significance: 'Its near destruction ended a way of life.',
+    },
+  ],
+};

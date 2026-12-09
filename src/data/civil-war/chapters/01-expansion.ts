@@ -9,7 +9,7 @@ const chapter: ChapterFile = {
   title: 'Expansion and the war with Mexico',
   subtitle: 'The country grew to the Pacific and reopened the fight over slavery',
   summary:
-    'In the 1840s, many Americans wanted the country to reach the Pacific. The United States took in Texas, then fought Mexico. The peace treaty of 1848 gave the United States a huge stretch of land. That raised a hard question. Would slavery be allowed there?',
+    'In the 1840s, many Americans wanted the country to reach the Pacific. The United States took in Texas, then fought Mexico. The peace treaty of 1848 gave the United States a huge stretch of land. Would slavery be allowed there?',
   layout: 'layered',
   sideLabels: ['The United States', 'Mexico and critics'],
   story: {

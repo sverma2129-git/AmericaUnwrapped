@@ -63,7 +63,7 @@ export const WRITING_PRACTICE: WritingPrompt[] = [
     chapterId: 'reagan-iran-contra',
     include: ['The Boland Amendment', 'Arms to Iran and money to the contras', 'Reagan’s March 1987 admission'],
     sample:
-      'Officials sold weapons to Iran to try to free hostages, and some money went to the contras despite a ban by Congress. In March 1987, Reagan said the facts showed arms had been traded for hostages. It tested the limits on presidential power.',
+      'Officials sold weapons to Iran to try to free hostages, and some money went to the contras despite a ban by Congress. In March 1987, Reagan said the facts showed arms had been traded for hostages. Congress had banned the aid, so it tested whether a president could keep it going anyway.',
   },
   {
     question: 'How did the Cold War change from 1985 to 1991?',

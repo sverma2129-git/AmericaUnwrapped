@@ -1,0 +1,130 @@
+import { ChapterStudyData } from '@/types/study';
+
+export const PEOPLES_STUDY_DATA: ChapterStudyData = {
+  chapterId: 'west-peoples',
+  bigQuestion: 'Who already lived in the West?',
+  whyItMatters: 'The fight over western land was a fight with people who were already there.',
+  whatYouWillLearn: ['Who lived in the West.', 'What two treaties promised.', 'How land changed hands.'],
+  briefing: {
+    summary: 'Native nations lived across the West in many ways. In 1848 the United States took in land from Mexico and promised to protect the people there. Californios lost much land. Hispanos in New Mexico stayed the majority and protested. In 1868 a treaty set land aside for the Sioux.',
+    examTakeaways: [
+      'The people: Native nations, Californios and Hispanos.',
+      'The promise: treaties protected land on paper.',
+      'The pattern: newcomers, courts and costs took land anyway.',
+    ],
+    keyTerms: [
+      {
+        id: 'we-guadalupe',
+        term: 'Treaty of Guadalupe Hidalgo',
+        definition: 'The 1848 treaty that ended the war with Mexico.',
+        significance: 'It moved the border and made new promises.',
+        examTip: 'Use it for the origin of Mexican American citizenship.',
+      },
+      {
+        id: 'we-californios',
+        term: 'Californios',
+        definition: 'Spanish-speaking people who lived in California under Mexico.',
+        significance: 'Many lost land after 1848.',
+        examTip: 'Pair them with Hispanos in New Mexico.',
+      },
+      {
+        id: 'we-reservation',
+        term: 'Reservation',
+        imageId: 'plains-village',
+        definition: 'Land set aside for a Native nation.',
+        significance: 'It limited where people could live and hunt.',
+        examTip: 'It was often shrunk later.',
+      },
+      {
+        id: 'we-fort-laramie',
+        term: 'Treaty of Fort Laramie',
+        definition: 'The 1868 treaty setting aside land for the Sioux.',
+        significance: 'Breaking it led to war.',
+        examTip: 'Link it to the Black Hills gold rush.',
+      },
+    ],
+  },
+  quiz: [
+    {
+      id: 'we1-q1',
+      question: 'How did many Plains groups live?',
+      options: [
+        'By working in textile mills and iron works',
+        'By hunting, farming and trading',
+        'By fishing in the Atlantic',
+        'By growing cotton with enslaved labor',
+      ],
+      correctIndex: 1,
+      rationale: 'Plains life took several forms.',
+      citationRef: 'we1-1',
+    },
+    {
+      id: 'we1-q2',
+      question: 'What did the 1848 treaty promise Mexicans who stayed?',
+      options: [
+        'A free homestead in Oregon',
+        'Passage back to Spain',
+        'Protection of liberty and property',
+        'An exemption from all American laws and taxes',
+      ],
+      correctIndex: 2,
+      rationale: 'Article IX says so.',
+      citationRef: 'WE01',
+    },
+    {
+      id: 'we1-q3',
+      question: 'Why did many Californios lose land?',
+      options: [
+        'Their claims were hard to prove',
+        'Congress banned farming in California',
+        'They all moved to New York',
+        'A flood covered the whole state',
+      ],
+      correctIndex: 0,
+      rationale: 'Proof was difficult and costly.',
+      citationRef: 'we1-2',
+    },
+    {
+      id: 'we1-q4',
+      question: 'What did Hispanos in New Mexico do about threats to shared land?',
+      options: [
+        'Sold it to the army',
+        'Asked Spain to send a fleet to take it back',
+        'Moved to China',
+        'Held protest meetings',
+      ],
+      correctIndex: 3,
+      rationale: 'Mass meetings were a common response.',
+      citationRef: 'we1-3',
+    },
+    {
+      id: 'we1-q5',
+      question: 'What did the 1868 treaty set land aside for?',
+      options: [
+        'The first national park in the country',
+        'The Sioux and other named nations',
+        'A railroad company and its stockholders',
+        'Freed families from the South',
+      ],
+      correctIndex: 1,
+      rationale: 'The land was for the named nations.',
+      citationRef: 'WE02',
+    },
+  ],
+  flashcards: [
+    { id: 'we1-fc1', term: 'Hispanos', definition: 'Spanish-speaking people of New Mexico.', significance: 'They stayed the majority there.' },
+    {
+      id: 'we1-fc2',
+      term: 'Squatter',
+      definition: 'A person who settles on land without owning it.',
+      significance: 'Squatters overran many Californio ranches.',
+    },
+    {
+      id: 'we1-fc3',
+      term: 'Black Hills',
+      definition: 'Hills in the Dakotas, sacred to the Lakota.',
+      significance: 'The 1868 treaty set them aside.',
+    },
+    { id: 'we1-fc4', term: 'Ceded land', definition: 'Land given up by treaty.', significance: 'Native nations and Mexico both ceded land.' },
+  ],
+};

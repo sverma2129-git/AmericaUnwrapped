@@ -10,7 +10,7 @@ const chapter: ChapterFile = {
   title: 'How historians argue about the war',
   subtitle: 'Was the war unwinnable, or lost at home? Historians answer differently, using different evidence.',
   summary:
-    'Fifty years after the war ended, historians and citizens still argue about why it happened, how it was fought, and what it means. There are three main schools of thought: Orthodox, Revisionist and Post-Revisionist. Vietnamese writers add voices of their own. Learning them shows how the same evidence can be read in different ways, and why no single account of the war is accepted by everyone.',
+    'Fifty years after the war ended, historians and citizens still argue over whether it was unwinnable or lost at home. There are three main schools of thought: Orthodox, Revisionist and Post-Revisionist. Vietnamese writers add voices of their own. Learning them shows how the same evidence can be read in different ways, and why no single account of the war is accepted by everyone.',
   whatHappened: {
     narrative: [
       'World War II left most Americans agreed on why it was fought and that it was right. Vietnam left them divided, and historians still disagree about it. Their arguments come from reading the same documents in different ways, from different views of what each army could do, and from different answers to one question: did the government in Saigon have its people’s support?',

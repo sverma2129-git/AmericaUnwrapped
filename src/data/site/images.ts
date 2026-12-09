@@ -5,6 +5,7 @@ import { IMAGE_REGISTRY as WATERGATE_IMAGES } from '@/data/watergate/images';
 import { IMAGE_REGISTRY as REAGAN_IMAGES } from '@/data/reagan/images';
 import { IMAGE_REGISTRY as CIVIL_WAR_IMAGES } from '@/data/civil-war/images';
 import { IMAGE_REGISTRY as RECONSTRUCTION_IMAGES } from '@/data/reconstruction/images';
+import { IMAGE_REGISTRY as WEST_IMAGES } from '@/data/west/images';
 import { mergeById } from './merge';
 
 export { RIGHTS_LABEL } from '@/data/vietnam/images';
@@ -25,4 +26,5 @@ export const IMAGE_REGISTRY: Record<string, SiteImage> = mergeById('image', [
   inFolder('reagan', REAGAN_IMAGES),
   inFolder('civil-war', CIVIL_WAR_IMAGES),
   inFolder('reconstruction', RECONSTRUCTION_IMAGES),
+  inFolder('west', WEST_IMAGES),
 ]);

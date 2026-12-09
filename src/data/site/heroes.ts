@@ -4,8 +4,9 @@ import { CHAPTER_HEROES as WATERGATE_HEROES } from '@/data/watergate/heroes';
 import { CHAPTER_HEROES as REAGAN_HEROES } from '@/data/reagan/heroes';
 import { CHAPTER_HEROES as CIVIL_WAR_HEROES } from '@/data/civil-war/heroes';
 import { CHAPTER_HEROES as RECONSTRUCTION_HEROES } from '@/data/reconstruction/heroes';
+import { CHAPTER_HEROES as WEST_HEROES } from '@/data/west/heroes';
 import { mergeById } from './merge';
 
 export type { HeroPhoto } from '@/data/vietnam/heroes';
 
-export const CHAPTER_HEROES: Record<string, HeroPhoto> = mergeById('chapter hero', [VIETNAM_HEROES, WATERGATE_HEROES, REAGAN_HEROES, CIVIL_WAR_HEROES, RECONSTRUCTION_HEROES]);
+export const CHAPTER_HEROES: Record<string, HeroPhoto> = mergeById('chapter hero', [VIETNAM_HEROES, WATERGATE_HEROES, REAGAN_HEROES, CIVIL_WAR_HEROES, RECONSTRUCTION_HEROES, WEST_HEROES]);

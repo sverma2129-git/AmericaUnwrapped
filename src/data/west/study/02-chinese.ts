@@ -1,0 +1,126 @@
+import { ChapterStudyData } from '@/types/study';
+
+export const CHINESE_STUDY_DATA: ChapterStudyData = {
+  chapterId: 'west-chinese',
+  bigQuestion: 'Who was allowed to belong?',
+  whyItMatters: 'Chinese exclusion was the first time a major law shut out workers by nationality.',
+  whatYouWillLearn: ['Why Chinese workers came.', 'Why hostility grew.', 'What the Exclusion Act did.'],
+  briefing: {
+    summary: 'Chinese workers came from the 1850s to mine, farm and build railroads. White workers often saw them as rivals. Congress banned Chinese laborers in 1882. White miners killed 28 Chinese at Rock Springs in 1885. In 1886 the Supreme Court ruled that a law could not be applied unequally.',
+    examTakeaways: [
+      'The work: Chinese crews helped build the first transcontinental line.',
+      'The law: the 1882 Exclusion Act barred laborers.',
+      'The court: Yick Wo protected equal treatment but left the ban in place.',
+    ],
+    keyTerms: [
+      {
+        id: 'we-exclusion',
+        term: 'Chinese Exclusion Act',
+        definition: 'The 1882 law barring Chinese laborers.',
+        significance: 'It was the first major limit on immigration.',
+        examTip: 'It lasted until 1943.',
+      },
+      {
+        id: 'we-yick-wo',
+        term: 'Yick Wo v. Hopkins',
+        definition: 'An 1886 ruling against unequal enforcement of a law.',
+        significance: 'It applied equal protection to noncitizens.',
+        examTip: 'Link it to the 14th Amendment.',
+      },
+      {
+        id: 'we-central-pacific',
+        term: 'Central Pacific',
+        imageId: 'chinese-railroad-workers',
+        definition: 'The railroad built east from California.',
+        significance: 'It relied heavily on Chinese workers.',
+        examTip: 'It met the Union Pacific in 1869.',
+      },
+      {
+        id: 'we-rock-springs',
+        term: 'Rock Springs Massacre',
+        imageId: 'rock-springs-1885',
+        definition: 'The 1885 attack on Chinese miners in Wyoming.',
+        significance: 'It shows how rivalry turned deadly.',
+        examTip: 'No one was charged.',
+      },
+    ],
+  },
+  quiz: [
+    {
+      id: 'we2-q1',
+      question: 'What work did Chinese migrants do in the West?',
+      options: [
+        'Only banking and law in large eastern cities',
+        'Mining, farming and railroad building',
+        'Serving as officers in the army',
+        'Running cotton mills in the South',
+      ],
+      correctIndex: 1,
+      rationale: 'They worked in several fields.',
+      citationRef: 'we2-1',
+    },
+    {
+      id: 'we2-q2',
+      question: 'About how many Chinese worked on the Central Pacific?',
+      options: ['About 12,000', 'About 120', 'About two million people from every province', 'Fewer than 20'],
+      correctIndex: 0,
+      rationale: 'The figure is about 12,000.',
+      citationRef: 'we2-2',
+    },
+    {
+      id: 'we2-q3',
+      question: 'What did the 1882 law do?',
+      options: [
+        'Gave Chinese migrants free homesteads in the West',
+        'Made Chinese the second official language',
+        'Sent soldiers to guard Chinese miners at work',
+        'Barred Chinese laborers from entering',
+      ],
+      correctIndex: 3,
+      rationale: 'It banned laborers for ten years at first.',
+      citationRef: 'we2-3',
+    },
+    {
+      id: 'we2-q4',
+      question: 'What happened after the Rock Springs killings?',
+      options: [
+        'The mine closed forever',
+        'The attackers were all sent to prison for life',
+        'No one was charged',
+        'Wyoming gave Chinese residents the vote',
+      ],
+      correctIndex: 2,
+      rationale: 'No charges were filed.',
+      citationRef: 'we2-2',
+    },
+    {
+      id: 'we2-q5',
+      question: 'What did the Court decide in Yick Wo?',
+      options: [
+        'Unequal enforcement broke equal protection',
+        'The Exclusion Act was unconstitutional',
+        'Chinese could not own businesses',
+        'States could set any rule they liked',
+      ],
+      correctIndex: 0,
+      rationale: 'It struck at unfair treatment.',
+      citationRef: 'WE05',
+    },
+  ],
+  flashcards: [
+    {
+      id: 'we2-fc1',
+      term: 'Immigrant',
+      definition: 'A person who moves to a country to live.',
+      significance: 'Chinese immigrants faced special limits.',
+    },
+    { id: 'we2-fc2', term: 'Rock Springs', definition: 'A Wyoming coal town.', significance: 'Site of the 1885 killings.' },
+    { id: 'we2-fc3', term: '1943', definition: 'The year the exclusion acts were repealed.', significance: 'China was then a wartime ally.' },
+    {
+      id: 'we2-fc4',
+      term: 'Equal protection',
+      definition: 'The 14th Amendment’s promise of fair treatment by law.',
+      significance: 'Yick Wo relied on it.',
+    },
+  ],
+};

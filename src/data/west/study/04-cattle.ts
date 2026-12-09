@@ -1,0 +1,110 @@
+import { ChapterStudyData } from '@/types/study';
+
+export const CATTLE_STUDY_DATA: ChapterStudyData = {
+  chapterId: 'west-cattle',
+  bigQuestion: 'Why did the open range rise and fall?',
+  whyItMatters: 'The cattle boom shows how markets and machines remade the West.',
+  whatYouWillLearn: ['Why the drives began.', 'Who the cowboys were.', 'Why the boom ended.'],
+  briefing: {
+    summary: 'Cheap Texas cattle and costly eastern beef started the long drives in 1866. Cowboys drove herds to railroads in Kansas. About one in four cowboys was Black. Barbed wire closed the range, a hard winter struck in 1886 and large ranches took over.',
+    examTakeaways: [
+      'The start: price gaps and railroads.',
+      'The workers: a mixed group, including many Black cowboys.',
+      'The end: barbed wire, weather and big ranches.',
+    ],
+    keyTerms: [
+      {
+        id: 'we-long-drive',
+        term: 'Long drive',
+        imageId: 'cowboy-herd',
+        definition: 'Moving cattle on foot to a railroad.',
+        significance: 'It linked Texas to eastern markets.',
+        examTip: 'It lasted about twenty years.',
+      },
+      {
+        id: 'we-open-range',
+        term: 'Open range',
+        definition: 'Unfenced grassland where herds grazed.',
+        significance: 'The cattle boom depended on it.',
+        examTip: 'Barbed wire closed it.',
+      },
+      {
+        id: 'we-cow-town',
+        term: 'Cattle town',
+        definition: 'A town where drives ended and cattle were shipped.',
+        significance: 'Abilene and Dodge City grew this way.',
+        examTip: 'Use it for new centers of business.',
+      },
+      {
+        id: 'we-barbed-wire',
+        term: 'Barbed wire',
+        definition: 'Twisted wire with sharp points, used for fences.',
+        significance: 'It ended the open range.',
+        examTip: 'It also helped farmers.',
+      },
+    ],
+  },
+  quiz: [
+    {
+      id: 'we4-q1',
+      question: 'Why did cattle drives begin after the war?',
+      options: [
+        'Texas banned the raising of cattle on farms',
+        'Cattle were cheap in Texas and costly in the East',
+        'The army ordered all herds moved to Canada',
+        'Eastern states had stopped eating beef',
+      ],
+      correctIndex: 1,
+      rationale: 'The price gap made the trip pay.',
+      citationRef: 'we4-1',
+    },
+    {
+      id: 'we4-q2',
+      question: 'Where did the Chisholm Trail lead?',
+      options: ['Abilene, Kansas', 'San Francisco and the Pacific coast', 'New Orleans', 'Chicago’s lakefront'],
+      correctIndex: 0,
+      rationale: 'Cattle met the trains there.',
+      citationRef: 'we4-2',
+    },
+    {
+      id: 'we4-q3',
+      question: 'About what share of cowboys was Black?',
+      options: ['One in a hundred', 'Almost none at all, say historians', 'Nine in ten', 'One in four'],
+      correctIndex: 3,
+      rationale: 'This is the estimate historians give.',
+      citationRef: 'we4-3',
+    },
+    {
+      id: 'we4-q4',
+      question: 'What did Joseph Glidden patent in 1874?',
+      options: ['A refrigerated railroad car for meat', 'A steam tractor', 'Barbed wire', 'A new breed of longhorn cattle'],
+      correctIndex: 2,
+      rationale: 'His design became very popular.',
+      citationRef: 'we4-4',
+    },
+    {
+      id: 'we4-q5',
+      question: 'What helped end the cattle boom?',
+      options: [
+        'A gold strike in Texas',
+        'The harsh winter of 1886–1887',
+        'A ban on railroads',
+        'The repeal of the Homestead Act',
+      ],
+      correctIndex: 1,
+      rationale: 'The weather hit herds hard.',
+      citationRef: 'we4-1',
+    },
+  ],
+  flashcards: [
+    { id: 'we4-fc1', term: 'Steer', definition: 'A male cattle raised for beef.', significance: 'Its price was far higher in the East.' },
+    {
+      id: 'we4-fc2',
+      term: 'Abilene',
+      definition: 'A Kansas town at the end of the Chisholm Trail.',
+      significance: 'Herds were loaded on trains there.',
+    },
+    { id: 'we4-fc3', term: 'Nat Love', definition: 'A Black cowboy who wrote about his life.', significance: 'His book appeared in 1907.' },
+    { id: 'we4-fc4', term: 'Ranch', definition: 'A large farm for raising livestock.', significance: 'Big ranches replaced open range.' },
+  ],
+};

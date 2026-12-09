@@ -9,7 +9,7 @@ const chapter: ChapterFile = {
   title: 'What freedom meant',
   subtitle: 'News of freedom, searches for family, schools and the hope for land',
   summary:
-    'The war ended in 1865, and about four million people were leaving slavery. They looked for lost family, opened schools and asked for land. Congress set up the Freedmen’s Bureau to help. The 13th Amendment ended slavery. What freedom would include was still an open question.',
+    'The war ended in 1865, and about four million people were leaving slavery. They looked for lost family, opened schools and asked for land. Congress set up the Freedmen’s Bureau to help. The 13th Amendment ended slavery. Whether freed people would get land, votes and citizenship was still undecided.',
   layout: 'layered',
   sideLabels: ['The government', 'Freed people'],
   story: {
