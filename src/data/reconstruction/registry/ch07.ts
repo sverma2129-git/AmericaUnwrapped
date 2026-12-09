@@ -1,0 +1,61 @@
+import { ChapterCitation, SourceRegistryEntry } from '@/types/vietnam';
+import { c, q, quote } from './helpers';
+
+// Reconstruction Chapter 7.
+
+const HAYES = 'https://avalon.law.yale.edu/19th_century/hayes.asp';
+const ELECTION = 'https://millercenter.org/president/hayes/campaigns-and-elections';
+const DOMESTIC = 'https://millercenter.org/president/hayes/domestic-affairs';
+const SLAUGHTER = 'https://www.law.cornell.edu/supremecourt/text/83/36';
+const RIGHTS75 = 'https://history.house.gov/Historical-Highlights/1851-1900/The-Civil-Rights-Act-of-1875/';
+const FOURTEENTH = 'https://www.archives.gov/milestone-documents/14th-amendment';
+const MILLER = 'Miller Center, University of Virginia';
+
+export const sources: SourceRegistryEntry[] = [
+  quote('RC21', 7, {
+    text: 'wipe out in our political affairs the color line and the distinction between North and South',
+    source: 'Inaugural Address',
+    who: 'President Rutherford B. Hayes',
+    institution: 'The Avalon Project, Yale Law School',
+    date: 'March 5, 1877',
+    url: HAYES,
+    locator: 'Section on the Southern states',
+    claim: 'Hayes promised a united country and equal treatment.',
+    limits: 'A promise in a speech, not a record of what happened.',
+  }),
+  quote('RC22', 7, {
+    text: 'white southerners soon broke their promises.',
+    source: 'Rutherford B. Hayes: Domestic Affairs',
+    who: MILLER,
+    institution: 'millercenter.org',
+    date: 'Page read December 8, 2026',
+    url: DOMESTIC,
+    locator: 'The end of Reconstruction',
+    type: 'REFERENCE_SOURCE',
+    claim: 'Pledges to protect Black rights did not hold.',
+    limits: 'A scholarly summary.',
+  }),
+  quote('RC23', 7, {
+    text: 'they effectively articulated arguments and offered dissenting opinions that would be the basis for change in the 20th century.',
+    source: '14th Amendment to the U.S. Constitution',
+    who: 'National Archives',
+    institution: 'National Archives, Milestone Documents',
+    date: 'Page read December 8, 2026',
+    url: FOURTEENTH,
+    locator: 'Last paragraph of the introduction',
+    type: 'REFERENCE_SOURCE',
+    claim: 'Reconstruction’s arguments mattered again in the next century.',
+    limits: 'The Archives’ summary.',
+  }),
+];
+
+export const citations: Record<string, ChapterCitation> = {
+  RC21: q('RC21', 1, sources[0]),
+  RC22: q('RC22', 2, sources[1]),
+  RC23: q('RC23', 3, sources[2]),
+  'rc7-1': c('rc7-1', 4, 'Miller Center. Rutherford B. Hayes: Campaigns and Elections.', 'Rutherford B. Hayes: Campaigns and Elections', MILLER, 'millercenter.org', 'A severe economic depression followed the Panic of 1873, and scandals in the Grant administration hurt the Republican Party.', 'A scholarly summary.', ELECTION),
+  'rc7-2': c('rc7-2', 5, 'Slaughter-House Cases, 83 U.S. 36.', 'Slaughter-House Cases', 'Supreme Court of the United States', 'Legal Information Institute, Cornell Law School', 'In 1873 the Court read the 14th Amendment’s guarantee of the privileges and immunities of national citizens narrowly, leaving most civil rights to the states.', 'A paraphrase of a long opinion.', SLAUGHTER, 'PRIMARY_SOURCE'),
+  'rc7-3': c('rc7-3', 6, 'U.S. House of Representatives. The Civil Rights Act of 1875.', 'The Civil Rights Act of 1875', 'Office of the Historian', 'history.house.gov', 'The 1875 law barred discrimination in public places such as railroads and restaurants. The Supreme Court struck it down in 1883.', 'A short history note.', RIGHTS75),
+  'rc7-4': c('rc7-4', 7, 'Miller Center. Rutherford B. Hayes: Campaigns and Elections.', 'Rutherford B. Hayes: Campaigns and Elections', MILLER, 'millercenter.org', 'In 1876 Samuel Tilden led the popular vote by about 250,000 and was one electoral vote short. Both parties claimed Florida, Louisiana and South Carolina. A special commission set up in 1877 gave the election to Hayes.', 'A scholarly summary.', ELECTION),
+  'rc7-5': c('rc7-5', 8, 'Miller Center. Rutherford B. Hayes: Domestic Affairs.', 'Rutherford B. Hayes: Domestic Affairs', MILLER, 'millercenter.org', 'Hayes removed the federal troops protecting Republican state governments in Louisiana and South Carolina after Democrats pledged to respect Black rights. Over the next two decades, poll taxes, literacy tests, threats and violence kept most Black Southerners from voting.', 'A scholarly summary.', DOMESTIC),
+};

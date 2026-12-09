@@ -6,11 +6,12 @@ import { VIETNAM_UNIT } from '@/data/vietnam/unit';
 import { WATERGATE_UNIT } from '@/data/watergate/unit';
 import { REAGAN_UNIT } from '@/data/reagan/unit';
 import { CIVIL_WAR_UNIT } from '@/data/civil-war/unit';
+import { RECONSTRUCTION_UNIT } from '@/data/reconstruction/unit';
 import { STUDY_DATA } from '@/data/site/study';
 import { chapterCount, chapterHref, studyGuideHref, unitHref } from '@/lib/unitPaths';
 
 /** Every live unit, in the order of the history they cover. */
-export const UNITS: UnitContent[] = [CIVIL_WAR_UNIT, VIETNAM_UNIT, WATERGATE_UNIT, REAGAN_UNIT];
+export const UNITS: UnitContent[] = [CIVIL_WAR_UNIT, RECONSTRUCTION_UNIT, VIETNAM_UNIT, WATERGATE_UNIT, REAGAN_UNIT];
 
 /** The span of American history the site will cover, for the timeline on the home page. */
 export const SITE_SPAN = { from: 1776, to: 2001 };
