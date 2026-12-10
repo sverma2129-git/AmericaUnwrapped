@@ -5,4 +5,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"cw-emancipation","s":["study-guide"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"civil-war","h":64,"c":"$Q2"}]]
-0:{"b":"ALHMjSwS9z8155EPDKQLY","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"fkErnW1yHPaXlD7Qa3HMt","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

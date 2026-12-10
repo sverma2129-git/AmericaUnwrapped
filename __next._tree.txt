@@ -4,8 +4,9 @@
 :HL["/AmericaUnwrapped/images/civil-war/colored-infantry-1864.jpg","image"]
 :HL["/AmericaUnwrapped/images/reconstruction/black-congressmen-1872.jpg","image"]
 :HL["/AmericaUnwrapped/images/west/sod-house-family.jpg","image"]
+:HL["/AmericaUnwrapped/images/gilded/mulberry-street.jpg","image"]
 :HL["/AmericaUnwrapped/images/vietnam/frequent-wind-1975.jpg","image"]
 :HL["/AmericaUnwrapped/images/watergate/nixon-haldeman-1972.jpg","image"]
 :HL["/AmericaUnwrapped/images/reagan/reagan-gorbachev-reykjavik-1986.jpg","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"ALHMjSwS9z8155EPDKQLY","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"fkErnW1yHPaXlD7Qa3HMt","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
