@@ -1,0 +1,247 @@
+import { ChapterFile } from '@/types/vietnam';
+import { CITATION_REGISTRY } from '../sourceRegistry';
+
+const chapter: ChapterFile = {
+  id: 'gilded-immigrants',
+  number: 4,
+  timeframe: '1870–1900',
+  leadImageId: 'ellis-island',
+  title: 'The new immigrants',
+  subtitle: 'New arrivals, new neighborhoods and Ellis Island',
+  summary: 'Millions of people came to the United States to find work. More came from southern and eastern Europe than before. They built neighborhoods, churches and newspapers in their own languages. Ellis Island opened in 1892 to process arrivals in New York.',
+  isLandmark: true,
+  layout: 'layered',
+  sideLabels: ['Coming to America', 'Making a home'],
+  story: {
+    objectives: {
+      ah1: [
+        'Explain why immigrants came to the United States',
+        'Describe how immigrant communities helped newcomers',
+        'Explain what Ellis Island was',
+      ],
+      apush: [
+        'Explain the causes of migration to the United States (Topic 6.8)',
+        'Explain how immigrants built communities (Topic 6.8)',
+        'Explain the significance of a source’s audience (Skill 2.B)',
+      ],
+    },
+    beats: [
+      {
+        id: 'numbers',
+        kicker: '1870–1920',
+        headline: 'Millions arrive',
+        body: [
+          'From 1870 to 1920, more than 25 million immigrants arrived.[^ga4-1]',
+          'More came now from Italy, Poland and Jewish communities of eastern Europe. Fewer came from Ireland and Germany than before.[^ga4-1]',
+        ],
+        checkId: 'ga4-q1',
+      },
+      {
+        id: 'why',
+        imageId: 'immigrant-family',
+        kicker: '1880s–1900s',
+        headline: 'Why they came',
+        body: [
+          'People came for many reasons. Some, such as Russian Jews, fled attacks at home.[^ga4-1]',
+          'But work was the biggest pull. Factories needed many hands.[^ga4-1]',
+        ],
+        checkId: 'ga4-q2',
+      },
+      {
+        id: 'poem',
+        imageId: 'statue-liberty',
+        kicker: '1883',
+        headline: 'A poet’s welcome',
+        body: [
+          'In 1883 Emma Lazarus wrote a poem for the Statue of Liberty.[^ga4-4] It said: “Give me your tired, your poor, Your huddled masses yearning to breathe free”.[^GA05]',
+          'Its words were later placed on a plaque inside the statue’s base.[^ga4-4]',
+        ],
+        visual: { kind: 'quote', citationId: 'GA05' },
+        checkId: 'ga4-q3',
+      },
+      {
+        id: 'ellis',
+        imageId: 'ellis-island',
+        kicker: '1892',
+        headline: 'Ellis Island',
+        body: [
+          'In 1892 a new immigration station opened on Ellis Island in New York harbor.[^ga4-3]',
+          'More than 400,000 people passed through by the end of the year. A girl from Ireland, Annie Moore, was the first.[^ga4-3]',
+        ],
+        checkId: 'ga4-q4',
+      },
+      {
+        id: 'neighborhoods',
+        imageId: 'mulberry-street',
+        kicker: '1890s',
+        headline: 'New neighborhoods',
+        body: [
+          'By 1890, immigrants and their children made up about 60 percent of most large northern cities.[^ga4-2]',
+          'They built churches, clubs, aid groups and newspapers in many languages.[^ga4-2]',
+        ],
+        visual: { kind: 'consequence' },
+        checkId: 'ga4-q5',
+      },
+    ],
+    debate: {
+      question: 'Did immigrants become American or stay apart?',
+      agreed: 'Immigrants settled in large numbers in northern cities.[^ga4-2]',
+      positions: [
+        {
+          label: 'They joined American life',
+          claim: 'Work and city life drew newcomers into the wider country.',
+          evidence: ['Most came for industrial jobs.[^ga4-1]', 'Their children grew up in American cities.[^ga4-2]'],
+        },
+        {
+          label: 'They kept their own ways',
+          claim: 'Newcomers built communities that kept language, faith and custom.',
+          evidence: ['They built ethnic neighborhoods.[^ga4-2]', 'They printed newspapers in many languages.[^ga4-2]'],
+        },
+      ],
+    },
+    evidence: ['GA05'],
+    tasks: {
+      ah1: [
+        {
+          kind: 'order',
+          prompt: 'Put these events in order.',
+          items: [
+            { label: 'The immigrant wave begins to grow', date: '1870' },
+            { label: 'Lazarus writes The New Colossus', date: '1883' },
+            { label: 'Ellis Island opens', date: '1892' },
+            { label: 'Immigrants and their children fill northern cities', date: '1890s' },
+          ],
+        },
+        {
+          kind: 'explain',
+          prompt: 'Why did so many immigrants come?',
+          starters: ['At home', 'In America', 'Most came'],
+          checklist: ['Mentions a push factor', 'Mentions work as a pull'],
+          model: 'At home, many faced poverty or violence. In America, factories needed workers. Most came for jobs.',
+        },
+        {
+          kind: 'explain',
+          prompt: 'How did immigrant communities help newcomers?',
+          starters: ['New arrivals', 'Communities offered', 'This helped'],
+          checklist: ['Mentions churches, clubs or newspapers', 'Explains why it helped'],
+          model: 'New arrivals often knew little English. Communities offered churches, clubs and newspapers. This helped people find work and feel at home.',
+        },
+      ],
+      apush: [
+        {
+          kind: 'stimulus',
+          citationId: 'GA05',
+          intro: 'Read these lines from Emma Lazarus, then answer the questions.',
+          questions: [
+            {
+              id: 'ga4-s1',
+              question: 'Who does the poem welcome?',
+              options: [
+                'Only wealthy travelers',
+                'The poor and tired of other lands',
+                'Soldiers returning home',
+                'American citizens abroad',
+              ],
+              correctIndex: 1,
+              rationale: 'It names the poor and tired.',
+            },
+            {
+              id: 'ga4-s2',
+              question: 'Why did many immigrants actually come?',
+              options: ['To find work', 'To join the army', 'To buy land in Europe', 'To escape American cities'],
+              correctIndex: 0,
+              rationale: 'Work was the strongest pull.',
+            },
+            {
+              id: 'ga4-s3',
+              question: 'Which development shows a different attitude?',
+              options: ['Ellis Island processing', 'Immigrant newspapers', 'The Chinese Exclusion Act', 'Factory hiring'],
+              correctIndex: 2,
+              rationale: 'Exclusion barred a whole group.',
+            },
+          ],
+        },
+        {
+          kind: 'saq',
+          citationId: 'GA05',
+          intro: 'Answer (a), (b), and (c) using the poem.',
+          parts: [
+            {
+              label: 'a',
+              prompt: 'Briefly describe the message of the excerpt.',
+              model: 'America welcomes poor and struggling people from other lands.',
+            },
+            {
+              label: 'b',
+              prompt: 'Briefly explain ONE reason immigrants came in this era.',
+              model: 'Factories needed workers, so people came for jobs.',
+            },
+            {
+              label: 'c',
+              prompt: 'Briefly explain ONE way reality differed from the poem.',
+              model: 'Many immigrants faced suspicion, and Chinese workers were barred.',
+            },
+          ],
+        },
+        {
+          kind: 'leq',
+          prompt: 'Evaluate the extent to which immigration changed American cities from 1870 to 1900.',
+          reasoning: 'Continuity and change',
+          scaffold: [
+            { label: 'Thesis', hint: 'Say how much cities changed.' },
+            { label: 'Context', hint: 'Earlier immigration from Ireland and Germany.' },
+            { label: 'Evidence one', hint: 'New arrivals from southern and eastern Europe.' },
+            { label: 'Evidence two', hint: 'Ethnic neighborhoods and institutions.' },
+            { label: 'Complexity', hint: 'Compare old and new immigrants.' },
+          ],
+        },
+      ],
+    },
+  },
+  landmarkMoment: {
+    bannerTitle: 'A welcome in verse',
+    dateline: '1883',
+    location: 'New York',
+    quote: CITATION_REGISTRY.GA05.exactQuotation!,
+    quoteCitationId: 'GA05',
+    quoteSpeaker: 'Emma Lazarus',
+    quoteContext: 'The poem later placed in the pedestal of the Statue of Liberty',
+  },
+  whatHappened: {
+    narrative: ['Millions of immigrants came for work.[^ga4-1]', 'They built communities in northern cities.[^ga4-2]'],
+    keyEvents: [
+      { date: '1883', title: 'The New Colossus', detail: 'Lazarus writes her poem.' },
+      { date: '1892', title: 'Ellis Island', detail: 'A new station opens in New York.' },
+      { date: '1890s', title: 'Immigrant cities', detail: 'Newcomers fill northern cities.' },
+    ],
+  },
+  washington: {
+    keyActors: ['Italian workers', 'Jewish families', 'Polish workers'],
+    strategicObjective: 'Find work and build a better life.',
+    underlyingAssumptions: ['America offered jobs and safety.[^ga4-1]'],
+    internalDebates: ['Whether to stay or return home.[^ga4-1]'],
+    homeFrontConstraints: ['Language and money were barriers.[^ga4-2]'],
+  },
+  hanoi: {
+    keyActors: ['Factory owners', 'Federal officials', 'Native-born Americans'],
+    strategicObjective: 'Fill jobs and control who enters.',
+    underlyingAssumptions: ['Immigrant labor would keep industry growing.[^ga4-1]'],
+    internalDebates: ['How to inspect new arrivals.[^ga4-3]'],
+    homeFrontConstraints: ['Some feared newcomers would not fit in.[^ga4-2]'],
+  },
+  causalChain: {
+    decision: { actor: 'Millions of immigrants', action: 'They crossed the ocean to work in American industry.', date: '1870–1900' },
+    assumption: { premise: 'Jobs would bring a better life.', blindSpot: 'Cities were not ready for so many people.' },
+    result: { immediate: 'Cities grew very fast.', counterAction: 'Immigrants built their own communities.' },
+    unintendedConsequence: 'Crowded neighborhoods and new city politics.',
+    nextDecision: 'What were these growing cities like?',
+  },
+  primaryDocuments: [],
+  nextQuestion: {
+    question: 'What was life like in the city?',
+    framing: 'Cities grew up and out, with tenements, machines and skyscrapers. Chapter 5 explores them.',
+  },
+  citations: ['GA05', 'ga4-1', 'ga4-2', 'ga4-3', 'ga4-4'].map((id) => CITATION_REGISTRY[id]),
+};
+
+export default chapter;

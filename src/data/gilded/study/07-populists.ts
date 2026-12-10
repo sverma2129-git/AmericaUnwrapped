@@ -1,0 +1,107 @@
+import { ChapterStudyData } from '@/types/study';
+
+export const GA_POPULISTS_STUDY_DATA: ChapterStudyData = {
+  chapterId: 'gilded-populists',
+  bigQuestion: 'How did politics respond to the new economy?',
+  whyItMatters: 'The 1896 election and the Populists bridge to the Progressive Era.',
+  whatYouWillLearn: ['What early reform laws did.', 'What Populists wanted.', 'Why 1896 mattered.'],
+  briefing: {
+    summary: 'The Pendleton Act of 1883 began hiring some federal workers by merit. The Interstate Commerce Act of 1887 regulated railroad rates. The People’s Party formed in 1892. The Panic of 1893 began a deep depression. McKinley beat Bryan in 1896.',
+    examTakeaways: [
+      'The laws: Pendleton and Interstate Commerce Acts.',
+      'The protest: Farmers’ Alliances and the People’s Party.',
+      'The result: McKinley and the gold standard win.',
+    ],
+    keyTerms: [
+      {
+        id: 'ga-pendleton',
+        term: 'Pendleton Act',
+        imageId: 'garfield-shooting',
+        definition: 'The 1883 law hiring some federal workers by merit.',
+        significance: 'It began to end the spoils system.',
+        examTip: 'Link it to Garfield’s killing.',
+      },
+      {
+        id: 'ga-icc',
+        term: 'Interstate Commerce Act',
+        definition: 'The 1887 law on railroad rates.',
+        significance: 'It created the first federal regulatory commission.',
+        examTip: 'It was weak at first.',
+      },
+      {
+        id: 'ga-populists',
+        term: 'People’s Party',
+        imageId: 'populist-button',
+        definition: 'The farmers’ party formed in 1892.',
+        significance: 'It pushed for government action on the economy.',
+        examTip: 'Know the Omaha Platform.',
+      },
+      {
+        id: 'ga-free-silver',
+        term: 'Free silver',
+        imageId: 'bryan-1896',
+        definition: 'Coining silver freely to increase the money supply.',
+        significance: 'It would help debtors.',
+        examTip: 'Central to the 1896 election.',
+      },
+    ],
+  },
+  quiz: [
+    {
+      id: 'ga7-q1',
+      question: 'What led to the Pendleton Act?',
+      options: ['A railroad strike', 'Garfield’s killing by a job seeker', 'A war with Spain', 'A gold rush'],
+      correctIndex: 1,
+      rationale: 'Reform became urgent.',
+      citationRef: 'ga7-1',
+    },
+    {
+      id: 'ga7-q2',
+      question: 'What did the Interstate Commerce Act require?',
+      options: ['Reasonable and just railroad rates', 'Free silver', 'An income tax', 'Separate train cars'],
+      correctIndex: 0,
+      rationale: 'It targeted railroad rates.',
+      citationRef: 'ga7-2',
+    },
+    {
+      id: 'ga7-q3',
+      question: 'Where did the People’s Party meet in 1892?',
+      options: ['Boston', 'Atlanta', 'Omaha', 'Philadelphia'],
+      correctIndex: 2,
+      rationale: 'They met on July 4.',
+      citationRef: 'ga7-4',
+    },
+    {
+      id: 'ga7-q4',
+      question: 'What did Bryan oppose?',
+      options: ['Free silver', 'Farmers’ Alliances', 'Railroad rules', 'The gold standard'],
+      correctIndex: 3,
+      rationale: 'He attacked the cross of gold.',
+      citationRef: 'GA12',
+    },
+    {
+      id: 'ga7-q5',
+      question: 'Who won the 1896 election?',
+      options: ['Bryan', 'McKinley', 'Weaver', 'Cleveland'],
+      correctIndex: 1,
+      rationale: 'Republicans won.',
+      citationRef: 'ga7-6',
+    },
+  ],
+  flashcards: [
+    {
+      id: 'ga7-fc1',
+      term: 'Spoils system',
+      definition: 'Giving government jobs to party supporters.',
+      significance: 'The Pendleton Act began to change it.',
+    },
+    { id: 'ga7-fc2', term: 'Gold standard', definition: 'Backing money only with gold.', significance: 'McKinley defended it.' },
+    { id: 'ga7-fc3', term: 'Omaha Platform', definition: 'The 1892 Populist program.', significance: 'It called for major reforms.' },
+    {
+      id: 'ga7-fc4',
+      term: 'Panic of 1893',
+      definition: 'A financial crisis that began a depression.',
+      significance: 'It helped the Populists grow.',
+    },
+  ],
+};

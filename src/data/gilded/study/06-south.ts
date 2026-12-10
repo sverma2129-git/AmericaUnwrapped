@@ -1,0 +1,116 @@
+import { ChapterStudyData } from '@/types/study';
+
+export const GA_SOUTH_STUDY_DATA: ChapterStudyData = {
+  chapterId: 'gilded-south',
+  bigQuestion: 'Was the New South really new?',
+  whyItMatters: 'Plessy v. Ferguson and Jim Crow shaped American life until the civil rights movement.',
+  whatYouWillLearn: ['What the New South promised.', 'How Jim Crow worked.', 'How Black leaders responded.'],
+  briefing: {
+    summary: 'Henry Grady promoted a New South of industry in 1886. White leaders also passed Jim Crow laws and took away Black voting rights. Ida B. Wells exposed lynching in 1892. Booker T. Washington spoke in Atlanta in 1895. In 1896 Plessy v. Ferguson upheld segregation.',
+    examTakeaways: [
+      'The promise: factories and trade.',
+      'The reality: Jim Crow, lost votes and lynching.',
+      'The responses: Wells, Washington and Harlan’s dissent.',
+    ],
+    keyTerms: [
+      {
+        id: 'ga-new-south',
+        term: 'New South',
+        definition: 'The idea of a South built on industry and trade.',
+        significance: 'It hid how much stayed the same.',
+        examTip: 'AP Topic 6.4.',
+      },
+      {
+        id: 'ga-jim-crow',
+        term: 'Jim Crow laws',
+        definition: 'State and local laws that segregated public life.',
+        significance: 'They enforced white supremacy.',
+        examTip: 'Pair them with Plessy.',
+      },
+      {
+        id: 'ga-plessy',
+        term: 'Plessy v. Ferguson',
+        imageId: 'plessy-court',
+        definition: 'The 1896 ruling that allowed separate but equal facilities.',
+        significance: 'It made segregation legal.',
+        examTip: 'Brown v. Board overturned it in 1954.',
+      },
+      {
+        id: 'ga-atlanta-compromise',
+        term: 'Atlanta Compromise',
+        imageId: 'booker-washington',
+        definition: 'Booker T. Washington’s 1895 speech.',
+        significance: 'It accepted separation for economic progress.',
+        examTip: 'Know the debate over it.',
+      },
+    ],
+  },
+  quiz: [
+    {
+      id: 'ga6-q1',
+      question: 'What did Henry Grady promote?',
+      options: ['A return to slavery', 'Factories and trade in the South', 'Free silver', 'Railroad strikes'],
+      correctIndex: 1,
+      rationale: 'He called for a New South.',
+      citationRef: 'ga6-1',
+    },
+    {
+      id: 'ga6-q2',
+      question: 'What did Ida B. Wells publish in 1892?',
+      options: ['Southern Horrors', 'The Gospel of Wealth', 'Progress and Poverty', 'The New Colossus'],
+      correctIndex: 0,
+      rationale: 'It exposed lynching.',
+      citationRef: 'ga6-3',
+    },
+    {
+      id: 'ga6-q3',
+      question: 'What did the Louisiana law require?',
+      options: [
+        'Equal pay for all',
+        'Voting by all men',
+        'Separate train cars for Black and white riders',
+        'An end to lynching',
+      ],
+      correctIndex: 2,
+      rationale: 'Plessy challenged it.',
+      citationRef: 'GA10',
+    },
+    {
+      id: 'ga6-q4',
+      question: 'How many justices dissented in Plessy?',
+      options: ['All nine', 'None', 'Four', 'One'],
+      correctIndex: 3,
+      rationale: 'Harlan stood alone.',
+      citationRef: 'ga6-4',
+    },
+    {
+      id: 'ga6-q5',
+      question: 'What did Washington offer in Atlanta?',
+      options: [
+        'A call for armed revolt',
+        'Social separation with economic cooperation',
+        'A new political party',
+        'Moving to the North',
+      ],
+      correctIndex: 1,
+      rationale: 'It is called the Atlanta Compromise.',
+      citationRef: 'GA08',
+    },
+  ],
+  flashcards: [
+    {
+      id: 'ga6-fc1',
+      term: 'Ida B. Wells',
+      definition: 'A journalist who fought lynching.',
+      significance: 'She published Southern Horrors in 1892.',
+    },
+    {
+      id: 'ga6-fc2',
+      term: 'Booker T. Washington',
+      definition: 'A Black educator who founded Tuskegee.',
+      significance: 'He spoke in Atlanta in 1895.',
+    },
+    { id: 'ga6-fc3', term: 'Lynching', definition: 'Murder by a mob without trial.', significance: 'It terrorized Black Southerners.' },
+    { id: 'ga6-fc4', term: 'Separate but equal', definition: 'The rule allowed by Plessy.', significance: 'Facilities were rarely equal.' },
+  ],
+};

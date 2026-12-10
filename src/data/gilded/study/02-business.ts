@@ -1,0 +1,117 @@
+import { ChapterStudyData } from '@/types/study';
+
+export const GA_BUSINESS_STUDY_DATA: ChapterStudyData = {
+  chapterId: 'gilded-business',
+  bigQuestion: 'How did big business grow, and who defended it?',
+  whyItMatters: 'The trust and its critics shaped laws for the next century.',
+  whatYouWillLearn: ['How trusts worked.', 'How wealth was defended.', 'What the Sherman Act did.'],
+  briefing: {
+    summary: 'Standard Oil formed a trust in 1882. Social Darwinism and Carnegie’s Gospel of Wealth defended great fortunes in different ways. The 1890 Sherman Act banned combinations in restraint of trade, but courts read it narrowly in 1895. U.S. Steel formed in 1901.',
+    examTakeaways: [
+      'The method: trusts, pools and mergers.',
+      'The defense: social Darwinism and the Gospel of Wealth.',
+      'The limit: a weak Sherman Act.',
+    ],
+    keyTerms: [
+      {
+        id: 'ga-trust',
+        term: 'Trust',
+        imageId: 'rockefeller-portrait',
+        definition: 'A group of companies run by one board of trustees.',
+        significance: 'It let a few people control an industry.',
+        examTip: 'Standard Oil is the classic example.',
+      },
+      {
+        id: 'ga-social-darwinism',
+        term: 'Social Darwinism',
+        definition: 'The idea that survival of the fittest applies to society.',
+        significance: 'It was used to defend inequality.',
+        examTip: 'Do not confuse it with Darwin’s science.',
+      },
+      {
+        id: 'ga-gospel-wealth',
+        term: 'Gospel of Wealth',
+        imageId: 'carnegie-portrait',
+        definition: 'Carnegie’s 1889 idea that the rich must use wealth for the public.',
+        significance: 'It defended fortunes but urged giving.',
+        examTip: 'Compare it with social Darwinism.',
+      },
+      {
+        id: 'ga-sherman',
+        term: 'Sherman Antitrust Act',
+        imageId: 'bosses-senate',
+        definition: 'The 1890 law against combinations that restrain trade.',
+        significance: 'It was the first federal antitrust law.',
+        examTip: 'It was weak until the 1900s.',
+      },
+    ],
+  },
+  quiz: [
+    {
+      id: 'ga2-q1',
+      question: 'What did the Standard Oil Trust do?',
+      options: [
+        'Gave oil away to farmers',
+        'Put its companies under nine trustees',
+        'Banned drilling in Ohio',
+        'Sold the company to Britain',
+      ],
+      correctIndex: 1,
+      rationale: 'The trustees ran everything.',
+      citationRef: 'ga2-2',
+    },
+    {
+      id: 'ga2-q2',
+      question: 'What did social Darwinism claim?',
+      options: [
+        'The rich had won a natural contest',
+        'Everyone should earn the same',
+        'Unions were natural',
+        'The state should own factories',
+      ],
+      correctIndex: 0,
+      rationale: 'It treated wealth as a sign of fitness.',
+      citationRef: 'ga2-4',
+    },
+    {
+      id: 'ga2-q3',
+      question: 'What did Carnegie do with much of his fortune?',
+      options: ['Hid it in Europe', 'Spent it on armies', 'Gave it away, often for libraries', 'Paid off the national debt'],
+      correctIndex: 2,
+      rationale: 'He followed his own gospel.',
+      citationRef: 'ga2-5',
+    },
+    {
+      id: 'ga2-q4',
+      question: 'What did the E. C. Knight case decide?',
+      options: [
+        'Sugar refining was a crime',
+        'Trusts must be broken up',
+        'Workers could strike freely',
+        'A sugar giant had not broken the law',
+      ],
+      correctIndex: 3,
+      rationale: 'It weakened the Sherman Act.',
+      citationRef: 'ga2-3',
+    },
+    {
+      id: 'ga2-q5',
+      question: 'What was U.S. Steel?',
+      options: ['A labor union', 'The first billion-dollar company', 'A government agency', 'A small family firm'],
+      correctIndex: 1,
+      rationale: 'Morgan formed it in 1901.',
+      citationRef: 'ga2-1',
+    },
+  ],
+  flashcards: [
+    { id: 'ga2-fc1', term: 'Monopoly', definition: 'Control of a market by one firm.', significance: 'Trusts aimed at this.' },
+    { id: 'ga2-fc2', term: 'J. P. Morgan', definition: 'A banker who organized huge mergers.', significance: 'He formed U.S. Steel.' },
+    {
+      id: 'ga2-fc3',
+      term: 'Herbert Spencer',
+      definition: 'A British writer who spread social Darwinism.',
+      significance: 'Many industrialists followed him.',
+    },
+    { id: 'ga2-fc4', term: 'Merger', definition: 'Two or more firms joining into one.', significance: 'A merger wave hit from 1895 to 1904.' },
+  ],
+};

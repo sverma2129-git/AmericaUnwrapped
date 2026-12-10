@@ -1,0 +1,116 @@
+import { ChapterStudyData } from '@/types/study';
+
+export const GA_INDUSTRY_STUDY_DATA: ChapterStudyData = {
+  chapterId: 'gilded-industry',
+  bigQuestion: 'What made the new economy?',
+  whyItMatters: 'Industrial growth set up every other change of the era.',
+  whatYouWillLearn: ['How railroads made one market.', 'What new technology did.', 'Why the age was called gilded.'],
+  briefing: {
+    summary: 'Railroad mileage tripled after 1861 and tripled again. Factories made goods in huge numbers, and Edison’s Pearl Street station opened in 1882. By 1900 the United States led the world in manufacturing. The richest 1 percent held about a fourth of the wealth in 1890.',
+    examTakeaways: [
+      'The rails: a national market built with government aid.',
+      'The machines: mass production and electric power.',
+      'The gap: great fortunes and deep poverty.',
+    ],
+    keyTerms: [
+      {
+        id: 'ga-gilded-age',
+        term: 'Gilded Age',
+        definition: 'The period from about 1870 to 1900, named by Twain and Warner.',
+        significance: 'The name points to wealth covering deep problems.',
+        examTip: 'Use it for the whole era of industrial growth.',
+      },
+      {
+        id: 'ga-mass-production',
+        term: 'Mass production',
+        imageId: 'steel-mill',
+        definition: 'Making goods in huge numbers with machines and divided tasks.',
+        significance: 'It made goods cheaper and firms bigger.',
+        examTip: 'Link it to railroads and national markets.',
+      },
+      {
+        id: 'ga-national-market',
+        term: 'National market',
+        definition: 'One market where goods are sold across the country.',
+        significance: 'Railroads made it possible.',
+        examTip: 'Chicago meatpacking is a good example.',
+      },
+      {
+        id: 'ga-pearl-street',
+        term: 'Pearl Street station',
+        imageId: 'edison-lab',
+        definition: 'Edison’s 1882 electric power plant in Manhattan.',
+        significance: 'It began the age of electric power.',
+        examTip: 'Use it for Topic 6.5.',
+      },
+    ],
+  },
+  quiz: [
+    {
+      id: 'ga1-q1',
+      question: 'What happened to railroad mileage after 1861?',
+      options: ['It fell by half', 'It tripled, then tripled again', 'It stayed the same', 'Only the South built lines'],
+      correctIndex: 1,
+      rationale: 'Growth was enormous.',
+      citationRef: 'ga1-1',
+    },
+    {
+      id: 'ga1-q2',
+      question: 'What did McCormick’s plant show?',
+      options: [
+        'Mass production could multiply output',
+        'Farm machines were banned',
+        'Factories moved to Europe',
+        'Workers made machines by hand',
+      ],
+      correctIndex: 0,
+      rationale: 'Output jumped in under ten years.',
+      citationRef: 'ga1-3',
+    },
+    {
+      id: 'ga1-q3',
+      question: 'What opened in 1882 in Manhattan?',
+      options: ['The first subway line', 'A steel mill', 'Edison’s Pearl Street station', 'The Brooklyn Bridge'],
+      correctIndex: 2,
+      rationale: 'It lit a square mile of the city.',
+      citationRef: 'ga1-2',
+    },
+    {
+      id: 'ga1-q4',
+      question: 'What does gilded mean?',
+      options: ['Made of solid gold', 'Owned by the government', 'Very old', 'Covered with a thin coat of gold'],
+      correctIndex: 3,
+      rationale: 'The name suggests a shiny surface.',
+      citationRef: 'ga1-5',
+    },
+    {
+      id: 'ga1-q5',
+      question: 'What did Henry George call a great enigma?',
+      options: ['The price of wheat', 'Poverty alongside progress', 'Electric light', 'The tariff'],
+      correctIndex: 1,
+      rationale: 'He wrote this in 1879.',
+      citationRef: 'GA01',
+    },
+  ],
+  flashcards: [
+    {
+      id: 'ga1-fc1',
+      term: 'Railroad land grants',
+      definition: 'Land given by governments to build railroads.',
+      significance: 'They helped make a national network.',
+    },
+    {
+      id: 'ga1-fc2',
+      term: 'Henry George',
+      definition: 'An economist who wrote Progress and Poverty in 1879.',
+      significance: 'He asked why poverty grew with progress.',
+    },
+    {
+      id: 'ga1-fc3',
+      term: 'Chicago',
+      definition: 'The meatpacking and rail hub of the Midwest.',
+      significance: 'It linked farms to eastern markets.',
+    },
+    { id: 'ga1-fc4', term: 'Electric elevator', definition: 'A lift powered by electricity.', significance: 'It helped cities build up.' },
+  ],
+};

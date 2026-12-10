@@ -1,0 +1,103 @@
+import { ChapterStudyData } from '@/types/study';
+
+export const GA_CITY_STUDY_DATA: ChapterStudyData = {
+  chapterId: 'gilded-city',
+  bigQuestion: 'What was life like in the growing city?',
+  whyItMatters: 'Urban problems set up the reform movements of the next era.',
+  whatYouWillLearn: ['Why cities grew.', 'What tenements were like.', 'How machines worked.'],
+  briefing: {
+    summary: 'The urban population grew sevenfold in fifty years after the Civil War. Families crowded into tenements, and Jacob Riis wrote about them in 1890. Tammany Hall traded help for votes, built public works and took graft.',
+    examTakeaways: [
+      'The growth: immigrants and rural people moved to cities.',
+      'The housing: crowded tenements.',
+      'The politics: machines that helped and stole.',
+    ],
+    keyTerms: [
+      {
+        id: 'ga-tenement',
+        term: 'Tenement',
+        imageId: 'riis-tenement',
+        definition: 'A crowded city apartment building with poor light and air.',
+        significance: 'Many immigrant families lived in them.',
+        examTip: 'Link it to Jacob Riis.',
+      },
+      {
+        id: 'ga-machine',
+        term: 'Political machine',
+        imageId: 'tweed-cartoon',
+        definition: 'A party group that traded favors for votes.',
+        significance: 'It ran many big cities.',
+        examTip: 'Tammany Hall is the classic example.',
+      },
+      {
+        id: 'ga-graft',
+        term: 'Graft',
+        imageId: 'tweed-cartoon',
+        definition: 'Using public office to make money.',
+        significance: 'It fed machine politics.',
+        examTip: 'Plunkitt called some graft honest.',
+      },
+      {
+        id: 'ga-riis',
+        term: 'Jacob Riis',
+        imageId: 'riis-tenement',
+        definition: 'A reporter whose 1890 book showed readers tenement life.',
+        significance: 'He made readers see tenement life.',
+        examTip: 'He is a forerunner of the muckrakers.',
+      },
+    ],
+  },
+  quiz: [
+    {
+      id: 'ga5-q1',
+      question: 'How much did the urban population grow after the Civil War?',
+      options: ['It shrank', 'About sevenfold in fifty years', 'It doubled in one year', 'It stayed the same'],
+      correctIndex: 1,
+      rationale: 'City growth was rapid.',
+      citationRef: 'ga5-1',
+    },
+    {
+      id: 'ga5-q2',
+      question: 'What did Tammany Hall give immigrants?',
+      options: ['Jobs, housing and bail', 'Free land in Kansas', 'Tickets home', 'Seats in the Senate'],
+      correctIndex: 0,
+      rationale: 'Help won votes.',
+      citationRef: 'ga5-2',
+    },
+    {
+      id: 'ga5-q3',
+      question: 'What did Riis write about?',
+      options: ['Railroad rates', 'Gold mines', 'Tenement life in New York', 'Farm prices'],
+      correctIndex: 2,
+      rationale: 'His 1890 book showed the poor.',
+      citationRef: 'ga5-3',
+    },
+    {
+      id: 'ga5-q4',
+      question: 'What did Plunkitt claim about graft?',
+      options: ['All graft is a crime', 'He never took any money', 'He gave his wealth away', 'Some graft was honest'],
+      correctIndex: 3,
+      rationale: 'He defended taking opportunities.',
+      citationRef: 'GA07',
+    },
+    {
+      id: 'ga5-q5',
+      question: 'What public work did machine projects help pay for?',
+      options: ['The Erie Canal', 'The Brooklyn Bridge', 'The Panama Canal', 'Mount Rushmore'],
+      correctIndex: 1,
+      rationale: 'Machines built a lot.',
+      citationRef: 'ga5-2',
+    },
+  ],
+  flashcards: [
+    {
+      id: 'ga5-fc1',
+      term: 'Boss Tweed',
+      definition: 'Leader of Tammany Hall, known for corruption.',
+      significance: 'He symbolizes machine politics.',
+    },
+    { id: 'ga5-fc2', term: 'Tammany Hall', definition: 'New York’s Democratic machine.', significance: 'It helped immigrants and took graft.' },
+    { id: 'ga5-fc3', term: 'Urbanization', definition: 'The growth of cities.', significance: 'It sped up after the Civil War.' },
+    { id: 'ga5-fc4', term: 'Reformer', definition: 'A person working to fix social problems.', significance: 'Riis was one.' },
+  ],
+};

@@ -1,0 +1,116 @@
+import { ChapterStudyData } from '@/types/study';
+
+export const GA_LABOR_STUDY_DATA: ChapterStudyData = {
+  chapterId: 'gilded-labor',
+  bigQuestion: 'Why did workers organize, and why did they lose?',
+  whyItMatters: 'Labor conflict is one of the main themes of the period on the test.',
+  whatYouWillLearn: ['What factory work was like.', 'How the Knights and AFL differed.', 'Why the great strikes failed.'],
+  briefing: {
+    summary: 'Workers put in about sixty hours a week. The Knights of Labor grew to over 700,000 by 1886, and the AFL organized skilled crafts. The strikes of 1877, 1892 and 1894 were broken by militias, troops and courts. Haymarket in 1886 linked unions with violence.',
+    examTakeaways: [
+      'The conditions: long hours, low pay, frequent layoffs.',
+      'The unions: the Knights for all, the AFL for skilled workers.',
+      'The result: force broke the great strikes.',
+    ],
+    keyTerms: [
+      {
+        id: 'ga-knights',
+        term: 'Knights of Labor',
+        definition: 'A union open to skilled and unskilled workers, including women.',
+        significance: 'It grew huge, then fell after Haymarket.',
+        examTip: 'Contrast it with the AFL.',
+      },
+      {
+        id: 'ga-afl',
+        term: 'American Federation of Labor',
+        definition: 'A union of skilled craft workers.',
+        significance: 'It lasted by seeking practical gains.',
+        examTip: 'Link it to Samuel Gompers in later units.',
+      },
+      {
+        id: 'ga-haymarket',
+        term: 'Haymarket affair',
+        imageId: 'haymarket-1886',
+        definition: 'The 1886 Chicago bombing at a labor rally.',
+        significance: 'It hurt the labor movement.',
+        examTip: 'The convictions lacked direct evidence.',
+      },
+      {
+        id: 'ga-pullman',
+        term: 'Pullman strike',
+        imageId: 'pullman-troops',
+        definition: 'The 1894 railroad strike led by Eugene Debs.',
+        significance: 'Federal troops and a court order broke it.',
+        examTip: 'Use it to show government siding with owners.',
+      },
+    ],
+  },
+  quiz: [
+    {
+      id: 'ga3-q1',
+      question: 'About how many hours a week did a typical factory worker put in?',
+      options: ['Twenty', 'Sixty', 'Thirty-five', 'Ninety'],
+      correctIndex: 1,
+      rationale: 'Sixty hours was typical.',
+      citationRef: 'ga3-7',
+    },
+    {
+      id: 'ga3-q2',
+      question: 'What started the Great Railroad Strike?',
+      options: ['Wage cuts', 'A new law', 'A war', 'A gold rush'],
+      correctIndex: 0,
+      rationale: 'Railroads cut wages.',
+      citationRef: 'ga3-1',
+    },
+    {
+      id: 'ga3-q3',
+      question: 'Who could join the Knights of Labor?',
+      options: [
+        'Only bankers',
+        'Only skilled men',
+        'Skilled and unskilled workers, including women',
+        'Only railroad owners',
+      ],
+      correctIndex: 2,
+      rationale: 'It was open to most workers.',
+      citationRef: 'ga3-2',
+    },
+    {
+      id: 'ga3-q4',
+      question: 'What happened after Haymarket?',
+      options: [
+        'Unions grew quickly',
+        'The eight-hour day passed',
+        'Strikes ended forever',
+        'Many people linked unions with violence',
+      ],
+      correctIndex: 3,
+      rationale: 'The Knights lost members.',
+      citationRef: 'ga3-3',
+    },
+    {
+      id: 'ga3-q5',
+      question: 'What broke the Pullman strike?',
+      options: ['A vote of workers', 'Soldiers and a court order', 'A new union', 'Higher wages'],
+      correctIndex: 1,
+      rationale: 'Cleveland sent troops.',
+      citationRef: 'ga3-6',
+    },
+  ],
+  flashcards: [
+    { id: 'ga3-fc1', term: 'Strike', definition: 'When workers stop work to win demands.', significance: 'Thousands took place in this era.' },
+    { id: 'ga3-fc2', term: 'Pinkertons', definition: 'Private guards hired by companies.', significance: 'They fought strikers at Homestead.' },
+    {
+      id: 'ga3-fc3',
+      term: 'Injunction',
+      definition: 'A court order to stop an action.',
+      significance: 'One was used against the Pullman strike.',
+    },
+    {
+      id: 'ga3-fc4',
+      term: 'Eugene Debs',
+      definition: 'Leader of the American Railway Union.',
+      significance: 'He was jailed after the Pullman strike.',
+    },
+  ],
+};

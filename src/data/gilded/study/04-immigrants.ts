@@ -1,0 +1,112 @@
+import { ChapterStudyData } from '@/types/study';
+
+export const GA_IMMIGRANTS_STUDY_DATA: ChapterStudyData = {
+  chapterId: 'gilded-immigrants',
+  bigQuestion: 'Who were the new immigrants?',
+  whyItMatters: 'Immigration reshaped American cities and politics.',
+  whatYouWillLearn: ['Why immigrants came.', 'Where they came from.', 'How they built communities.'],
+  briefing: {
+    summary: 'More than 25 million immigrants arrived from 1870 to 1920. More came from Italy, Poland and eastern Europe than before. Ellis Island opened in 1892. By 1890 immigrants and their children were about 60 percent of most large northern cities.',
+    examTakeaways: [
+      'The numbers: over 25 million from 1870 to 1920.',
+      'The pull: industrial jobs.',
+      'The result: ethnic neighborhoods in growing cities.',
+    ],
+    keyTerms: [
+      {
+        id: 'ga-new-immigrants',
+        term: 'New immigrants',
+        imageId: 'immigrant-family',
+        definition: 'Immigrants from southern and eastern Europe after about 1880.',
+        significance: 'They changed the makeup of cities.',
+        examTip: 'Contrast them with Irish and German arrivals.',
+      },
+      {
+        id: 'ga-ellis',
+        term: 'Ellis Island',
+        imageId: 'ellis-island',
+        definition: 'The immigration station in New York harbor, opened in 1892.',
+        significance: 'Millions passed through it.',
+        examTip: 'Do not confuse it with Angel Island in California.',
+      },
+      {
+        id: 'ga-push-pull',
+        term: 'Push and pull factors',
+        definition: 'Reasons people leave home and reasons they choose a new place.',
+        significance: 'They explain migration.',
+        examTip: 'Work was the strongest pull.',
+      },
+      {
+        id: 'ga-ethnic-neighborhood',
+        term: 'Ethnic neighborhood',
+        imageId: 'mulberry-street',
+        definition: 'An area where people from one homeland lived together.',
+        significance: 'It helped newcomers adjust.',
+        examTip: 'Link it to chain migration.',
+      },
+    ],
+  },
+  quiz: [
+    {
+      id: 'ga4-q1',
+      question: 'About how many immigrants came from 1870 to 1920?',
+      options: ['About 1 million', 'More than 25 million', 'About 100,000', 'Almost none'],
+      correctIndex: 1,
+      rationale: 'The number was huge.',
+      citationRef: 'ga4-1',
+    },
+    {
+      id: 'ga4-q2',
+      question: 'What was the strongest pull for immigrants?',
+      options: ['Work', 'Free land in Europe', 'Military service', 'Cheaper tickets home'],
+      correctIndex: 0,
+      rationale: 'Jobs drew most people.',
+      citationRef: 'ga4-1',
+    },
+    {
+      id: 'ga4-q3',
+      question: 'When did Ellis Island open?',
+      options: ['1865', '1918', '1892', '1776'],
+      correctIndex: 2,
+      rationale: 'It opened on New Year’s Day.',
+      citationRef: 'ga4-3',
+    },
+    {
+      id: 'ga4-q4',
+      question: 'What did immigrant communities build?',
+      options: ['Only factories', 'Railroads to Canada', 'Army forts', 'Churches, clubs and newspapers'],
+      correctIndex: 3,
+      rationale: 'They kept culture alive.',
+      citationRef: 'ga4-2',
+    },
+    {
+      id: 'ga4-q5',
+      question: 'What did Lazarus’s poem offer?',
+      options: [
+        'A warning to stay away',
+        'A welcome to the poor and tired',
+        'A list of new laws',
+        'Prices for train tickets',
+      ],
+      correctIndex: 1,
+      rationale: 'It welcomed newcomers.',
+      citationRef: 'GA05',
+    },
+  ],
+  flashcards: [
+    {
+      id: 'ga4-fc1',
+      term: 'Chain migration',
+      definition: 'When immigrants follow family or neighbors who came earlier.',
+      significance: 'It built ethnic neighborhoods.',
+    },
+    {
+      id: 'ga4-fc2',
+      term: 'Annie Moore',
+      definition: 'The first person processed at Ellis Island.',
+      significance: 'She came from Ireland in 1892.',
+    },
+    { id: 'ga4-fc3', term: 'Emma Lazarus', definition: 'The poet of The New Colossus.', significance: 'She wrote it in 1883.' },
+    { id: 'ga4-fc4', term: 'Steerage', definition: 'The cheapest space on an ocean ship.', significance: 'Most immigrants traveled this way.' },
+  ],
+};

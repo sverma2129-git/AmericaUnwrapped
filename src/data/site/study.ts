@@ -6,6 +6,7 @@ import { REAGAN_STUDY_DATA } from '@/data/reagan/studyData';
 import { CIVIL_WAR_STUDY_DATA } from '@/data/civil-war/studyData';
 import { RECONSTRUCTION_STUDY_DATA } from '@/data/reconstruction/studyData';
 import { WEST_STUDY_DATA } from '@/data/west/studyData';
+import { GILDED_STUDY_DATA } from '@/data/gilded/studyData';
 import { mergeById } from './merge';
 
-export const STUDY_DATA: Record<string, ChapterStudyData> = mergeById('chapter study', [VIETNAM_STUDY, WATERGATE_STUDY_DATA, REAGAN_STUDY_DATA, CIVIL_WAR_STUDY_DATA, RECONSTRUCTION_STUDY_DATA, WEST_STUDY_DATA]);
+export const STUDY_DATA: Record<string, ChapterStudyData> = mergeById('chapter study', [VIETNAM_STUDY, WATERGATE_STUDY_DATA, REAGAN_STUDY_DATA, CIVIL_WAR_STUDY_DATA, RECONSTRUCTION_STUDY_DATA, WEST_STUDY_DATA, GILDED_STUDY_DATA]);
