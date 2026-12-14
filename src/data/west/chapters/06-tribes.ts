@@ -32,8 +32,9 @@ const chapter: ChapterFile = {
         kicker: '1864–1876',
         headline: 'War on the Plains',
         body: [
-          'In 1864, Colorado volunteers massacred at least 150 Cheyennes and Arapahos at Sand Creek. Most were women, children and older people.[^we6-1] War spread across the Plains.',
-          'The railroad also made it possible to slaughter the bison. Herds of tens of millions were nearly wiped out.[^we6-2]',
+          'As miners, settlers and railroads pushed onto the Plains, they cut across lands where Native nations hunted, traded and lived. The government pressed harder to force them onto reservations, areas of land set aside for them.[^we6-9]',
+          'In 1864, Colorado volunteers attacked a Cheyenne and Arapaho camp at Sand Creek, even though the Cheyenne tried to show they were peaceful. The soldiers killed at least 150 people, most of them women, children and older people.[^we6-1][^we6-9] War spread across the Plains.',
+          'The railroad also made it possible to slaughter the bison, the main food of the Plains nations. Hunters shipped the hides east for factory belts and clothing.[^we6-9] Army leaders saw that killing the bison would starve their enemies.[^we6-2] Herds of tens of millions were nearly wiped out.[^we6-2]',
         ],
         checkId: 'we6-q1',
       },
@@ -42,8 +43,9 @@ const chapter: ChapterFile = {
         kicker: '1874–1877',
         headline: 'The Black Hills',
         body: [
-          'Gold was confirmed in the Black Hills in 1874, and miners poured in. This broke the treaty.[^we6-3]',
-          'In June 1876, Lakota and Cheyenne warriors destroyed Custer’s force at the Little Bighorn. The army struck back and forced most onto the reservation.[^we6-3]',
+          'The 1868 Fort Laramie Treaty had set apart a large area for the Lakota, including the Black Hills, for their use alone. Chapter 1 told that story.',
+          'Then gold was confirmed in the Black Hills in 1874, and miners poured in. Their arrival broke the treaty.[^we6-3]',
+          'In June 1876, Lakota and Cheyenne warriors destroyed George Custer’s force at the Little Bighorn River in Montana. It was a great Native victory, but a short one. The army struck back hard and forced most Lakotas and Cheyennes onto the reservation.[^we6-3]',
         ],
         checkId: 'we6-q2',
       },
@@ -53,8 +55,9 @@ const chapter: ChapterFile = {
         kicker: '1877',
         headline: 'Chief Joseph',
         body: [
-          'The Nez Perce had been forced from their valley. In 1877, they left their reservation and tried to reach Canada.[^we6-4]',
-          'Their leader, known as Chief Joseph, surrendered with these words: “From where the sun now stands I will fight no more forever.”[^WE11]',
+          'The Nez Perce lived in the Northwest. Joseph’s band had never signed away its home in Oregon’s Wallowa Valley.[^we6-4][^we6-8] In 1877, the army gave them 30 days to move onto a reservation. Before they moved, a few young warriors attacked settlers, and troops came after the bands.[^we6-8]',
+          'The Nez Perce fled, fighting as they went, and tried to reach safety in Canada.[^we6-4]',
+          'The army caught them before they crossed the border. Their leader, known as Chief Joseph, surrendered with these words: “From where the sun now stands I will fight no more forever.”[^WE11]',
         ],
         visual: { kind: 'quote', citationId: 'WE11' },
         checkId: 'we6-q3',
@@ -65,8 +68,9 @@ const chapter: ChapterFile = {
         kicker: '1887–1892',
         headline: 'Break up the land',
         body: [
-          'The Dawes Act of 1887 split land that tribes held together into plots for single owners.[^we6-5] Leftover land was sold.[^we6-6]',
-          'Boarding schools banned Native languages and religions.[^we6-6] A school founder, Richard Pratt, stated his goal: “Kill the Indian in him, and save the man.”[^WE12]',
+          'Some reformers believed Native people would be better off living like white farmers. The Dawes Act of 1887 split land that tribes held together into plots for single families. Each head of a family got 160 acres, the same as a homestead.[^we6-5][^we6-9]',
+          'Land left over after the plots were handed out was sold to white settlers.[^we6-6][^we6-9] Supporters called the law a kindness. In fact, it took away tribes’ control of their land and let U.S. law replace tribal governments.[^we6-9]',
+          'Boarding schools for Native children banned their languages and religions.[^we6-6] A school founder, Richard Pratt, stated his goal: “Kill the Indian in him, and save the man.”[^WE12] He meant the schools should erase Native culture.',
         ],
         visual: { kind: 'quote', citationId: 'WE12' },
         checkId: 'we6-q4',
@@ -76,8 +80,9 @@ const chapter: ChapterFile = {
         kicker: '1890',
         headline: 'Wounded Knee',
         body: [
-          'A new faith, the Ghost Dance, promised a better world. Officials feared it, and troops were sent.[^we6-7]',
-          'On December 29, 1890, soldiers killed more than 250 Lakotas, many of them women and children.[^we6-7] Native peoples still worked to keep their cultures alive.[^we6-6]',
+          'By 1889 the Lakota were desperate. Their treaty land had become the state of South Dakota, settlers poured in, food rations were cut and drought struck.[^we6-9]',
+          'A Paiute prophet named Wovoka taught a new faith, the Ghost Dance. If people lived in peace and danced, he said, the dead would rise, the buffalo would return and the settlers would vanish.[^we6-9] Officials feared it, and troops were sent.[^we6-7]',
+          'On December 29, 1890, at Wounded Knee Creek, soldiers killed more than 250 Lakotas, many of them women and children.[^we6-7] Native peoples still worked to keep their cultures alive.[^we6-6]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'we6-q5',
@@ -176,7 +181,7 @@ const chapter: ChapterFile = {
             {
               label: 'b',
               prompt: 'Briefly explain ONE cause of the Nez Perce conflict.',
-              model: 'The Nez Perce had been forced from their homeland and left the reservation.',
+              model: 'The army ordered Joseph’s band onto a reservation, though they had never signed away their valley.',
             },
             {
               label: 'c',
@@ -247,7 +252,7 @@ const chapter: ChapterFile = {
     question: 'Could the Plains be farmed?',
     framing: 'Settlers broke the sod and soon met drought, debt and falling prices. Chapter 7 follows them.',
   },
-  citations: ['WE11', 'WE12', 'we6-1', 'we6-2', 'we6-3', 'we6-4', 'we6-5', 'we6-6', 'we6-7'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['WE11', 'WE12', 'we6-1', 'we6-2', 'we6-3', 'we6-4', 'we6-5', 'we6-6', 'we6-7', 'we6-8', 'we6-9'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

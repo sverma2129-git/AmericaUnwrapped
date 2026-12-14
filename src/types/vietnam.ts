@@ -286,8 +286,30 @@ export type CourseTask =
       intro: string;
       questions: { id: string; question: string; options: string[]; correctIndex: number; rationale: string }[];
     }
-  | { kind: 'saq'; citationId: string; intro: string; parts: { label: string; prompt: string; model: string }[] }
-  | { kind: 'leq'; prompt: string; reasoning: string; scaffold: { label: string; hint: string }[] };
+  | {
+      kind: 'saq';
+      /**
+       * What the source is. On the exam from May 2027, question 1 uses a historian's text,
+       * question 2 a primary text and question 3 a picture, map or chart. Defaults to primary.
+       */
+      source?: 'secondary' | 'primary' | 'visual';
+      /** Verified quotations shown as the source, in order. */
+      citationIds?: string[];
+      /** One verified quotation shown as the source (the older form of citationIds). */
+      citationId?: string;
+      /** A registered image shown as the source (for a visual question). */
+      imageId?: string;
+      intro: string;
+      parts: { label: string; prompt: string; model: string }[];
+    }
+  | {
+      kind: 'leq';
+      /** The short statement that opens a long essay prompt on the exam from May 2027. */
+      intro?: string;
+      prompt: string;
+      reasoning: string;
+      scaffold: { label: string; hint: string }[];
+    };
 
 export interface StoryBeat {
   id: string;

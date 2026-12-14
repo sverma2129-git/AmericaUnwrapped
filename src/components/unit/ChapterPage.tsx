@@ -6,7 +6,7 @@ import { chapterPlace, chapterRef, getChapter } from '@/data/units';
 import ChapterNavBar from '@/components/vietnam/ChapterNavBar';
 import ChapterContent from '@/components/vietnam/ChapterContent';
 import LayeredChapter from '@/components/vietnam/layered/LayeredChapter';
-import { socialMeta } from '@/lib/social';
+import { canonical, jsonLd, siteUrl, socialMeta } from '@/lib/social';
 
 export type ChapterParams = Promise<{ slug: string }>;
 
@@ -23,6 +23,7 @@ export async function chapterMetadata(unit: UnitContent, params: ChapterParams):
     title,
     description: chapter.summary,
     ...socialMeta(title, chapter.subtitle, chapter.id),
+    ...canonical(`/${unit.id}/${chapter.id}`),
   };
 }
 
@@ -36,6 +37,24 @@ export default async function ChapterPage({ unit, params }: { unit: UnitContent;
 
   return (
     <div className="min-h-screen bg-paper text-ink">
+      <script
+        type="application/ld+json"
+        // Structured data so search engines can show the chapter as a free lesson.
+        dangerouslySetInnerHTML={{
+          __html: jsonLd({
+            '@type': 'LearningResource',
+            name: `Chapter ${chapter.number}: ${chapter.title}`,
+            description: chapter.summary,
+            url: siteUrl(`/${unit.id}/${chapter.id}`),
+            inLanguage: 'en-US',
+            educationalLevel: 'High school',
+            learningResourceType: 'Lesson',
+            isAccessibleForFree: true,
+            isPartOf: { '@type': 'CreativeWorkSeries', name: unit.title, url: siteUrl(`/${unit.id}`) },
+            publisher: { '@type': 'Organization', name: 'America Unwrapped' },
+          }),
+        }}
+      />
       <ChapterNavBar chapter={chapterRef(chapter)} place={place} />
       <div className="w-full">
         {chapter.layout === 'layered' && chapter.story ? (

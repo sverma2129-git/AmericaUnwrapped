@@ -2,9 +2,8 @@
 
 import React, { useId, useState } from 'react';
 import type { CourseId, CourseTask } from '@/types/vietnam';
-import { CITATION_REGISTRY } from '@/data/site/sources';
-import { isVerbatimQuotation } from '@/lib/citations';
-import CitationMarker from '@/components/common/CitationMarker';
+import QuoteCard from '@/components/common/QuoteCard';
+import Figure from '@/components/common/Figure';
 import Icon from '@/components/common/Icon';
 import InlineCheck from './InlineCheck';
 import { COURSE_LABEL, useCourse } from './CourseContext';
@@ -12,9 +11,21 @@ import { COURSE_LABEL, useCourse } from './CourseContext';
 const MIN_WORDS = 15;
 const wordCount = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
 
-function TaskCard({ kicker, title, children }: { kicker: string; title: string; children: React.ReactNode }) {
+function TaskCard({
+  kicker,
+  title,
+  lead,
+  children,
+}: {
+  kicker: string;
+  title: string;
+  /** Text shown before the title, such as the statement that opens a long essay prompt. */
+  lead?: string;
+  children: React.ReactNode;
+}) {
   return (
     <section className="max-w-3xl">
+      {lead && <p className="mb-2 max-w-[66ch] font-serif text-base italic leading-relaxed text-ink">{lead}</p>}
       <h4 className="font-display text-lg font-semibold text-ink leading-snug">{title}</h4>
       <p className="meta mt-1 text-ink-soft">{kicker}</p>
       <div className="mt-4">{children}</div>
@@ -22,19 +33,7 @@ function TaskCard({ kicker, title, children }: { kicker: string; title: string; 
   );
 }
 
-function SourceCard({ citationId }: { citationId: string }) {
-  const c = CITATION_REGISTRY[citationId];
-  if (!c || !isVerbatimQuotation(c)) return null;
-  return (
-    <figure className="bg-parchment rounded-sm p-5">
-      <blockquote className="font-display text-base sm:text-lg text-ink leading-snug">&ldquo;{c.exactQuotation}&rdquo;</blockquote>
-      <figcaption className="mt-2 text-xs text-ink-muted">
-        {c.authorOrInstitution}, {c.title}, {c.date}
-        <CitationMarker id={c.id} />
-      </figcaption>
-    </figure>
-  );
-}
+export const SourceCard = QuoteCard;
 
 function WritingBox({ label, value, onChange, rows = 4 }: { label: string; value: string; onChange: (v: string) => void; rows?: number }) {
   const id = useId();
@@ -190,10 +189,25 @@ function SaqPart({ part }: { part: Extract<CourseTask, { kind: 'saq' }>['parts']
   );
 }
 
-function SaqTask({ task }: { task: Extract<CourseTask, { kind: 'saq' }> }) {
+const SAQ_KICKER = {
+  secondary: 'Short answer with a historian’s argument, like question 1 on the exam',
+  primary: 'Short answer with a primary source, like question 2 on the exam',
+  visual: 'Short answer with a picture or map, like question 3 on the exam',
+} as const;
+
+/** The ids of the quotations a short-answer question shows, in order. */
+export const saqCitationIds = (task: Extract<CourseTask, { kind: 'saq' }>) =>
+  task.citationIds ?? (task.citationId ? [task.citationId] : []);
+
+export function SaqTask({ task }: { task: Extract<CourseTask, { kind: 'saq' }> }) {
   return (
-    <TaskCard kicker="Short-answer question" title={task.intro}>
-      <SourceCard citationId={task.citationId} />
+    <TaskCard kicker={SAQ_KICKER[task.source ?? 'primary']} title={task.intro}>
+      <div className="space-y-3">
+        {saqCitationIds(task).map((id) => (
+          <SourceCard key={id} citationId={id} />
+        ))}
+        {task.imageId && <Figure imageId={task.imageId} />}
+      </div>
       <ol className="mt-4 space-y-5">
         {task.parts.map((p) => (
           <SaqPart key={p.label} part={p} />
@@ -203,11 +217,15 @@ function SaqTask({ task }: { task: Extract<CourseTask, { kind: 'saq' }> }) {
   );
 }
 
-function LeqTask({ task }: { task: Extract<CourseTask, { kind: 'leq' }> }) {
+export function LeqTask({ task, wide = false }: { task: Extract<CourseTask, { kind: 'leq' }>; wide?: boolean }) {
   const [notes, setNotes] = useState<Record<string, string>>({});
   return (
-    <TaskCard kicker={`Long essay plan: ${task.reasoning}`} title={task.prompt}>
-      <p className="text-sm text-ink-muted mb-4">Plan the essay before you write it. Each box is one part of a strong response.</p>
+    <TaskCard kicker={`Long essay plan: ${task.reasoning}`} title={task.prompt} lead={task.intro}>
+      <p className="text-sm text-ink-muted mb-4">
+        {wide
+          ? 'Plan the essay before you write it. Each box is one part of a strong response.'
+          : 'On the exam, the long essay covers about half the course. This one practices the same skill on one chapter. Each box is one part of a strong response.'}
+      </p>
       <ol className="space-y-4">
         {task.scaffold.map((s) => (
           <li key={s.label}>

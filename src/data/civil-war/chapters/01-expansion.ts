@@ -32,8 +32,8 @@ const chapter: ChapterFile = {
         kicker: '1844–1845',
         headline: 'Texas joins the Union',
         body: [
-          'Many Americans believed the country was meant to spread west. People later called this idea Manifest Destiny. James K. Polk ran for president as a man who wanted more land. He won in 1844.',
-          'Texas had broken away from Mexico in 1836. In 1845, Congress voted to take it in. It became a state that December.[^cw1-1] It was a state where slavery was legal.',
+          'In the 1820s Mexico invited American settlers into Texas, then a part of Mexico. Most came from the slaveholding South. When Mexico outlawed slavery in 1829, they ignored the law. In 1836 the settlers rebelled, and after a victory at San Jacinto, Texas became an independent republic.[^cw1-4]',
+          'Many Americans believed their country was meant to spread across the continent. In 1844 James K. Polk ran for president promising to take Texas, Oregon and California, and he won.[^cw1-4] The next year an editor named John O’Sullivan gave the idea a name: Manifest Destiny.[^cw1-3] Congress voted to annex Texas, and it became a slave state in December 1845.[^cw1-1]',
         ],
         checkId: 'cw1-q1',
       },
@@ -42,9 +42,8 @@ const chapter: ChapterFile = {
         kicker: '1845–1846',
         headline: 'A disputed border',
         body: [
-          'Where did Texas end? Texans said the line was the Rio Grande. Mexico said it was the Nueces River, farther north. In 1845, Polk sent troops under Zachary Taylor into the land between.[^cw1-1]',
-          'Fighting broke out there. Polk told Congress what happened. “Mexico has passed the boundary of the United States, has invaded our territory and shed American blood upon the American soil.”[^CW01]',
-          'The State Department’s historians put it another way. “Polk used news of skirmishes inside disputed territory between Mexican troops and Taylor’s army to gain Congressional support for a declaration of war against Mexico.”[^CW02] The United States declared war on May 13, 1846.[^cw1-1]',
+          'Texans said their border was the Rio Grande. Mexico said it was the Nueces River, farther north. Polk sent an envoy to buy the land and California too. Mexico would not meet him. So Polk sent troops under Zachary Taylor into the land between the rivers.[^cw1-1][^cw1-4]',
+          'In April 1846 Mexican troops attacked and killed eleven of Taylor’s men.[^cw1-4] Polk told Congress: “Mexico has passed the boundary of the United States, has invaded our territory and shed American blood upon the American soil.”[^CW01] State Department historians see it another way: “Polk used news of skirmishes inside disputed territory between Mexican troops and Taylor’s army to gain Congressional support for a declaration of war against Mexico.”[^CW02] Congress declared war on May 13, 1846.[^cw1-1]',
         ],
         visual: { kind: 'quote', citationId: 'CW01' },
         checkId: 'cw1-q2',
@@ -55,8 +54,8 @@ const chapter: ChapterFile = {
         kicker: '1846–1848',
         headline: 'War and a treaty',
         body: [
-          'U.S. forces fought in the north of Mexico and then moved on its capital. They took Mexico City in September 1847.[^cw1-1]',
-          'A treaty ended the war in February 1848. “Mexico ceded 55 percent of its territory”.[^CW04] Ceded means gave up. The United States got California and much of the Southwest. It paid Mexico $15 million.[^cw1-2]',
+          'U.S. armies fought in northern Mexico and then took Mexico City in September 1847.[^cw1-1] At home, critics called it Mr. Polk’s War. Disease killed seven times as many American soldiers as the fighting did.[^cw1-4]',
+          'The Treaty of Guadalupe Hidalgo ended the war in February 1848. “Mexico ceded 55 percent of its territory”.[^CW04] Ceded means gave up. The United States paid $15 million for land that became California, Nevada, Utah, most of Arizona and parts of four other states.[^cw1-2][^cw1-4]',
         ],
         checkId: 'cw1-q3',
       },
@@ -65,8 +64,8 @@ const chapter: ChapterFile = {
         kicker: '1846',
         headline: 'The question that would not go away',
         body: [
-          'Early in the war, a Northern congressman named David Wilmot made a proposal. In any land won from Mexico, he wrote, “neither slavery nor involuntary servitude shall ever exist”.[^CW03]',
-          'It was called the Wilmot Proviso. Southern senators blocked it. But the fight had begun. North and South now argued over who would control the West.',
+          'Early in the war, a Northern congressman named David Wilmot proposed that in any land won from Mexico “neither slavery nor involuntary servitude shall ever exist”.[^CW03]',
+          'The Wilmot Proviso never became law, because Southern senators blocked it. But the fight it started did not end. Northerners wanted the new land kept free, and Southerners wanted the right to bring enslaved people there.[^cw1-4]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'cw1-q4',
@@ -76,8 +75,8 @@ const chapter: ChapterFile = {
         kicker: '1848',
         headline: 'A bigger country, a deeper split',
         body: [
-          'The treaty added more than 525,000 square miles.[^cw1-2] Many Mexicans now lived inside the United States.',
-          'The win did not bring calm. Each new territory raised the same question. Would it be slave or free? The answer would shape who held power in Congress.',
+          'The war added more than 525,000 square miles to the United States, and the Mexicans living there were now inside its borders.[^cw1-2] It also made Zachary Taylor president and trained many officers who would later lead armies in the Civil War.[^cw1-4]',
+          'The writer Ralph Waldo Emerson had warned that conquering Mexico would poison the country. He was right in one way. Every new territory raised the same question of slave or free, and the answer would decide which side held power in Congress.[^cw1-4]',
         ],
         checkId: 'cw1-q5',
       },
@@ -210,7 +209,7 @@ const chapter: ChapterFile = {
     question: 'Could Congress find a compromise?',
     framing: 'California soon asked to join the Union as a free state. Chapter 2 follows the fight over slavery in the West.',
   },
-  citations: ['CW01', 'CW02', 'CW03', 'CW04', 'cw1-1', 'cw1-2'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['CW01', 'CW02', 'CW03', 'CW04', 'cw1-1', 'cw1-2', 'cw1-3', 'cw1-4'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

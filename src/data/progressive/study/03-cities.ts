@@ -1,0 +1,80 @@
+import { ChapterStudyData } from '@/types/study';
+
+export const PE_CITIES_STUDY_DATA: ChapterStudyData = {
+  chapterId: 'progressive-cities',
+  bigQuestion: 'How did reformers change cities and states?',
+  whyItMatters: 'These reforms changed how Americans vote today.',
+  whatYouWillLearn: ['Why the Triangle fire mattered.', 'How city government changed.', 'What new powers voters gained.'],
+  briefing: {
+    summary: 'The 1911 Triangle fire killed 146 workers. Galveston started commission government after 1900. Wisconsin voters chose a direct primary in 1904. South Dakota adopted the initiative and referendum in 1898. The 17th Amendment was ratified in 1913.',
+    examTakeaways: [
+      'The spark: disasters like the Triangle fire.',
+      'The cities: commissions and managers.',
+      'The voters: primaries, initiatives and the 17th Amendment.',
+    ],
+    keyTerms: [
+      {
+        id: 'pe-initiative',
+        term: 'Initiative and referendum',
+        definition: 'Ways for voters to propose and approve laws directly.',
+        significance: 'They took power from legislatures.',
+        examTip: 'South Dakota adopted them first in 1898.',
+      },
+      {
+        id: 'pe-direct-primary',
+        term: 'Direct primary',
+        definition: 'An election where voters choose a party’s candidates.',
+        significance: 'It weakened party bosses.',
+        examTip: 'Link it to La Follette.',
+      },
+      {
+        id: 'pe-17th',
+        term: '17th Amendment',
+        definition: 'The 1913 amendment for electing senators by popular vote.',
+        significance: 'Voters, not legislatures, chose senators.',
+        examTip: 'Know the year 1913.',
+      },
+      {
+        id: 'pe-commission',
+        term: 'Commission government',
+        imageId: 'galveston-1900',
+        definition: 'A city run by a small board of elected commissioners.',
+        significance: 'It began in Galveston after 1900.',
+        examTip: 'Later cities hired managers.',
+      },
+      {
+        id: 'pe-scientific-management',
+        term: 'Scientific management',
+        definition: 'Frederick Taylor’s method of studying each job to find the most efficient way to do it.',
+        significance: 'It fed the progressive faith in experts and efficiency.',
+        examTip: 'Use it to show that some progressives trusted experts more than voters.',
+      },
+      {
+        id: 'pe-immigration-restriction',
+        term: 'Immigration restriction',
+        definition: 'Laws to admit fewer immigrants, such as the 1917 reading test and the 1921 quotas.',
+        significance: 'It split progressives, and it led to the strict quotas of 1924.',
+        examTip: 'Name Senator William Dillingham and the 1917 literacy test.',
+      },
+    ],
+  },
+  quiz: [
+    { id: 'pe3-q1', question: 'How many workers died in the Triangle fire?', options: ['14', '146', '46', '1,460'], correctIndex: 1, rationale: 'Most were young immigrant women.', citationRef: 'pe3-1' },
+    { id: 'pe3-q2', question: 'Which city began commission government?', options: ['Galveston, Texas', 'Chicago, Illinois', 'Milwaukee, Wisconsin', 'Boston, Massachusetts'], correctIndex: 0, rationale: 'A small elected commission rebuilt the city after the 1900 hurricane.', citationRef: 'pe3-2' },
+    { id: 'pe3-q3', question: 'What did the direct primary do?', options: ['Let voters elect senators', 'Let voters pass laws themselves', 'Let voters pick party candidates', 'Let voters remove officials early'], correctIndex: 2, rationale: 'The other answers describe the 17th Amendment, the initiative and the recall.', citationRef: 'pe3-7' },
+    { id: 'pe3-q4', question: 'What did the 17th Amendment do?', options: ['Gave women the vote', 'Allowed Congress to tax incomes from any source', 'Banned alcohol', 'Let voters elect senators directly'], correctIndex: 3, rationale: 'It was ratified in 1913.', citationRef: 'PE06' },
+    { id: 'pe3-q5', question: 'What happened to the 1916 child labor law?', options: ['It ended child labor in every state at once', 'The Court struck it down in 1918', 'Wilson vetoed it', 'Congress repealed it in 1917'], correctIndex: 1, rationale: 'The case was Hammer v. Dagenhart.', citationRef: 'pe3-6' },
+    { id: 'pe3-q6', question: 'Rose Schneiderman spoke the words above after the Triangle fire. What was her complaint?', quoteId: 'PE07', options: ['Owners and the law valued property over workers’ lives', 'The fire department had arrived too late', 'The workers had started the fire themselves by smoking', 'The city had no laws against fires'], correctIndex: 0, rationale: 'She said workers’ lives were cheap and property sacred.', citationRef: 'PE07' },
+    { id: 'pe3-q7', question: 'A hurricane wrecked Galveston, Texas, in 1900, as shown here. What reform came out of the disaster?', imageId: 'galveston-1900', options: ['A state income tax', 'The direct primary', 'The first recall election for state judges', 'Government by a small elected commission'], correctIndex: 3, rationale: 'Other cities copied Galveston’s commission.', citationRef: 'pe3-2' },
+    { id: 'pe3-q8', question: 'What did Frederick W. Taylor’s scientific management try to do?', options: ['Give workers a vote on how factories were run', 'Let voters pass laws without the legislature', 'Find the most efficient way to do each job', 'Replace factory owners with elected boards'], correctIndex: 2, rationale: 'Taylor studied tasks such as shoveling and published his book in 1911. Reformers who trusted experts wanted government to run the same way.', citationRef: 'pe3-8' },
+    { id: 'pe3-q9', question: 'What did the Immigration Act of 1917 require?', options: ['A reading test for immigrants over 16', 'A ban on all immigrants from Europe', 'A quota for each nation based on the 1890 census', 'Citizenship for immigrants who served in the army'], correctIndex: 0, rationale: 'The law also barred most people from a large zone in Asia. Quotas came in 1921, and the 1890 census was used in 1924.', citationRef: 'pe3-9' },
+  ],
+  flashcards: [
+    { id: 'pe3-fc1', term: 'Robert La Follette', definition: 'Wisconsin governor and senator.', significance: 'He led state reform.' },
+    { id: 'pe3-fc2', term: 'Triangle Shirtwaist fire', definition: 'A 1911 factory fire in New York.', significance: 'It led to safety laws.' },
+    { id: 'pe3-fc3', term: 'City manager', definition: 'An expert hired to run a city.', significance: 'Reformers turned to them after 1914.' },
+    { id: 'pe3-fc4', term: 'Recall', definition: 'A vote to remove an official from office.', significance: 'It gave voters more power.' },
+    { id: 'pe3-fc5', term: 'Frederick W. Taylor', definition: 'An engineer who wrote The Principles of Scientific Management in 1911.', significance: 'He made efficiency a goal of reform.' },
+    { id: 'pe3-fc6', term: 'William Dillingham', definition: 'A Vermont senator and immigration expert.', significance: 'He proposed the quotas that became law in 1921.' },
+  ],
+};

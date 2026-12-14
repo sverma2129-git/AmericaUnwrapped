@@ -32,8 +32,8 @@ const chapter: ChapterFile = {
         kicker: '1881–1883',
         headline: 'Jobs by merit',
         body: [
-          'In 1881, President Garfield was shot by a man angry that he had not gotten a government job.[^ga7-1]',
-          'In 1883 Congress passed the Pendleton Act. Some federal jobs would now go to people who passed tests.[^ga7-1]',
+          'For decades, the party that won an election handed out government jobs to its supporters. People called this the spoils system. In 1881 a man angry that he had not gotten a job shot President James Garfield.[^ga7-1]',
+          'Garfield’s death pushed Congress to pass the Pendleton Act in 1883. Some federal jobs now went to people who passed a test, an idea called the merit system, and those workers could not be fired for political reasons. At first it covered only about one job in ten.[^ga7-1]',
         ],
         checkId: 'ga7-q1',
       },
@@ -42,8 +42,8 @@ const chapter: ChapterFile = {
         kicker: '1887',
         headline: 'Railroad rates',
         body: [
-          'Farmers and small shippers said railroads charged them unfair rates. In 1887 Congress passed the Interstate Commerce Act.[^ga7-2]',
-          'It required rates to be reasonable and just, and created the first federal commission of its kind.[^ga7-2]',
+          'Farmers needed railroads to ship their crops, and they paid high rates while big companies got secret rebates.[^ga7-2] When states tried to set rates, the Supreme Court ruled in 1886 that only the national government could regulate shipping between states.[^ga7-2]',
+          'So in 1887 Congress passed the Interstate Commerce Act. Rates had to be reasonable and just, rebates were banned, and the Interstate Commerce Commission, the first federal agency of its kind, would enforce the law.[^ga7-2]',
         ],
         checkId: 'ga7-q2',
       },
@@ -53,8 +53,8 @@ const chapter: ChapterFile = {
         kicker: '1892',
         headline: 'The People’s Party',
         body: [
-          'Farmers’ Alliances grew to 1.5 million members. In 1892 they formed the People’s Party in Omaha.[^ga7-4]',
-          'Its platform began: “we meet in the midst of a nation brought to the verge of moral, political, and material ruin”.[^GA11] Racial division weakened the party in the South.[^ga7-7]',
+          'Farmers were sinking. Crop prices kept falling while their debts kept rising, and they blamed bankers, railroads and monopolies.[^ga7-8] They formed Farmers’ Alliances to share machines, buy supplies together and get better prices. The Alliances grew to 1.5 million members.[^ga7-8][^ga7-4]',
+          'In 1892 Alliance members met in Omaha, Nebraska, and formed the People’s Party, also called the Populists.[^ga7-4] Their platform warned that “we meet in the midst of a nation brought to the verge of moral, political, and material ruin”.[^GA11] It called for government ownership of the railroads, loans to farmers, more silver coins, an income tax and direct election of senators.[^ga7-8] Their candidate won more than a million votes, but in the South, racial division weakened the party.[^ga7-4][^ga7-7]',
         ],
         visual: { kind: 'quote', citationId: 'GA11' },
         checkId: 'ga7-q3',
@@ -64,8 +64,7 @@ const chapter: ChapterFile = {
         kicker: '1893',
         headline: 'The Panic of 1893',
         body: [
-          'In 1893 a financial panic began a deep depression. Over 600 banks and 16,000 businesses failed that year.[^ga7-5]',
-          'Unemployment may have reached 20 percent.[^ga7-5]',
+          'In 1893 a financial panic set off a deep depression. More than 600 banks and 16,000 businesses failed that year, and unemployment may have reached 20 percent.[^ga7-5] Hard times made the Populists look right to many voters, and in 1894 they elected six senators and seven members of the House.[^ga7-8] The depression also put the money question at the center of the next election.[^ga7-6]',
         ],
         checkId: 'ga7-q4',
       },
@@ -75,8 +74,8 @@ const chapter: ChapterFile = {
         kicker: '1896',
         headline: 'A cross of gold',
         body: [
-          'In 1896 Democrats chose Bryan, who wanted more silver coins to help debtors. He ended his speech: “You shall not crucify mankind upon a cross of gold.”[^GA12]',
-          'The Populists backed him too. But Republicans outspent him, and McKinley won.[^ga7-6]',
+          'U.S. money was backed by gold, which limited how much money there could be. With money scarce, prices stayed low and debts were hard to pay. Farmers wanted the government to coin silver too, to put more money in circulation.[^ga7-6][^ga7-8]',
+          'In 1896 the Democrats chose William Jennings Bryan, a young Nebraska congressman and a powerful speaker, who wanted free silver.[^ga7-6] He ended his speech at the party convention: “You shall not crucify mankind upon a cross of gold.”[^GA12] The crowd went wild.[^ga7-6] The Populists backed him too, but Republicans outspent him about five to one, and William McKinley won. In 1900 Congress put the country firmly on the gold standard.[^ga7-6] The Populist Party faded, but many of its ideas, such as the income tax and the direct election of senators, later became law.[^ga7-8]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'ga7-q5',
@@ -239,7 +238,7 @@ const chapter: ChapterFile = {
     question: 'What came next?',
     framing: 'Many Populist ideas were taken up by Progressive reformers after 1900. That story comes in a later unit.',
   },
-  citations: ['GA11', 'GA12', 'ga7-1', 'ga7-2', 'ga7-3', 'ga7-4', 'ga7-5', 'ga7-6', 'ga7-7'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['GA11', 'GA12', 'ga7-1', 'ga7-2', 'ga7-3', 'ga7-4', 'ga7-5', 'ga7-6', 'ga7-7', 'ga7-8'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

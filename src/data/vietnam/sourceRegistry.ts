@@ -11,6 +11,7 @@ import * as ch09 from './registry/ch09';
 import * as ch10 from './registry/ch10';
 import * as ch11 from './registry/ch11';
 import * as ch12 from './registry/ch12';
+import * as exam from './registry/exam';
 import { quoteAliases } from './registry/quoteAliases';
 
 /**
@@ -33,7 +34,7 @@ import { quoteAliases } from './registry/quoteAliases';
  * Entries live per chapter in ./registry/; this module aggregates them.
  */
 
-const CHAPTER_REGISTRIES = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, ch11, ch12];
+const CHAPTER_REGISTRIES = [ch01, ch02, ch03, ch04, ch05, ch06, ch07, ch08, ch09, ch10, ch11, ch12, exam];
 
 function mergeCitations(groups: Record<string, ChapterCitation>[]): Record<string, ChapterCitation> {
   const merged: Record<string, ChapterCitation> = {};

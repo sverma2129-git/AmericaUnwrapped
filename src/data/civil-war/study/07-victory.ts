@@ -7,7 +7,7 @@ export const VICTORY_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How the war ended.', 'What Lincoln hoped for.', 'What changed for good.'],
   briefing: {
     summary:
-      'Sherman took Atlanta in 1864, and Lincoln won again. Lee surrendered in April 1865. Booth killed Lincoln days later. The 13th Amendment ended slavery in December. About 620,000 soldiers had died.',
+      'Sherman took Atlanta in 1864, and Lincoln won again. Lee surrendered in April 1865. Booth killed Lincoln days later. The 13th Amendment ended slavery in December. At least 620,000 soldiers had died.',
     examTakeaways: [
       'The method: Union armies struck soldiers and supplies together.',
       'The peace: Grant let Lee’s soldiers go home.',
@@ -21,11 +21,13 @@ export const VICTORY_STUDY_DATA: ChapterStudyData = {
     ],
   },
   quiz: [
-    { id: 'cw7-q1', question: 'What did Sherman do after taking Atlanta?', options: ['He went home and gave up command of his army', 'He turned north to defend the city of Washington', 'He marched to the sea', 'He made peace'], correctIndex: 2, rationale: 'His army wrecked railroads and supplies on the way.', citationRef: 'cw7-1' },
-    { id: 'cw7-q2', question: 'What did Lincoln call for in his second inaugural?', options: ['Harsh punishment for everyone who had fought for the South', 'Charity for all', 'A second term limit written into the Constitution', 'A new war to take more land from Mexico'], correctIndex: 1, rationale: 'He asked for malice toward none.', citationRef: 'CW32' },
-    { id: 'cw7-q3', question: 'What did Grant’s terms allow Lee’s soldiers to do?', options: ['Keep fighting if they moved to another state', 'Choose a new government for the Confederacy', 'Join the Union army at a higher rank at once', 'Go home'], correctIndex: 3, rationale: 'They could return home if they kept their paroles.', citationRef: 'CW33' },
-    { id: 'cw7-q4', question: 'Who shot Lincoln?', options: ['John Wilkes Booth', 'Jefferson Davis, the Confederate president', 'Preston Brooks of South Carolina', 'John Brown, the abolitionist'], correctIndex: 0, rationale: 'Booth was an actor who backed the South.', citationRef: 'cw7-1' },
-    { id: 'cw7-q5', question: 'What did the 13th Amendment do?', options: ['It gave all men the right to vote in every election', 'It made everyone born in the country a citizen', 'It ended slavery', 'It banned secret societies'], correctIndex: 2, rationale: 'It was ratified in December 1865.', citationRef: 'CW34' },
+    { id: 'cw7-q1', question: 'What did Sherman do after taking Atlanta in 1864?', options: ['He turned north to defend Washington', 'He marched his army to the sea at Savannah', 'He signed a separate peace with Georgia’s governor', 'He took his army west to fight in Texas'], correctIndex: 1, rationale: 'His army wrecked railroads and supplies on the way.', citationRef: 'cw7-1' },
+    { id: 'cw7-q2', question: 'What did Lincoln call for in his second inaugural address?', quoteId: 'CW32', options: ['Harsh punishment for Confederate leaders', 'Land for every freed family in the South', 'Malice toward none and charity for all', 'Payment to former owners for freed people'], correctIndex: 2, rationale: 'He asked the country to bind up its wounds.', citationRef: 'CW32' },
+    { id: 'cw7-q3', question: 'What did Grant’s terms at Appomattox let Lee’s soldiers do?', options: ['Join the Union army and keep their old rank and pay', 'Keep fighting until Johnston surrendered', 'Stand trial for treason in federal court', 'Go home if they promised not to fight again'], correctIndex: 3, rationale: 'They could return home if they kept their paroles.', citationRef: 'CW33' },
+    { id: 'cw7-q4', question: 'Who shot Lincoln at Ford’s Theatre?', options: ['John Wilkes Booth, an actor', 'Lewis Powell, a Confederate veteran', 'Jefferson Davis, the Confederate president', 'Mary Surratt, who ran a boardinghouse'], correctIndex: 0, rationale: 'Booth backed the South. Powell attacked Secretary of State Seward the same night.', citationRef: 'cw7-1' },
+    { id: 'cw7-q5', question: 'What did the 13th Amendment do?', options: ['It made everyone born in the country a citizen', 'It barred states from denying votes by race', 'It ended slavery, except as punishment for crime', 'It gave each freed family forty acres of Southern land'], correctIndex: 2, rationale: 'It was ratified in December 1865. Citizenship came with the 14th Amendment and voting with the 15th.', citationRef: 'CW34' },
+    { id: 'cw7-q6', question: 'In his second inaugural, Lincoln said the words above. What interest did he mean?', quoteId: 'CW31', options: ['The tariff', 'Slavery', 'States’ rights', 'Western land'], correctIndex: 1, rationale: 'He had just described slavery as a peculiar and powerful interest.', citationRef: 'CW31' },
+    { id: 'cw7-q7', question: 'This picture shows Sherman’s men tearing up a railroad in 1864. What was the goal?', imageId: 'sherman-railroad-1864', options: ['To stop Northern settlers from moving south', 'To build a new line for the Union army', 'To punish Georgia for being the first state to secede', 'To destroy the South’s ability to keep fighting'], correctIndex: 3, rationale: 'Sherman wrecked railroads and supplies so the Confederacy could not feed or move its armies.', citationRef: 'cw7-1' },
   ],
   flashcards: [
     { id: 'cw7-fc1', term: 'William T. Sherman', definition: 'The Union general who took Atlanta.', significance: 'He led the March to the Sea.' },

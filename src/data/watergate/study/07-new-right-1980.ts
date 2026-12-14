@@ -116,6 +116,20 @@ export const NEW_RIGHT_STUDY_DATA: ChapterStudyData = {
       rationale: 'He said, “government is not the solution to our problem; government is the problem.”',
       citationRef: 'WG28',
     },
+    {
+      id: 'w7-q6',
+      question: 'Reagan asked the question above in the 1980 debate. Why did it work for him?',
+      quoteId: 'WG29',
+      options: [
+        'Carter had raised taxes on every family',
+        'The hostages had just come home',
+        'Inflation and unemployment were high under Carter',
+        'Carter had just ended the draft',
+      ],
+      correctIndex: 2,
+      rationale: 'By the summer of 1980, inflation was near 14.5 percent and unemployment over 7.5 percent.',
+      citationRef: 'WG23',
+    },
   ],
   flashcards: [
     {

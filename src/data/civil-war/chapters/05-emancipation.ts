@@ -33,8 +33,8 @@ const chapter: ChapterFile = {
         kicker: '1861',
         headline: 'They did not wait',
         body: [
-          'In 1861, three enslaved men escaped to a Union fort in Virginia. Their names were Frank Baker, Shepard Mallory and James Townsend. General Benjamin Butler refused to send them back. He called them contraband of war, meaning enemy property the army could keep.[^cw5-1]',
-          'The word treated people as property. But the choice mattered. “Butler effectively wiped the Fugitive Slave Act off the legal slate in the Confederacy”.[^CW21] Thousands more followed them to Union lines.',
+          'In May 1861 three enslaved men, Frank Baker, Shepard Mallory and James Townsend, escaped to Fortress Monroe, a Union fort in Virginia. General Benjamin Butler refused to send them back. He called them contraband of war, enemy property the army could keep.[^cw5-1] The word still treated people as property, but the choice mattered: “Butler effectively wiped the Fugitive Slave Act off the legal slate in the Confederacy”.[^CW21]',
+          'Thousands more followed them to Union lines. They lived in crowded contraband camps, where disease and hunger were common, and many dug trenches, cooked and laid track for the army. They also told Union officers about roads and Confederate troops. Congress began to act. It ended slavery in Washington, D.C., in April 1862 and freed enslaved people in land the army captured that July.[^cw5-5]',
         ],
         checkId: 'cw5-q1',
       },
@@ -44,8 +44,8 @@ const chapter: ChapterFile = {
         kicker: 'September 1862–January 1863',
         headline: 'The Emancipation Proclamation',
         body: [
-          'After Antietam, Lincoln gave a warning. States still in rebellion on January 1 would face an order of freedom. None came back in time.',
-          'The order said that enslaved people in those areas “are, and henceforward shall be free.”[^CW22] Henceforward means from now on.',
+          'After Antietam, Lincoln gave the Confederate states a warning. Any state still in rebellion on January 1, 1863, would face an order of freedom. None came back in time.',
+          'On that day the order declared that enslaved people in those areas “are, and henceforward shall be free.”[^CW22] Henceforward means from now on. Lincoln called it a war measure. Taking away the Confederacy’s enslaved workers would weaken its army and economy, and it made European powers much less likely to recognize the Confederacy.[^cw5-5]',
         ],
         visual: { kind: 'quote', citationId: 'CW22' },
         checkId: 'cw5-q2',
@@ -55,8 +55,8 @@ const chapter: ChapterFile = {
         kicker: '1863',
         headline: 'What it did not do',
         body: [
-          'The order had limits. It did not touch slavery in the loyal border states. It left out some places the Union already held. And it only worked where the army could enforce it.[^cw5-2]',
-          'Still, the war was now different. “Although the Emancipation Proclamation did not end slavery in the nation, it did fundamentally transform the character of the war.”[^CW23] Each Union advance now spread freedom.',
+          'The order had limits. It did not touch slavery in the loyal border states, it left out some areas the Union already held, and it worked only where Union armies could enforce it.[^cw5-2]',
+          'Still, it changed the war. “Although the Emancipation Proclamation did not end slavery in the nation, it did fundamentally transform the character of the war.”[^CW23] From then on, every mile the Union army advanced brought freedom with it.',
         ],
         visual: { kind: 'consequence' },
         checkId: 'cw5-q3',
@@ -67,8 +67,8 @@ const chapter: ChapterFile = {
         kicker: 'March 1863',
         headline: 'Men of color, to arms',
         body: [
-          'The order let Black men join the army and navy.[^cw5-2] Frederick Douglass urged them to sign up. “I urge you to fly to arms, and smite with death the power that would bury the government and your liberty in the same hopeless grave.”[^CW24]',
-          'He saw a rare chance. “The iron gate of our prison stands half open.”[^CW25]',
+          'Some Black regiments had formed in 1862.[^cw5-4] The proclamation opened the army and navy to Black men.[^cw5-2] Frederick Douglass urged them to sign up: “I urge you to fly to arms, and smite with death the power that would bury the government and your liberty in the same hopeless grave.”[^CW24]',
+          'Douglass saw a chance that might not come again. “The iron gate of our prison stands half open.”[^CW25] He argued that a Black man who wore the uniform had earned the right to be a citizen.[^cw5-5]',
         ],
         checkId: 'cw5-q4',
       },
@@ -78,8 +78,8 @@ const chapter: ChapterFile = {
         kicker: '1863–1864',
         headline: 'Black soldiers',
         body: [
-          'About 179,000 Black men served in the army. That was about one soldier in ten. Nearly 40,000 died, most from disease.[^cw5-3] In July 1863, the 54th Massachusetts led a hard attack on Fort Wagner.[^cw5-3]',
-          'They were not treated as equals. At first they were paid less than white soldiers. Congress ordered equal pay in June 1864.[^cw5-3]',
+          'About 179,000 Black men served in the army, about one soldier in ten, and nearly 40,000 died, most from disease.[^cw5-3] Black troops fought in more than 400 battles and skirmishes. In July 1863 the 54th Massachusetts led a famous attack on Fort Wagner in South Carolina, and fifteen Black soldiers won the Medal of Honor.[^cw5-3][^cw5-5]',
+          'They were not treated as equals. Many were kept behind the lines doing labor, and if captured they could be killed or sold into slavery. At first they were paid less than white soldiers. Corporal James Henry Gooding of the 54th wrote to Lincoln to protest, and Congress ordered equal pay in June 1864.[^cw5-3][^cw5-5]',
         ],
         checkId: 'cw5-q5',
       },
@@ -212,7 +212,7 @@ const chapter: ChapterFile = {
     question: 'When did the war turn?',
     framing: 'In the summer of 1863, two great fights ended at almost the same time. Chapter 6 turns to Gettysburg, Vicksburg and home.',
   },
-  citations: ['CW21', 'CW22', 'CW23', 'CW24', 'CW25', 'cw5-1', 'cw5-2', 'cw5-3'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['CW21', 'CW22', 'CW23', 'CW24', 'CW25', 'cw5-1', 'cw5-2', 'cw5-3', 'cw5-4', 'cw5-5'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

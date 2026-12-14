@@ -32,8 +32,8 @@ const chapter: ChapterFile = {
         kicker: 'July 1–3, 1863',
         headline: 'Gettysburg',
         body: [
-          'Lee marched north again, into Pennsylvania. The armies met at the town of Gettysburg. On the third day, a huge Confederate charge failed. Lee had to turn back.[^cw6-1]',
-          'The cost was terrible. “With more than 50,000 estimated casualties, the three-day engagement was the bloodiest single battle of the conflict.”[^CW26]',
+          'In May 1863 Lee beat a Union army at Chancellorsville, Virginia, though his best general, Stonewall Jackson, was shot by his own men and died.[^cw6-7] Lee then invaded the North again. The armies met at Gettysburg, Pennsylvania, on July 1.[^cw6-1]',
+          'On the third day Lee sent thousands of men straight at the center of the Union line, an attack known as Pickett’s Charge. It failed, and Lee retreated to Virginia. He never invaded the North again.[^cw6-1][^cw6-7] “With more than 50,000 estimated casualties, the three-day engagement was the bloodiest single battle of the conflict.”[^CW26]',
         ],
         checkId: 'cw6-q1',
       },
@@ -42,7 +42,7 @@ const chapter: ChapterFile = {
         kicker: 'July 4, 1863',
         headline: 'Vicksburg falls',
         body: [
-          'Far to the west, Ulysses S. Grant had surrounded Vicksburg for 47 days. The city gave up on July 4.[^cw6-1]',
+          'Far to the west, Ulysses S. Grant had surrounded Vicksburg, Mississippi, the last big Confederate stronghold on the Mississippi River. After a 47-day siege, the hungry city surrendered on July 4, the day after Pickett’s Charge.[^cw6-1]',
           'The river was the prize. “The Confederate surrender there ensured Union control of the Mississippi River and cleaved the South in two.”[^CW27] Cleaved means split.',
         ],
         visual: { kind: 'consequence' },
@@ -54,8 +54,8 @@ const chapter: ChapterFile = {
         kicker: 'July 1863',
         headline: 'The draft and the riots',
         body: [
-          'The army needed more men. A new law set up a draft, which means men could be called to serve. A man could pay $300 for someone else to go in his place.[^cw6-2] Poor men could not afford that.',
-          'In New York City, anger turned into days of riots. Mobs attacked Black New Yorkers. They burned a home for Black orphans. Federal troops came to stop the violence.[^cw6-3]',
+          'Both sides ran short of soldiers. The Confederacy started a draft in 1862, and men who owned twenty or more enslaved people did not have to serve.[^cw6-7] The Union’s 1863 draft law let a man pay $300 for someone to go in his place.[^cw6-2] Poor men on both sides called it a rich man’s war and a poor man’s fight.[^cw6-7]',
+          'In New York City, anger exploded in July 1863. Some white workers feared that freed people would take their jobs. Mobs attacked Black New Yorkers, lynched at least eleven and burned the Colored Orphan Asylum. Soldiers, some just back from Gettysburg, stopped the riot.[^cw6-3][^cw6-7] In the South, women led bread riots in Richmond and other cities as food ran short and prices soared.[^cw6-7]',
         ],
         checkId: 'cw6-q3',
       },
@@ -65,8 +65,8 @@ const chapter: ChapterFile = {
         kicker: '1862–1865',
         headline: 'Life at home',
         body: [
-          'With so many men away, women ran farms and shops. Many worked in factories or as nurses. Clara Barton took supplies to the field and cared for the wounded. She later led the American Red Cross.[^cw6-4]',
-          'The government grew too. In 1862, Congress offered western land to settlers and backed a railroad to the Pacific. These laws would shape the country for years.',
+          'With so many men away, women ran farms and shops and worked in factories. Many became nurses. Dorothea Dix led the Union’s army nurses, and women ran fairs that raised millions of dollars for soldiers.[^cw6-7] Clara Barton carried supplies to battlefields and cared for the wounded. She later founded the American Red Cross.[^cw6-4]',
+          'With Southern members gone, Congress passed laws the South had long blocked. In 1862 it offered free Western land to settlers, backed a railroad to the Pacific and gave states land for public colleges. It also created a national paper money called the greenback.[^cw6-5][^cw6-6][^cw6-7]',
         ],
         checkId: 'cw6-q4',
       },
@@ -75,8 +75,8 @@ const chapter: ChapterFile = {
         kicker: 'November 19, 1863',
         headline: 'The Gettysburg Address',
         body: [
-          'Lincoln went to Gettysburg to help open a cemetery. His speech was very short. He began with 1776, and “a new nation, conceived in liberty and dedicated to the proposition that all men are created equal”.[^CW28]',
-          'He ended with a hope that “government of the people, by the people, for the people shall not perish from the earth.”[^CW29] Perish means die.',
+          'In November 1863 Lincoln went to Gettysburg to dedicate a cemetery for the Union dead. His speech was very short. He began with 1776 and “a new nation, conceived in liberty and dedicated to the proposition that all men are created equal”.[^CW28]',
+          'The dead, Lincoln said, had given their lives so that the nation could have a new birth of freedom. He ended with the hope that “government of the people, by the people, for the people shall not perish from the earth.”[^CW29] Perish means die.',
         ],
         visual: { kind: 'quote', citationId: 'CW28' },
         checkId: 'cw6-q5',
@@ -201,7 +201,7 @@ const chapter: ChapterFile = {
     question: 'How did the war finally end?',
     framing: 'Grant took charge of all Union armies in 1864. Chapter 7 follows the last year.',
   },
-  citations: ['CW26', 'CW27', 'CW28', 'CW29', 'cw6-1', 'cw6-2', 'cw6-3', 'cw6-4'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['CW26', 'CW27', 'CW28', 'CW29', 'cw6-1', 'cw6-2', 'cw6-3', 'cw6-4', 'cw6-5', 'cw6-6', 'cw6-7'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

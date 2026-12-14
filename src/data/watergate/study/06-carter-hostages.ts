@@ -117,6 +117,20 @@ export const CARTER_STUDY_DATA: ChapterStudyData = {
       rationale: 'They were released minutes after Reagan was sworn in as president.',
       citationRef: 'w6-2',
     },
+    {
+      id: 'w6-q6',
+      question: 'In his July 1979 speech, Carter said the words above. What did he mean?',
+      quoteId: 'WG24',
+      options: [
+        'The country had run out of oil',
+        'Americans had lost faith in their future and leaders',
+        'Banks across the country were about to fail',
+        'The Soviets had taken the lead in nuclear arms',
+      ],
+      correctIndex: 1,
+      rationale: 'He spoke about a loss of confidence, not one shortage.',
+      citationRef: 'WG24',
+    },
   ],
   flashcards: [
     {

@@ -33,8 +33,8 @@ const chapter: ChapterFile = {
         kicker: 'September 1981',
         headline: 'A first for the Court',
         body: [
-          'Early in his first term, Reagan named Sandra Day O’Connor to the Supreme Court. He had promised to name the first woman justice.[^r4-4]',
-          'The Senate agreed. “After the hearings were completed, the full Senate voted to confirm O’Connor on September 21, 1981 by a vote of 99-0.”[^RG23]',
+          'Early in his first term, Reagan named Sandra Day O’Connor to the Supreme Court. He had promised to name the first woman justice.[^r4-4] The Senate agreed. “After the hearings were completed, the full Senate voted to confirm O’Connor on September 21, 1981 by a vote of 99-0.”[^RG23]',
+          'Reagan went on to name two more justices, Antonin Scalia and Anthony Kennedy, and 368 other federal judges, almost all of them white men. In 1987 the Senate rejected his choice of Robert Bork, a strong conservative, by a vote of 58 to 42.[^r4-5]',
         ],
         checkId: 'r4-q1',
       },
@@ -44,8 +44,8 @@ const chapter: ChapterFile = {
         kicker: '1984',
         headline: 'The landslide',
         body: [
-          'In 1984, a Reagan ad showed towns waking up to a new day. It began, “It’s morning again in America.”[^RG17] The economy had recovered, and the ad made people feel hopeful.',
-          'Reagan beat Walter Mondale with 525 electoral votes to 13. Mondale won only Minnesota and the District of Columbia.[^r4-1]',
+          'By 1984 the economy had recovered. Unemployment had fallen to 7.5 percent and inflation to 3.5 percent, and people had more money to spend. Congress had also passed a bipartisan plan to save Social Security, which slowly raised the retirement age from 65 to 67.[^r4-5]',
+          'A Reagan ad showed towns waking up to a new day. It began, “It’s morning again in America.”[^RG17] The Democrat, Walter Mondale, had been Carter’s vice president. He chose Geraldine Ferraro as his running mate, the first woman on a major party’s ticket.[^r4-5] Reagan beat Mondale with 525 electoral votes to 13. Mondale won only Minnesota and the District of Columbia.[^r4-1]',
         ],
         visual: { kind: 'quote', citationId: 'RG17' },
         checkId: 'r4-q2',
@@ -56,7 +56,7 @@ const chapter: ChapterFile = {
         kicker: '1986',
         headline: 'Just say no',
         body: [
-          'In September 1986, Reagan and First Lady Nancy Reagan spoke on television together. Nancy Reagan said, “There’s no moral middle ground.”[^RG19] The president said, “Drug abuse is a repudiation of everything America is.”[^RG20]',
+          'In September 1986 Reagan and First Lady Nancy Reagan spoke on television together. Nancy Reagan said, “There’s no moral middle ground.”[^RG19] The president said, “Drug abuse is a repudiation of everything America is.”[^RG20] Repudiation means rejection.',
           'Six weeks later, he signed the Anti-Drug Abuse Act.[^r4-3] It set tougher penalties for drug crimes.',
         ],
         checkId: 'r4-q3',
@@ -68,8 +68,7 @@ const chapter: ChapterFile = {
         headline: 'A new immigration law',
         body: [
           'Reagan signed the Immigration Reform and Control Act. He called it “the most comprehensive reform of our immigration laws since 1952.”[^RG21]',
-          'It did two things. Employers could now be punished for hiring workers without legal status. “The employer sanctions program is the keystone and major element.”[^RG22]',
-          'It also let many people who had lived in the country for years apply to become legal.[^RG21]',
+          'It did two things. Employers could now be punished for hiring workers without legal status. “The employer sanctions program is the keystone and major element.”[^RG22] It also let many people who had lived in the country for years apply to become legal.[^RG21] Nearly three million people gained legal status, but the law did not stop new unauthorized immigration.[^r4-5]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'r4-q4',
@@ -79,9 +78,9 @@ const chapter: ChapterFile = {
         kicker: '1981–1987',
         headline: 'AIDS',
         body: [
-          'In June 1981, doctors reported a rare pneumonia in five young men in Los Angeles. It was the first published report of what became known as AIDS.[^r4-2]',
-          'The disease spread, and thousands died. Many gay Americans said the government was slow to act.',
-          'In May 1987, Reagan gave a speech on AIDS. He said, “And this calls for urgency, not panic. It calls for compassion, not blame.”[^RG18]',
+          'In June 1981 doctors reported a rare pneumonia in five young men in Los Angeles. It was the first published report of what became known as AIDS.[^r4-2] At first most of its victims were gay men, and the government did little.[^r4-5]',
+          'Gay Americans organized their own response. The writer Larry Kramer helped found the Gay Men’s Health Crisis, and in 1985 activists began the AIDS Memorial Quilt to honor the dead. Surgeon General C. Everett Koop called for more research money. By 1987 federal spending on AIDS research reached $500 million.[^r4-5]',
+          'In May 1987 Reagan gave a speech on AIDS. He said, “And this calls for urgency, not panic. It calls for compassion, not blame.”[^RG18] That year he also set up a presidential commission on the disease.[^r4-5]',
         ],
         checkId: 'r4-q5',
       },
@@ -269,6 +268,7 @@ const chapter: ChapterFile = {
     CITATION_REGISTRY['r4-2'],
     CITATION_REGISTRY['r4-3'],
     CITATION_REGISTRY['r4-4'],
+    CITATION_REGISTRY['r4-5'],
   ],
 };
 

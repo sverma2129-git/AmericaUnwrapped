@@ -32,8 +32,8 @@ const chapter: ChapterFile = {
         kicker: '1867–1868',
         headline: 'The first vote',
         body: [
-          'In 1867 and 1868, Black men across the South registered and voted, many for the first time. They built the Republican Party in the region from the ground up.[^rc4-1]',
-          'They met in conventions and helped write new state constitutions.[^rc4-1]',
+          'Before the war, only five Northern states let Black men vote on equal terms with white men. After Congress ordered the South to drop race limits on voting in 1867, Black men across the region registered and voted, many for the first time. They built the Republican Party in the South from the ground up.[^rc4-1][^rc4-5]',
+          'Black delegates helped write new state constitutions in 1868. Those constitutions set up public schools, which the South had barely had before. By the end of Reconstruction every Southern state had a public school system. The new governments also opened hospitals and orphanages to both races, though often in separate buildings.[^rc4-1][^rc4-5]',
         ],
         checkId: 'rc4-q1',
       },
@@ -43,8 +43,8 @@ const chapter: ChapterFile = {
         kicker: '1870–1877',
         headline: 'In office',
         body: [
-          'In 1870, Hiram Revels of Mississippi became the first African American senator.[^rc4-2] He was a minister who had recruited Black soldiers.',
-          'By 1877, about 2,000 Black men had held local, state or federal offices in the South. In South Carolina, Black lawmakers held a majority in the state house for years.[^rc4-1]',
+          'In 1870 Hiram Revels of Mississippi became the first African American senator.[^rc4-2] He was a minister who had recruited Black soldiers. Blanche K. Bruce, also of Mississippi, later served in the Senate too, and fourteen Black men served in the House.[^rc4-5]',
+          'More than a thousand Black men held state offices, and almost 800 served in state legislatures. In South Carolina, Black lawmakers held a majority in the state house for years. P. B. S. Pinchback served as governor of Louisiana for 34 days. No other Black American became a state governor until 1989.[^rc4-1][^rc4-5] When white Democrats took back power, nearly all of these officials lost their jobs.[^rc4-5]',
         ],
         checkId: 'rc4-q2',
       },
@@ -66,8 +66,8 @@ const chapter: ChapterFile = {
         kicker: '1866',
         headline: 'Bound up together',
         body: [
-          'Frances Ellen Watkins Harper, a Black poet and speaker, told a women’s convention: “We are all bound up together in one great bundle of humanity”.[^RC12]',
-          'She also warned white women that Black women faced more than they did. “You white women speak here of rights. I speak of wrongs.”[^RC13]',
+          'Women’s rights leaders had worked beside abolitionists for years, and they hoped Reconstruction would bring the vote to women too. Frances Ellen Watkins Harper, a Black poet and speaker, told a women’s convention: “We are all bound up together in one great bundle of humanity”.[^RC12]',
+          'She also warned white women that Black women faced more than they did. “You white women speak here of rights. I speak of wrongs.”[^RC13] Frederick Douglass argued that the vote was a matter of life and death for Black men in the South in a way it was not yet for women.[^rc4-5]',
         ],
         checkId: 'rc4-q4',
       },
@@ -76,8 +76,9 @@ const chapter: ChapterFile = {
         kicker: '1869',
         headline: 'The movement splits',
         body: [
-          'The 15th Amendment did not mention sex. Elizabeth Cady Stanton and Susan B. Anthony opposed it for leaving out women. Lucy Stone and others backed it.[^rc4-3]',
-          'In 1869, they formed two separate groups.[^rc4-3] Women did not win a national right to vote until 1920.',
+          'The 14th Amendment had put the word male into the Constitution for the first time, and the 15th did not mention sex. Elizabeth Cady Stanton and Susan B. Anthony opposed the 15th for leaving out women. Lucy Stone and others backed it.[^rc4-3][^rc4-5]',
+          'Stanton also used racist arguments. She said educated white women deserved the vote more than Black men. Frederick Douglass called her language offensive.[^rc4-4] In 1869 the movement split into two groups.[^rc4-3]',
+          'Some women tried to vote anyway, arguing the new amendments already protected them. About 700 registered between 1868 and 1872. Anthony was arrested for voting. In 1875 the Supreme Court ruled that citizenship did not include a right to vote.[^rc4-5] Women did not win a national right to vote until 1920.',
         ],
         visual: { kind: 'consequence' },
         checkId: 'rc4-q5',
@@ -202,7 +203,7 @@ const chapter: ChapterFile = {
     question: 'Could people be free without land?',
     framing: 'Most freed people still worked cotton land that others owned. Chapter 5 turns to land, labor and sharecropping.',
   },
-  citations: ['RC11', 'RC12', 'RC13', 'rc4-1', 'rc4-2', 'rc4-3'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['RC11', 'RC12', 'RC13', 'rc4-1', 'rc4-2', 'rc4-3', 'rc4-4', 'rc4-5'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

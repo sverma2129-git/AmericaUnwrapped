@@ -33,8 +33,8 @@ const chapter: ChapterFile = {
         kicker: 'July 24, 1974',
         headline: 'The Court says no',
         body: [
-          'Nixon still would not give up the tapes. He cited executive privilege and the separation of powers.[^w3-2] The case went to the Supreme Court. It heard arguments on July 8.[^w3-1]',
-          'On July 24, the Court ruled against him. Chief Justice Warren Burger wrote the opinion.[^w3-1] The Court’s own summary says neither the separation of powers nor the need for confidentiality “can sustain an absolute unqualified presidential privilege of immunity from judicial process under all circumstances.”[^WG10]',
+          'Nixon still would not give up the tapes. He cited executive privilege and the separation of powers.[^w3-2][^w3-8] The case, United States v. Nixon, went to the Supreme Court, which heard arguments on July 8, 1974.[^w3-1]',
+          'On July 24 the Court ruled against him. Chief Justice Warren Burger wrote the opinion.[^w3-1] The Court’s own summary says neither the separation of powers nor the need for confidentiality “can sustain an absolute unqualified presidential privilege of immunity from judicial process under all circumstances.”[^WG10] The president had to hand over evidence needed in a criminal trial.[^w3-1]',
         ],
         visual: { kind: 'quote', citationId: 'WG10' },
         checkId: 'w3-q1',
@@ -44,7 +44,7 @@ const chapter: ChapterFile = {
         kicker: 'July 27–30, 1974',
         headline: 'The committee votes',
         body: [
-          'While the Court weighed the case, the House Judiciary Committee was weighing impeachment. On July 27, it recommended a first article, for obstruction of justice. The vote was 27 to 11.[^w3-3][^w3-4]',
+          'While the Court weighed the case, the House Judiciary Committee was weighing impeachment. On July 27 the committee approved a first article, for obstruction of justice. The vote was 27 to 11.[^w3-3][^w3-4][^w3-8]',
           'Two more articles followed on July 29 and 30, for abuse of power and for contempt of Congress.[^w3-3] The first article says Nixon “has prevented, obstructed, and impeded the administration of justice” and then lists how.[^WG13]',
         ],
         checkId: 'w3-q2',
@@ -55,9 +55,9 @@ const chapter: ChapterFile = {
         kicker: 'August 5, 1974',
         headline: 'The tape from June 23',
         body: [
-          'Now Nixon had to obey the Court. On August 5, he made public the transcripts of three conversations with Haldeman on June 23, 1972.[^w3-6]',
-          'He admitted what they showed. “This process has made it clear that portions of the tapes of these June 23 conversations are at variance with certain of my previous statements.”[^WG11]',
-          'The June 23 tape was the one where Nixon agreed to have the CIA stop the FBI. As Chapter 1 showed, it caught the president joining the cover-up six days after the break-in.',
+          'Now Nixon had to obey the Court. On August 5 he made public the transcripts of three conversations with his chief of staff, H. R. Haldeman, on June 23, 1972.[^w3-6]',
+          'He admitted what they showed. “This process has made it clear that portions of the tapes of these June 23 conversations are at variance with certain of my previous statements.”[^WG11] At variance means they did not match.',
+          'The June 23 tape was the one where Nixon agreed to have the CIA stop the FBI investigation. As Chapter 1 showed, it caught the president joining the cover-up six days after the break-in.',
         ],
         visual: { kind: 'quote', citationId: 'WG11' },
         checkId: 'w3-q3',
@@ -68,9 +68,9 @@ const chapter: ChapterFile = {
         kicker: 'August 8–9, 1974',
         headline: 'The first president to resign',
         body: [
-          'On August 7, Senators Hugh Scott and Barry Goldwater and Representative John Rhodes met Nixon in the Oval Office.[^w3-5] The next night, he spoke to the country.',
-          'He said he no longer had enough support in Congress to keep going. “Therefore, I shall resign the Presidency effective at noon tomorrow.”[^WG12]',
-          'On August 9, Chief Justice Burger swore in Gerald Ford.[^w3-7] The full House never voted on impeachment, because Nixon had already resigned.[^w3-3]',
+          'On August 7, Senators Hugh Scott and Barry Goldwater and Representative John Rhodes met Nixon in the Oval Office.[^w3-5] The next night he spoke to the country.',
+          'He said he no longer had enough support in Congress to keep going. “Therefore, I shall resign the Presidency effective at noon tomorrow.”[^WG12] He became the first and only president to resign.[^w3-8]',
+          'On August 9 Chief Justice Burger swore in Gerald Ford.[^w3-7] The full House never voted on impeachment, because Nixon had already resigned.[^w3-3] Nixon left public life without ever publicly apologizing or facing charges.[^w3-8]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'w3-q4',
@@ -323,6 +323,7 @@ const chapter: ChapterFile = {
     CITATION_REGISTRY['WG11'],
     CITATION_REGISTRY['WG12'],
     CITATION_REGISTRY['WG13'],
+    CITATION_REGISTRY['w3-8'],
   ],
 };
 

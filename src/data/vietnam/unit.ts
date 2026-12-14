@@ -10,6 +10,7 @@ import {
   PRESIDENCIES,
   TURNING_POINTS,
   WRITING_PRACTICE,
+  AP_EXAM,
 } from './studyGuide';
 
 export const VIETNAM_UNIT: UnitContent = {
@@ -18,6 +19,7 @@ export const VIETNAM_UNIT: UnitContent = {
   shortTitle: 'Vietnam War',
   from: 1945,
   to: 1975,
+  ap: { unit: 8, years: '1945–1980' },
   question: 'Why did America lose in Vietnam?',
   description:
     'The Vietnam War from 1945 to 1975 in twelve chapters, told through the cables, letters and photographs of the time, with a study guide for the unit test.',
@@ -60,6 +62,7 @@ export const VIETNAM_UNIT: UnitContent = {
     turningPoints: TURNING_POINTS,
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
+    apExam: AP_EXAM,
     pastExamQuestions: PAST_AP_QUESTIONS,
     pastExamQuestionsUrl: PAST_AP_QUESTIONS_URL,
     pastExamHeading: 'Vietnam on past AP exams',

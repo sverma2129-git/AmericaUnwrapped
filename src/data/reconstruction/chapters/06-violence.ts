@@ -32,8 +32,8 @@ const chapter: ChapterFile = {
         kicker: '1865–1868',
         headline: 'The Ku Klux Klan',
         body: [
-          'The Klan formed in Tennessee in 1865 as a club for former Confederate soldiers.[^rc6-1] Soon “the Klan evolved into a terrorist organization.”[^RC17]',
-          'Klan members whipped teachers and burned schools. They also killed Republican voters and leaders.[^rc6-1]',
+          'In 1865 a congressional investigator named Carl Schurz toured the South. He found that most white Southerners believed Black people would not work unless forced.[^rc6-4] Violence had kept slavery in place, and many white Southerners turned to it again.',
+          'The Klan formed in Pulaski, Tennessee, as a club for former Confederate soldiers.[^rc6-1][^rc6-4] Soon “the Klan evolved into a terrorist organization.”[^RC17] By 1868 it had spread to nearly every former Confederate state, and similar groups, such as the Knights of the White Camellia, rose beside it. Members wore disguises and rode at night. They whipped teachers, burned schools and killed Republican voters and leaders.[^rc6-1][^rc6-4]',
         ],
         checkId: 'rc6-q1',
       },
@@ -42,8 +42,8 @@ const chapter: ChapterFile = {
         kicker: '1868–1871',
         headline: 'Why they attacked',
         body: [
-          'The violence had a goal. The Senate’s historians write that Klan members “terrorized black citizens for exercising their right to vote, running for public office, and serving on juries.”[^RC18]',
-          'If voters stayed home out of fear, the old leaders could win back power.',
+          'The violence had a goal. The Senate’s historians write that Klan members “terrorized black citizens for exercising their right to vote, running for public office, and serving on juries.”[^RC18] They also attacked freed people who tried to buy land.[^rc6-4]',
+          'In one Mississippi county, Klansmen drowned thirty Black people at once. Thousands of people, Black and white, were whipped, raped or murdered, and white men were almost never punished for it.[^rc6-4] In 1869 Klansmen killed Joseph Adkins, a Georgia state senator. His widow, Sallie, wrote to President Grant asking him to protect people like her husband.[^rc6-4]',
         ],
         visual: { kind: 'quote', citationId: 'RC18' },
         checkId: 'rc6-q2',
@@ -54,7 +54,7 @@ const chapter: ChapterFile = {
         kicker: '1870–1871',
         headline: 'Grant strikes back',
         body: [
-          'Congress passed the Enforcement Acts in 1870 and 1871. The 1871 law, called the Ku Klux Klan Act, let the president use the army.[^rc6-2]',
+          'Congress passed the Enforcement Acts in 1870 and 1871. They made it a crime to deny Black citizens their rights and treated Klan violence as rebellion against the United States. The 1871 law, called the Ku Klux Klan Act, let the president use the army.[^rc6-2][^rc6-4]',
           'That fall, President Grant used these powers in South Carolina.[^rc6-2] The Klan was badly weakened, but other armed groups rose up.',
         ],
         checkId: 'rc6-q3',
@@ -64,8 +64,8 @@ const chapter: ChapterFile = {
         kicker: 'April 13, 1873',
         headline: 'Colfax',
         body: [
-          'In Colfax, Louisiana, two sides claimed to have won an election. On Easter Sunday, an armed white force attacked Black men defending the courthouse and set it on fire.[^rc6-3]',
-          'At least 60 and perhaps 150 men died, nearly all of them Black.[^rc6-3] It was “the deadliest incident of racial and political violence during the Reconstruction era”.[^RC19]',
+          'White mobs also attacked Black political power in towns and cities, from Memphis and New Orleans in 1866 to Hamburg, South Carolina, in 1876. White conservatives started nearly all of these riots, and most of the dead were Black.[^rc6-4]',
+          'In Colfax, Louisiana, two sides claimed to have won an election. On Easter Sunday 1873 an armed white force attacked Black men defending the courthouse and set it on fire.[^rc6-3] At least 60 and perhaps 150 men died, nearly all of them Black.[^rc6-3] It was “the deadliest incident of racial and political violence during the Reconstruction era”.[^RC19]',
         ],
         checkId: 'rc6-q4',
       },
@@ -75,7 +75,7 @@ const chapter: ChapterFile = {
         headline: 'The Court steps in',
         body: [
           'Federal lawyers charged some of the attackers. The case reached the Supreme Court. The Court said the 14th Amendment limits states, but “this adds nothing to the rights of one citizen as against another.”[^RC20]',
-          'In other words, private people who attacked others were mostly left to state courts. Southern states often would not act.',
+          'That left most attacks by private people to state courts. Southern states often would not act. By 1876 the federal government had largely stopped fighting the Klan and groups like it.[^rc6-4]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'rc6-q5',
@@ -200,7 +200,7 @@ const chapter: ChapterFile = {
     question: 'Why did the North give up?',
     framing: 'Hard times, scandals and a disputed election changed what the country would fight for. Chapter 7 turns to 1877.',
   },
-  citations: ['RC17', 'RC18', 'RC19', 'RC20', 'rc6-1', 'rc6-2', 'rc6-3'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['RC17', 'RC18', 'RC19', 'RC20', 'rc6-1', 'rc6-2', 'rc6-3', 'rc6-4'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

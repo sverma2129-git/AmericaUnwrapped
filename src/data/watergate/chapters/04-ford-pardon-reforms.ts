@@ -46,8 +46,8 @@ const chapter: ChapterFile = {
         headline: 'The pardon',
         body: [
           'A month later, on September 8, Ford signed Proclamation 4311. It gave Nixon “a full, free, and absolute pardon” for any federal offense he “may have committed” from January 20, 1969 through August 9, 1974.[^w4-1]',
-          'Nixon had not been charged with any crime. Ford’s proclamation said a fair trial “could not fairly begin until a year or more has elapsed.”[^WG15]',
-          'Ford told the country the decision was a matter of conscience. “As a man, my first consideration is to be true to my own convictions and my own conscience.”[^WG16]',
+          'Nixon had not been charged with any crime. Ford’s proclamation said a fair trial “could not fairly begin until a year or more has elapsed.”[^WG15] Ford told the country the decision was a matter of conscience. “As a man, my first consideration is to be true to my own convictions and my own conscience.”[^WG16]',
+          'Nixon would never face a trial or have to admit what he had done.[^w4-1] That fall, Democrats won big gains in the congressional elections, and the pardon would follow Ford into 1976.[^w4-10]',
         ],
         checkId: 'w4-q2',
       },
@@ -68,8 +68,8 @@ const chapter: ChapterFile = {
         kicker: '1976',
         headline: 'An outsider wins',
         body: [
-          'In 1976, Ford ran for a full term. Jimmy Carter, a former governor of Georgia, ran as an outsider. Carter won 297 electoral votes to Ford’s 240.[^w4-6]',
-          'Trust had fallen far. In 1964, 77 percent of Americans told pollsters they trusted the government in Washington most of the time. By December 1974, it was 36 percent.[^w4-7]',
+          'In 1976 Ford ran for a full term. Jimmy Carter, a former governor of Georgia, ran as an outsider. He was a peanut farmer, a Navy veteran and a Southern Baptist, and he ran more on his own honesty than on any big issue. His clean image stood in sharp contrast to Nixon.[^w4-10]',
+          'Carter won a close race, 297 electoral votes to Ford’s 240.[^w4-6][^w4-10] Trust had fallen far. In 1964, 77 percent of Americans told pollsters they trusted the government in Washington most of the time. By December 1974, it was 36 percent.[^w4-7]',
         ],
         visual: {
           kind: 'share',
@@ -328,6 +328,7 @@ const chapter: ChapterFile = {
     CITATION_REGISTRY['WG17'],
     CITATION_REGISTRY['WG18'],
     CITATION_REGISTRY['WG19'],
+    CITATION_REGISTRY['w4-10'],
   ],
 };
 

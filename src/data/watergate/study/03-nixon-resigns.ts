@@ -118,6 +118,20 @@ export const RESIGNATION_STUDY_DATA: ChapterStudyData = {
       rationale: 'The ruling left Nixon no legal way to keep the tapes secret. Twelve days later he released the June 23 transcripts.',
       citationRef: 'w3-1',
     },
+    {
+      id: 'w3-q6',
+      question: 'In United States v. Nixon (1974), quoted above, what did the Court decide?',
+      quoteId: 'WG10',
+      options: [
+        'The president could keep any record secret',
+        'Congress could not impeach a sitting president',
+        'Nixon had to turn over the tapes',
+        'The tapes belonged to the Senate committee',
+      ],
+      correctIndex: 2,
+      rationale: 'Executive privilege did not cover evidence needed in a criminal trial.',
+      citationRef: 'WG10',
+    },
   ],
   flashcards: [
     {

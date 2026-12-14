@@ -1,5 +1,6 @@
 // Static content for the /vietnam/study-guide cheat sheet and DBQ outlines.
 
+import type { ApExam } from '@/types/unit';
 import type { DbqPrompt, PastExamQuestion, PresidencySummary, TurningPoint, WritingPrompt } from '@/types/studyGuide';
 
 export type { DbqPrompt, PastExamQuestion, PresidencySummary, TurningPoint, WritingPrompt };
@@ -212,6 +213,7 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
       'Listing protests without explaining what tension each one shows',
       'Stopping in 1968 instead of following the prompt through 1975',
     ],
+    documents: [{ citationId: 'Q027' }, { citationId: 'Q028' }, { citationId: 'Q022' }, { citationId: 'Q014' }, { citationId: 'Q025' }, { imageId: 'king-antiwar-1967' }, { imageId: 'pentagon-flower-1967' }],
   },
   {
     number: 2,
@@ -233,6 +235,7 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
       'Treating Vietnamization as a quick end to the war: the U.S. withdrawal took four years',
       'Leaving out the domestic side: protest, the Pentagon Papers and Congress pushing back',
     ],
+    documents: [{ imageId: 'midway-1969' }, { imageId: 'nixon-cambodia-1970' }, { citationId: 'Q030' }, { citationId: 'Q010' }, { citationId: 'Q029' }, { imageId: 'valtman-veterans-1971' }, { imageId: 'huey-handover-1970' }],
   },
   {
     number: 3,
@@ -252,6 +255,7 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
       'Ignoring the dates: the prompt starts in 1960, before American combat troops arrived',
       'Describing events without saying what changed because of them',
     ],
+    documents: [{ citationId: 'Q006' }, { citationId: 'Q022' }, { citationId: 'Q029' }, { citationId: 'Q014' }, { imageId: 'cronkite-hue-1968' }, { imageId: 'vietnam-memorial-wall' }, { imageId: 'camp-pendleton-1975' }],
   },
 ];
 
@@ -277,3 +281,55 @@ export const PAST_AP_QUESTIONS: PastExamQuestion[] = [
 ];
 
 export const PAST_AP_QUESTIONS_URL = 'https://apcentral.collegeboard.org/courses/ap-united-states-history/exam/past-exam-questions';
+
+/** Practice in the AP exam format used from May 2027. */
+export const AP_EXAM: ApExam = {
+  saqs: [
+    {
+      kind: 'saq',
+      source: 'secondary',
+      citationIds: ['Q030'],
+      intro: 'Read the historian’s argument, then answer (a), (b) and (c).',
+      parts: [
+        { label: 'a', prompt: 'Briefly describe the question the historians raise about Vietnamization.', model: 'They say it was never clear whether South Vietnam’s forces could fight the North without American troops.' },
+        { label: 'b', prompt: 'Briefly explain ONE piece of evidence that supports their doubt.', model: 'In the 1971 invasion of Laos, the South Vietnamese retreat fell apart. In 1975, South Vietnam fell within two months.' },
+        { label: 'c', prompt: 'Briefly explain ONE reason Nixon pursued Vietnamization anyway.', model: 'Bringing troops home eased protest at home while he tried to win a deal in Paris.' },
+      ],
+    },
+    {
+      kind: 'saq',
+      source: 'primary',
+      citationIds: ['Q028'],
+      intro: 'Read the source, then answer (a), (b) and (c).',
+      parts: [
+        { label: 'a', prompt: 'Briefly describe the promise Johnson made in October 1964.', model: 'He said he would not send American soldiers to fight a war that Asian soldiers should fight.' },
+        { label: 'b', prompt: 'Briefly explain ONE way Johnson’s policy changed after 1964.', model: 'In 1965 he began bombing North Vietnam and sent combat troops. By 1968 more than 500,000 Americans were there.' },
+        { label: 'c', prompt: 'Briefly explain ONE effect of that change at home.', model: 'As the war grew, many Americans stopped trusting what the government said about it, and protests spread on campuses.' },
+      ],
+    },
+    {
+      kind: 'saq',
+      source: 'visual',
+      imageId: 'king-antiwar-1967',
+      intro: 'Look at the picture, then answer (a), (b) and (c).',
+      parts: [
+        { label: 'a', prompt: 'Briefly describe the point of view of the speaker shown.', model: 'King opposed the war because it took money and young men away from the fight against poverty.' },
+        { label: 'b', prompt: 'Briefly explain ONE reason the war divided civil rights leaders.', model: 'Some feared that opposing the war would cost them Johnson’s support for civil rights laws.' },
+        { label: 'c', prompt: 'Briefly explain ONE other group that opposed the war in these years.', model: 'College students held teach-ins and marches, and some burned their draft cards.' },
+      ],
+    },
+  ],
+  leq: {
+    kind: 'leq',
+    intro: 'After 1945, the Cold War shaped what the United States did abroad and at home.',
+    prompt: 'Evaluate the extent to which the Cold War changed American foreign policy from 1945 to 1991.',
+    reasoning: 'Continuity and change',
+    scaffold: [
+      { label: 'Thesis', hint: 'Weigh what changed against what stayed the same.' },
+      { label: 'Before', hint: 'Staying out of alliances before World War II.' },
+      { label: 'Change', hint: 'Containment, NATO, Korea and Vietnam.' },
+      { label: 'Shifts', hint: 'Détente under Nixon, then Reagan’s buildup and talks with Gorbachev.' },
+      { label: 'Complexity', hint: 'Explain why the aim stayed the same while the methods changed.' },
+    ],
+  },
+};

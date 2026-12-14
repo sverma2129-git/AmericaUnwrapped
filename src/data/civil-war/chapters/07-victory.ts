@@ -9,7 +9,7 @@ const chapter: ChapterFile = {
   title: 'Victory and loss',
   subtitle: 'Hard war, an election, a surrender, an amendment and a president killed',
   summary:
-    'In 1864, Union armies pressed the South on every side. Sherman took Atlanta, and Lincoln won again. Lee surrendered in April 1865. Days later, Lincoln was shot and killed. By December, the 13th Amendment had ended slavery. About 620,000 soldiers had died.',
+    'In 1864, Union armies pressed the South on every side. Sherman took Atlanta, and Lincoln won again. Lee surrendered in April 1865. Days later, Lincoln was shot and killed. By December, the 13th Amendment had ended slavery. At least 620,000 soldiers had died.',
   layout: 'layered',
   sideLabels: ['The Union', 'The South'],
   story: {
@@ -32,8 +32,8 @@ const chapter: ChapterFile = {
         kicker: '1864',
         headline: 'War on every side',
         body: [
-          'Grant now led all Union armies. He pushed Lee in Virginia while William T. Sherman drove into Georgia. Sherman took Atlanta on September 2, 1864.[^cw7-1]',
-          'He ordered people to leave the city. Its leaders begged him to stop. He refused. “War is cruelty, and you cannot refine it”.[^CW30] Then he marched to the sea, wrecking railroads and supplies on the way.[^cw7-1]',
+          'In early 1864 Lincoln put Ulysses S. Grant in charge of all Union armies. Grant and his generals fought what historians call hard war: they aimed to destroy the South’s farms, railroads and will to fight, not just its armies.[^cw7-7] In Virginia, Grant attacked Lee again and again, at the Wilderness, at Cold Harbor and finally at Petersburg, where his army dug in and cut off supplies to Richmond.[^cw7-7]',
+          'Meanwhile William T. Sherman drove into Georgia and took Atlanta on September 2, 1864.[^cw7-1] When he ordered the people to leave the city, its leaders begged him to stop. He refused: “War is cruelty, and you cannot refine it”.[^CW30] Then he marched to the sea, wrecking railroads and supplies, and reached Savannah by Christmas.[^cw7-1][^cw7-7]',
         ],
         visual: { kind: 'quote', citationId: 'CW30' },
         checkId: 'cw7-q1',
@@ -44,8 +44,8 @@ const chapter: ChapterFile = {
         kicker: '1864–1865',
         headline: 'Lincoln again',
         body: [
-          'Many people were tired of war. But the fall of Atlanta lifted Northern hopes. Lincoln won again, with 54 percent of the popular vote.[^cw7-1]',
-          'In his second inaugural, he spoke plainly about slavery. “All knew that this interest was somehow the cause of the war.”[^CW31] Then he looked ahead to peace, “With malice toward none, with charity for all”.[^CW32] Malice means the wish to harm.',
+          'By the summer of 1864 many Northerners were sick of the war, and Lincoln expected to lose. The Democrats ran George McClellan on a promise to seek an immediate peace. Then Atlanta fell, and Northern hopes rose. Soldiers voted heavily for Lincoln, and he won about 55 percent of the vote.[^cw7-6][^cw7-7]',
+          'In his second inaugural address, in March 1865, Lincoln spoke plainly about slavery: “All knew that this interest was somehow the cause of the war.”[^CW31] Then he looked ahead to peace, “With malice toward none, with charity for all”.[^CW32] Malice means the wish to harm.',
         ],
         visual: { kind: 'quote', citationId: 'CW32' },
         checkId: 'cw7-q2',
@@ -56,8 +56,8 @@ const chapter: ChapterFile = {
         kicker: 'April 9, 1865',
         headline: 'Surrender',
         body: [
-          'Richmond fell in early April. Lee’s hungry army was trapped. He gave up to Grant at Appomattox Court House.[^cw7-2]',
-          'Grant’s terms were mild. “each officer and man will be allowed to return to their homes, not to be disturbed by United States authority so long as they observe their paroles and the laws in force where they may reside.”[^CW33] A parole is a promise not to fight again. Other Southern armies gave up later.[^cw7-2]',
+          'Richmond fell in early April. Lee’s hungry army was trapped. On April 9, 1865, Lee surrendered at Appomattox Court House, Virginia.[^cw7-2][^cw7-7]',
+          'Grant’s terms were generous: “each officer and man will be allowed to return to their homes, not to be disturbed by United States authority so long as they observe their paroles and the laws in force where they may reside.”[^CW33] A parole is a promise not to fight again. About 28,000 Confederates went home, and other Southern armies gave up over the following weeks.[^cw7-2]',
         ],
         checkId: 'cw7-q3',
       },
@@ -66,8 +66,8 @@ const chapter: ChapterFile = {
         kicker: 'April 14, 1865',
         headline: 'Lincoln is killed',
         body: [
-          'Five days after the surrender, Lincoln went to a play at Ford’s Theatre. John Wilkes Booth, an actor who backed the South, shot him.[^cw7-1] Lincoln died the next morning.',
-          'The man who had spoken of charity would not lead the peace. Vice President Andrew Johnson took office.',
+          'Five days after the surrender, Lincoln went to a play at Ford’s Theatre in Washington. John Wilkes Booth, an actor who supported the South, shot him.[^cw7-1] Lincoln died the next morning.',
+          'Vice President Andrew Johnson of Tennessee became president.[^cw7-7] Lincoln, who had called for charity toward the South, would not lead the peace.',
         ],
         checkId: 'cw7-q4',
       },
@@ -77,8 +77,8 @@ const chapter: ChapterFile = {
         kicker: 'December 1865',
         headline: 'What the war changed',
         body: [
-          'An estimated 620,000 soldiers had died, many from disease.[^cw7-3] Much of the South lay in ruins.',
-          'The 13th Amendment was ratified in December.[^cw7-4] It says: “Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction.”[^CW34] Freedom had come. What rights would it bring?',
+          'Somewhere between 620,000 and 750,000 soldiers had died, about 2 percent of the population. Disease killed more of them than bullets did.[^cw7-3][^cw7-5] Much of the South lay in ruins.',
+          'Congress had passed the 13th Amendment in January 1865, and the states ratified it in December.[^cw7-4] It says: “Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction.”[^CW34] Slavery was over. What freedom would mean, and what rights would come with it, was the question Reconstruction would try to answer.',
         ],
         visual: { kind: 'consequence' },
         checkId: 'cw7-q5',
@@ -126,7 +126,7 @@ const chapter: ChapterFile = {
           prompt: 'Name two ways the war changed the country.',
           starters: ['First, the war', 'Second', 'A question left open was'],
           checklist: ['Mentions the end of slavery', 'Mentions loss of life or destruction'],
-          model: 'First, the war ended slavery through the 13th Amendment. Second, it cost about 620,000 soldiers their lives. A question left open was what rights freed people would have.',
+          model: 'First, the war ended slavery through the 13th Amendment. Second, it cost at least 620,000 soldiers their lives. A question left open was what rights freed people would have.',
         },
       ],
       apush: [
@@ -204,7 +204,7 @@ const chapter: ChapterFile = {
     question: 'How would the country be put back together?',
     framing: 'That question is Reconstruction, the next unit of American history.',
   },
-  citations: ['CW30', 'CW31', 'CW32', 'CW33', 'CW34', 'cw7-1', 'cw7-2', 'cw7-3', 'cw7-4'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['CW30', 'CW31', 'CW32', 'CW33', 'CW34', 'cw7-1', 'cw7-2', 'cw7-3', 'cw7-4', 'cw7-5', 'cw7-6', 'cw7-7'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

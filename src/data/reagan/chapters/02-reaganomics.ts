@@ -34,7 +34,7 @@ const chapter: ChapterFile = {
         headline: 'The war on inflation',
         body: [
           'Prices had been rising fast. “By the summer of 1980, inflation was near 14.5 percent, and unemployment was over 7.5 percent.”[^RG09]',
-          'Paul Volcker had become head of the Federal Reserve in August 1979, partly because he wanted to beat inflation.[^r2-4] The Fed kept interest rates high. Borrowing became very costly.',
+          'Paul Volcker had become head of the Federal Reserve in August 1979, partly because he wanted to beat inflation.[^r2-4] The Fed kept interest rates high, and in June 1981 they passed 20 percent.[^r2-5] Borrowing money to buy a house, a car or a farm became very costly.',
         ],
         checkId: 'r2-q1',
       },
@@ -43,9 +43,9 @@ const chapter: ChapterFile = {
         kicker: '1981–1982',
         headline: 'A deep recession',
         body: [
-          'A recession began in mid-1981. Factories and stores cut workers.',
-          'It was the worst job market in decades. Historians at the Fed note that “the nearly 11 percent unemployment rate reached late in 1982 remains the apex of the post-World War II era”.[^RG07]',
-          'At the same time, prices cooled. “By October 1982, inflation had fallen to 5 percent and long-run interest rates began to decline.”[^RG08]',
+          'A recession began in mid-1981. Factories and stores cut workers. Congress, following Reagan’s lead, also cut spending on food stamps and welfare for poor families.[^r2-5]',
+          'It was the worst job market in decades. Historians at the Fed note that “the nearly 11 percent unemployment rate reached late in 1982 remains the apex of the post-World War II era”.[^RG07] Apex means highest point. At the same time, prices cooled. “By October 1982, inflation had fallen to 5 percent and long-run interest rates began to decline.”[^RG08]',
+          'Voters blamed the president. In the 1982 elections Democrats gained 26 seats in the House, and Reagan agreed to take back $98 billion of his tax cuts.[^r2-5]',
         ],
         visual: { kind: 'quote', citationId: 'RG08' },
         checkId: 'r2-q2',
@@ -55,9 +55,8 @@ const chapter: ChapterFile = {
         kicker: '1981–1989',
         headline: 'Red ink',
         body: [
-          'A deficit is what happens when the government spends more than it takes in. Each deficit adds to the debt.',
-          'The deficit was 2.6 percent of the whole economy in 1981. It peaked at 6.0 percent in 1983.[^r2-2]',
-          'The gross federal debt went from about $995 billion in 1981 to about $2.87 trillion in 1989.[^r2-1] Much of the debt of the year 2000 was built up in the 1980s.[^RG11]',
+          'A deficit is what happens when the government spends more than it takes in. Each deficit adds to the debt. Reagan had cut taxes and, at the same time, asked Congress for far more military spending. Congress approved both. The economist Arthur Laffer had predicted that lower tax rates would cause so much growth that the government would collect more money, not less. Instead, the debt grew fast.[^r2-5]',
+          'The deficit was 2.6 percent of the whole economy in 1981. It peaked at 6.0 percent in 1983.[^r2-2] The gross federal debt went from about $995 billion in 1981 to about $2.87 trillion in 1989.[^r2-1] Much of the debt of the year 2000 was built up in the 1980s.[^RG11]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'r2-q3',
@@ -68,9 +67,9 @@ const chapter: ChapterFile = {
         kicker: 'October 22, 1986',
         headline: 'A second tax change',
         body: [
-          'In 1986, Reagan signed another big tax law with support from both parties.[^r2-3]',
-          'It lowered rates again and closed many gaps in the rules. “Congress broadened the tax base and further reduced the top statutory tax rate from 50 percent to 28 percent.”[^RG10]',
-          'A broader base means more kinds of income get taxed. That helps make up for lower rates.',
+          'In 1986 Reagan signed another big tax law with support from both parties.[^r2-3] It lowered rates again and closed many gaps in the rules. “Congress broadened the tax base and further reduced the top statutory tax rate from 50 percent to 28 percent.”[^RG10]',
+          'A broader base means more kinds of income get taxed. That helps make up for lower rates, and the law brought in about as much money as before.[^r2-5]',
+          'Not everyone shared in the boom. Factories in the Northeast and Midwest kept closing as imports grew, and many family farms were lost to debt. On October 19, 1987, the stock market fell 13 percent in a single day.[^r2-5]',
         ],
         checkId: 'r2-q4',
       },
@@ -256,6 +255,7 @@ const chapter: ChapterFile = {
     CITATION_REGISTRY['r2-2'],
     CITATION_REGISTRY['r2-3'],
     CITATION_REGISTRY['r2-4'],
+    CITATION_REGISTRY['r2-5'],
   ],
 };
 

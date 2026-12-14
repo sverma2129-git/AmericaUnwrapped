@@ -7,6 +7,7 @@ import { IMAGE_REGISTRY as CIVIL_WAR_IMAGES } from '@/data/civil-war/images';
 import { IMAGE_REGISTRY as RECONSTRUCTION_IMAGES } from '@/data/reconstruction/images';
 import { IMAGE_REGISTRY as WEST_IMAGES } from '@/data/west/images';
 import { IMAGE_REGISTRY as GILDED_IMAGES } from '@/data/gilded/images';
+import { IMAGE_REGISTRY as PROGRESSIVE_IMAGES } from '@/data/progressive/images';
 import { mergeById } from './merge';
 
 export { RIGHTS_LABEL } from '@/data/vietnam/images';
@@ -29,4 +30,5 @@ export const IMAGE_REGISTRY: Record<string, SiteImage> = mergeById('image', [
   inFolder('reconstruction', RECONSTRUCTION_IMAGES),
   inFolder('west', WEST_IMAGES),
   inFolder('gilded', GILDED_IMAGES),
+  inFolder('progressive', PROGRESSIVE_IMAGES),
 ]);

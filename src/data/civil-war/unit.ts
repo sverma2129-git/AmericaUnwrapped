@@ -3,7 +3,7 @@ import { CIVIL_WAR_CHAPTERS, CIVIL_WAR_PARTS } from './chapters';
 import { CIVIL_WAR_STUDY_DATA } from './studyData';
 import { CIVIL_WAR_TIMELINE } from './timeline';
 import { STUDY_HERO, UNIT_HERO } from './heroes';
-import { DBQ_PROMPTS, PRESIDENCIES, TURNING_POINTS, WRITING_PRACTICE } from './studyGuide';
+import { DBQ_PROMPTS, PRESIDENCIES, TURNING_POINTS, WRITING_PRACTICE, AP_EXAM } from './studyGuide';
 
 export const CIVIL_WAR_UNIT: UnitContent = {
   id: 'civil-war',
@@ -11,6 +11,7 @@ export const CIVIL_WAR_UNIT: UnitContent = {
   shortTitle: 'Civil War',
   from: 1844,
   to: 1865,
+  ap: { unit: 5, years: '1844–1877' },
   question: 'Why did Americans go to war with each other?',
   description:
     'Expansion, the fight over slavery and four years of war, told through laws, speeches and letters of the time, with a study guide for the unit test.',
@@ -37,6 +38,7 @@ export const CIVIL_WAR_UNIT: UnitContent = {
     turningPoints: TURNING_POINTS,
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
+    apExam: AP_EXAM,
     pastExamQuestions: [],
     pastExamHeading: 'The Civil War era on past AP exams',
   },

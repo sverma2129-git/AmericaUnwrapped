@@ -33,6 +33,7 @@ const chapter: ChapterFile = {
         headline: 'A low point',
         body: [
           'In fall 1983, relations between the two superpowers were at their worst. A Korean airliner had been shot down, NATO had placed new missiles in Europe, and Soviet negotiators had walked out of talks.[^r6-1]',
+          'There was no one in Moscow to talk to for long. Reagan traded harsh words with three Soviet leaders in a row, Leonid Brezhnev, Yuri Andropov and Konstantin Chernenko, who followed one another quickly.[^r6-2]',
         ],
         checkId: 'r6-q1',
       },
@@ -41,8 +42,8 @@ const chapter: ChapterFile = {
         kicker: 'March 1985',
         headline: 'A new kind of leader',
         body: [
-          'Then the Soviet Union got a new leader. He was young for the job. He was ready to talk. “The March 1985 appointment of Mikhail Gorbachev as General Secretary of the Communist Party of the Soviet Union provided Reagan with a viable negotiating partner.”[^RG33]',
-          'Gorbachev wanted to fix a weak economy. His plan was called perestroika. The word means rebuilding. He also had a problem. The army cost a lot. A State Department history says it this way. “In order to restructure the Soviet economy and reform domestic society, Gorbachev needed to reduce military spending at home and political tensions abroad.”[^RG42]',
+          'Then the Soviet Union got a new leader. He was young for the job, and he was ready to talk. “The March 1985 appointment of Mikhail Gorbachev as General Secretary of the Communist Party of the Soviet Union provided Reagan with a viable negotiating partner.”[^RG33] Viable means workable.',
+          'Gorbachev still believed in socialism, but he knew his country had to change. His plan to fix the weak economy was called perestroika, which means rebuilding. He also began glasnost, more openness in government.[^r6-2] The army cost a lot. A State Department history puts it this way: “In order to restructure the Soviet economy and reform domestic society, Gorbachev needed to reduce military spending at home and political tensions abroad.”[^RG42]',
         ],
         visual: { kind: 'quote', citationId: 'RG42' },
         checkId: 'r6-q2',
@@ -54,7 +55,7 @@ const chapter: ChapterFile = {
         headline: 'Geneva',
         body: [
           'The two leaders met for the first time in Geneva, Switzerland. They would meet four times in all. “Reagan and Gorbachev held four summit meetings between November 1985 and May 1988 in Geneva, Reykjavik, Washington, and Moscow.”[^RG35]',
-          'The first meeting did not settle the big questions. But the leaders began to know each other.',
+          'The first meeting did not settle the big questions. But the leaders began to know each other, and over time they came to trust each other in a way no American and Soviet leaders had before.[^r6-2]',
         ],
         checkId: 'r6-q3',
       },
@@ -64,9 +65,8 @@ const chapter: ChapterFile = {
         kicker: 'October 1986',
         headline: 'Reykjavik',
         body: [
-          'A year later, they met in Iceland. The talk went further than anyone expected.',
-          '“At Reykjavik in October 1986, Reagan and Gorbachev discussed the prospect of abolishing all nuclear weapons.”[^RG34]',
-          'No agreement was signed there. Still, a door had opened.',
+          'A year later, they met in Iceland. The talk went further than anyone expected. “At Reykjavik in October 1986, Reagan and Gorbachev discussed the prospect of abolishing all nuclear weapons.”[^RG34] Abolishing means getting rid of completely.',
+          'No agreement was signed there. Still, a door had opened, and the trust they had built made a real treaty possible the next year.[^r6-2]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'r6-q4',
@@ -248,6 +248,7 @@ const chapter: ChapterFile = {
     CITATION_REGISTRY['RG42'],
     CITATION_REGISTRY['RG43'],
     CITATION_REGISTRY['r6-1'],
+    CITATION_REGISTRY['r6-2'],
   ],
 };
 

@@ -30,8 +30,8 @@ const chapter: ChapterFile = {
         kicker: '1865–1900',
         headline: 'Rails across the land',
         body: [
-          'Railroad mileage tripled in the twenty years after 1861. Then it tripled again.[^ga1-1]',
-          'Governments gave the companies huge amounts of land and money. The railroads tied the country into one market.[^ga1-1]',
+          'Before the Civil War, most Americans bought goods made in their own region. Railroads changed that. The country’s railroad mileage tripled in the twenty years after 1861, then tripled again over the next forty years. The tracks tied the country into one national market, and trains even led to the time zones Americans still use.[^ga1-1]',
+          'Railroads became the largest businesses in the country. They raised money by selling shares and organized as corporations, so an investor could lose only what he put in. Governments helped too, giving railroads hundreds of millions of acres of land and millions of dollars in loans.[^ga1-1][^ga1-6]',
         ],
         checkId: 'ga1-q1',
       },
@@ -41,8 +41,8 @@ const chapter: ChapterFile = {
         kicker: '1880–1913',
         headline: 'Making more, faster',
         body: [
-          'Factories split work into small, repeated tasks. McCormick’s reaper plant made 21,000 machines in 1880. By 1889 it made over 100,000 a year.[^ga1-3]',
-          'By 1900 the United States led the world in manufacturing.[^ga1-3]',
+          'Factories learned to make goods in huge numbers. The engineer Frederick Taylor told owners to split each job into small, simple steps, an approach called scientific management. Cyrus McCormick’s reaper company showed the result. After it brought in machines that made identical parts, it went from 21,000 reapers in 1880 to more than 100,000 a year by 1889.[^ga1-3]',
+          'Goods got cheaper, but skilled craft workers often ended up in simple, low-paid factory jobs, and fewer could hope to open their own shop.[^ga1-6][^ga1-1] The country as a whole grew rich. By 1900 the United States led the world in manufacturing.[^ga1-3]',
         ],
         checkId: 'ga1-q2',
       },
@@ -52,8 +52,8 @@ const chapter: ChapterFile = {
         kicker: '1882',
         headline: 'Electric light',
         body: [
-          'In September 1882, Thomas Edison’s Pearl Street station began lighting part of Manhattan.[^ga1-2]',
-          'Electric streetcars let cities spread out. Electric elevators let them build up.[^ga1-2]',
+          'Thomas Edison ran his laboratory in Menlo Park, New Jersey, like a business, promising a small invention every ten days. He did more than invent a light bulb. He built and sold a whole electric system. In September 1882 his Pearl Street station began lighting about a square mile of Manhattan.[^ga1-2]',
+          'Electricity let factories run anywhere and at any hour. Electric streetcars let cities spread out, and electric elevators let them grow up.[^ga1-2]',
         ],
         checkId: 'ga1-q3',
       },
@@ -62,8 +62,8 @@ const chapter: ChapterFile = {
         kicker: '1880s',
         headline: 'A national market',
         body: [
-          'Cattle were shipped to Chicago’s huge packing plants. By 1885 a few large firms there made nearly 500 million pounds of beef a year.[^ga1-4]',
-          'Cold rail cars carried the meat to shops across the country.[^ga1-4]',
+          'Railroads changed even what Americans ate. From 1866 to 1886, ranchers drove about a million cattle a year from Texas to railroad towns in Kansas. Trains carried them to Chicago’s giant meatpacking plants, and refrigerated rail cars carried the beef to butcher shops across the country.[^ga1-4]',
+          'A family in Boston could now eat beef from a steer raised on the Plains and packed in Chicago. In meatpacking, as in steel and oil, a few giant companies took over work that many small ones used to do.[^ga1-4]',
         ],
         checkId: 'ga1-q4',
       },
@@ -72,8 +72,9 @@ const chapter: ChapterFile = {
         kicker: '1873–1890',
         headline: 'Gilded, not golden',
         body: [
-          'Mark Twain and Charles Warner wrote a novel in 1873 called The Gilded Age. Gilded means a thin coat of gold over something cheaper.[^ga1-5]',
-          'In 1890, by one measure, the richest 1 percent owned about a fourth of the nation’s wealth.[^ga1-5] One economist wrote: “This association of poverty with progress is the great enigma of our times.”[^GA01]',
+          'In 1873 Mark Twain and Charles Warner published a novel mocking greed and corruption called The Gilded Age. Something gilded has a thin coat of gold over cheap metal, and the name came to stand for the whole era: shiny on top, troubled underneath.[^ga1-5]',
+          'At the top were business leaders such as Rockefeller, Carnegie and the banker J. P. Morgan. In 1890 the richest 10 percent of Americans owned over 70 percent of the nation’s wealth.[^ga1-5][^ga1-6] Republicans, the party most business leaders backed, kept a high tariff, a tax on imported goods that protected American companies.[^ga1-6]',
+          'Millions of workers, meanwhile, lived in crowded slums. In his 1879 bestseller, Progress and Poverty, the economist Henry George wrote: “This association of poverty with progress is the great enigma of our times.”[^GA01] He wanted to know why a country that kept getting richer still had so many poor people.',
         ],
         visual: { kind: 'quote', citationId: 'GA01' },
         checkId: 'ga1-q5',
@@ -241,7 +242,7 @@ const chapter: ChapterFile = {
     question: 'How did a few companies grow so large?',
     framing: 'Carnegie and Rockefeller built giant firms and defended their wealth. Chapter 2 follows them.',
   },
-  citations: ['GA01', 'ga1-1', 'ga1-2', 'ga1-3', 'ga1-4', 'ga1-5'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['GA01', 'ga1-1', 'ga1-2', 'ga1-3', 'ga1-4', 'ga1-5', 'ga1-6'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

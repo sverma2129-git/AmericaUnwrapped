@@ -1,3 +1,4 @@
+import type { ApExam } from '@/types/unit';
 import type { DbqPrompt, PresidencySummary, TurningPoint, WritingPrompt } from '@/types/studyGuide';
 
 export const PRESIDENCIES: PresidencySummary[] = [
@@ -87,6 +88,7 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
       'The immigration and drug laws of 1986',
     ],
     commonErrors: ['Saying government got smaller overall', 'Listing events without judging how much changed', 'Ignoring the debt'],
+    documents: [{ citationId: 'RG01' }, { citationId: 'RG02' }, { citationId: 'RG04' }, { citationId: 'RG05' }, { citationId: 'RG10' }, { citationId: 'RG11' }, { imageId: 'reagan-volcker-1981' }],
   },
   {
     number: 2,
@@ -100,6 +102,7 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
       'The opening of the Berlin Wall',
     ],
     commonErrors: ['Giving all credit to one person', 'Mixing up the order of events', 'Forgetting Bush was president in 1989'],
+    documents: [{ citationId: 'RG12' }, { citationId: 'RG13' }, { citationId: 'RG33' }, { citationId: 'RG42' }, { citationId: 'RG36' }, { citationId: 'RG38' }, { imageId: 'reagan-gorbachev-reykjavik-1986' }],
   },
   {
     number: 3,
@@ -113,5 +116,58 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
       'Watergate-era reforms such as the War Powers Resolution',
     ],
     commonErrors: ['Saying Reagan was impeached', 'Treating the two scandals as identical', 'Leaving out the congressional ban'],
+    documents: [{ citationId: 'WG10' }, { citationId: 'WG19' }, { citationId: 'RG24' }, { citationId: 'RG27' }, { citationId: 'RG31' }, { citationId: 'RG32' }, { imageId: 'tower-report-1987' }],
   },
 ];
+
+/** Practice in the AP exam format used from May 2027. */
+export const AP_EXAM: ApExam = {
+  saqs: [
+    {
+      kind: 'saq',
+      source: 'secondary',
+      citationIds: ['RG44', 'RG45'],
+      intro: 'Read the historian’s argument, then answer (a), (b) and (c).',
+      parts: [
+        { label: 'a', prompt: 'Briefly describe the two approaches to the Soviet Union that the historians describe.', model: 'Reagan built up American forces, and at the same time he wrote to Soviet leaders asking for talks on arms cuts.' },
+        { label: 'b', prompt: 'Briefly explain ONE piece of evidence of Reagan’s pressure on the Soviets.', model: 'In 1983 he called the Soviet Union an evil empire and proposed a missile defense plan people called Star Wars.' },
+        { label: 'c', prompt: 'Briefly explain ONE cause of the end of the Cold War other than Reagan’s policies.', model: 'Gorbachev’s reforms, and a Soviet economy too weak to keep up the arms race, mattered as much.' },
+      ],
+    },
+    {
+      kind: 'saq',
+      source: 'primary',
+      citationIds: ['RG01'],
+      intro: 'Read the source, then answer (a), (b) and (c).',
+      parts: [
+        { label: 'a', prompt: 'Briefly describe Reagan’s view of government in 1981.', model: 'He said government was the cause of the country’s problems, not the cure.' },
+        { label: 'b', prompt: 'Briefly explain ONE policy that put this view into action.', model: 'The 1981 tax act cut the top income tax rate from 70 to 50 percent.' },
+        { label: 'c', prompt: 'Briefly explain ONE way the federal government did not shrink under Reagan.', model: 'Military spending grew, and so did the federal debt.' },
+      ],
+    },
+    {
+      kind: 'saq',
+      source: 'visual',
+      imageId: 'reagan-brandenburg-1987',
+      intro: 'Look at the picture, then answer (a), (b) and (c).',
+      parts: [
+        { label: 'a', prompt: 'Briefly describe the event shown.', model: 'Reagan speaks at the Brandenburg Gate in 1987 with the Berlin Wall behind him.' },
+        { label: 'b', prompt: 'Briefly explain ONE reason the Berlin Wall mattered in the Cold War.', model: 'It had split the city since 1961 and stood for the division of Europe between East and West.' },
+        { label: 'c', prompt: 'Briefly explain ONE development between 1987 and 1991 that followed.', model: 'The wall opened in November 1989, and the Soviet Union ended in December 1991.' },
+      ],
+    },
+  ],
+  leq: {
+    kind: 'leq',
+    intro: 'From 1945 to 2000, Americans argued over the size and role of the federal government.',
+    prompt: 'Evaluate the extent to which the conservative movement changed the role of the federal government from 1945 to 2000.',
+    reasoning: 'Continuity and change',
+    scaffold: [
+      { label: 'Thesis', hint: 'Weigh what conservatives changed against what stayed.' },
+      { label: 'Before', hint: 'The New Deal order and the Great Society.' },
+      { label: 'Change', hint: 'Reagan’s tax cuts, fewer regulations and the military buildup.' },
+      { label: 'Continuity', hint: 'Social Security and Medicare stayed, and deficits grew.' },
+      { label: 'Complexity', hint: 'Compare what conservatives promised with what changed.' },
+    ],
+  },
+};

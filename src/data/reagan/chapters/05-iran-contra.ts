@@ -32,8 +32,8 @@ const chapter: ChapterFile = {
         kicker: '1984',
         headline: 'Congress draws a line',
         body: [
-          'Nicaragua had a left-wing government. The United States did not like it. Reagan backed the rebels who fought it. They were called the contras.',
-          'In 1984, Congress said no. The new law was called the Boland Amendment. It barred spy agencies and the Pentagon from one thing. They could not spend money on “supporting, directly or indirectly, military or paramilitary operations in Nicaragua”.[^RG24] In short, no help for that war.',
+          'Nicaragua had a left-wing government, the Sandinistas. Reagan backed the rebels who fought it, called the contras, and praised them as the moral equivalent of the Founding Fathers. Reagan overlooked the contras’ brutal methods. In 1982 the House voted 411 to 0 to bar money for the contras.[^r5-5]',
+          'In 1984 Congress went further. The new law, part of the Boland Amendment, barred spy agencies and the Pentagon from spending money on “supporting, directly or indirectly, military or paramilitary operations in Nicaragua”.[^RG24] In short, no help for that war.',
         ],
         visual: { kind: 'quote', citationId: 'RG24' },
         checkId: 'r5-q1',
@@ -43,8 +43,8 @@ const chapter: ChapterFile = {
         kicker: '1985–1986',
         headline: 'Arms for hostages',
         body: [
-          'Americans were being held hostage in Lebanon. Officials hoped Iran could help free them.',
-          'The independent counsel later described it. “The Iran operation involved efforts in 1985 and 1986 to obtain the release of Americans held hostage in the Middle East through the sale of U.S. weapons to Iran, despite an embargo on such sales.”[^RG25]',
+          'Americans were being held hostage in Lebanon. Officials hoped Iran could help free them, even though Reagan had promised never to make deals with terrorists.[^r5-5]',
+          'The independent counsel later described it. “The Iran operation involved efforts in 1985 and 1986 to obtain the release of Americans held hostage in the Middle East through the sale of U.S. weapons to Iran, despite an embargo on such sales.”[^RG25] An embargo is a ban on trade. National security adviser Robert McFarlane and Oliver North, a Marine officer on the White House staff, then sent money from the sales to the contras.[^r5-5]',
         ],
         checkId: 'r5-q2',
       },
@@ -79,7 +79,7 @@ const chapter: ChapterFile = {
         headline: 'Charges and pardons',
         body: [
           'A special lawyer named Lawrence Walsh looked into it. The work took years. “After Independent Counsel Lawrence E. Walsh’s appointment in December 1986, 14 persons were charged with criminal offenses.” Eleven were found guilty. Two of those rulings were later thrown out.[^RG32]',
-          'In December 1992, President George H. W. Bush pardoned six people, including former Defense Secretary Caspar Weinberger.[^r5-3]',
+          'Some compared the scandal to Watergate, but investigators never proved that Reagan knew money was going to the contras, and talk of impeachment went nowhere.[^r5-5] In December 1992 President George H. W. Bush pardoned six people, including former Defense Secretary Caspar Weinberger.[^r5-3]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'r5-q5',
@@ -279,6 +279,7 @@ const chapter: ChapterFile = {
     CITATION_REGISTRY['r5-2'],
     CITATION_REGISTRY['r5-3'],
     CITATION_REGISTRY['r5-4'],
+    CITATION_REGISTRY['r5-5'],
   ],
 };
 

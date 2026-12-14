@@ -1,3 +1,4 @@
+import type { ApExam } from '@/types/unit';
 import type { DbqPrompt, PresidencySummary, TurningPoint, WritingPrompt } from '@/types/studyGuide';
 
 export const PRESIDENCIES: PresidencySummary[] = [
@@ -146,6 +147,7 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
       'Treating Watergate as the only cause, without weighing the economy and foreign crises',
       'Forgetting that Nixon won easily in 1972, before the cover-up came out',
     ],
+    documents: [{ citationId: 'WG11' }, { citationId: 'WG12' }, { citationId: 'WG14' }, { citationId: 'WG17' }, { citationId: 'WG24' }, { citationId: 'WG30' }, { imageId: 'nixon-transcripts-1974' }],
   },
   {
     number: 2,
@@ -165,6 +167,7 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
       'Forgetting the Gulf of Tonkin Resolution as context',
       'Listing reforms without judging how far they went',
     ],
+    documents: [{ citationId: 'WG10' }, { citationId: 'WG13' }, { citationId: 'WG19' }, { citationId: 'WG18' }, { citationId: 'WG15' }, { imageId: 'ford-pardon-signing-1974' }],
   },
   {
     number: 3,
@@ -184,5 +187,58 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
       'Not using dates and figures',
       'Calling Camp David a failure',
     ],
+    documents: [{ citationId: 'WG20' }, { citationId: 'WG21' }, { citationId: 'WG22' }, { citationId: 'WG24' }, { citationId: 'WG29' }, { imageId: 'gas-shortage-1973' }, { imageId: 'desert-one-wrecks-1980' }],
   },
 ];
+
+/** Practice in the AP exam format used from May 2027. */
+export const AP_EXAM: ApExam = {
+  saqs: [
+    {
+      kind: 'saq',
+      source: 'secondary',
+      citationIds: ['WG32'],
+      intro: 'Read the historian’s argument, then answer (a), (b) and (c).',
+      parts: [
+        { label: 'a', prompt: 'Briefly describe the historians’ claim about the oil embargo.', model: 'They say it hurt an American economy that had come to depend on foreign oil.' },
+        { label: 'b', prompt: 'Briefly explain ONE effect of the embargo on Americans.', model: 'Gas prices jumped, drivers waited in long lines, and some states rationed gas by license plate number.' },
+        { label: 'c', prompt: 'Briefly explain ONE way the federal government responded.', model: 'Nixon announced a plan to make the country able to meet its own energy needs by 1980.' },
+      ],
+    },
+    {
+      kind: 'saq',
+      source: 'primary',
+      citationIds: ['WG24'],
+      intro: 'Read the source, then answer (a), (b) and (c).',
+      parts: [
+        { label: 'a', prompt: 'Briefly describe the problem Carter named in July 1979.', model: 'He said Americans had lost confidence in the future and in their government.' },
+        { label: 'b', prompt: 'Briefly explain ONE cause of that loss of confidence.', model: 'Watergate, the loss in Vietnam and high inflation had all hurt trust.' },
+        { label: 'c', prompt: 'Briefly explain ONE way this mood helped Ronald Reagan in 1980.', model: 'Reagan promised tax cuts and a stronger military, and he asked voters if they were better off than four years before.' },
+      ],
+    },
+    {
+      kind: 'saq',
+      source: 'visual',
+      imageId: 'gas-oddeven-1974',
+      intro: 'Look at the picture, then answer (a), (b) and (c).',
+      parts: [
+        { label: 'a', prompt: 'Briefly describe what the picture shows.', model: 'A driver reads about a plan to ration gas by license plate number in January 1974.' },
+        { label: 'b', prompt: 'Briefly explain ONE cause of the problem the picture shows.', model: 'Arab oil producers cut off oil to the United States in October 1973 for helping Israel in war.' },
+        { label: 'c', prompt: 'Briefly explain ONE way the problem affected the economy in the 1970s.', model: 'Higher oil prices fed inflation, and prices and unemployment rose together.' },
+      ],
+    },
+  ],
+  leq: {
+    kind: 'leq',
+    intro: 'From 1945 to 1980, Americans’ trust in their government rose and then fell.',
+    prompt: 'Evaluate the extent to which Americans’ trust in the federal government changed from 1945 to 1980.',
+    reasoning: 'Continuity and change',
+    scaffold: [
+      { label: 'Thesis', hint: 'Say how much trust changed, and what changed it most.' },
+      { label: 'Before', hint: 'Trust after World War II and in the early 1960s.' },
+      { label: 'Causes of decline', hint: 'Vietnam, the Pentagon Papers and Watergate.' },
+      { label: 'Results', hint: 'Reforms after Watergate and the rise of the New Right.' },
+      { label: 'Complexity', hint: 'Compare how different groups lost trust for different reasons.' },
+    ],
+  },
+};

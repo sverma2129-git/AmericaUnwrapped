@@ -31,8 +31,8 @@ const chapter: ChapterFile = {
         kicker: '1886',
         headline: 'A New South?',
         body: [
-          'In 1886, editor Henry Grady told a New York crowd that the old South of slavery was dead. He promoted factories and trade.[^ga6-1]',
-          'But white Southern leaders also took away Black voting rights and passed laws to segregate public life.[^ga6-1]',
+          'The Civil War left the South poor. In 1886 Henry Grady, editor of the Atlanta Constitution, told a New York audience that the old South of slavery and secession was dead. He promised a New South of factories and railroads, built with Northern money.[^ga6-1][^ga6-7]',
+          'In most ways the New South looked like the old one.[^ga6-7] White Southern Democrats took back their state governments after Reconstruction and passed Jim Crow laws, which separated Black and white Southerners in schools, trains, stores and theaters. From about 1890 to 1908 they also added literacy tests and poll taxes that took away the vote the Fifteenth Amendment had promised Black men. Officials could grade a literacy test however they liked.[^ga6-1][^ga6-7]',
         ],
         checkId: 'ga6-q1',
       },
@@ -42,8 +42,8 @@ const chapter: ChapterFile = {
         kicker: '1880s–1890s',
         headline: 'Lynching',
         body: [
-          'White mobs killed about 5,000 Black Americans by lynching between the 1880s and the 1950s.[^ga6-2]',
-          'In 1892, after three of her friends were killed in Memphis, Ida B. Wells published Southern Horrors. It exposed the false excuses for lynching.[^ga6-3]',
+          'Where laws were not enough, white Southerners used terror. A lynching is a murder by a mob, outside the law. Researchers have documented more than 4,400 lynchings of Black Americans between Reconstruction and World War II.[^ga6-2] In the late 1890s, two to three Black Americans were lynched every week, and some lynchings drew crowds of thousands.[^ga6-7]',
+          'Ida B. Wells, a Black journalist in Memphis, lost three friends to a lynch mob in 1892. That year she published Southern Horrors, which exposed the false excuses white Southerners gave for lynching.[^ga6-3][^ga6-7]',
         ],
         checkId: 'ga6-q2',
       },
@@ -53,8 +53,8 @@ const chapter: ChapterFile = {
         kicker: '1895',
         headline: 'The Atlanta speech',
         body: [
-          'In 1895 Booker T. Washington spoke at an exposition in Atlanta.[^ga6-6] He said: “In all things that are purely social we can be as separate as the fingers, yet one as the hand in all things essential to mutual progress.”[^GA08]',
-          'Some called it a compromise. Historians still argue about it.[^ga6-6]',
+          'In 1895 Booker T. Washington was the only Black speaker invited to a big fair in Atlanta.[^ga6-6] He told the audience: “In all things that are purely social we can be as separate as the fingers, yet one as the hand in all things essential to mutual progress.”[^GA08] He was offering a deal: Black Southerners would not push for social equality for now if they could work and build the economy alongside whites.',
+          'Critics later called the speech the Atlanta Compromise, because it seemed to accept segregation. Historians still argue about whether it was a smart choice or a surrender.[^ga6-6]',
         ],
         visual: { kind: 'quote', citationId: 'GA08' },
         checkId: 'ga6-q3',
@@ -65,8 +65,8 @@ const chapter: ChapterFile = {
         kicker: '1896',
         headline: 'Plessy v. Ferguson',
         body: [
-          'A Louisiana law required “equal but separate accommodations for the white and colored races” on trains.[^GA10] In 1896 the Supreme Court upheld it.[^ga6-4]',
-          'Only Justice Harlan disagreed. He wrote: “Our constitution is color-blind, and neither knows nor tolerates classes among citizens.”[^GA09]',
+          'An 1890 Louisiana law required railroads to provide “equal but separate accommodations for the white and colored races”.[^GA10] A group in New Orleans set out to test the law. In 1892 one member, Homer Plessy, sat in a car for white riders. He was arrested.[^ga6-8]',
+          'In 1896 the Supreme Court ruled against him, saying separate cars did not mark Black Americans as inferior.[^ga6-4][^ga6-8] Only Justice John Harlan disagreed: “Our constitution is color-blind, and neither knows nor tolerates classes among citizens.”[^GA09] Segregation laws stood until the 1950s and 1960s.[^ga6-8]',
         ],
         visual: { kind: 'quote', citationId: 'GA09' },
         checkId: 'ga6-q4',
@@ -76,8 +76,8 @@ const chapter: ChapterFile = {
         kicker: '1898',
         headline: 'Wilmington',
         body: [
-          'In 1898, armed white men attacked the Black neighborhood of Wilmington, North Carolina. They killed dozens and forced city leaders to resign.[^ga6-5]',
-          'Segregation and violence would shape the South for decades.',
+          'Violence could even overturn an election. In North Carolina, Populists and Republicans had joined forces and won big gains in 1896. White Democrats struck back with a white supremacy campaign, and in 1898 armed white men called Red Shirts attacked the Black neighborhood of Wilmington, North Carolina. They burned the Black newspaper’s office, killed dozens of people and forced the elected city leaders to resign at gunpoint. It was a coup, the overthrow of an elected government by force.[^ga6-5]',
+          'By 1900 segregation, lost voting rights and violence had shut most Black Southerners out of power. White Southerners also built monuments to the Confederacy and taught a story called the Lost Cause, which claimed the war had not been about slavery.[^ga6-7]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'ga6-q5',
@@ -242,7 +242,7 @@ const chapter: ChapterFile = {
     question: 'Could farmers change national politics?',
     framing: 'Farmers formed a new party and took on the gold standard. Chapter 7 follows them.',
   },
-  citations: ['GA08', 'GA09', 'GA10', 'ga6-1', 'ga6-2', 'ga6-3', 'ga6-4', 'ga6-5', 'ga6-6'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['GA08', 'GA09', 'GA10', 'ga6-1', 'ga6-2', 'ga6-3', 'ga6-4', 'ga6-5', 'ga6-6', 'ga6-7', 'ga6-8'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

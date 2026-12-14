@@ -5,7 +5,7 @@ import CopyLinkButton from '@/components/common/CopyLinkButton';
 import type { UnitContent } from '@/types/unit';
 import { UNITS, chapterCount, chapterHref, studyGuideHref, unitHref } from '@/data/units';
 import { collectQuizQuestions, storyMinutes } from '@/lib/study';
-import { socialMeta } from '@/lib/social';
+import { canonical, socialMeta } from '@/lib/social';
 
 const ONE_UNIT = UNITS.length === 1 ? UNITS[0] : undefined;
 
@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   title: 'For teachers',
   description: DESCRIPTION,
   ...socialMeta(ONE_UNIT ? `For teachers: the ${ONE_UNIT.shortTitle} unit` : 'For teachers', DESCRIPTION),
+  ...canonical('/teachers'),
 };
 
 const textLink = 'font-medium text-brand underline decoration-brand-rule underline-offset-4 hover:decoration-brand';

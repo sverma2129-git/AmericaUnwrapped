@@ -16,7 +16,9 @@ const chapter: ChapterFile = {
     objectives: {
       ah1: [
         'Describe the Compromise of 1850 and the Fugitive Slave Act',
+        'Describe how abolitionists fought slavery',
         'Explain why violence broke out in Kansas',
+        'Explain who the Know-Nothings were and why they faded',
         'Explain what the Supreme Court said in the Dred Scott case',
       ],
       apush: [
@@ -49,6 +51,17 @@ const chapter: ChapterFile = {
         checkId: 'cw2-q2',
       },
       {
+        id: 'abolitionists',
+        kicker: '1831–1852',
+        headline: 'Abolitionists push back',
+        body: [
+          'Some Americans wanted slavery ended at once. In 1831, William Lloyd Garrison started a newspaper called The Liberator to demand it. Two years later, he helped found the American Anti-Slavery Society.[^cw2-8]',
+          'Harriet Tubman escaped slavery in Maryland in 1849. Over the next ten years, she made about 13 trips back to lead family and friends to freedom.[^cw2-9]',
+          'In 1852, Harriet Beecher Stowe published Uncle Tom’s Cabin, a novel about slavery. Only the Bible sold more copies. It got many Northerners talking about slavery, though it also repeated racist stereotypes.[^cw2-7]',
+        ],
+        checkId: 'cw2-q8',
+      },
+      {
         id: 'douglass',
         imageId: 'douglass-portrait',
         kicker: 'July 5, 1852',
@@ -71,6 +84,16 @@ const chapter: ChapterFile = {
         checkId: 'cw2-q3',
       },
       {
+        id: 'know-nothings',
+        kicker: '1845–1856',
+        headline: 'Fear of immigrants',
+        body: [
+          'Ireland’s potato crop failed from 1845 to 1849, and as many as two million people left. In the 1840s almost half of all immigrants to the United States were Irish.[^cw2-6] Many Germans came too. Most of the newcomers were Catholic, and many settled in cities.[^cw2-7]',
+          'Some American-born Protestants feared them. A secret society formed in 1849, and members who were asked about it said they knew nothing, so people called them the Know-Nothings. As the American Party, they wanted immigrants to wait 21 years to become citizens.[^cw2-5] They won many races in 1854 and 1855, then split over slavery. Many of their voters who opposed slavery joined the Republicans.[^cw2-5][^cw2-7]',
+        ],
+        checkId: 'cw2-q9',
+      },
+      {
         id: 'dred-scott',
         imageId: 'dred-scott-portrait',
         kicker: 'March 6, 1857',
@@ -87,8 +110,8 @@ const chapter: ChapterFile = {
         kicker: '1857',
         headline: 'No middle left',
         body: [
-          'Many in the South welcomed the ruling. Many in the North were alarmed. If Congress could not stop slavery in the West, what could?',
-          'The Republicans had formed to stop its spread. The next fight would be about winning elections.',
+          'Many in the South welcomed the ruling. Many in the North were alarmed, because it meant Congress could not stop slavery from spreading west.',
+          'The Republicans had formed to stop that spread. The next fight would be about winning elections.',
         ],
         checkId: 'cw2-q5',
       },
@@ -182,7 +205,9 @@ const chapter: ChapterFile = {
     ],
     keyEvents: [
       { date: '1850', title: 'Compromise of 1850', detail: 'Congress passes a package of laws on slavery and the West.' },
+      { date: '1852', title: 'Uncle Tom’s Cabin', detail: 'Harriet Beecher Stowe’s novel gets many Northerners talking about slavery.' },
       { date: 'May 30, 1854', title: 'Kansas-Nebraska Act', detail: 'Settlers will decide on slavery.' },
+      { date: '1856', title: 'The Know-Nothings split', detail: 'The anti-immigrant American Party breaks apart over slavery.' },
       { date: 'May 22, 1856', title: 'Caning of Sumner', detail: 'A House member beats a senator in the Senate.' },
       { date: 'Mar 6, 1857', title: 'Dred Scott', detail: 'The Supreme Court rules against the Scotts.' },
     ],
@@ -213,7 +238,7 @@ const chapter: ChapterFile = {
     question: 'What pushed the South to leave the Union?',
     framing: 'A raid and an election were coming. Chapter 3 follows John Brown, Lincoln and secession.',
   },
-  citations: ['CW05', 'CW06', 'CW07', 'CW08', 'CW09', 'cw2-1', 'cw2-2', 'cw2-3', 'cw2-4'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['CW05', 'CW06', 'CW07', 'CW08', 'CW09', 'cw2-1', 'cw2-2', 'cw2-3', 'cw2-4', 'cw2-5', 'cw2-6', 'cw2-7', 'cw2-8', 'cw2-9'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

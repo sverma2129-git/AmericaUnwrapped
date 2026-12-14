@@ -33,8 +33,8 @@ const chapter: ChapterFile = {
         kicker: 'October 1973',
         headline: 'The embargo',
         body: [
-          'In October 1973, Arab members of OPEC placed an oil embargo on the United States. They were hitting back at American support for Israel in that year’s war.[^w5-1]',
-          'Oil prices shot up. In the words of the State Department’s history, “The price of oil per barrel first doubled, then quadrupled, imposing skyrocketing costs on consumers”.[^WG20] The embargo lasted about five months, and ended in March 1974.[^w5-1][^w5-2]',
+          'In October 1973 Arab members of OPEC, a group of the world’s leading oil producers, placed an oil embargo on the United States. They were hitting back at American support for Israel in that year’s war.[^w5-1][^w5-6]',
+          'Oil prices shot up. In the words of the State Department’s history, “The price of oil per barrel first doubled, then quadrupled, imposing skyrocketing costs on consumers”.[^WG20] Drivers waited in line for hours, and some gas stations ran out completely. The embargo lasted about five months and ended in March 1974.[^w5-1][^w5-2][^w5-6]',
         ],
         checkId: 'w5-q1',
       },
@@ -44,8 +44,8 @@ const chapter: ChapterFile = {
         kicker: 'November 1973 – 1974',
         headline: 'Project Independence',
         body: [
-          'On November 7, 1973, Nixon announced Project Independence.[^w5-1] He promised that “by the end of this decade we will have developed the potential to meet our own energy needs”.[^WG21]',
-          'A national speed limit of 55 miles per hour was adopted to save fuel.[^w5-1] Odd-even gas rationing was announced in some places, and drivers lined up at the pumps.',
+          'In November 1973 Nixon went on television to tell Americans that energy had become a serious national problem.[^w5-6] On November 7 he announced Project Independence.[^w5-1] He promised that “by the end of this decade we will have developed the potential to meet our own energy needs”.[^WG21]',
+          'A national speed limit of 55 miles per hour was adopted to save fuel.[^w5-1] The crisis dragged on into the late 1970s.[^w5-6]',
         ],
         visual: { kind: 'quote', citationId: 'WG21' },
         checkId: 'w5-q2',
@@ -55,8 +55,8 @@ const chapter: ChapterFile = {
         kicker: '1965–1980',
         headline: 'Prices up, jobs down',
         body: [
-          'The oil shock was not the only cause. The Federal Reserve’s history says inflation “began ratcheting upward in the mid-1960s and reached more than 14 percent in 1980.”[^WG22]',
-          'Economists called the mix of high prices and weak growth stagflation. By summer 1980, “inflation was near 14.5 percent, and unemployment was over 7.5 percent.”[^WG23]',
+          'The oil shock was not the only cause of hard times. The Federal Reserve’s history says inflation “began ratcheting upward in the mid-1960s and reached more than 14 percent in 1980.”[^WG22] Japan and West Germany had become major makers of cars, steel and electronics, and by 1970 the United States was buying more from abroad than it sold.[^w5-6]',
+          'Economists called the mix of rising prices and weak growth stagflation. In 1976 Carter attacked Ford with the misery index, the unemployment rate plus the inflation rate. Under Carter both kept climbing.[^w5-6] By summer 1980, “inflation was near 14.5 percent, and unemployment was over 7.5 percent.”[^WG23]',
         ],
         checkId: 'w5-q3',
       },
@@ -65,8 +65,8 @@ const chapter: ChapterFile = {
         kicker: '1977–1980',
         headline: 'A second shock, and a new department',
         body: [
-          'In 1977, Carter signed the law that created the Department of Energy.[^w5-5] Then the Iranian Revolution of 1978–79 cut oil output. Oil prices more than doubled between April 1979 and April 1980.[^w5-3]',
-          'In 1979, Paul Volcker became chairman of the Federal Reserve. In October, the Fed announced it would target the growth of bank reserves, not the federal funds rate.[^w5-2] The federal funds rate reached a record 20 percent in late 1980.[^w5-4]',
+          'In 1977 Carter signed the law that created the Department of Energy.[^w5-5] Then the Iranian Revolution of 1978–79 cut oil output. Oil prices more than doubled between April 1979 and April 1980, and many Americans rushed to buy gas.[^w5-3][^w5-6]',
+          'In 1979 Paul Volcker became chairman of the Federal Reserve. In October the Fed announced it would target the growth of bank reserves, not the federal funds rate.[^w5-2] Volcker raised interest rates to fight inflation, which also raised unemployment in the short run. The federal funds rate reached a record 20 percent in late 1980.[^w5-4][^w5-6]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'w5-q4',
@@ -304,6 +304,7 @@ const chapter: ChapterFile = {
     CITATION_REGISTRY['WG21'],
     CITATION_REGISTRY['WG22'],
     CITATION_REGISTRY['WG23'],
+    CITATION_REGISTRY['w5-6'],
   ],
 };
 

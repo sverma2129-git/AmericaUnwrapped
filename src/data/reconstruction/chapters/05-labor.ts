@@ -31,8 +31,8 @@ const chapter: ChapterFile = {
         kicker: 'Late 1865',
         headline: 'The land goes back',
         body: [
-          'Sherman’s order had promised coastal plots to freed families. In the fall of 1865, President Johnson reversed it. He “returned most of the land along the South Carolina, Georgia, and Florida coasts to the planters who had originally owned it.”[^RC16]',
-          'Families who had begun to farm there lost their claims.',
+          'Sherman’s order had promised coastal plots to freed families. In the fall of 1865 President Johnson reversed it. He “returned most of the land along the South Carolina, Georgia, and Florida coasts to the planters who had originally owned it.”[^RC16] Freedmen’s Bureau agents told the families to go back to work for wages on the same plantations.[^rc5-3]',
+          'Families who had begun to farm there lost their claims. On Edisto Island in South Carolina, freedmen answered that the government had promised them homesteads. They asked how they could forgive the men who had whipped them and their families, when those men still wanted to keep them helpless.[^rc5-3]',
         ],
         visual: { kind: 'quote', citationId: 'RC16' },
         checkId: 'rc5-q1',
@@ -42,8 +42,8 @@ const chapter: ChapterFile = {
         kicker: '1865–1866',
         headline: 'Who owned the farms',
         body: [
-          'One thing had not changed. After the war, “a majority of the agricultural riches were still in the hands of white landowners.”[^RC14]',
-          'Planters needed workers but had little cash for wages. Freed people refused to work in gangs as they had under slavery.[^rc5-1]',
+          'One thing had not changed. After the war, “a majority of the agricultural riches were still in the hands of white landowners.”[^RC14] Planters had lost the enslaved people they had counted as property, worth about $3 billion before the war, but they kept the land.[^rc5-3]',
+          'Planters needed workers but had little cash for wages. Freed people refused to work in gangs as they had under slavery, and many refused to live in the old slave cabins.[^rc5-1]',
         ],
         checkId: 'rc5-q2',
       },
@@ -53,7 +53,7 @@ const chapter: ChapterFile = {
         kicker: '1860s–1870s',
         headline: 'Farming for a share',
         body: [
-          'A new system grew up. A family farmed a plot and paid for it with part of the crop. Most started with little, since “freedpeople had nothing but their ability to work to bring to the contract.”[^RC15]',
+          'A new system grew up. Planters split their land into small plots, and each family farmed one and paid for it with part of the crop. Most started with little, since “freedpeople had nothing but their ability to work to bring to the contract.”[^RC15][^rc5-3]',
           'A family that brought only labor got about a third of the crop. One with animals and tools might get half.[^rc5-1]',
         ],
         checkId: 'rc5-q3',
@@ -65,7 +65,7 @@ const chapter: ChapterFile = {
         headline: 'The debt trap',
         body: [
           'Farmers needed seed, food and tools long before harvest. Landlords and merchants lent them against the coming crop. This was called a crop lien.[^rc5-2]',
-          'If the crop did not cover the debt, the rest carried over to the next year.[^rc5-2] A family could stay in debt for a very long time.',
+          'If the crop did not cover the debt, the rest carried over to the next year.[^rc5-2] A family could stay in debt for a very long time, tied to the same land.[^rc5-3] Southern cotton now also competed with new plantations in other parts of the world.[^rc5-3]',
         ],
         checkId: 'rc5-q4',
       },
@@ -75,7 +75,7 @@ const chapter: ChapterFile = {
         headline: 'Black and white farmers',
         body: [
           'Sharecropping was not only for freed people. Many poor white farmers entered the system too.[^rc5-1]',
-          'It gave families more say over daily work than slavery had. It rarely gave them land of their own.',
+          'It gave families more say over daily work than slavery had. It rarely gave them land of their own. Other laws were harsher. Vagrancy laws let police arrest Black men who had done nothing wrong, and states leased prisoners out as forced, unpaid workers, a system that lasted until World War II.[^rc5-3] For the South as a whole, the war and Reconstruction began a long era of deep poverty that lasted into the 1930s.[^rc5-3]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'rc5-q5',
@@ -200,7 +200,7 @@ const chapter: ChapterFile = {
     question: 'How did opponents fight back?',
     framing: 'Black voting and officeholding drew violent attacks. Chapter 6 turns to the Ku Klux Klan and the courts.',
   },
-  citations: ['RC14', 'RC15', 'RC16', 'rc5-1', 'rc5-2'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['RC14', 'RC15', 'RC16', 'rc5-1', 'rc5-2', 'rc5-3'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

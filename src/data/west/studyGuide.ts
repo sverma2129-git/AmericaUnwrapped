@@ -1,3 +1,4 @@
+import type { ApExam } from '@/types/unit';
 import type { DbqPrompt, PresidencySummary, TurningPoint, WritingPrompt } from '@/types/studyGuide';
 
 export const PRESIDENCIES: PresidencySummary[] = [
@@ -103,6 +104,7 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
     thesis: 'Settlement brought deep loss of land and new limits on Native and Mexican American communities, though many kept their cultures and fought back.',
     evidence: ['The Treaty of Guadalupe Hidalgo', 'The Fort Laramie treaty', 'The Dawes Act', 'Hispano protest meetings'],
     commonErrors: ['Treating the West as empty', 'Leaving out Native resistance and survival', 'Mixing up the 1868 treaty and the Dawes Act'],
+    documents: [{ citationId: 'WE01' }, { citationId: 'WE02' }, { citationId: 'WE03' }, { citationId: 'WE11' }, { citationId: 'WE12' }, { imageId: 'bison-skulls' }, { imageId: 'plains-village' }],
   },
   {
     number: 2,
@@ -111,6 +113,7 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
     thesis: 'Federal land, money and force opened the West, while private companies and markets decided who profited.',
     evidence: ['The Homestead Act', 'The Pacific Railway Act', 'The Comstock mines', 'The cattle drives'],
     commonErrors: ['Saying settlers did it all alone', 'Ignoring large companies', 'Leaving out the army'],
+    documents: [{ citationId: 'WE06' }, { imageId: 'golden-spike-1869' }, { imageId: 'chinese-railroad-workers' }, { citationId: 'WE13' }, { citationId: 'WE09' }, { imageId: 'grange-print' }, { citationId: 'WE02' }],
   },
   {
     number: 3,
@@ -119,5 +122,58 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
     thesis: 'The legend caught the drama of movement but hid much of the work, conflict and loss.',
     evidence: ['Turner’s frontier paper', 'The Wild West show', 'Chinese exclusion', 'Farm debt and falling prices'],
     commonErrors: ['Treating Turner as plain fact', 'Describing only cowboys', 'Forgetting Chinese and Black Westerners'],
+    documents: [{ imageId: 'bierstadt-rockies' }, { imageId: 'wild-west-poster' }, { citationId: 'WE07' }, { citationId: 'WE10' }, { imageId: 'sod-house-family' }, { citationId: 'WE04' }, { imageId: 'nicodemus-town' }],
   },
 ];
+
+/** Practice in the AP exam format used from May 2027. */
+export const AP_EXAM: ApExam = {
+  saqs: [
+    {
+      kind: 'saq',
+      source: 'secondary',
+      citationIds: ['WE14'],
+      intro: 'Read the historian’s argument, then answer (a), (b) and (c).',
+      parts: [
+        { label: 'a', prompt: 'Briefly describe Turner’s argument.', model: 'He argued that the steady movement of settlers onto western land shaped American history and character.' },
+        { label: 'b', prompt: 'Briefly explain ONE piece of evidence from 1862 to 1890 that supports his argument.', model: 'The Homestead Act of 1862 offered 160 acres to settlers, and millions moved onto the Plains.' },
+        { label: 'c', prompt: 'Briefly explain ONE way a later historian could challenge his argument.', model: 'The land was not free or empty. Native nations lived there and lost it through war and broken treaties, as the Sioux did after 1868.' },
+      ],
+    },
+    {
+      kind: 'saq',
+      source: 'primary',
+      citationIds: ['WE12'],
+      intro: 'Read the source, then answer (a), (b) and (c).',
+      parts: [
+        { label: 'a', prompt: 'Briefly describe Pratt’s goal.', model: 'He wanted Native children to give up their own culture and live like white Americans.' },
+        { label: 'b', prompt: 'Briefly explain ONE way the government acted on this goal.', model: 'Boarding schools such as Carlisle cut children’s hair, banned their languages and gave them English names. The Dawes Act of 1887 broke reservation land into family plots.' },
+        { label: 'c', prompt: 'Briefly explain ONE way Native peoples responded.', model: 'Some fought, as the Nez Perce did in 1877. Others kept their languages and beliefs alive, as in the Ghost Dance.' },
+      ],
+    },
+    {
+      kind: 'saq',
+      source: 'visual',
+      imageId: 'bison-skulls',
+      intro: 'Look at the picture, then answer (a), (b) and (c).',
+      parts: [
+        { label: 'a', prompt: 'Briefly describe what the picture shows.', model: 'A huge pile of bison skulls waiting to be ground into fertilizer.' },
+        { label: 'b', prompt: 'Briefly explain ONE cause of what the picture shows.', model: 'Hunters killed millions of bison for hides sold to eastern factories, and the railroads carried them onto the Plains.' },
+        { label: 'c', prompt: 'Briefly explain ONE effect on Plains nations.', model: 'Plains peoples lost their main source of food, which forced many onto reservations.' },
+      ],
+    },
+  ],
+  leq: {
+    kind: 'leq',
+    intro: 'Between 1844 and 1900, the United States spread across the continent.',
+    prompt: 'Evaluate the extent to which the federal government shaped the settlement of the West from 1844 to 1900.',
+    reasoning: 'Causation',
+    scaffold: [
+      { label: 'Thesis', hint: 'Say how much the government drove settlement, and name one other force.' },
+      { label: 'Context', hint: 'The war with Mexico and the land it added.' },
+      { label: 'Government action', hint: 'The Homestead Act, railroad land grants, the army, treaties and the Dawes Act.' },
+      { label: 'Other forces', hint: 'Miners, cattle companies, immigrants and private railroads.' },
+      { label: 'Complexity', hint: 'Compare how settlers and Native nations felt the government’s power.' },
+    ],
+  },
+};

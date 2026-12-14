@@ -85,6 +85,20 @@ export const MORNING_STUDY_DATA: ChapterStudyData = {
       rationale: 'He said the moment called for urgency, not panic, and compassion, not blame.',
       citationRef: 'RG18',
     },
+    {
+      id: 'r4-q6',
+      question: 'Reagan signed the 1986 law described above. What did it do?',
+      quoteId: 'RG21',
+      options: [
+        'Ended all immigration from Latin America',
+        'Created quotas by national origin',
+        'Offered legal status and penalized employers',
+        'Built a wall along the whole southern border',
+      ],
+      correctIndex: 2,
+      rationale: 'Employer sanctions were the keystone of the law.',
+      citationRef: 'RG22',
+    },
   ],
   flashcards: [
     { id: 'r4-fc1', term: 'Sandra Day O’Connor', imageId: 'oconnor-reagan-1981', definition: 'First woman on the Supreme Court.', significance: 'Confirmed in 1981.' },

@@ -3,7 +3,7 @@ import { RECONSTRUCTION_CHAPTERS, RECONSTRUCTION_PARTS } from './chapters';
 import { RECONSTRUCTION_STUDY_DATA } from './studyData';
 import { RECONSTRUCTION_TIMELINE } from './timeline';
 import { STUDY_HERO, UNIT_HERO } from './heroes';
-import { DBQ_PROMPTS, PRESIDENCIES, TURNING_POINTS, WRITING_PRACTICE } from './studyGuide';
+import { DBQ_PROMPTS, PRESIDENCIES, TURNING_POINTS, WRITING_PRACTICE, AP_EXAM } from './studyGuide';
 
 export const RECONSTRUCTION_UNIT: UnitContent = {
   id: 'reconstruction',
@@ -11,6 +11,7 @@ export const RECONSTRUCTION_UNIT: UnitContent = {
   shortTitle: 'Reconstruction',
   from: 1865,
   to: 1877,
+  ap: { unit: 5, years: '1844–1877' },
   question: 'What would freedom mean after slavery?',
   description:
     'New amendments, new voters, a new system of farm labor and a violent backlash, told through laws, speeches and letters of the time, with a study guide for the unit test.',
@@ -37,6 +38,7 @@ export const RECONSTRUCTION_UNIT: UnitContent = {
     turningPoints: TURNING_POINTS,
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
+    apExam: AP_EXAM,
     pastExamQuestions: [],
     pastExamHeading: 'Reconstruction on past AP exams',
   },

@@ -3,7 +3,7 @@ import { WEST_CHAPTERS, WEST_PARTS } from './chapters';
 import { WEST_STUDY_DATA } from './studyData';
 import { WEST_TIMELINE } from './timeline';
 import { STUDY_HERO, UNIT_HERO } from './heroes';
-import { DBQ_PROMPTS, PRESIDENCIES, TURNING_POINTS, WRITING_PRACTICE } from './studyGuide';
+import { DBQ_PROMPTS, PRESIDENCIES, TURNING_POINTS, WRITING_PRACTICE, AP_EXAM } from './studyGuide';
 
 export const WEST_UNIT: UnitContent = {
   id: 'west',
@@ -11,6 +11,7 @@ export const WEST_UNIT: UnitContent = {
   shortTitle: 'The West',
   from: 1865,
   to: 1898,
+  ap: { unit: 6, years: '1865–1898' },
   question: 'Who would shape the West, and who would pay for it?',
   description:
     'Native nations, Californios, Chinese workers, homesteaders, cowboys and farmers, told through treaties, laws and the words of people of the time, with a study guide for the unit test.',
@@ -37,6 +38,7 @@ export const WEST_UNIT: UnitContent = {
     turningPoints: TURNING_POINTS,
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
+    apExam: AP_EXAM,
     pastExamQuestions: [],
     pastExamHeading: 'The West on past AP exams',
   },

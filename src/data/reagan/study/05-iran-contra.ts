@@ -90,6 +90,20 @@ export const IRAN_CONTRA_STUDY_DATA: ChapterStudyData = {
       rationale: 'Six people, including Caspar Weinberger, were pardoned.',
       citationRef: 'r5-3',
     },
+    {
+      id: 'r5-q6',
+      question: 'Reagan said the words above in March 1987. What was he admitting?',
+      quoteId: 'RG27',
+      options: [
+        'He had ordered the Contras to stop fighting',
+        'The hostages had never been held',
+        'Arms had in fact been traded for hostages',
+        'He planned to resign',
+      ],
+      correctIndex: 2,
+      rationale: 'His heart told him one thing, he said, but the facts told him another.',
+      citationRef: 'RG27',
+    },
   ],
   flashcards: [
     { id: 'r5-fc1', term: 'Contras', definition: 'Rebels in Nicaragua.', significance: 'Money from the arms sales went to them.' },

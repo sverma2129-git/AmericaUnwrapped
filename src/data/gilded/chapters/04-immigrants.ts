@@ -31,8 +31,8 @@ const chapter: ChapterFile = {
         kicker: '1870–1920',
         headline: 'Millions arrive',
         body: [
-          'From 1870 to 1920, more than 25 million immigrants arrived.[^ga4-1]',
-          'More came now from Italy, Poland and Jewish communities of eastern Europe. Fewer came from Ireland and Germany than before.[^ga4-1]',
+          'The new factories needed more workers than American farms and towns could supply. Between 1870 and 1920 more than 25 million immigrants arrived in the United States.[^ga4-1]',
+          'Earlier in the 1800s, most immigrants had come from Ireland and Germany. By 1900 more were coming from Italy, from Poland and from Jewish communities in eastern Europe. Historians call them the new immigrants.[^ga4-1] Not all meant to stay. Many young men, especially from Italy and the Balkans, came to work for a few years and go home with money to buy land.[^ga4-5]',
         ],
         checkId: 'ga4-q1',
       },
@@ -42,8 +42,8 @@ const chapter: ChapterFile = {
         kicker: '1880s–1900s',
         headline: 'Why they came',
         body: [
-          'People came for many reasons. Some, such as Russian Jews, fled attacks at home.[^ga4-1]',
-          'But work was the biggest pull. Factories needed many hands.[^ga4-1]',
+          'Historians sort the reasons people moved into push factors, which drove them from home, and pull factors, which drew them to America. A Jewish family in Russia might flee pogroms, violent attacks on Jewish towns. A Swedish couple who could not afford a farm at home might come for cheap land in the Midwest, and a Japanese farmer might hear about good land in California.[^ga4-5][^ga4-1]',
+          'The strongest pull was work. Immigrants filled jobs in steel mills, textile mills and meatpacking plants.[^ga4-1][^ga4-5] A young Italian man might spend a few years in a Pittsburgh mill, saving to buy land back home.[^ga4-5]',
         ],
         checkId: 'ga4-q2',
       },
@@ -53,8 +53,8 @@ const chapter: ChapterFile = {
         kicker: '1883',
         headline: 'A poet’s welcome',
         body: [
-          'In 1883 Emma Lazarus wrote a poem for the Statue of Liberty.[^ga4-4] It said: “Give me your tired, your poor, Your huddled masses yearning to breathe free”.[^GA05]',
-          'Its words were later placed on a plaque inside the statue’s base.[^ga4-4]',
+          'In 1883 the poet Emma Lazarus wrote a poem about the Statue of Liberty. In it, the statue tells the old countries of Europe: “Give me your tired, your poor, Your huddled masses yearning to breathe free”.[^GA05] Lazarus pictured America as a safe home for people other nations did not want. In 1903 the poem went up on a plaque inside the statue’s base.[^ga4-4]',
+          'The welcome did not last. In 1921 and 1924 Congress set quotas, limits on how many people could come from each country, and immigration dropped sharply.[^ga4-3]',
         ],
         visual: { kind: 'quote', citationId: 'GA05' },
         checkId: 'ga4-q3',
@@ -65,8 +65,8 @@ const chapter: ChapterFile = {
         kicker: '1892',
         headline: 'Ellis Island',
         body: [
-          'In 1892 a new immigration station opened on Ellis Island in New York harbor.[^ga4-3]',
-          'More than 400,000 people passed through by the end of the year. A girl from Ireland, Annie Moore, was the first.[^ga4-3]',
+          'Most European immigrants landed in New York. In 1892 the federal government opened an immigration station on Ellis Island in the harbor, where officials examined each newcomer before letting anyone in. Before a ship sailed, the steamship company had to list every passenger and answer questions about each one. People with contagious diseases could be held in hospital wards on the island.[^ga4-3]',
+          'The first person processed was Annie Moore, from Ireland. More than 400,000 people passed through in the first year, and in the busiest year, 1907, 1.2 million did.[^ga4-3]',
         ],
         checkId: 'ga4-q4',
       },
@@ -76,8 +76,8 @@ const chapter: ChapterFile = {
         kicker: '1890s',
         headline: 'New neighborhoods',
         body: [
-          'By 1890, immigrants and their children made up about 60 percent of most large northern cities.[^ga4-2]',
-          'They built churches, clubs, aid groups and newspapers in many languages.[^ga4-2]',
+          'By 1890 immigrants and their children made up about 60 percent of the people in most large Northern cities.[^ga4-2][^ga4-5] Newcomers settled near people from the same country, often the same village. They built Polish Catholic churches, Italian workmen’s clubs and Jewish aid societies, and printed newspapers in dozens of languages.[^ga4-2]',
+          'Then they wrote home and urged relatives to follow, a pattern called chain migration.[^ga4-5] Historians say immigrants both blended into American life and held on to their old ways. Many of their neighborhoods were also crowded slums, as the next chapter shows.[^ga4-5]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'ga4-q5',
@@ -241,7 +241,7 @@ const chapter: ChapterFile = {
     question: 'What was life like in the city?',
     framing: 'Cities grew up and out, with tenements, machines and skyscrapers. Chapter 5 explores them.',
   },
-  citations: ['GA05', 'ga4-1', 'ga4-2', 'ga4-3', 'ga4-4'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['GA05', 'ga4-1', 'ga4-2', 'ga4-3', 'ga4-4', 'ga4-5'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

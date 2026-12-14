@@ -33,8 +33,8 @@ const chapter: ChapterFile = {
         kicker: 'September 1978',
         headline: 'Peace at Camp David',
         body: [
-          'In September 1978, Carter invited Egyptian President Anwar Sadat and Israeli Prime Minister Menachem Begin to Camp David. The summit ran from September 5 to 17.[^w6-1]',
-          'The three leaders signed the Camp David Accords. They set up a framework for a peace treaty between Israel and Egypt, which was concluded in March 1979.[^w6-1]',
+          'Carter promised a foreign policy built on human rights. He cut aid to dictators who abused their people in countries such as Argentina and South Korea. In 1977 he agreed to give the Panama Canal back to Panama, a deal that cost him support at home.[^w6-8]',
+          'In September 1978 Carter invited Egyptian President Anwar Sadat and Israeli Prime Minister Menachem Begin to Camp David, the president’s retreat in Maryland. The talks ran for thirteen days, from September 5 to 17.[^w6-1][^w6-8] The three leaders signed the Camp David Accords, which set up a framework for a peace treaty between Israel and Egypt. The treaty was signed in March 1979. It was the first time an Arab country recognized Israel.[^w6-1][^w6-8]',
         ],
         checkId: 'w6-q1',
       },
@@ -44,8 +44,7 @@ const chapter: ChapterFile = {
         headline: 'A crisis of confidence',
         body: [
           'At home, things were getting worse. Iran’s revolution had cut oil output, and oil prices were rising again.[^w6-3] When Paul Volcker took over the Federal Reserve in August, inflation was above 11 percent.[^w6-5]',
-          'On July 15, Carter spoke to the nation from the Oval Office. He said the problem went deeper than energy. “It is a crisis of confidence.”[^WG24]',
-          'People later called it the malaise speech, but Carter never used that word in it.[^WG24]',
+          'On July 15 Carter spoke to the nation from the Oval Office. He said the problem went deeper than energy. “It is a crisis of confidence.”[^WG24] He said too many Americans now worshiped buying things and their own comfort.[^w6-8] People later called it the malaise speech, but Carter never used that word in it.[^WG24]',
         ],
         visual: { kind: 'quote', citationId: 'WG24' },
         checkId: 'w6-q2',
@@ -55,8 +54,8 @@ const chapter: ChapterFile = {
         kicker: 'November 4, 1979',
         headline: 'The embassy is seized',
         body: [
-          'On November 4, 1979, a group of 300 to 500 Iranian students seized the U.S. embassy in Tehran. They held its employees hostage.[^w6-2]',
-          'The students released 13 hostages in November. The number still held was 52.[^w6-2] The National Archives sums up the crisis as “a captivity of 444 days, from November 4, 1979 to January 20, 1981”.[^WG27]',
+          'The United States had long backed the shah, Iran’s ruler. Carter visited Iran in January 1978 and praised him. After the shah was overthrown, on November 4, 1979, a group of 300 to 500 Iranian students seized the U.S. embassy in Tehran and took its staff hostage.[^w6-2][^w6-8]',
+          'The students released 13 hostages in November. The number still held was 52.[^w6-2] Night after night, the television news reminded Americans of them. The National Archives sums up the crisis as “a captivity of 444 days, from November 4, 1979 to January 20, 1981”.[^WG27] In December the Soviet Union invaded Afghanistan, and Carter warned that the United States would use force if needed to defend its interests in the Persian Gulf.[^w6-8]',
         ],
         checkId: 'w6-q3',
       },
@@ -66,8 +65,8 @@ const chapter: ChapterFile = {
         kicker: 'April 25, 1980',
         headline: 'The rescue fails',
         body: [
-          'In April 1980, a U.S. force tried to rescue the hostages. Carter spoke to the nation that morning. “It was my decision to attempt the rescue operation.”[^WG25]',
-          'The operation was cancelled after problems in the desert. Two aircraft collided, and eight crewmen were killed.[^w6-4] Carter added, “The responsibility is fully my own.”[^WG26]',
+          'In April 1980 a U.S. force tried to rescue the hostages. Carter spoke to the nation that morning. “It was my decision to attempt the rescue operation.”[^WG25]',
+          'The operation was cancelled after problems in the desert. Two aircraft collided, and eight crewmen were killed.[^w6-4] Carter added, “The responsibility is fully my own.”[^WG26] His popularity fell even further.[^w6-8]',
           'The hostages were released on January 20, 1981, minutes after Ronald Reagan was sworn in as president.[^w6-2]',
         ],
         visual: { kind: 'consequence' },
@@ -317,6 +316,7 @@ const chapter: ChapterFile = {
     CITATION_REGISTRY['WG25'],
     CITATION_REGISTRY['WG26'],
     CITATION_REGISTRY['WG27'],
+    CITATION_REGISTRY['w6-8'],
   ],
 };
 

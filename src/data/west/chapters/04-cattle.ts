@@ -26,8 +26,9 @@ const chapter: ChapterFile = {
         kicker: '1865–1866',
         headline: 'Cheap here, costly there',
         body: [
-          'After the war, a steer worth less than 10 dollars in Texas could sell for 86 dollars in Massachusetts.[^we4-1]',
-          'Railroads and cold cars made it possible to connect the two.[^we4-1]',
+          'After the Civil War, Texas had a huge surplus of cattle, about five million Longhorns. Meanwhile, people in the East wanted more beef.[^we4-1]',
+          'The difference in price was huge. A steer worth less than 10 dollars in Texas could sell for 86 dollars in Massachusetts.[^we4-1] Anyone who could get Texas cattle to eastern buyers could get rich.',
+          'Railroads and refrigerated rail cars made that possible.[^we4-1] At the same time, hunters were wiping out the bison for their hides. That left the grasslands open for cattle.[^we4-6]',
         ],
         checkId: 'we4-q1',
       },
@@ -37,8 +38,9 @@ const chapter: ChapterFile = {
         kicker: '1866–1885',
         headline: 'The long drive',
         body: [
-          'Cowboys drove millions of cattle north. One route, the Chisholm Trail, ran to Abilene, Kansas.[^we4-2]',
-          'There the cattle were loaded on trains headed east.[^we4-2]',
+          'The trick was getting the cattle to the railroads in Kansas. So cowboys walked them north. From the mid-1860s to the mid-1880s, they drove millions of cattle across the Plains.[^we4-2]',
+          'The most famous route, the Chisholm Trail, ran to Abilene, Kansas. There the cattle were loaded on trains headed east.[^we4-2] Many went to Chicago’s meatpacking plants.[^we4-6]',
+          'Cowboys worked long hours through heat, cold and blowing dust, for about 20 to 25 dollars a month at the start.[^we4-6]',
         ],
         checkId: 'we4-q2',
       },
@@ -48,8 +50,9 @@ const chapter: ChapterFile = {
         kicker: '1870s',
         headline: 'Who rode the range',
         body: [
-          'Historians estimate that one in four cowboys was Black.[^we4-3] One of them, Nat Love, later wrote about Dodge City.',
-          'He recalled “a great many saloons, dance halls, and gambling houses, and very little of anything else”.[^WE07]',
+          'The real cowboys were a mixed group. Historians estimate that about one in four was Black, and many others were Mexican or Mexican American.[^we4-3][^we4-6]',
+          'Much of cowboy life came from Mexican vaqueros, or cattle herders. Words such as rodeo, bronco and lasso came from Spanish.[^we4-6] A few women rode the trails too. Lizzie Johnson Williams drove her own herds up the Chisholm Trail.[^we4-6]',
+          'Nat Love, a Black cowboy, later wrote about the cattle town of Dodge City. He recalled “a great many saloons, dance halls, and gambling houses, and very little of anything else”.[^WE07]',
         ],
         visual: { kind: 'quote', citationId: 'WE07' },
         checkId: 'we4-q3',
@@ -59,8 +62,9 @@ const chapter: ChapterFile = {
         kicker: '1874–1880s',
         headline: 'Barbed wire',
         body: [
-          'Joseph Glidden received a patent for barbed wire in 1874. Fences let farmers and owners close off land and water.[^we4-4]',
-          'A modern summary puts it this way: “Barbed wire signaled the end of the Old West and the beginning of modern ranching.”[^WE08]',
+          'The open range could not last. As farmers moved onto the Plains, they and the ranchers fought over grass and water.[^we4-4]',
+          'In 1874 Joseph Glidden received a patent for barbed wire, a cheap fence with sharp points. Owners used it to close off land and water.[^we4-4]',
+          'Fences blocked the trails and ended the long drive.[^we4-4] A modern summary puts it this way: “Barbed wire signaled the end of the Old West and the beginning of modern ranching.”[^WE08]',
         ],
         visual: { kind: 'quote', citationId: 'WE08' },
         checkId: 'we4-q4',
@@ -70,8 +74,9 @@ const chapter: ChapterFile = {
         kicker: '1886–1887',
         headline: 'The boom breaks',
         body: [
-          'The winter of 1886 to 1887 was harsh. It helped end the cattle boom.[^we4-1]',
-          'Large, settled ranches took over. Some had outside owners and covered millions of acres.[^we4-5]',
+          'By the mid-1880s, too many cattle crowded the range. A drought dried out the grass, and by late 1886 cattle prices had fallen by half.[^we4-1] Then came the brutal winter of 1886 to 1887. It helped end the cattle boom.[^we4-1]',
+          'Large, settled ranches took over. Some were owned partly by investors from the East or from Europe, and some covered millions of acres.[^we4-5]',
+          'By 1900 the cowboy’s job on the open range was gone. But his image lived on in shows, books and later movies.[^we4-6]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'we4-q5',
@@ -238,7 +243,7 @@ const chapter: ChapterFile = {
     question: 'Why does the cowboy seem larger than life?',
     framing: 'Writers, painters and showmen turned the West into a story. Chapter 5 looks at that story.',
   },
-  citations: ['WE07', 'WE08', 'we4-1', 'we4-2', 'we4-3', 'we4-4', 'we4-5'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['WE07', 'WE08', 'we4-1', 'we4-2', 'we4-3', 'we4-4', 'we4-5', 'we4-6'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

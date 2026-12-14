@@ -31,8 +31,8 @@ const chapter: ChapterFile = {
         kicker: '1882',
         headline: 'The trust',
         body: [
-          'On January 2, 1882, the Standard Oil Trust was formed. Nine trustees ran all its companies as one.[^ga2-2]',
-          'Firms also formed pools and made price deals to avoid competition.[^ga2-1]',
+          'By the 1870s factories could make far more than customers would buy, so companies slashed prices to win sales. Owners called these price wars cutthroat competition. They tried pools, deals to split up markets and keep prices up, but the deals often broke down.[^ga2-1][^ga2-6]',
+          'John D. Rockefeller’s Standard Oil went further. Railroads gave it rebates, money back on its shipping costs, so it could undersell rivals. By 1880 it refined 90 to 95 percent of the nation’s oil.[^ga2-8] In 1882 Rockefeller formed the Standard Oil Trust: the owners of dozens of oil companies handed their shares to nine trustees, who ran them all as one.[^ga2-2][^ga2-7] It was now a monopoly, a single company that controls a whole market, and other industries copied the trust.[^ga2-7]',
         ],
         checkId: 'ga2-q1',
       },
@@ -41,8 +41,8 @@ const chapter: ChapterFile = {
         kicker: '1870s–1890s',
         headline: 'Survival of the fittest',
         body: [
-          'Social Darwinism applied the idea of survival of the fittest to society. It said the rich had won a natural contest.[^ga2-4]',
-          'Carnegie, Edison and Rockefeller were among the followers of its leading thinker, Herbert Spencer.[^ga2-4]',
+          'Many of the rich defended their fortunes with social Darwinism, which applied Charles Darwin’s idea of survival of the fittest to people and businesses.[^ga2-4] The British writer Herbert Spencer argued that the fittest proved themselves by getting rich, and that helping the poor only kept the weak alive. His books sold nearly 400,000 copies in the United States.[^ga2-6][^ga2-4]',
+          'The idea gave business leaders a reason to tell the government to stay out of the economy. The same leaders still welcomed government help when it came as land grants or a tariff.[^ga2-6]',
         ],
         checkId: 'ga2-q2',
       },
@@ -52,8 +52,8 @@ const chapter: ChapterFile = {
         kicker: '1889',
         headline: 'The Gospel of Wealth',
         body: [
-          'Andrew Carnegie made his fortune in iron and steel. He later gave much of it away, often to build libraries.[^ga2-5]',
-          'In 1889 he wrote: “The problem of our age is the administration of wealth”.[^GA02] He meant the rich must use their money well.',
+          'Andrew Carnegie, an immigrant from Scotland, built his fortune selling steel to the railroads.[^ga2-5] He believed great wealth came with a duty. In 1889 he wrote that “The problem of our age is the administration of wealth”.[^GA02] By administration he meant management, so his question was what the rich should do with fortunes that big.',
+          'His answer was that a rich man should act as a trustee for the poor and spend his money to help the whole community. Carnegie gave away most of his fortune, most famously to build public libraries.[^ga2-5] Critics noted that Carnegie, not the steelworkers who earned his money, decided how it was spent.[^ga2-6]',
         ],
         visual: { kind: 'quote', citationId: 'GA02' },
         checkId: 'ga2-q3',
@@ -64,8 +64,8 @@ const chapter: ChapterFile = {
         kicker: '1890',
         headline: 'A law against trusts',
         body: [
-          'In 1890 Congress passed the Sherman Antitrust Act.[^ga2-2] It banned business deals “in restraint of trade or commerce among the several States”.[^GA03]',
-          'But the law never defined its key words.[^ga2-2]',
+          'By the late 1880s many Americans wanted the trusts stopped. In 1890 Congress passed the Sherman Antitrust Act almost without opposition.[^ga2-7] It outlawed any combination “in restraint of trade or commerce among the several States”.[^GA03] Restraint of trade meant any deal that limited competition.[^ga2-7]',
+          'The law had a weakness. Congress never defined its key words, such as trust and monopoly, so judges would decide what it meant.[^ga2-7]',
         ],
         visual: { kind: 'quote', citationId: 'GA03' },
         checkId: 'ga2-q4',
@@ -75,8 +75,8 @@ const chapter: ChapterFile = {
         kicker: '1895–1901',
         headline: 'Bigger than ever',
         body: [
-          'In 1895 the Court ruled that a company with about 98 percent of sugar refining had not broken the law.[^ga2-3]',
-          'A wave of mergers followed. In 1901 J. P. Morgan formed U.S. Steel, the first billion-dollar company.[^ga2-1]',
+          'The first big test came in 1895, in United States v. E. C. Knight. The American Sugar Refining Company controlled about 98 percent of the country’s sugar refining. The Supreme Court ruled that it had not broken the law, because refining sugar was manufacturing, and the Sherman Act covered only trade between states.[^ga2-3][^ga2-7]',
+          'The ruling seemed to end federal action against trusts for years, and a wave of mergers followed.[^ga2-7][^ga2-6] In 1901 the banker J. P. Morgan combined eight steel companies into U.S. Steel, the first company worth a billion dollars.[^ga2-1]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'ga2-q5',
@@ -227,7 +227,7 @@ const chapter: ChapterFile = {
     question: 'How did workers fight back?',
     framing: 'Workers struck and formed unions, and the fights turned violent. Chapter 3 follows them.',
   },
-  citations: ['GA02', 'GA03', 'ga2-1', 'ga2-2', 'ga2-3', 'ga2-4', 'ga2-5'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['GA02', 'GA03', 'ga2-1', 'ga2-2', 'ga2-3', 'ga2-4', 'ga2-5', 'ga2-6', 'ga2-7', 'ga2-8'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

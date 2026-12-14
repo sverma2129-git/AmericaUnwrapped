@@ -18,6 +18,8 @@ export interface QuizQuestion {
   citationRef?: string;
   /** Id of a registered image the question is about (a stimulus). */
   imageId?: string;
+  /** Id of a verified quotation the question is about, shown above it (a stimulus). */
+  quoteId?: string;
 }
 
 export interface ChapterStudyData {

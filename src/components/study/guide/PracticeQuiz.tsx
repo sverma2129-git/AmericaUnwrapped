@@ -4,6 +4,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { chapterHref } from '@/lib/unitPaths';
 import Figure from '@/components/common/Figure';
+import QuoteCard from '@/components/common/QuoteCard';
 import Icon from '@/components/common/Icon';
 import { useCitation } from '@/components/common/CitationContext';
 import type { QuizItem } from '@/lib/study';
@@ -38,7 +39,7 @@ export default function PracticeQuiz({ items, showChapter = true }: { items: Qui
   const { focus } = useStudyFocus();
   const pool = useMemo(() => inFocus(items, focus), [items, focus]);
   const [mode, setMode] = useState<Mode>('all');
-  const sourcePool = useMemo(() => pool.filter((i) => i.question.imageId), [pool]);
+  const sourcePool = useMemo(() => pool.filter((i) => i.question.imageId || i.question.quoteId), [pool]);
   const quickPool = useMemo(() => spreadPick(pool, QUICK_SIZE), [pool]);
   const choices: { mode: Mode; label: string; size: number }[] = [
     { mode: 'quick', label: `Quick review (${quickPool.length})`, size: quickPool.length },
@@ -197,12 +198,13 @@ function QuizRun({ pool, total, showChapter }: { pool: QuizItem[]; total: number
               Chapter {item.chapter.number}: {item.chapter.title}
             </p>
           )}
-          {q.imageId && (
+          {(q.imageId || q.quoteId) && (
             <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
               <span className="rounded-sm bg-navy px-3 py-1 text-sm font-bold text-white">Source question</span>
             </div>
           )}
           {q.imageId && <Figure key={q.imageId} imageId={q.imageId} variant="compact" className="mt-4" />}
+          {q.quoteId && <QuoteCard key={q.quoteId} citationId={q.quoteId} className="mt-4 max-w-[66ch]" />}
           <h3
             ref={questionRef}
             id={`question-${q.id}`}

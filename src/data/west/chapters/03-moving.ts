@@ -31,8 +31,9 @@ const chapter: ChapterFile = {
         kicker: '1862',
         headline: 'Land for settlers',
         body: [
-          'The Homestead Act offered 160 acres of public land. A settler paid a small fee and lived on it for five years.[^we3-1] The law was open to “any person who is the head of a family, or who has arrived at the age of twenty-one years”.[^WE06]',
-          'Settlers also had to be citizens or plan to become citizens.',
+          'During the Civil War, Congress passed laws to fill the West with farms and railroads. The first was the Homestead Act of 1862. It offered 160 acres of public land, about the size of 120 football fields, to settlers.[^we3-1]',
+          'A settler paid a small fee, built a home, plowed fields and lived on the land for five years. Then the land was theirs.[^we3-1][^we3-6] The law was open to “any person who is the head of a family, or who has arrived at the age of twenty-one years”.[^WE06] Settlers also had to be citizens or plan to become citizens.',
+          'Married women could not file claims of their own.[^we3-6] Even so, hundreds of thousands of Americans used the law. Kansas had about 10,000 farms in 1860 and 239,000 by 1880.[^we3-6]',
         ],
         visual: { kind: 'quote', citationId: 'WE06' },
         checkId: 'we3-q1',
@@ -43,8 +44,9 @@ const chapter: ChapterFile = {
         kicker: '1862–1869',
         headline: 'A railroad to the Pacific',
         body: [
-          'Another 1862 law backed a railroad to the Pacific. The government gave the companies land and lent them money through bonds.[^we3-2]',
-          'In 1869, two lines met in Utah. The country now had a railroad from coast to coast.[^we3-3]',
+          'Farms were useless without a way to ship crops. Another 1862 law backed a railroad to the Pacific Ocean.[^we3-2]',
+          'The government paid companies for every mile they built and gave them huge strips of land beside the tracks.[^we3-2][^we3-6] From 1850 to 1871, railroad companies received more than 175 million acres of public land, an area larger than Texas.[^we3-6]',
+          'The Central Pacific built east from California and the Union Pacific built west. In 1869 the two lines met in Utah, and the country had a railroad from coast to coast.[^we3-3]',
         ],
         checkId: 'we3-q2',
       },
@@ -54,8 +56,9 @@ const chapter: ChapterFile = {
         kicker: '1870s',
         headline: 'Out of the South',
         body: [
-          'Poverty and violence pushed many Black Southerners to leave. Kansas stood for freedom, and it had land.[^we3-4]',
-          'Benjamin Singleton helped settlers go. One group built the town of Nicodemus.[^we3-4]',
+          'After the Civil War, most freed people in the South still worked someone else’s land. As tenant farmers, many could not earn enough to feed their families, and white violence was rising.[^we3-4]',
+          'Kansas looked like a way out. It was linked with freedom because of the fight over slavery there in the 1850s, and the Homestead Act offered land.[^we3-4]',
+          'Benjamin Singleton, known as Pap, had escaped slavery in Tennessee. After the war he urged freed people to move to Kansas and buy land. In 1873 he led a group of 300 there. Another group built the town of Nicodemus, which prospered until the railroad passed it by.[^we3-4]',
         ],
         checkId: 'we3-q3',
       },
@@ -64,8 +67,9 @@ const chapter: ChapterFile = {
         kicker: '1879–1881',
         headline: 'The Exodusters',
         body: [
-          'A large wave came from 1879 to 1881. They were called Exodusters, after the Exodus in the Bible.[^we3-4]',
-          'Many arrived with little money and were sick from the trip. Starting over was hard.[^we3-4]',
+          'From 1879 to 1881, a much larger wave came. These migrants were called Exodusters, after the Exodus, the Bible story of the Hebrews escaping slavery in Egypt.[^we3-4]',
+          'Most came up the rivers by steamboat. Many arrived sick with yellow fever and with little or no money. Kansas cities were overwhelmed, and the governor set up a relief group to give them food and shelter.[^we3-4]',
+          'Starting over was hard, and many white Kansans did not want them. Still, Kansas went from about 17,000 Black residents in 1870 to more than 43,000 in 1880.[^we3-4]',
         ],
         checkId: 'we3-q4',
       },
@@ -75,8 +79,9 @@ const chapter: ChapterFile = {
         kicker: '1859–1880s',
         headline: 'The Comstock',
         body: [
-          'In 1859, news of silver drew crowds to Nevada. This strike was called the Comstock Lode.[^we3-5]',
-          'Digging deep cost a great deal. Bankers and large companies took control. Most mining companies never paid their owners a profit.[^we3-5]',
+          'Gold and silver also drew people west. Prospectors rushed to Colorado in 1858, Nevada in 1859, Idaho, Montana and later the Black Hills.[^we3-6]',
+          'In 1859 news of silver in Nevada drew crowds. This strike was called the Comstock Lode.[^we3-5] The best silver lay deep underground, and digging deep cost a great deal of money.[^we3-5]',
+          'So bankers and large companies took control. Most mining companies never paid their owners a profit.[^we3-5] Often the people who got rich were the ones selling food, tools and lodging to the miners.[^we3-6]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'we3-q5',
@@ -239,7 +244,7 @@ const chapter: ChapterFile = {
     question: 'Who ruled the open range?',
     framing: 'Cattle and cowboys filled the grasslands for about twenty years. Chapter 4 rides with them.',
   },
-  citations: ['WE06', 'we3-1', 'we3-2', 'we3-3', 'we3-4', 'we3-5'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['WE06', 'we3-1', 'we3-2', 'we3-3', 'we3-4', 'we3-5', 'we3-6'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

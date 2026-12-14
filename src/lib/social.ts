@@ -22,3 +22,19 @@ export function socialMeta(title: string, description: string, card = 'site'): P
     twitter: { card: 'summary_large_image', title, description, images: [image] },
   };
 }
+
+/** The full address of a page on the live site, such as https://…/AmericaUnwrapped/vietnam. */
+export const siteUrl = (path: string) => `${SITE_ORIGIN}${BASE_PATH}${path === '/' ? '/' : path}`;
+
+/**
+ * Tells search engines which address is the real one for a page. Next resolves the path against
+ * metadataBase but does not add the base path, so it is added here.
+ */
+export function canonical(path: string): Pick<Metadata, 'alternates'> {
+  return { alternates: { canonical: `${BASE_PATH}${path}` } };
+}
+
+/** Structured data for search engines, rendered as a JSON-LD script tag. */
+export function jsonLd(data: Record<string, unknown>): string {
+  return JSON.stringify({ '@context': 'https://schema.org', ...data }).replace(/</g, '\u003c');
+}

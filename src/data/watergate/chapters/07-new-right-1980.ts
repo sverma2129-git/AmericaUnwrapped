@@ -32,9 +32,8 @@ const chapter: ChapterFile = {
         kicker: '1972–1982',
         headline: 'The fight over the ERA',
         body: [
-          'On March 22, 1972, the Senate passed the Equal Rights Amendment. The vote was 84 to 8.[^WG31] The House had passed it with a seven-year deadline attached.[^w7-1]',
-          'Earlier that year, in February, Phyllis Schlafly attacked the amendment in her newsletter and formed an organization called Stop ERA.[^w7-2] A conservative grassroots movement led by Schlafly campaigned against it.[^w7-3]',
-          'Thirty-five of the 38 states needed voted to ratify it. When the extended deadline ran out in 1982, the amendment was three votes short.[^w7-1][^w7-3]',
+          'Many observers thought conservatism was finished after Barry Goldwater lost badly in 1964. Instead it grew. Civil rights laws passed under Democrats pushed many white Southerners toward the Republicans, and rising taxes, prices and busing angered many voters in the North.[^w7-15]',
+          'On March 22, 1972, the Senate passed the Equal Rights Amendment. The vote was 84 to 8.[^WG31] The House had passed it with a seven-year deadline attached.[^w7-1] Earlier that year Phyllis Schlafly attacked the amendment in her newsletter and formed a group called Stop ERA.[^w7-2] Thirty-five of the 38 states needed voted to ratify it. When the extended deadline ran out in 1982, the amendment was three states short.[^w7-1][^w7-3]',
         ],
         checkId: 'w7-q1',
       },
@@ -43,8 +42,8 @@ const chapter: ChapterFile = {
         kicker: '1978–1979',
         headline: 'Taxes and faith',
         body: [
-          'In June 1978, California voters passed Proposition 13 to limit property taxes. It capped the tax rate at 1 percent of a property’s value, and limited how fast taxable value could rise.[^w7-5]',
-          'On June 6, 1979, ministers including Jerry Falwell and Tim LaHaye founded the Moral Majority. It lobbied Congress on issues its members cared about.[^w7-4]',
+          'In June 1978 California voters passed Proposition 13 to limit property taxes. It capped the tax rate at 1 percent of a property’s value and limited how fast taxable value could rise.[^w7-5]',
+          'Religious conservatives were organizing too. Many evangelical Protestants and Catholics were angered by Supreme Court rulings that ended prayer in public schools and, in Roe v. Wade in 1973, legalized abortion.[^w7-15] On June 6, 1979, ministers including Jerry Falwell and Tim LaHaye founded the Moral Majority. It lobbied Congress and registered an estimated two million new voters in 1980.[^w7-4][^w7-15] Business leaders paid for new conservative think tanks, such as the Heritage Foundation.[^w7-15]',
         ],
         checkId: 'w7-q2',
       },
@@ -54,9 +53,8 @@ const chapter: ChapterFile = {
         kicker: 'October 28, 1980',
         headline: 'Are you better off?',
         body: [
-          'By 1980, trust in government was low. The Pew Research Center says “By 1980, only about a quarter of Americans expressed a high level of trust.”[^WG30]',
-          'On October 28 in Cleveland, Carter and Reagan held their only debate, a week before the election.[^w7-8] In his closing, Reagan asked voters: “are you better off than you were 4 years ago?”[^WG29]',
-          'By then inflation was near 14.5 percent, and the hostages were still held in Tehran.[^w7-9][^w7-10]',
+          'Reagan, a former actor and two-term governor of California, promised to cut government spending and build up the military.[^w7-15] By 1980 trust in government was low. The Pew Research Center says “By 1980, only about a quarter of Americans expressed a high level of trust.”[^WG30]',
+          'On October 28 in Cleveland, Carter and Reagan held their only debate, a week before the election.[^w7-8] Reagan stayed calm, which undercut Carter’s warnings that he was dangerous.[^w7-15] In his closing, Reagan asked voters: “are you better off than you were 4 years ago?”[^WG29] By then inflation was near 14.5 percent, and the hostages were still held in Tehran.[^w7-9][^w7-10]',
         ],
         visual: { kind: 'quote', citationId: 'WG29' },
         checkId: 'w7-q3',
@@ -66,9 +64,8 @@ const chapter: ChapterFile = {
         kicker: 'November 1980 – January 1981',
         headline: 'A landslide, and a new message',
         body: [
-          'Reagan won 489 electoral votes. Carter won 49. An independent, John Anderson, got 5,719,437 votes but no electoral votes.[^w7-6]',
-          'On January 20, 1981, Reagan took the oath. He said, “In this present crisis, government is not the solution to our problem; government is the problem.”[^WG28]',
-          'That same day, the 52 hostages were released, minutes after he was sworn in.[^w7-10]',
+          'Reagan won 51 percent of the popular vote and 489 electoral votes. Carter won 41 percent and 49 electoral votes. An independent, John Anderson, got 5,719,437 votes but no electoral votes.[^w7-6][^w7-15] Republicans also won control of the Senate for the first time since 1955.[^w7-15]',
+          'On January 20, 1981, Reagan took the oath. He said, “In this present crisis, government is not the solution to our problem; government is the problem.”[^WG28] That same day, the 52 hostages were released, minutes after he was sworn in.[^w7-10]',
         ],
         visual: { kind: 'quote', citationId: 'WG28' },
         checkId: 'w7-q4',
@@ -312,6 +309,7 @@ const chapter: ChapterFile = {
     CITATION_REGISTRY['WG29'],
     CITATION_REGISTRY['WG30'],
     CITATION_REGISTRY['WG31'],
+    CITATION_REGISTRY['w7-15'],
   ],
 };
 

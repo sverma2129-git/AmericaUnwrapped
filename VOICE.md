@@ -32,6 +32,17 @@ no jokes about the history.
 7. **Buttons name what happens next.** "Next chapter", "Check answer", "See the source".
 8. **Never reword a quotation.** Facts, numbers, names and dates never change in a rewrite.
 
+## Writing that sounds machine-made
+
+Students trip over stock phrasing, so chapter text avoids it:
+
+- **No stock glosses.** Don't follow a quote with "In plain words," or "In other words,". Explain it in a normal sentence: "He meant that...", or say what changed.
+- **No signpost labels.** No "Here is why this mattered.", "Why this matters:", "What happened next:", "Keep this in mind." Say the cause or the result directly.
+- **No invented rhetorical questions.** Only ask a question someone at the time really asked, and cite it.
+- **No punchy one-line closers.** Don't end paragraphs on a short dramatic line ("Nothing went as planned."). Put the fact in a full sentence.
+- **No textbook-gloss definitions.** Fold a definition into the sentence ("the federal arsenal, a storehouse for army guns") instead of a separate "An X is a Y." line.
+- **Vary the paragraph pattern.** Not every section should run "what happened, why, so what" in the same order.
+
 ## Words we don't use in headings, labels or summaries
 
 forensic, dossier, archival, ecosystem, imperative, matrix, anatomy, calculus, paradigm,

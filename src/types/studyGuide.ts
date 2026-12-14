@@ -24,6 +24,11 @@ export interface DbqPrompt {
   number: number;
   theme: string;
   prompt: string;
+  /**
+   * The document set, in order: verified quotations (citationId) or registered pictures (imageId).
+   * The exam gives seven.
+   */
+  documents?: { citationId?: string; imageId?: string }[];
   thesis: string;
   evidence: string[];
   commonErrors: string[];

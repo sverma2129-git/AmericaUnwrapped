@@ -32,8 +32,8 @@ const chapter: ChapterFile = {
         kicker: 'June 16, 1858',
         headline: 'A house divided',
         body: [
-          'Lincoln was a lawyer from Illinois. He was running for the Senate against Stephen Douglas. He opened with a warning from the Bible. “A house divided against itself cannot stand.”[^CW10]',
-          'He lost that race. But his debates with Douglas made him known across the country.',
+          'By 1858 the fight over slavery had turned violent in Kansas. The Supreme Court had ruled in the Dred Scott case that Black Americans could not be citizens.[^cw3-5] That June, Illinois Republicans picked Abraham Lincoln to run for the Senate. His rival was Stephen Douglas, a powerful Democrat.[^cw3-6]',
+          'Lincoln began his speech with a line from the Bible: “A house divided against itself cannot stand.”[^CW10] He went on: “I believe this government cannot endure, permanently half slave and half free.”[^CW36] He wanted to stop slavery from spreading so it would one day die out.[^cw3-6] Lincoln lost, but the race made him famous among Republicans.[^cw3-5]',
         ],
         visual: { kind: 'quote', citationId: 'CW10' },
         checkId: 'cw3-q1',
@@ -44,9 +44,8 @@ const chapter: ChapterFile = {
         kicker: 'October–December 1859',
         headline: 'John Brown’s raid',
         body: [
-          'John Brown believed slavery had to be fought with force. On October 16, 1859, he and his men raided a federal arsenal at Harpers Ferry. An arsenal is a place where guns are stored.[^cw3-1]',
-          'He hoped to spark a slave uprising. It did not happen. Marines led by Robert E. Lee put down the raid. Brown was hanged on December 2.[^cw3-1]',
-          'That day he handed a note to his jailer. “I John Brown am now quite certain that the crimes of this guilty, land: will never be purged away; but with Blood.”[^CW11] Some in the North praised him. Many in the South were terrified.',
+          'John Brown had already killed for his cause in Kansas. Now he planned to seize guns, arm enslaved people and lead an uprising across the South.[^cw3-1] On October 16, 1859, Brown and 21 men took over the federal arsenal at Harpers Ferry, Virginia. No enslaved people joined them, and Marines led by Robert E. Lee ended the raid.[^cw3-1][^cw3-5]',
+          'Brown was convicted of treason and hanged on December 2. That morning he wrote: “I John Brown am now quite certain that the crimes of this guilty, land: will never be purged away; but with Blood.”[^CW11] Many Northerners mourned him as a martyr, and slaveholders called him a traitor. Southerners began to see the 1860 election as a vote on whether to leave the Union.[^cw3-1][^cw3-5]',
         ],
         checkId: 'cw3-q2',
       },
@@ -56,8 +55,8 @@ const chapter: ChapterFile = {
         kicker: 'November 1860',
         headline: 'Lincoln wins',
         body: [
-          'The Republicans chose Lincoln in 1860. The Democrats split. Lincoln won with 180 votes in the Electoral College.[^cw3-2]',
-          'He wanted to stop slavery from spreading. He did not run on ending it in the South. Many Southern leaders still saw his win as a threat.',
+          'In 1860 the Democrats split. Southern Democrats ran John C. Breckinridge, and Northern Democrats chose Douglas. The Republicans chose Lincoln, on a platform that opposed letting slavery spread into the West but did not claim any power to end it where it already existed.[^cw3-5]',
+          'Lincoln won 180 electoral votes, 28 more than he needed, with only about 40 percent of the popular vote and no Southern electoral votes at all.[^cw3-2][^cw3-5] For Southern leaders this was the danger they had feared: Northern votes alone had elected a president whose party opposed slavery.[^cw3-3][^cw3-6]',
         ],
         checkId: 'cw3-q3',
       },
@@ -66,9 +65,9 @@ const chapter: ChapterFile = {
         kicker: 'December 1860–1861',
         headline: 'States leave',
         body: [
-          'South Carolina left first, on December 20, 1860. Six more states followed by spring.[^cw3-3] Leaving the Union is called secession.',
-          'The states gave their reasons. South Carolina pointed to “an increasing hostility on the part of the non-slaveholding States to the institution of slavery”.[^CW13] Mississippi was blunt. “Our position is thoroughly identified with the institution of slavery”.[^CW14]',
-          'They formed the Confederate States. Their vice president, Alexander Stephens, said the new government was built on an idea. He said “its corner-stone rests, upon the great truth that the negro is not equal to the white man”.[^CW15]',
+          'South Carolina voted to leave the Union on December 20, 1860. Leaving in this way is called secession.[^cw3-3] Six more states followed by early February, and a compromise plan from John J. Crittenden of Kentucky failed.[^cw3-5]',
+          'The seceding states wrote down their reasons. South Carolina blamed “an increasing hostility on the part of the non-slaveholding States to the institution of slavery”.[^CW13] Mississippi wrote: “Our position is thoroughly identified with the institution of slavery”.[^CW14]',
+          'In February 1861 the states formed the Confederate States of America, with Jefferson Davis as president and a constitution that protected slavery.[^cw3-5] Vice President Alexander Stephens said its “corner-stone rests, upon the great truth that the negro is not equal to the white man”.[^CW15] Some former Confederates later claimed the South left to defend states’ rights, but the declarations name slavery.[^cw3-4][^CW14]',
         ],
         visual: { kind: 'quote', citationId: 'CW14' },
         checkId: 'cw3-q4',
@@ -79,26 +78,26 @@ const chapter: ChapterFile = {
         kicker: 'March 4, 1861',
         headline: 'Lincoln takes office',
         body: [
-          'Lincoln tried to calm the South. He repeated words he had used before. “I have no purpose, directly or indirectly, to interfere with the institution of slavery in the States where it exists.”[^CW12]',
-          'But he did not accept that states could leave. The question was now what would happen to federal forts in the South.',
+          'Lincoln took office on March 4, 1861, and tried to calm the South: “I have no purpose, directly or indirectly, to interfere with the institution of slavery in the States where it exists.”[^CW12] He also refused to accept that any state could leave.[^cw3-3]',
+          'The U.S. Army still held Fort Sumter in Charleston harbor. Lincoln decided to send it fresh supplies. On April 12, 1861, Confederate cannons opened fire on the fort, and the Civil War began.[^cw3-3]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'cw3-q5',
       },
     ],
     debate: {
-      question: 'Did the South secede over slavery or over states’ rights?',
-      agreed: 'Seven states left after Lincoln’s election.[^cw3-3] Later writers have argued about why.',
+      question: 'Why do some people still say the South left over states’ rights?',
+      agreed: 'The seceding states named slavery as their reason, and historians agree that slavery caused secession.[^CW14][^cw3-4]',
       positions: [
         {
-          label: 'Slavery was the cause',
-          claim: 'The states said so themselves. The right they wanted to protect was the right to hold people as property.',
-          evidence: ['Mississippi tied its position to slavery.[^CW14]', 'Stephens said the new government rested on racial inequality.[^CW15]'],
+          label: 'What the states said in 1861',
+          claim: 'The right they wanted to protect was the right to hold people as property. They also complained that Northern states would not help return people who escaped.',
+          evidence: ['Mississippi tied its position to slavery.[^CW14]', 'South Carolina named Northern hostility to slavery.[^CW13]'],
         },
         {
-          label: 'States’ rights were the cause',
-          claim: 'Southerners argued that states had made the Union and could leave it when the bargain was broken.',
-          evidence: ['South Carolina’s declaration complained that other states had broken their duties.[^CW13]', 'That complaint was about laws that protected slavery.[^CW13]'],
+          label: 'What was said after the war',
+          claim: 'After defeat, former Confederate leaders retold the war as a fight over states’ rights. Historians call this story the Lost Cause and treat it as a myth.',
+          evidence: ['Lost Cause writers put states’ rights in place of slavery.[^cw3-4]', 'Many historians call that story a myth.[^cw3-4]'],
         },
       ],
     },
@@ -214,7 +213,7 @@ const chapter: ChapterFile = {
     question: 'What happened at Fort Sumter?',
     framing: 'A fort in Charleston harbor was running out of food. Chapter 4 begins the war.',
   },
-  citations: ['CW10', 'CW11', 'CW12', 'CW13', 'CW14', 'CW15', 'cw3-1', 'cw3-2', 'cw3-3'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['CW10', 'CW11', 'CW12', 'CW13', 'CW14', 'CW15', 'cw3-1', 'cw3-2', 'cw3-3', 'cw3-4', 'cw3-5', 'CW36', 'cw3-6'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

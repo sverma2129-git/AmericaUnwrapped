@@ -5,6 +5,7 @@ import type { QuizQuestion } from '@/types/study';
 import CitationMarker from '@/components/common/CitationMarker';
 import Icon from '@/components/common/Icon';
 import Figure from '@/components/common/Figure';
+import QuoteCard from '@/components/common/QuoteCard';
 
 /** One quick retrieval question placed right after the beat it checks. */
 export default function InlineCheck({ question }: { question: QuizQuestion }) {
@@ -16,6 +17,7 @@ export default function InlineCheck({ question }: { question: QuizQuestion }) {
   return (
     <section aria-labelledby={labelId} className="bg-parchment rounded-sm p-5 sm:p-6">
       {question.imageId && <Figure imageId={question.imageId} variant="compact" className="mb-4" />}
+      {question.quoteId && <QuoteCard citationId={question.quoteId} className="mb-4" />}
       <p className="text-sm text-ink-muted">Check yourself</p>
       <p id={labelId} className="mt-1 font-display text-lg font-semibold text-ink leading-snug">
         {question.question}

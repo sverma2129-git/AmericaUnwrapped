@@ -1,5 +1,7 @@
 import React from 'react';
 import type { DbqPrompt, PastExamQuestion } from '@/types/studyGuide';
+import Figure from '@/components/common/Figure';
+import QuoteCard from '@/components/common/QuoteCard';
 
 /**
  * AP-style writing practice. Outlines start closed so the student drafts a
@@ -21,7 +23,8 @@ export default function DbqOutlines({
       <div>
         <h3 className="font-display text-lg font-bold text-navy">Practice prompts</h3>
         <p className="mt-1 max-w-[62ch] text-ink-muted">
-          Write your thesis and evidence, then compare with the outline.
+          Read the documents, write your thesis and evidence, then compare with the outline. On the exam, the
+          document-based question covers a longer stretch of years than one unit, so these do too.
         </p>
         <ol className="mt-5 space-y-2">
           {prompts.map((dbq) => (
@@ -34,12 +37,27 @@ export default function DbqOutlines({
                     <span className="mt-1 block text-sm text-ink-muted">{dbq.theme}</span>
                   </span>
                   <span className="mt-1 shrink-0 text-sm font-semibold text-ink-muted group-hover:text-brand">
-                    <span className="group-open:hidden">Show outline</span>
-                    <span className="hidden group-open:inline">Hide outline</span>
+                    <span className="group-open:hidden">{dbq.documents?.length ? 'Open' : 'Show outline'}</span>
+                    <span className="hidden group-open:inline">{dbq.documents?.length ? 'Close' : 'Hide outline'}</span>
                   </span>
                 </summary>
 
                 <div className="mt-5 space-y-6 sm:pl-[5.25rem]">
+                  {dbq.documents && dbq.documents.length > 0 && (
+                    <div>
+                      <p className="font-display text-sm font-semibold text-ink">The documents</p>
+                      <ol className="mt-3 space-y-4">
+                        {dbq.documents.map((d, i) => (
+                          <li key={d.citationId ?? d.imageId}>
+                            <p className="mb-1.5 text-sm font-semibold text-ink-muted">Document {i + 1}</p>
+                            {d.citationId && <QuoteCard citationId={d.citationId} />}
+                            {d.imageId && <Figure imageId={d.imageId} />}
+                          </li>
+                        ))}
+                      </ol>
+                      <p className="mt-4 text-sm text-ink-muted">Write your thesis before you look at the sample outline below.</p>
+                    </div>
+                  )}
                   <div className="border-l-[3px] border-brand pl-5">
                     <p className="font-display text-sm font-semibold text-brand">A sample thesis</p>
                     <p className="mt-1.5 max-w-[66ch] font-serif text-base italic leading-relaxed text-ink">{dbq.thesis}</p>

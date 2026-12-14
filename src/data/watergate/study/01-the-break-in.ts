@@ -123,6 +123,20 @@ export const BREAK_IN_STUDY_DATA: ChapterStudyData = {
         'The recording captured Nixon approving the plan in private. His news conference was a public statement, made before an election.',
       citationRef: 'WG03',
     },
+    {
+      id: 'w1-q6',
+      question: 'This page from a security guard’s log covers the night of the break-in. Why is it useful evidence?',
+      imageId: 'guard-log-1972',
+      options: [
+        'It was written that night, so it records times as they happened',
+        'It was written years later by a reporter who checked the facts',
+        'It shows that Nixon ordered the break-in',
+        'It names the people who paid the burglars',
+      ],
+      correctIndex: 0,
+      rationale: 'A record made at the time is hard to change later. Its entries show when the guard called the police.',
+      citationRef: 'w1-1',
+    },
   ],
   flashcards: [
     {

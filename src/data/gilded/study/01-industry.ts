@@ -6,7 +6,7 @@ export const GA_INDUSTRY_STUDY_DATA: ChapterStudyData = {
   whyItMatters: 'Industrial growth set up every other change of the era.',
   whatYouWillLearn: ['How railroads made one market.', 'What new technology did.', 'Why the age was called gilded.'],
   briefing: {
-    summary: 'Railroad mileage tripled after 1861 and tripled again. Factories made goods in huge numbers, and Edison’s Pearl Street station opened in 1882. By 1900 the United States led the world in manufacturing. The richest 1 percent held about a fourth of the wealth in 1890.',
+    summary: 'Railroad mileage tripled in the twenty years after 1861. Factories made goods in huge numbers, and Edison’s Pearl Street station opened in 1882. By 1900 the United States led the world in manufacturing. The richest 1 percent held about a fourth of the wealth in 1890.',
     examTakeaways: [
       'The rails: a national market built with government aid.',
       'The machines: mass production and electric power.',
@@ -46,51 +46,12 @@ export const GA_INDUSTRY_STUDY_DATA: ChapterStudyData = {
     ],
   },
   quiz: [
-    {
-      id: 'ga1-q1',
-      question: 'What happened to railroad mileage after 1861?',
-      options: ['It fell by half', 'It tripled, then tripled again', 'It stayed the same', 'Only the South built lines'],
-      correctIndex: 1,
-      rationale: 'Growth was enormous.',
-      citationRef: 'ga1-1',
-    },
-    {
-      id: 'ga1-q2',
-      question: 'What did McCormick’s plant show?',
-      options: [
-        'Mass production could multiply output',
-        'Farm machines were banned',
-        'Factories moved to Europe',
-        'Workers made machines by hand',
-      ],
-      correctIndex: 0,
-      rationale: 'Output jumped in under ten years.',
-      citationRef: 'ga1-3',
-    },
-    {
-      id: 'ga1-q3',
-      question: 'What opened in 1882 in Manhattan?',
-      options: ['The first subway line', 'A steel mill', 'Edison’s Pearl Street station', 'The Brooklyn Bridge'],
-      correctIndex: 2,
-      rationale: 'It lit a square mile of the city.',
-      citationRef: 'ga1-2',
-    },
-    {
-      id: 'ga1-q4',
-      question: 'What does gilded mean?',
-      options: ['Made of solid gold', 'Owned by the government', 'Very old', 'Covered with a thin coat of gold'],
-      correctIndex: 3,
-      rationale: 'The name suggests a shiny surface.',
-      citationRef: 'ga1-5',
-    },
-    {
-      id: 'ga1-q5',
-      question: 'What did Henry George call a great enigma?',
-      options: ['The price of wheat', 'Poverty alongside progress', 'Electric light', 'The tariff'],
-      correctIndex: 1,
-      rationale: 'He wrote this in 1879.',
-      citationRef: 'GA01',
-    },
+    { id: 'ga1-q1', question: 'What happened to railroad mileage after 1861?', options: ['It doubled by 1865 and then stopped growing', 'It tripled in twenty years, then tripled again', 'It shrank as canals and steamboats took over shipping', 'It grew only in the Northeast'], correctIndex: 1, rationale: 'It tripled in twenty years and tripled again over the next forty.', citationRef: 'ga1-1' },
+    { id: 'ga1-q2', question: 'What did McCormick’s reaper factory show?', options: ['Factories now made machines on a huge scale', 'Farm machines were still made one at a time by hand', 'Farmers had stopped buying machines', 'Most factories had moved to the South'], correctIndex: 0, rationale: 'It made 21,000 machines in 1880 and over 100,000 a year by 1889.', citationRef: 'ga1-3' },
+    { id: 'ga1-q3', question: 'What opened in Manhattan in 1882?', options: ['The Brooklyn Bridge', 'The first subway line', 'Edison’s Pearl Street power station', 'The immigration station on Ellis Island'], correctIndex: 2, rationale: 'It powered a square mile of Lower Manhattan. The bridge opened in 1883 and Ellis Island in 1892.', citationRef: 'ga1-2' },
+    { id: 'ga1-q4', question: 'What does gilded mean?', options: ['Made of solid gold all the way through', 'Run by guilds of skilled workers', 'Owned by the government', 'Covered with a thin layer of gold'], correctIndex: 3, rationale: 'Twain’s label suggested a shiny surface over deep problems.', citationRef: 'ga1-5' },
+    { id: 'ga1-q5', question: 'What puzzle did Henry George describe in 1879?', quoteId: 'GA01', options: ['Why so many factories were moving to the South', 'Why poverty grew alongside progress', 'Why prices rose so quickly', 'Why immigrants left the cities'], correctIndex: 1, rationale: 'He asked why so much new wealth left so many people poor.', citationRef: 'GA01' },
+    { id: 'ga1-q6', question: 'This picture shows workers beside a huge steel ingot at Carnegie Steel. Which change does it best show?', imageId: 'steel-mill', options: ['Industry grew to a huge scale', 'Most work moved back to farms', 'Skilled crafts replaced factories', 'Steel lost out to iron and wood'], correctIndex: 0, rationale: 'Giant plants made goods in amounts no workshop could.', citationRef: 'ga1-3' },
   ],
   flashcards: [
     {

@@ -33,8 +33,8 @@ const chapter: ChapterFile = {
         kicker: 'June 12, 1987',
         headline: 'At the wall',
         body: [
-          'The Berlin Wall had divided the city since 1961. Reagan spoke at the Brandenburg Gate, just in front of it.',
-          'He spoke to the Soviet leader directly. “Mr. Gorbachev, tear down this wall!”[^RG36]',
+          'The Berlin Wall had divided the city since 1961. In June 1987 Reagan spoke at the Brandenburg Gate, just in front of it.',
+          'He spoke to the Soviet leader directly. “Mr. Gorbachev, tear down this wall!”[^RG36] Reagan paired tough speeches like this one with a real willingness to make deals with Moscow.[^r7-5]',
         ],
         visual: { kind: 'quote', citationId: 'RG36' },
         checkId: 'r7-q1',
@@ -56,9 +56,8 @@ const chapter: ChapterFile = {
         kicker: 'November 9, 1989',
         headline: 'The wall opens',
         body: [
-          'Reagan had left office in January 1989, and George H. W. Bush was president.',
-          'Gorbachev had loosened Soviet control over Eastern Europe.[^r7-2] On the evening of November 9, an East German official announced new travel rules. Crowds went to the border crossings, and guards opened them.[^r7-3]',
-          'The wall that had divided Berlin for 28 years stopped holding people back.',
+          'Reagan had left office in January 1989, and George H. W. Bush was president. By then the governments of Eastern Europe were under pressure from their own people. In Poland, a workers’ movement called Solidarity and the Catholic Church, under Pope John Paul II, stood against communist rule.[^r7-5]',
+          'Gorbachev had loosened Soviet control over Eastern Europe, and he made clear he would not send troops to save its governments.[^r7-2][^r7-5] In 1989 they fell one after another, in Poland, Hungary, Czechoslovakia, Romania, Bulgaria and East Germany.[^r7-5] On the evening of November 9, an East German official announced new travel rules. Crowds went to the border crossings, and guards opened them.[^r7-3] The wall that had divided Berlin for 28 years stopped holding people back.',
         ],
         visual: { kind: 'consequence' },
         checkId: 'r7-q3',
@@ -68,9 +67,9 @@ const chapter: ChapterFile = {
         kicker: 'December 25, 1991',
         headline: 'The Soviet Union ends',
         body: [
-          'The changes did not stop at the wall. Republics inside the Soviet Union broke away.',
-          '“On December 25, 1991, the Soviet hammer and sickle flag lowered for the last time over the Kremlin”.[^RG40] Gorbachev had resigned that day, and Boris Yeltsin led an independent Russia.[^r7-2]',
-          'The State Department’s historians sum it up. “the Cold War ended swiftly, nearly entirely peacefully, and on U.S. terms.”[^RG39]',
+          'The changes did not stop at the wall. Gorbachev’s reforms loosened the whole Soviet system, and republics inside the Soviet Union broke away.[^r7-5]',
+          '“On December 25, 1991, the Soviet hammer and sickle flag lowered for the last time over the Kremlin”.[^RG40] Gorbachev had resigned that day, and Boris Yeltsin led an independent Russia.[^r7-2] The State Department’s historians sum it up: “the Cold War ended swiftly, nearly entirely peacefully, and on U.S. terms.”[^RG39]',
+          'Reagan’s pressure and his talks with Gorbachev helped end the Cold War. But the deepest causes lay inside the Soviet bloc itself.[^r7-5]',
         ],
         checkId: 'r7-q4',
       },
@@ -257,6 +256,7 @@ const chapter: ChapterFile = {
     CITATION_REGISTRY['r7-2'],
     CITATION_REGISTRY['r7-3'],
     CITATION_REGISTRY['r7-4'],
+    CITATION_REGISTRY['r7-5'],
   ],
 };
 

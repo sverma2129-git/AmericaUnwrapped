@@ -3,7 +3,7 @@ import { REAGAN_CHAPTERS, REAGAN_PARTS } from './chapters';
 import { REAGAN_STUDY_DATA } from './studyData';
 import { REAGAN_TIMELINE } from './timeline';
 import { STUDY_HERO, UNIT_HERO } from './heroes';
-import { DBQ_PROMPTS, PRESIDENCIES, TURNING_POINTS, WRITING_PRACTICE } from './studyGuide';
+import { DBQ_PROMPTS, PRESIDENCIES, TURNING_POINTS, WRITING_PRACTICE, AP_EXAM } from './studyGuide';
 
 export const REAGAN_UNIT: UnitContent = {
   id: 'reagan',
@@ -11,6 +11,7 @@ export const REAGAN_UNIT: UnitContent = {
   shortTitle: 'Reagan',
   from: 1981,
   to: 1991,
+  ap: { unit: 9, years: '1980–present' },
   question: 'How did the Reagan years change America and the world?',
   description:
     'The 1980s at home and abroad, told through speeches, reports and records of the time, with a study guide for the unit test.',
@@ -37,6 +38,7 @@ export const REAGAN_UNIT: UnitContent = {
     turningPoints: TURNING_POINTS,
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
+    apExam: AP_EXAM,
     pastExamQuestions: [],
     pastExamHeading: 'The 1980s on past AP exams',
   },

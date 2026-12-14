@@ -30,8 +30,8 @@ const chapter: ChapterFile = {
         kicker: '1870s–1900',
         headline: 'Hard work, little pay',
         body: [
-          'A typical factory worker put in about sixty hours a week. Many lost work for a month each year.[^ga3-7]',
-          'From 1880 to 1900 there were over 20,000 strikes and lockouts.[^ga3-7]',
+          'The new factories made owners rich, but their workers saw little of it. A typical industrial worker put in about sixty hours a week and could still earn less than a family needed, so wives and children often took jobs too. Most workers also lost about a month of pay each year when business slowed.[^ga3-7][^ga3-8]',
+          'A worker who complained alone could simply be fired, so workers acted together. Their main tool was the strike: everyone walked off the job until the owner gave in. Owners answered with lockouts, shutting workers out of the plant. From 1880 to 1900 there were more than 20,000 strikes and lockouts.[^ga3-7][^ga3-8]',
         ],
         checkId: 'ga3-q1',
       },
@@ -41,8 +41,8 @@ const chapter: ChapterFile = {
         kicker: '1877',
         headline: 'The Great Railroad Strike',
         body: [
-          'In 1877 railroads cut wages, and workers struck from Baltimore to St. Louis. Militias fired on crowds.[^ga3-1] A railroad president said strikers should get “a rifle diet for a few days and see how they like that kind of bread”.[^GA04]',
-          'Federal troops ended the strike. Nearly 100 people died.[^ga3-1]',
+          'In 1877, during a long business slump, the railroads cut wages again. Railroad workers walked out from Baltimore to St. Louis and stopped the trains.[^ga3-1] State militias fired on crowds, killing eleven people in Baltimore and twenty in Pittsburgh.[^ga3-1]',
+          'President Rutherford B. Hayes sent federal troops to reopen the lines, and after six weeks the strike was over. Nearly 100 people had died.[^ga3-1] Hayes wrote in his diary: “The strikes have been put down by force; but now for the real remedy.”[^GA04] Force had ended the strike, he admitted, but not its causes. Many workers decided they needed lasting unions.[^ga3-1]',
         ],
         visual: { kind: 'quote', citationId: 'GA04' },
         checkId: 'ga3-q2',
@@ -52,8 +52,8 @@ const chapter: ChapterFile = {
         kicker: '1880s',
         headline: 'Two kinds of unions',
         body: [
-          'The Knights of Labor took skilled and unskilled workers, including women. By 1886 it had over 700,000 members.[^ga3-2]',
-          'The American Federation of Labor joined skilled craft workers. It sought better pay, hours and safety.[^ga3-4]',
+          'A union bargains with owners for all its members. The biggest union of the early 1880s, the Knights of Labor, welcomed skilled and unskilled workers, men and women. It shut out only lawyers, bankers and liquor dealers. It hoped to build a society that rewarded the people who did the work, and by 1886 it had more than 700,000 members.[^ga3-2][^ga3-8]',
+          'The American Federation of Labor, or AFL, took a narrower path. It joined unions of skilled craft workers only and went after practical gains in pay, hours and safety, avoiding strikes when it could.[^ga3-4]',
         ],
         checkId: 'ga3-q3',
       },
@@ -63,8 +63,8 @@ const chapter: ChapterFile = {
         kicker: '1886',
         headline: 'Haymarket',
         body: [
-          'In May 1886, a bomb at a Chicago rally killed seven police officers. Police fired into the crowd.[^ga3-3]',
-          'Eight anarchists were convicted without direct evidence, and four were hanged. Many Americans began to link unions with violence.[^ga3-3]',
+          'On May 1, 1886, hundreds of thousands of workers struck for an eight-hour day.[^ga3-2] In Chicago, police guarding strikebreakers killed a striker, and labor leaders called a protest rally in Haymarket Square.[^ga3-9] As police broke it up, someone threw a bomb. Police fired into the crowd. Seven officers and at least four civilians died.[^ga3-3]',
+          'No one ever learned who threw the bomb, but eight anarchists were convicted, and four were hanged.[^ga3-3][^ga3-9] Newspapers tied unions to violence and foreign radicals, and the Knights of Labor shrank fast.[^ga3-3][^ga3-9]',
         ],
         checkId: 'ga3-q4',
       },
@@ -74,8 +74,8 @@ const chapter: ChapterFile = {
         kicker: '1892–1894',
         headline: 'Homestead and Pullman',
         body: [
-          'In 1892 steelworkers at Homestead fought Pinkerton guards. The governor sent the militia, and the union was crushed.[^ga3-5]',
-          'In 1894 Pullman workers struck after wage cuts. President Cleveland sent soldiers, and union leader Eugene Debs was jailed.[^ga3-6]',
+          'In 1892, after repeated wage cuts, steelworkers took over Andrew Carnegie’s mill in Homestead, Pennsylvania. The manager, Henry Clay Frick, hired hundreds of Pinkerton guards, a private police force. The guards came up the river by boat, and after hours of fighting they surrendered to the workers. Then the governor sent the state militia, and the union was destroyed.[^ga3-5]',
+          'In 1894 George Pullman cut his workers’ wages by a quarter but not the rent they paid to live in his company town.[^ga3-6] Eugene Debs’s American Railway Union refused to handle Pullman cars, and trains stopped across the country.[^ga3-8] President Grover Cleveland sent federal troops, and a court ordered the strike to end. Debs went to jail and came out convinced that the government sided with owners. He went on to become the country’s best-known Socialist leader.[^ga3-6][^ga3-8]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'ga3-q5',
@@ -132,41 +132,41 @@ const chapter: ChapterFile = {
         {
           kind: 'stimulus',
           citationId: 'GA04',
-          intro: 'Read Thomas Scott’s remark, then answer the questions.',
+          intro: 'Read President Hayes’s diary entry, then answer the questions.',
           questions: [
             {
               id: 'ga3-s1',
-              question: 'What does Scott suggest for strikers?',
-              options: ['Higher pay', 'Force against them', 'A shorter workday', 'A union contract'],
+              question: 'What does Hayes admit in this entry?',
+              options: ['The strikers had won', 'Force had ended the strikes', 'Railroads had raised pay', 'Congress had acted'],
               correctIndex: 1,
-              rationale: 'A rifle diet means force.',
+              rationale: 'He says the strikes were put down by force.',
             },
             {
               id: 'ga3-s2',
-              question: 'What caused the strike he was reacting to?',
+              question: 'What caused the strikes he was writing about?',
               options: ['Railroad wage cuts', 'A new tariff', 'The end of slavery', 'A gold strike'],
               correctIndex: 0,
               rationale: 'Pay cuts set off the strike.',
             },
             {
               id: 'ga3-s3',
-              question: 'How did the strike end?',
-              options: ['Workers won higher pay', 'Congress banned railroads', 'Federal troops broke it', 'Owners resigned'],
-              correctIndex: 2,
-              rationale: 'Troops ended it.',
+              question: 'Who had done the most to put the strikes down?',
+              options: ['Union leaders', 'Federal troops', 'Striking workers', 'Railroad bankers'],
+              correctIndex: 1,
+              rationale: 'Militias fired on crowds, and federal troops ended the strike.',
             },
           ],
         },
         {
           kind: 'saq',
           citationId: 'GA04',
-          intro: 'Answer (a), (b), and (c) using Scott’s remark.',
+          intro: 'Answer (a), (b), and (c) using Hayes’s diary entry.',
           parts: [
-            { label: 'a', prompt: 'Briefly describe Scott’s attitude toward strikers.', model: 'He wanted them met with force, not better pay.' },
+            { label: 'a', prompt: 'Briefly describe Hayes’s view of how the strikes ended.', model: 'He saw that force had ended them, but he thought force was not a real fix.' },
             {
               label: 'b',
-              prompt: 'Briefly explain ONE response by workers to such attitudes.',
-              model: 'Workers formed unions such as the Knights of Labor.',
+              prompt: 'Briefly explain ONE way workers tried to improve their position after 1877.',
+              model: 'Workers joined unions such as the Knights of Labor, which had over 700,000 members by 1886.',
             },
             {
               label: 'c',
@@ -212,7 +212,7 @@ const chapter: ChapterFile = {
   hanoi: {
     keyActors: ['Company owners', 'Governors', 'The federal government'],
     strategicObjective: 'Keep factories and railroads running.',
-    underlyingAssumptions: ['Strikes threatened order and property.[^GA04]'],
+    underlyingAssumptions: ['Strikes threatened order and property, and force came first.[^GA04]'],
     internalDebates: ['Whether to send troops.[^ga3-6]'],
     homeFrontConstraints: ['Public sympathy could shift.[^ga3-3]'],
   },
@@ -225,7 +225,7 @@ const chapter: ChapterFile = {
   },
   primaryDocuments: [],
   nextQuestion: { question: 'Who were the new workers?', framing: 'Millions of immigrants came to work in American factories. Chapter 4 meets them.' },
-  citations: ['GA04', 'ga3-1', 'ga3-2', 'ga3-3', 'ga3-4', 'ga3-5', 'ga3-6', 'ga3-7'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['GA04', 'ga3-1', 'ga3-2', 'ga3-3', 'ga3-4', 'ga3-5', 'ga3-6', 'ga3-7', 'ga3-8', 'ga3-9'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

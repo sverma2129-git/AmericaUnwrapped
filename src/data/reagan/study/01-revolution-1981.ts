@@ -90,6 +90,20 @@ export const REVOLUTION_STUDY_DATA: ChapterStudyData = {
       rationale: 'The 1981 act lowered the top rate from 70 percent to 50 percent. The 28 percent rate came in 1986.',
       citationRef: 'RG05',
     },
+    {
+      id: 'r1-q6',
+      question: 'Reagan gave the warning above in August 1981. Whom was he speaking to?',
+      quoteId: 'RG04',
+      options: [
+        'Striking autoworkers in Detroit',
+        'Federal judges who blocked his tax cut',
+        'Soviet diplomats at the United Nations',
+        'Striking air traffic controllers',
+      ],
+      correctIndex: 3,
+      rationale: 'They were federal workers on an illegal strike. Those who stayed out lost their jobs.',
+      citationRef: 'RG04',
+    },
   ],
   flashcards: [
     { id: 'r1-fc1', term: 'Economic Recovery Tax Act', imageId: 'reagan-erta-signing-1981', definition: 'The 1981 law that cut income tax rates.', significance: 'The top rate fell from 70 to 50 percent.' },

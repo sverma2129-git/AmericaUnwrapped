@@ -117,6 +117,20 @@ export const GAS_LINES_STUDY_DATA: ChapterStudyData = {
       rationale: 'Inflation began ratcheting upward in the mid-1960s, years before the embargo.',
       citationRef: 'WG22',
     },
+    {
+      id: 'w5-q6',
+      question: 'Nixon set the goal above in November 1973. What crisis was he answering?',
+      quoteId: 'WG21',
+      options: [
+        'The Arab oil embargo',
+        'The Watergate hearings',
+        'The end of the Vietnam War',
+        'A national steel strike',
+      ],
+      correctIndex: 0,
+      rationale: 'Oil prices first doubled, then quadrupled.',
+      citationRef: 'WG20',
+    },
   ],
   flashcards: [
     {

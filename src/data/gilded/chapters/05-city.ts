@@ -7,15 +7,16 @@ const chapter: ChapterFile = {
   timeframe: '1865–1900',
   leadImageId: 'brooklyn-bridge',
   title: 'The age of the city',
-  subtitle: 'Tenements, political machines and the Brooklyn Bridge',
-  summary: 'Cities grew very fast as immigrants and rural Americans moved in. Many families crowded into tenements. Political machines such as Tammany Hall traded help for votes and took money on the side. Reformers like Jacob Riis wanted the public to see how the poor lived.',
+  subtitle: 'Tenements, a new middle class, new ways to shop and play, and political machines',
+  summary: 'Cities grew very fast as immigrants and rural Americans moved in. Many families crowded into tenements. A middle class grew, with new stores, colleges and ways to have fun. Political machines such as Tammany Hall traded help for votes and took money on the side. Reformers like Jacob Riis wanted the public to see how the poor lived.',
   layout: 'layered',
   sideLabels: ['Promise of the city', 'Problems of the city'],
   story: {
     objectives: {
-      ah1: ['Explain why cities grew so fast', 'Describe life in tenements', 'Explain how political machines worked'],
+      ah1: ['Explain why cities grew so fast', 'Describe life in tenements', 'Describe how the middle class shopped, studied and had fun', 'Explain how political machines worked'],
       apush: [
         'Explain the causes of urban growth (Topic 6.8)',
+        'Explain how a new middle class and consumer culture took shape (Topic 6.10)',
         'Explain how machines and reformers responded to city problems (Topic 6.11)',
         'Explain the significance of a source’s point of view (Skill 2.B)',
       ],
@@ -27,8 +28,8 @@ const chapter: ChapterFile = {
         kicker: '1865–1920',
         headline: 'Cities grow',
         body: [
-          'The number of people in cities grew sevenfold in the fifty years after the Civil War.[^ga5-1]',
-          'Chicago reached 1.7 million people by 1900. By 1920 most Americans lived in cities.[^ga5-1]',
+          'Factories drew people to cities. In the fifty years after the Civil War the number of Americans living in cities grew sevenfold. Chicago had 1.7 million people by 1900, and by 1920 most Americans lived in cities.[^ga5-1]',
+          'New inventions made it possible. Electric trolleys, first built in 1887, let cities spread out, and Boston opened the first American subway in 1897. Steel frames and electric elevators let cities grow up. Chicago’s ten-story Home Insurance Building, finished in 1885, was the first skyscraper.[^ga5-9]',
         ],
         checkId: 'ga5-q1',
       },
@@ -38,11 +39,39 @@ const chapter: ChapterFile = {
         kicker: '1890',
         headline: 'The other half',
         body: [
-          'Many families crowded into tenements, cramped buildings with little light or air. In 1890 reporter Jacob Riis wrote about them.[^ga5-3]',
-          'He said that “one half of the world does not know how the other half lives”.[^GA06]',
+          'Most working families lived in tenements, cramped apartment buildings with little light or air and few toilets. A family of six was lucky to have two bedrooms, and diseases such as typhoid and cholera spread quickly.[^ga5-9]',
+          'Jacob Riis, a Danish immigrant and police reporter, photographed these rooms using exploding flash powder.[^ga5-9] In 1890 he published a book whose title came from an old saying, that “one half of the world does not know how the other half lives”.[^GA06][^ga5-3] Riis blamed greedy landlords and weak laws, and his pictures helped bring new state housing laws.[^ga5-9]',
         ],
         visual: { kind: 'quote', citationId: 'GA06' },
         checkId: 'ga5-q2',
+      },
+      {
+        id: 'middle-class',
+        kicker: '1862–1900',
+        headline: 'A new middle class',
+        body: [
+          'Big companies needed managers, clerks and salespeople, and a city middle class slowly grew.[^ga5-5] Many young women worked as bookkeepers, secretaries and store clerks, for less pay than men.[^ga5-4]',
+          'The Morrill Act of 1862 gave states federal land to pay for public colleges, much of it taken from Native nations. A second act in 1890 led to several historically Black colleges.[^ga5-7] Women’s colleges such as Vassar, which opened in 1865, gave women the kind of education once open only to men.[^ga5-8]',
+        ],
+        checkId: 'ga5-q7',
+      },
+      {
+        id: 'shopping',
+        kicker: '1870s–1900',
+        headline: 'Shopping by train and by mail',
+        body: [
+          'Shoppers took trains to huge department stores such as Macy’s in New York and Marshall Field’s in Chicago. Farm families shopped by mail. Montgomery Ward started the first big mail-order business in 1872, and Sears followed in 1886.[^ga5-5]',
+          'By 1900 companies spent almost $100 million a year on advertising. Stores let people buy on credit, and many families fell into debt.[^ga5-5]',
+        ],
+        checkId: 'ga5-q8',
+      },
+      {
+        id: 'leisure',
+        kicker: '1869–1905',
+        headline: 'Time off',
+        body: [
+          'City workers found new ways to spend free time. The Cincinnati Red Stockings became the first professional baseball team in 1869. Vaudeville theaters mixed singing, comedy and magic, the first Coney Island amusement park opened in 1895, and the first nickelodeon movie theater opened in Pittsburgh in 1905.[^ga5-6]',
+        ],
       },
       {
         id: 'machine',
@@ -50,8 +79,8 @@ const chapter: ChapterFile = {
         kicker: '1860s–1900s',
         headline: 'The political machine',
         body: [
-          'New York’s Tammany Hall helped immigrants find jobs, housing and bail. In return they voted for its candidates.[^ga5-2]',
-          'Under Boss Tweed it was also deeply corrupt.[^ga5-2]',
+          'City governments could not keep up with all the newcomers, and political machines filled the gap. A machine was a party organization that traded help for votes. New York’s Tammany Hall was the most famous.[^ga5-2]',
+          'A 1903 book followed one Tammany boss, George Washington Plunkitt, through a single day. He bailed a saloonkeeper out of jail, found rooms for families burned out by a fire, got four men jobs, and went to an Italian funeral and a Jewish wedding. Machines also stole, above all under William Tweed, known as Boss Tweed.[^ga5-2]',
         ],
         checkId: 'ga5-q3',
       },
@@ -60,8 +89,7 @@ const chapter: ChapterFile = {
         kicker: '1905',
         headline: 'Honest graft?',
         body: [
-          'A Tammany leader, George Washington Plunkitt, defended what he called honest graft.[^GA07]',
-          'He put it this way: “I seen my opportunities and I took ’em.”[^GA07]',
+          'Plunkitt defended what he called honest graft. He said he never blackmailed gamblers or saloonkeepers. Instead, when he was tipped off that the city planned a new park, he bought the land first and sold it to the city at a profit. He summed it up: “I seen my opportunities and I took ’em.”[^GA07]',
         ],
         visual: { kind: 'quote', citationId: 'GA07' },
         checkId: 'ga5-q4',
@@ -71,8 +99,7 @@ const chapter: ChapterFile = {
         kicker: '1870s–1880s',
         headline: 'Building the city',
         body: [
-          'Machine projects also paid for roads, parks, schools and the Brooklyn Bridge.[^ga5-2]',
-          'Reformers wanted cleaner government and better housing. Their fight would grow in the next era.',
+          'Machine projects also built much of the modern city: water and sewer lines, schools, hospitals, Central Park and the Brooklyn Bridge.[^ga5-2] Others tried to help the poor without asking for votes. In the 1890s Jane Addams in Chicago and Lillian Wald in New York opened settlement houses offering child care, classes and libraries.[^ga5-9]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'ga5-q5',
@@ -204,8 +231,10 @@ const chapter: ChapterFile = {
       'Political machines helped newcomers and also stole.[^ga5-2]',
     ],
     keyEvents: [
+      { date: '1872', title: 'Mail-order shopping', detail: 'Montgomery Ward starts the first big mail-order business.' },
       { date: '1883', title: 'Brooklyn Bridge', detail: 'A great bridge links two cities.' },
       { date: '1890', title: 'How the Other Half Lives', detail: 'Riis exposes tenement life.' },
+      { date: '1895', title: 'Coney Island', detail: 'The first amusement park opens there.' },
       { date: '1905', title: 'Plunkitt of Tammany Hall', detail: 'A machine politician explains graft.' },
     ],
   },
@@ -235,7 +264,7 @@ const chapter: ChapterFile = {
     question: 'Was there a New South?',
     framing: 'Southern leaders promised a new economy, but Jim Crow laws took hold. Chapter 6 looks south.',
   },
-  citations: ['GA06', 'GA07', 'ga5-1', 'ga5-2', 'ga5-3'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['GA06', 'GA07', 'ga5-1', 'ga5-2', 'ga5-3', 'ga5-4', 'ga5-5', 'ga5-6', 'ga5-7', 'ga5-8', 'ga5-9'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

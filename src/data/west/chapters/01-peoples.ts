@@ -31,8 +31,9 @@ const chapter: ChapterFile = {
         kicker: 'Before 1865',
         headline: 'Many nations',
         body: [
-          'The West was home to many Native peoples. On the Great Plains, some hunted bison on horseback. Others farmed and traded.[^we1-1]',
-          'In the 1850s, many groups signed treaties. They gave up land and kept small reservations.[^we1-1]',
+          'Americans in the East often pictured the West as empty land waiting for settlers. It was not. It was home to many Native nations, each with its own language, leaders and way of life.',
+          'On the Great Plains, some nations followed the bison herds on horseback, moving through the year to hunt, trade and raid their enemies. Others lived in villages, farmed and traded.[^we1-1][^we1-4]',
+          'As settlers moved west, the government pushed Native nations to give up land. In the 1850s, some groups on the eastern Plains signed treaties. They gave up most of their land and kept small reservations.[^we1-1][^we1-4]',
         ],
         checkId: 'we1-q1',
       },
@@ -41,8 +42,9 @@ const chapter: ChapterFile = {
         kicker: '1848',
         headline: 'New borders',
         body: [
-          'A war with Mexico moved the border. The peace treaty said Mexicans who stayed and became citizens “shall be maintained and protected in the free enjoyment of their liberty and property”.[^WE01]',
-          'Thousands of people now lived in a new country without having moved at all.',
+          'The Southwest and California had belonged to Mexico. In 1848 the United States won a war with Mexico and took a huge area, including California and New Mexico.',
+          'The peace treaty made a promise. Mexicans who stayed and became U.S. citizens “shall be maintained and protected in the free enjoyment of their liberty and property”.[^WE01] Their freedom and their land were supposed to be safe.',
+          'Thousands of people now lived in a new country without having moved at all. Whether the promise would be kept was another matter.',
         ],
         visual: { kind: 'quote', citationId: 'WE01' },
         checkId: 'we1-q2',
@@ -52,8 +54,9 @@ const chapter: ChapterFile = {
         kicker: '1850s–1870s',
         headline: 'The Californios',
         body: [
-          'Californios were the Spanish-speaking people of California. Their old Mexican land grants were often hard to prove in American courts. Miners and squatters moved onto their land.[^we1-2]',
-          'Court fees and taxes ruined many families. The Peralta family lost all but 700 of its 49,000 acres.[^we1-2]',
+          'Californios were the Spanish-speaking people of California. When gold was found in 1848, newcomers poured in. Eight Californios helped write the state’s first constitution, but their power soon slipped away.[^we1-2]',
+          'Their land grants from Mexico had been informal and were hard to prove in American courts. Miners and squatters moved onto their land anyway. Even families who won in court were often ruined by lawyers’ fees and taxes.[^we1-2] The Peralta family lost all but 700 of its 49,000 acres.[^we1-2]',
+          'Others suffered more. A state tax of 20 dollars a month targeted Latin American miners.[^we1-2] California’s Native population fell from about 150,000 in 1848 to 30,000 twelve years later.[^we1-2]',
         ],
         checkId: 'we1-q3',
       },
@@ -63,8 +66,9 @@ const chapter: ChapterFile = {
         kicker: '1850–1900',
         headline: 'New Mexico holds on',
         body: [
-          'In New Mexico, Hispanos stayed the majority.[^we1-3] They still faced pressure from newcomers.',
-          'They held large protest meetings. Some were meant to keep land that villages owned together.[^we1-3]',
+          'New Mexico was different. There, Hispanos, Spanish-speaking people whose families had lived there for generations, stayed the majority.[^we1-3]',
+          'They still faced pressure from newcomers to give up their language and ways and act more American.[^we1-3]',
+          'Hispanos pushed back. They held large protest meetings. Some were meant to protect land that villages owned and used together.[^we1-3]',
         ],
         checkId: 'we1-q4',
       },
@@ -73,7 +77,8 @@ const chapter: ChapterFile = {
         kicker: '1868',
         headline: 'A promise at Fort Laramie',
         body: [
-          'In 1868, the Sioux and the government made a new treaty. A large area, with the Black Hills, was “set apart for the absolute and undisturbed use and occupation of the Indians herein named”.[^WE02]',
+          'On the northern Plains, the Lakota Sioux fought to keep their hunting grounds. In 1868 the Sioux and the government signed a new treaty at Fort Laramie.',
+          'A large area, including the Black Hills, was “set apart for the absolute and undisturbed use and occupation of the Indians herein named”.[^WE02] The land belonged to the Lakota, and outsiders were supposed to stay out.',
           'The promise would not last ten years. Chapter 6 tells what happened.',
         ],
         visual: { kind: 'consequence' },
@@ -244,7 +249,7 @@ const chapter: ChapterFile = {
     question: 'Who built the new West?',
     framing: 'Workers from China helped lay the first railroad across the mountains. Chapter 2 follows them.',
   },
-  citations: ['WE01', 'WE02', 'we1-1', 'we1-2', 'we1-3'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['WE01', 'WE02', 'we1-1', 'we1-2', 'we1-3', 'we1-4'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

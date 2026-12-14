@@ -85,6 +85,19 @@ export const COLD_WAR_ENDS_STUDY_DATA: ChapterStudyData = {
       rationale: 'They say it ended swiftly, nearly entirely peacefully and on U.S. terms.',
       citationRef: 'RG39',
     },
+    {
+      id: 'r7-q6',
+      question: 'Reagan said the words above in Berlin in 1987. When did the Berlin Wall open?',
+      quoteId: 'RG36',
+      options: [
+        '1985',
+        '1987',
+        '1989',
+        '1991',
+      ],
+      correctIndex: 2,
+      rationale: 'It came down that November, after Reagan had left office.',
+    },
   ],
   flashcards: [
     { id: 'r7-fc1', term: 'Brandenburg Gate speech', imageId: 'reagan-brandenburg-1987', definition: 'Reagan’s 1987 challenge at the wall.', significance: 'A famous Cold War moment.' },

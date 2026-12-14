@@ -33,8 +33,10 @@ const chapter: ChapterFile = {
         kicker: '1866',
         headline: 'Memphis and New Orleans',
         body: [
-          'In May 1866, white mobs in Memphis attacked Black residents. Dozens died, and churches and schools burned. In July, a mob in New Orleans attacked a meeting about Black voting rights.[^rc3-1]',
-          'The news shocked many in the North. That fall, voters sent more Republicans to Congress.',
+          'Chapter 2 showed President Andrew Johnson’s plan. He pardoned most former Confederates and let Southern states rebuild their governments quickly. Many planters and Confederate leaders returned to power.[^rc3-4]',
+          'Those new governments passed Black Codes, laws that limited where freed people could live and work.[^rc3-5] Johnson even vetoed a civil rights bill, though Congress passed it anyway.[^rc3-6]',
+          'Then violence made things worse. In May 1866, white mobs in Memphis attacked Black residents. Dozens died, and churches and schools burned. In July, a mob in New Orleans attacked a meeting about Black voting rights.[^rc3-1]',
+          'The news shocked many in the North. To many Northerners, Johnson’s plan left freed people with no protection. That fall, voters sent more Republicans to Congress, and Congress took charge of Reconstruction.',
         ],
         checkId: 'rc3-q1',
       },
@@ -55,7 +57,7 @@ const chapter: ChapterFile = {
         headline: 'Equal protection',
         body: [
           'The amendment also limited the states. No state could take life, liberty or property without fair legal steps. A state also could not “deny to any person within its jurisdiction the equal protection of the laws.”[^RC10]',
-          'These words would matter in many later cases. People used them to fight for their rights.',
+          'These words would matter in many later cases. The most famous came in 1954. In Brown v. Board of Education, the Supreme Court ruled that separate public schools for Black and white children denied Black children the equal protection of the laws.[^rc3-7]',
         ],
         checkId: 'rc3-q3',
       },
@@ -65,8 +67,9 @@ const chapter: ChapterFile = {
         kicker: '1867',
         headline: 'The Reconstruction Acts',
         body: [
-          'Radical Republicans such as Thaddeus Stevens wanted deeper change. In 1867, Congress split the South into five army districts.[^rc3-2]',
-          'To return, a state had to approve the 14th Amendment, write a new constitution and let Black men vote.[^rc3-2]',
+          'Radical Republicans were a group within the Republican Party with roots in the fight against slavery. Led by Thaddeus Stevens in the House and Charles Sumner in the Senate, they wanted the national government to guarantee equal rights for freed people. They were a minority in their party, but they drove Congress’s plan.[^rc3-2]',
+          'In 1867, Congress passed the Reconstruction Acts. They split the South into five districts run by the army.[^rc3-2]',
+          'To return to Congress, a state had to approve the 14th Amendment, write a new constitution and let Black men vote.[^rc3-2] That was the big difference from Johnson’s plan: the South now had to protect Black rights before it could come back.',
         ],
         checkId: 'rc3-q4',
       },
@@ -76,8 +79,9 @@ const chapter: ChapterFile = {
         kicker: '1868',
         headline: 'Impeachment',
         body: [
-          'Congress had passed a law that limited whom the president could fire. Johnson fired the secretary of war anyway. In February 1868, the House impeached him.[^rc3-3] To impeach means to charge an official.',
-          'The Senate held a trial. The vote was 35 to 19 to convict, one short of the two thirds needed. Johnson stayed in office.[^rc3-3]',
+          'Johnson fought Congress at every step. To protect its plan, Congress passed the Tenure of Office Act. It said the president could not fire certain officials without the Senate’s approval. Edwin Stanton, the secretary of war, was an ally of the Radicals and opposed Johnson’s plan. Johnson fired him anyway. To Congress, that broke the law.[^rc3-3]',
+          'In February 1868, the House impeached him.[^rc3-3] To impeach means to formally charge an official with wrongdoing. The Senate then holds a trial.',
+          'The vote was 35 to 19 to convict, one short of the two-thirds needed. Johnson stayed in office until his term ended.[^rc3-3]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'rc3-q5',
@@ -211,7 +215,7 @@ const chapter: ChapterFile = {
     question: 'What changed when Black men could vote?',
     framing: 'Within a few years, Black men held office across the South. Chapter 4 turns to voting, officeholding and the fight over women’s suffrage.',
   },
-  citations: ['RC09', 'RC10', 'rc3-1', 'rc3-2', 'rc3-3'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['RC09', 'RC10', 'rc3-1', 'rc3-2', 'rc3-3', 'rc3-4', 'rc3-5', 'rc3-6', 'rc3-7'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

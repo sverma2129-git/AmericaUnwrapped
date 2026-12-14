@@ -3,7 +3,7 @@ import { WATERGATE_CHAPTERS, WATERGATE_PARTS } from './chapters';
 import { WATERGATE_STUDY_DATA } from './studyData';
 import { WATERGATE_TIMELINE } from './timeline';
 import { STUDY_HERO, UNIT_HERO } from './heroes';
-import { DBQ_PROMPTS, PRESIDENCIES, TURNING_POINTS, WRITING_PRACTICE } from './studyGuide';
+import { DBQ_PROMPTS, PRESIDENCIES, TURNING_POINTS, WRITING_PRACTICE, AP_EXAM } from './studyGuide';
 
 export const WATERGATE_UNIT: UnitContent = {
   id: 'watergate',
@@ -11,6 +11,7 @@ export const WATERGATE_UNIT: UnitContent = {
   shortTitle: 'Watergate',
   from: 1972,
   to: 1981,
+  ap: { unit: 8, years: '1945–1980' },
   question: 'Why did Americans stop trusting their government?',
   description:
     'Watergate and the 1970s, told through the White House tapes, court exhibits and records of the time, with a study guide for the unit test.',
@@ -79,6 +80,7 @@ export const WATERGATE_UNIT: UnitContent = {
     turningPoints: TURNING_POINTS,
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
+    apExam: AP_EXAM,
     pastExamQuestions: [],
     pastExamHeading: 'Watergate on past AP exams',
   },

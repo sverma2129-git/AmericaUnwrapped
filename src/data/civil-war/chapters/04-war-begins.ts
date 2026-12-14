@@ -28,8 +28,8 @@ const chapter: ChapterFile = {
         kicker: 'April 1861',
         headline: 'The first shots',
         body: [
-          'Fort Sumter sat in the harbor at Charleston. Union soldiers held it, and their food was running low. “The Confederacy fired on the US garrison of Fort Sumter on April 12, 1861”.[^CW16] A garrison is the troops in a fort. They soon gave up.',
-          'Three days later, Lincoln acted. He moved to “call forth, the militia of the several States of the Union to the aggregate number of 75,000”.[^CW17] Virginia and three more states then joined the Confederacy.',
+          'Fort Sumter sat in the harbor at Charleston, held by Union soldiers under Major Robert Anderson, and their food was running low. Anderson refused to leave. “The Confederacy fired on the US garrison of Fort Sumter on April 12, 1861”.[^CW16] A garrison is the troops in a fort. Anderson surrendered the next day.[^cw4-4]',
+          'Lincoln moved to “call forth, the militia of the several States of the Union to the aggregate number of 75,000”.[^CW17] After his call for troops, Virginia and three more states joined the Confederacy, making eleven in all.[^cw4-4]',
         ],
         checkId: 'cw4-q1',
       },
@@ -38,8 +38,8 @@ const chapter: ChapterFile = {
         kicker: '1861',
         headline: 'What each side had',
         body: [
-          'The North had more people, more factories and more railroads. The South did not need to conquer the North. It needed to hold out until the North gave up.',
-          'On July 4, Lincoln told Congress what was at stake. “This is essentially a people’s contest.”[^CW18] He meant a test of whether government by the people could survive.',
+          'The North had more people, more factories and more railroads. The South did not need to conquer the North. It only needed to hold out until Northerners gave up. The Union’s general in chief, Winfield Scott, proposed the Anaconda Plan: a navy blockade of Southern ports and rivers, with armies pushing inland, to squeeze the Confederacy like a snake.[^cw4-4]',
+          'Four slave states stayed in the Union: Delaware, Maryland, Missouri and Kentucky. Lincoln needed them badly. He said that losing Kentucky would be nearly the same as losing the whole game.[^cw4-4] On July 4 he told Congress what was at stake: “This is essentially a people’s contest.”[^CW18] It was a test of whether government by the people could survive.',
         ],
         visual: { kind: 'quote', citationId: 'CW18' },
         checkId: 'cw4-q2',
@@ -49,8 +49,8 @@ const chapter: ChapterFile = {
         kicker: 'July 1861',
         headline: 'No short war',
         body: [
-          'Many young men signed up with high hopes. “The Union and Confederate volunteers of 1861 were woefully ill-prepared for the coming conflict.”[^CW19]',
-          'On July 21, the armies met at Bull Run in Virginia. The Confederates won. Both sides now saw that the war would be long and bloody.[^cw4-1]',
+          'Many young men signed up expecting a short, glorious war. “The Union and Confederate volunteers of 1861 were woefully ill-prepared for the coming conflict.”[^CW19] On July 21 the armies met at Bull Run in Virginia, and the Confederates won.[^cw4-1]',
+          'Both sides now saw that the war would be long and bloody. Lincoln put George McClellan in charge of the main Union army in the East. In 1862 McClellan moved 120,000 men by ship toward Richmond, the Confederate capital, but he was slow and cautious, and Robert E. Lee drove him back.[^cw4-4]',
         ],
         checkId: 'cw4-q3',
       },
@@ -60,8 +60,8 @@ const chapter: ChapterFile = {
         kicker: '1862',
         headline: 'Shiloh and Antietam',
         body: [
-          'In April 1862, the armies clashed at Shiloh in Tennessee. About 23,700 men were killed, wounded, captured or missing.[^cw4-2] The word casualties covers all of these.',
-          'In September, Lee marched into Maryland. At Antietam, one day of fighting brought about 22,700 casualties. The battle ended Lee’s invasion.[^cw4-3]',
+          'The Union did better in the West, where the armies fought for the rivers. In February 1862 Ulysses S. Grant captured two Confederate forts in Tennessee. In April his army met the Confederates at Shiloh. About 23,700 men were killed, wounded, captured or missing, a total called casualties.[^cw4-2] That was more than all of America’s earlier wars combined.[^cw4-4] Soon after, the Union captured New Orleans.[^cw4-4]',
+          'In September Lee invaded Maryland. On September 17, at Antietam, one day of fighting brought about 22,700 casualties, still the bloodiest single day in American history. Lee had to retreat.[^cw4-3][^cw4-4]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'cw4-q4',
@@ -71,8 +71,8 @@ const chapter: ChapterFile = {
         kicker: 'August 1862',
         headline: 'Union first',
         body: [
-          'A newspaper editor, Horace Greeley, urged Lincoln to act against slavery. Lincoln answered in public. “My paramount object in this struggle is to save the Union, and is not either to save or to destroy slavery.”[^CW20] Paramount means first and most important.',
-          'But he had more in mind. He had already drafted an order about freeing enslaved people. He was waiting for the right moment.',
+          'The newspaper editor Horace Greeley urged Lincoln to act against slavery. Lincoln answered in public: “My paramount object in this struggle is to save the Union, and is not either to save or to destroy slavery.”[^CW20] Paramount means first and most important.',
+          'Lincoln had more in mind than he said. He had already drafted an order freeing enslaved people in the rebel states. His secretary of state, William Seward, told him to wait for a victory, so the order would not look like the act of a losing government. Antietam gave him that victory.[^cw4-4]',
         ],
         visual: { kind: 'quote', citationId: 'CW20' },
         checkId: 'cw4-q5',
@@ -197,7 +197,7 @@ const chapter: ChapterFile = {
     question: 'How did the war become a fight for freedom?',
     framing: 'Enslaved people were already acting on their own. Chapter 5 follows emancipation.',
   },
-  citations: ['CW16', 'CW17', 'CW18', 'CW19', 'CW20', 'cw4-1', 'cw4-2', 'cw4-3'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['CW16', 'CW17', 'CW18', 'CW19', 'CW20', 'cw4-1', 'cw4-2', 'cw4-3', 'cw4-4'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

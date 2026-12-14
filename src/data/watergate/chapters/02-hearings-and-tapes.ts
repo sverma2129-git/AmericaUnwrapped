@@ -33,8 +33,9 @@ const chapter: ChapterFile = {
         kicker: 'February–May 1973',
         headline: 'The Senate starts asking',
         body: [
-          'After the trial, the Senate wanted answers. On February 7, 1973, it voted 77 to 0 to create a special committee to investigate the 1972 campaign.[^w2-1][^w2-2]',
-          'Its hearings began on May 17, and television carried them live.[^w2-2] Within a month, 97 percent of the public had heard of Watergate. About two thirds of them believed Nixon took part in the cover-up.[^w2-1]',
+          'Watergate began with a burglary. On June 17, 1972, a security guard called the police, who caught five men planting listening devices in the Democratic Party’s offices at the Watergate building in Washington. One of them worked as a security aide for Nixon’s reelection committee.[^w2-5] Nixon’s campaign advisers had approved the break-in, and Nixon helped cover it up.[^w2-4]',
+          'The White House paid the burglars to keep quiet, and Nixon won a landslide that November. But two Washington Post reporters, Bob Woodward and Carl Bernstein, kept finding links between the burglars and the White House.[^w2-5] The burglars went on trial in January 1973.',
+          'After the trial, the Senate wanted answers. On February 7, 1973, it voted 77 to 0 to create a special committee to investigate the 1972 campaign.[^w2-1][^w2-2] One branch of government, Congress, was now investigating another, the president’s. Its hearings began on May 17, and television carried them live. Within a month, 97 percent of the public had heard of Watergate, and about two-thirds of them believed Nixon took part in the cover-up.[^w2-1][^w2-2]',
         ],
         visual: {
           kind: 'share',
@@ -53,9 +54,8 @@ const chapter: ChapterFile = {
         kicker: 'June 25, 1973',
         headline: 'A counsel breaks ranks',
         body: [
-          'John Dean had been the president’s lawyer in the White House. On June 25, he read a statement to the committee that lasted about seven hours.[^w2-2]',
-          'The Senate’s own history sums up what he said. Dean “testified that the president had approved plans to cover up” the White House ties to the break-in.[^WG08]',
-          'The problem was proof. It was Dean’s word against the president’s.',
+          'John Dean had been the president’s lawyer in the White House. On June 25 he read a statement to the committee that lasted about seven hours.[^w2-2]',
+          'The Senate’s own history sums up what he said. Dean “testified that the president had approved plans to cover up” the White House ties to the break-in.[^WG08] But it was Dean’s word against the president’s. The committee needed proof.',
         ],
         checkId: 'w2-q2',
       },
@@ -67,7 +67,7 @@ const chapter: ChapterFile = {
         body: [
           'Alexander Butterfield, a former White House aide, told the committee that the president taped his meetings. He said it in public, during live testimony.[^w2-3]',
           'In the Senate’s words, he “revealed that the president maintained a voice-activated tape recorder system” in rooms around the White House.[^WG07]',
-          'Now there might be proof. The committee asked for the tapes. Nixon refused, saying executive privilege and the separation of powers kept the presidency’s private talks private.[^w2-1]',
+          'Now there might be proof. The committee asked for the tapes. Nixon refused. He claimed executive privilege, the idea that a president may keep some talks with advisers secret, and said the separation of powers protected him.[^w2-1]',
         ],
         visual: { kind: 'quote', citationId: 'WG07' },
         checkId: 'w2-q3',
@@ -78,8 +78,8 @@ const chapter: ChapterFile = {
         headline: 'A firing on a Saturday night',
         body: [
           'The committee sued for the tapes on August 9. Archibald Cox, the special prosecutor, wanted them too. On August 29, Judge Sirica ordered nine tapes handed over.[^w2-1][^w2-2]',
-          'On October 20, Nixon ordered Attorney General Elliot Richardson to fire Cox. Richardson refused and resigned. His deputy, William Ruckelshaus, refused and resigned. Solicitor General Robert Bork then fired Cox.[^w2-4]',
-          'Ten days earlier, Vice President Spiro Agnew had resigned after pleading no contest to tax evasion. Nixon had named Gerald Ford to replace him.[^w2-2]',
+          'Cox would not settle for less than the full tapes. So on Saturday, October 20, Nixon ordered Attorney General Elliot Richardson to fire Cox. Richardson refused and resigned. His deputy, William Ruckelshaus, refused and resigned. Solicitor General Robert Bork then fired Cox.[^w2-4]',
+          'The night became known as the Saturday Night Massacre. It made Nixon look like he was hiding something. Three days later, members of the House introduced more than a dozen resolutions calling for an impeachment inquiry.[^w2-4]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'w2-q4',
@@ -327,6 +327,7 @@ const chapter: ChapterFile = {
     CITATION_REGISTRY['w2-4'],
     CITATION_REGISTRY['WG07'],
     CITATION_REGISTRY['WG08'],
+    CITATION_REGISTRY['w2-5'],
   ],
 };
 

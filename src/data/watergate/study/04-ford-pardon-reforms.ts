@@ -116,6 +116,20 @@ export const FORD_REFORMS_STUDY_DATA: ChapterStudyData = {
       rationale: 'The committee found abuses by the CIA, FBI and NSA. The Senate then created a permanent intelligence committee.',
       citationRef: 'w4-2',
     },
+    {
+      id: 'w4-q6',
+      question: 'The 1973 law quoted above most directly aimed to',
+      quoteId: 'WG19',
+      options: [
+        'end the draft and create an all-volunteer army',
+        'give the president broad new powers to make war',
+        'ban every covert operation the CIA ran abroad',
+        'limit a president’s power to send troops into combat',
+      ],
+      correctIndex: 3,
+      rationale: 'The War Powers Resolution made the president report to Congress within 48 hours.',
+      citationRef: 'WG19',
+    },
   ],
   flashcards: [
     {

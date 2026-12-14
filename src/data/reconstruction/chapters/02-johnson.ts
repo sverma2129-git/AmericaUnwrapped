@@ -4,7 +4,7 @@ import { CITATION_REGISTRY } from '../sourceRegistry';
 const chapter: ChapterFile = {
   id: 'rc-johnson',
   number: 2,
-  timeframe: '1865–1866',
+  timeframe: '1863–1866',
   leadImageId: 'andrew-johnson-portrait',
   title: 'Johnson’s plan and the Black Codes',
   subtitle: 'Easy pardons, new laws that limited freedom and a fight with Congress',
@@ -15,6 +15,7 @@ const chapter: ChapterFile = {
   story: {
     objectives: {
       ah1: [
+        'Compare Lincoln’s wartime plan with the plan Congress wanted',
         'Describe Johnson’s plan for the South',
         'Explain what the Black Codes did',
         'Explain why Congress and the president fought',
@@ -27,13 +28,23 @@ const chapter: ChapterFile = {
     },
     beats: [
       {
+        id: 'wartime-plans',
+        kicker: '1863–1864',
+        headline: 'Lincoln’s plan and Congress’s plan',
+        body: [
+          'Planning for peace began during the war. In December 1863 Lincoln offered the Ten Percent Plan. When one in ten of a state’s prewar voters swore loyalty, they could form a new state government. Lincoln hoped it would pull states away from the Confederacy, and governments under the plan formed in Louisiana, Tennessee and Arkansas.[^rc2-4][^rc2-6]',
+          'Radical Republicans in Congress thought the plan was far too easy on men who had fought the Union. In 1864 they passed the Wade-Davis Bill. A majority of a state’s white men would have to swear loyalty, and only men who swore they had never willingly helped the Confederacy could vote.[^rc2-5][^rc2-6] Lincoln let the bill die without signing it after Congress went home, a move called a pocket veto.[^rc2-4]',
+        ],
+        checkId: 'rc2-q8',
+      },
+      {
         id: 'pardons',
         imageId: 'andrew-johnson-portrait',
         kicker: '1865',
         headline: 'A quick return',
         body: [
-          'Andrew Johnson became president when Lincoln died. He offered pardons to most Southerners who swore loyalty to the Union. A pardon forgave them and restored their rights.[^rc2-1]',
-          'Rich planters and top leaders had to ask him in person or in writing. He pardoned thousands. Many old leaders soon ran their states again.[^rc2-1]',
+          'Andrew Johnson became president when Lincoln died. He was a Tennessee Democrat who believed in states’ rights, and he was openly racist. His plan asked little of the South. Each state had to cancel its secession, refuse to pay Confederate debts and ratify the 13th Amendment. Otherwise it could run its own affairs.[^rc2-6]',
+          'Johnson offered pardons to most Southerners who swore loyalty. A pardon forgave them and restored their rights. Rich planters, with more than $20,000 in property, had to ask him one by one.[^rc2-1][^rc2-6] He pardoned thousands, and many old Confederate leaders soon ran their states again.[^rc2-1]',
         ],
         checkId: 'rc2-q1',
       },
@@ -43,8 +54,8 @@ const chapter: ChapterFile = {
         kicker: 'Late 1865',
         headline: 'The Black Codes',
         body: [
-          'The new state governments passed laws called Black Codes. Mississippi made Black residents show proof of a home or a job. It barred them from renting farmland.[^rc2-2]',
-          'One rule said that “if the laborer shall quit the service of the employer before expiration of his term of service without good cause, he shall forfeit his wages for that year”.[^RC05] Forfeit means lose.',
+          'The new state governments passed laws called Black Codes. South Carolina and Mississippi went first. The codes let Black Southerners marry, own property and sign contracts. They also barred them from juries, refused to let them testify against white people and bound orphans to their former owners as apprentices.[^rc2-6]',
+          'Mississippi made Black residents carry proof of a home or a job. A man without it could be arrested and fined, and if he could not pay, the sheriff could rent him out to whoever paid the fine.[^rc2-2][^rc2-6] One rule said that “if the laborer shall quit the service of the employer before expiration of his term of service without good cause, he shall forfeit his wages for that year”.[^RC05] Forfeit means lose.',
         ],
         visual: { kind: 'quote', citationId: 'RC06' },
         checkId: 'rc2-q2',
@@ -54,8 +65,8 @@ const chapter: ChapterFile = {
         kicker: '1865',
         headline: 'What Black leaders asked',
         body: [
-          'Frederick Douglass spoke in April 1865. He said Black men needed to be free to vote, study and work. “If you see him going to the ballot box, let him alone, don’t disturb him!”[^RC07]',
-          'Under Johnson’s plan, Southern states did not give Black men the vote.',
+          'Black leaders had asked for the vote before the war ended. In January 1865 Frederick Douglass spoke to an antislavery meeting in Boston. He said Black men needed to be free to vote, study and work. “If you see him going to the ballot box, let him alone, don’t disturb him!”[^RC07]',
+          'Under Johnson’s plan, Southern states ignored that demand. None gave Black men the vote. When their newly elected members arrived in Washington, Republicans in Congress refused to seat them.[^rc2-6]',
         ],
         checkId: 'rc2-q3',
       },
@@ -64,7 +75,7 @@ const chapter: ChapterFile = {
         kicker: 'March 1866',
         headline: 'The veto',
         body: [
-          'Many in Congress thought the South was bringing slavery back in a new form. They passed a civil rights bill. It made people born in the United States citizens, except American Indians.[^rc2-3]',
+          'Many in Congress thought the South was bringing slavery back in a new form. They passed a civil rights bill in 1866. It made everyone born in the United States a citizen, except American Indians.[^rc2-3][^rc2-6]',
           'Johnson vetoed it. He called it “another step, or rather a stride, toward centralization and the concentration of all legislative power in the national Government”.[^RC08] Centralization means moving power to the center.',
         ],
         checkId: 'rc2-q4',
@@ -104,7 +115,7 @@ const chapter: ChapterFile = {
           kind: 'order',
           prompt: 'Put these events in order.',
           items: [
-            { label: 'Douglass demands the right to vote', date: 'April 1865' },
+            { label: 'Douglass demands the right to vote', date: 'January 1865' },
             { label: 'Johnson begins pardoning former Confederates', date: 'Summer 1865' },
             { label: 'Mississippi passes its Black Code', date: 'November 1865' },
             { label: 'Johnson vetoes the civil rights bill', date: 'March 1866' },
@@ -168,6 +179,8 @@ const chapter: ChapterFile = {
       'Congress passed a civil rights law over his veto.[^rc2-3]',
     ],
     keyEvents: [
+      { date: 'Dec 1863', title: 'Ten Percent Plan', detail: 'Lincoln offers easy terms for states that return.' },
+      { date: '1864', title: 'Wade-Davis Bill', detail: 'Congress passes a harder plan, and Lincoln pocket vetoes it.' },
       { date: 'April 1865', title: 'Johnson takes office', detail: 'Lincoln’s vice president becomes president.' },
       { date: 'Nov 1865', title: 'Black Codes', detail: 'Mississippi limits how Black people live and work.' },
       { date: 'Mar 1866', title: 'Veto', detail: 'Johnson rejects the civil rights bill.' },
@@ -200,7 +213,7 @@ const chapter: ChapterFile = {
     question: 'How could rights be made to last?',
     framing: 'A law can be repealed. An amendment is much harder to undo. Chapter 3 turns to the 14th Amendment and impeachment.',
   },
-  citations: ['RC05', 'RC06', 'RC07', 'RC08', 'rc2-1', 'rc2-2', 'rc2-3'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['RC05', 'RC06', 'RC07', 'RC08', 'rc2-1', 'rc2-2', 'rc2-3', 'rc2-4', 'rc2-5', 'rc2-6'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

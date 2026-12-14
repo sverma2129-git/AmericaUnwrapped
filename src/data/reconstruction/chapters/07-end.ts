@@ -32,8 +32,8 @@ const chapter: ChapterFile = {
         kicker: '1873–1875',
         headline: 'Hard times',
         body: [
-          'In 1873, a financial panic set off a deep depression. Scandals in Grant’s government hurt the Republicans too.[^rc7-1]',
-          'Many Northern voters now cared more about jobs and prices than about the South.',
+          'In September 1873 a big bank, Jay Cooke and Company, went bankrupt. Its failure set off a depression that lasted six years. In the South, loans dried up and wages fell. In New York, police broke up a crowd of more than 7,000 jobless people who asked the government for work.[^rc7-6] Scandals in Grant’s government hurt the Republicans too.[^rc7-1]',
+          'Many Northern voters now cared more about jobs and prices than about the South. Democrats won control of the House in 1874.[^rc7-6] In the South, Democrats who called themselves Redeemers promised rule by white men, and by 1871 they had already taken back Tennessee, Virginia and Georgia.[^rc7-6]',
         ],
         checkId: 'rc7-q1',
       },
@@ -42,8 +42,8 @@ const chapter: ChapterFile = {
         kicker: '1873–1883',
         headline: 'Narrower rights',
         body: [
-          'In 1873, the Supreme Court read one part of the 14th Amendment very narrowly. It left most civil rights to the states.[^rc7-2]',
-          'Congress passed one more civil rights law in 1875, covering places such as railroads and restaurants. The Court struck it down in 1883.[^rc7-3]',
+          'In 1873 the Supreme Court read one part of the 14th Amendment very narrowly. It left most civil rights to the states.[^rc7-2]',
+          'Congress passed one more civil rights law in 1875, covering places such as railroads and restaurants. The Court struck it down in 1883.[^rc7-3] That same year, 1875, Mississippi Democrats carried out the Mississippi Plan, a campaign of violence to keep Black men from voting. The governor asked Washington for help, and none came.[^rc7-6]',
         ],
         checkId: 'rc7-q2',
       },
@@ -53,8 +53,8 @@ const chapter: ChapterFile = {
         kicker: '1876–1877',
         headline: 'The disputed election',
         body: [
-          'In 1876, Democrat Samuel Tilden got about 250,000 more votes than Republican Rutherford B. Hayes. But Tilden was one electoral vote short. Both parties claimed Florida, Louisiana and South Carolina.[^rc7-4]',
-          'Congress set up a special commission. It gave the election to Hayes.[^rc7-4]',
+          'In 1876 Democrat Samuel Tilden got about 250,000 more votes than Republican Rutherford B. Hayes. But Tilden was one electoral vote short. Both parties claimed Florida, Louisiana and South Carolina, and one vote in Oregon.[^rc7-4] In those states, white Democrats used violence and fraud without fear of punishment.[^rc7-6]',
+          'Congress set up a special commission. It voted 8 to 7, along party lines, to give the election to Hayes.[^rc7-4][^rc7-6] Democrats agreed to accept him in a deal known as the Compromise of 1877. In return, the last federal troops would leave the South, and the South would get economic help.[^rc7-6]',
         ],
         checkId: 'rc7-q3',
       },
@@ -64,8 +64,8 @@ const chapter: ChapterFile = {
         kicker: '1877',
         headline: 'The troops pull back',
         body: [
-          'In his first speech, Hayes hoped to “wipe out in our political affairs the color line and the distinction between North and South”.[^RC21]',
-          'He then removed the troops guarding Republican governments in Louisiana and South Carolina. Democrats had pledged to respect Black rights.[^rc7-5] But “white southerners soon broke their promises.”[^RC22]',
+          'In his first speech Hayes hoped to “wipe out in our political affairs the color line and the distinction between North and South”.[^RC21]',
+          'In April 1877 he removed the troops guarding Republican governments in Louisiana and South Carolina.[^rc7-5][^rc7-6] Democrats had pledged to respect Black rights.[^rc7-5] But “white southerners soon broke their promises.”[^RC22]',
         ],
         visual: { kind: 'quote', citationId: 'RC22' },
         checkId: 'rc7-q4',
@@ -210,7 +210,7 @@ const chapter: ChapterFile = {
     question: 'Who would shape the West?',
     framing: 'While Reconstruction ended in the South, settlers, railroads and the army pushed west. That is a later unit.',
   },
-  citations: ['RC21', 'RC22', 'RC23', 'rc7-1', 'rc7-2', 'rc7-3', 'rc7-4', 'rc7-5'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['RC21', 'RC22', 'RC23', 'rc7-1', 'rc7-2', 'rc7-3', 'rc7-4', 'rc7-5', 'rc7-6'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

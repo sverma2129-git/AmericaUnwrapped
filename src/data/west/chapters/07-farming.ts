@@ -31,8 +31,9 @@ const chapter: ChapterFile = {
         kicker: '1860s–1880s',
         headline: 'Breaking the sod',
         body: [
-          'The first job was to break the thick prairie sod with a heavy plow.[^we7-1]',
-          'Then came the dangers. Drought, grasshoppers and frost could destroy a crop.[^we7-1]',
+          'Boosters sold the Plains as a garden. One ad called it a flowery meadow watered by many streams.[^we7-6] Settlers poured in. Kansas went from about 10,000 farms in 1860 to 239,000 in 1880.[^we7-6]',
+          'The real Plains were dry and nearly treeless. The first job was to break the thick prairie sod, grass with roots so tangled it took a heavy plow to cut.[^we7-1]',
+          'Then came the dangers. Drought, swarms of grasshoppers and early frost could wipe out a whole year’s crop.[^we7-1] Men worked the fields, and women ran the home and kept the family fed. Both jobs were needed to survive.[^we7-6]',
         ],
         checkId: 'we7-q1',
       },
@@ -41,8 +42,9 @@ const chapter: ChapterFile = {
         kicker: '1870s–1890s',
         headline: 'Coping with a dry land',
         body: [
-          'Barbed wire gave farmers a cheap way to fence their fields.[^we7-3]',
-          'Some tried dryland farming. This meant working the soil in ways that saved water.[^we7-2]',
+          'Farmers found new tools for a hard land. Barbed wire gave them a cheap way to fence their fields and keep cattle out.[^we7-3]',
+          'Rain was the bigger problem. Some farmers tried dryland farming, which meant working the soil in ways that saved what little water fell.[^we7-2]',
+          'Even with new tools, farming the Plains took money. Many farms were heavily mortgaged, which means the family had borrowed against the land itself.[^we7-4]',
         ],
         checkId: 'we7-q2',
       },
@@ -51,8 +53,9 @@ const chapter: ChapterFile = {
         kicker: '1870–1890',
         headline: 'Prices fall',
         body: [
-          'A measure of farm product prices fell from 112 to 71 between 1870 and 1890.[^we7-4]',
-          'Many farmers owed money on their land. When prices fell, debts became harder to pay.[^we7-4]',
+          'American farms grew much faster than the world’s demand for their crops. With so much wheat and cotton for sale, prices kept dropping.[^we7-4]',
+          'One index of farm prices fell from 112 in 1870 to 71 in 1890, a drop of more than a third.[^we7-4] An index is a number that tracks how prices change over time.',
+          'Many farmers owed money on their land, and debts do not shrink when prices fall.[^we7-4] Picture a family that borrowed when wheat sold for a dollar a bushel. If the price falls to 70 cents, they must grow far more wheat just to make the same payment.',
         ],
         checkId: 'we7-q3',
       },
@@ -62,8 +65,9 @@ const chapter: ChapterFile = {
         kicker: '1877',
         headline: 'Can states set limits?',
         body: [
-          'Farmers paid to store grain in large warehouses. Illinois limited those charges, and the Supreme Court upheld the law.[^we7-5]',
-          'The Court said: “Property does become clothed with a public interest when used in a manner to make it of public consequence, and affect the community at large.”[^WE13]',
+          'Farmers also felt cheated by the businesses between them and their buyers. They paid to store their grain in large warehouses before it was shipped.',
+          'Illinois passed a law limiting what grain warehouses could charge. A warehouse owner named Munn challenged it, but in 1877 the Supreme Court upheld the law.[^we7-5]',
+          'The Court said: “Property does become clothed with a public interest when used in a manner to make it of public consequence, and affect the community at large.”[^WE13] A private business that affects the whole community, the Court said, can be regulated by the government.',
         ],
         visual: { kind: 'quote', citationId: 'WE13' },
         checkId: 'we7-q4',
@@ -73,8 +77,10 @@ const chapter: ChapterFile = {
         kicker: '1880s–1890',
         headline: 'Joining forces',
         body: [
-          'Farmers formed Alliances. By 1890, the Southern Alliance claimed over 1,200,000 members.[^we7-4]',
-          'About one in four Alliance members was a woman.[^we7-4] Their demands would soon shake national politics.',
+          'Farmers decided to act together. They formed Farmers’ Alliances to buy supplies and sell crops as a group. By 1890 the largest, the Southern Alliance, claimed over 1,200,000 members.[^we7-4]',
+          'About one in four Alliance members was a woman. Mary Lease of Kansas became one of its best-known speakers.[^we7-4]',
+          'The Alliances were also split by race. The Southern Alliance let in white farmers only. Black farmers formed their own Colored Farmers’ Alliance. Most white members owned land, while most Black members were tenants or sharecroppers farming land owned by whites. The white Alliance supported segregation, so the two groups stayed separate and unequal.[^we7-4]',
+          'The Alliances asked the national government to help. They wanted it to run the railroads and the telegraph, offer savings banks at post offices and give farmers cheap loans on stored crops.[^we7-4] In 1892 these demands became the platform of a new political party, the Populists.',
         ],
         visual: { kind: 'consequence' },
         checkId: 'we7-q5',
@@ -238,7 +244,7 @@ const chapter: ChapterFile = {
     question: 'Who held the power?',
     framing: 'Farmers blamed railroads, banks and big business. The Gilded Age, a later unit, takes up that fight.',
   },
-  citations: ['WE13', 'we7-1', 'we7-2', 'we7-3', 'we7-4', 'we7-5'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['WE13', 'we7-1', 'we7-2', 'we7-3', 'we7-4', 'we7-5', 'we7-6'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

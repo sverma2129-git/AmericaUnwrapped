@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Thumb } from '@/components/common/Figure';
 import { IMAGE_REGISTRY, RIGHTS_LABEL } from '@/data/site/images';
-import { socialMeta } from '@/lib/social';
+import { canonical, socialMeta } from '@/lib/social';
 
 export const metadata: Metadata = {
   title: 'About Us',
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     'How America Unwrapped is written: where the facts come from, when we use quotation marks, and how we handle questions historians still argue about.',
     'home',
   ),
+  ...canonical('/about'),
 };
 
 function Section({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {

@@ -1,4 +1,4 @@
-import type { ChapterData, TimelineEventItem } from './vietnam';
+import type { ChapterData, CourseTask, TimelineEventItem } from './vietnam';
 import type { ChapterStudyData } from './study';
 import type { BigIdea, DbqPrompt, PastExamQuestion, PresidencySummary, TurningPoint, WritingPrompt } from './studyGuide';
 
@@ -31,6 +31,8 @@ export interface UnitContent {
   /** First and last year the unit covers. */
   from: number;
   to: number;
+  /** The College Board AP U.S. History unit (and period) this unit belongs to. */
+  ap: { unit: number; years: string };
   /** The question the unit answers. */
   question: string;
   /** Description for search engines and link previews. */
@@ -60,6 +62,11 @@ export interface UnitContent {
     pastExamQuestionsUrl?: string;
     /** Heading over the past exam questions, such as "Vietnam on past AP exams". */
     pastExamHeading: string;
+    /**
+     * Practice in the free-response format used from May 2027: three short-answer questions
+     * (a historian's text, a primary text, a picture) and one long essay spanning more periods.
+     */
+    apExam?: ApExam;
   };
   /** A document to show on the unit page, with the question it answers. */
   featured?: { chapterId: string; question: string; intro: string };
@@ -67,4 +74,10 @@ export interface UnitContent {
   contentNote?: string;
   /** A decision game, if the unit has one. */
   simulation?: { href: string; title: string; detail: string; imageId: string; label: string };
+}
+
+/** Practice in the AP exam format used from May 2027: three short-answer questions and one long essay. */
+export interface ApExam {
+  saqs: Extract<CourseTask, { kind: 'saq' }>[];
+  leq: Extract<CourseTask, { kind: 'leq' }>;
 }

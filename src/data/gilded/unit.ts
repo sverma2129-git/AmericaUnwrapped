@@ -3,7 +3,7 @@ import { GILDED_CHAPTERS, GILDED_PARTS } from './chapters';
 import { GILDED_STUDY_DATA } from './studyData';
 import { GILDED_TIMELINE } from './timeline';
 import { STUDY_HERO, UNIT_HERO } from './heroes';
-import { DBQ_PROMPTS, PRESIDENCIES, TURNING_POINTS, WRITING_PRACTICE } from './studyGuide';
+import { DBQ_PROMPTS, PRESIDENCIES, TURNING_POINTS, WRITING_PRACTICE, AP_EXAM } from './studyGuide';
 
 export const GILDED_UNIT: UnitContent = {
   id: 'gilded',
@@ -11,6 +11,7 @@ export const GILDED_UNIT: UnitContent = {
   shortTitle: 'Gilded Age',
   from: 1865,
   to: 1900,
+  ap: { unit: 6, years: '1865–1898' },
   question: 'Who gained from the new industrial America, and who paid for it?',
   description:
     'Railroads, trusts, strikes, immigrants, cities, Jim Crow and the Populists, told through laws, speeches and the words of people of the time, with a study guide for the unit test.',
@@ -37,6 +38,7 @@ export const GILDED_UNIT: UnitContent = {
     turningPoints: TURNING_POINTS,
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
+    apExam: AP_EXAM,
     pastExamQuestions: [],
     pastExamHeading: 'The Gilded Age on past AP exams',
   },

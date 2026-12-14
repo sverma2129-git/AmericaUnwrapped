@@ -90,6 +90,20 @@ export const BUILDUP_STUDY_DATA: ChapterStudyData = {
       rationale: 'About 800 American medical students were on the island, and neighbors had asked for help.',
       citationRef: 'r3-3',
     },
+    {
+      id: 'r3-q6',
+      question: 'In the 1983 speech above, Reagan called the Soviet Union an evil empire. What did the phrase signal?',
+      quoteId: 'RG12',
+      options: [
+        'A plan to sign arms deals at once',
+        'A harder line toward the Soviets',
+        'A wish to leave NATO',
+        'A cut in military spending',
+      ],
+      correctIndex: 1,
+      rationale: 'It matched his military buildup and tough talk in his first term.',
+      citationRef: 'RG12',
+    },
   ],
   flashcards: [
     { id: 'r3-fc1', term: 'Evil empire', definition: 'Reagan’s 1983 phrase for the Soviet Union.', significance: 'A harder tone than détente.' },

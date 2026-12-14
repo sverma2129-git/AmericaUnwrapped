@@ -37,6 +37,7 @@ export default function Footer() {
             </h2>
             <ul className="mt-3 space-y-2 text-sm">
               <li><Link href="/" className={linkClass}>All units</Link></li>
+              <li><Link href="/ap" className={linkClass}>AP U.S. History units</Link></li>
               <li><Link href="/teachers" className={linkClass}>For teachers</Link></li>
               <li><Link href="/about" className={linkClass}>About Us</Link></li>
               <li><Link href="/about#image-credits" className={linkClass}>Image credits</Link></li>

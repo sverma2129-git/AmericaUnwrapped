@@ -116,6 +116,20 @@ export const HEARINGS_STUDY_DATA: ChapterStudyData = {
       rationale: 'The Senate created the committee, held public hearings, and sued for the tapes. That is Congress limiting the executive.',
       citationRef: 'w2-1',
     },
+    {
+      id: 'w2-q6',
+      question: 'The Senate’s history office describes a July 1973 discovery in the words above. Why did it matter?',
+      quoteId: 'WG07',
+      options: [
+        'It showed the burglars had recorded the Democrats',
+        'The tapes could prove or disprove the charges',
+        'It ended the hearings at once',
+        'It cleared Nixon of all the charges',
+      ],
+      correctIndex: 1,
+      rationale: 'Until then it was Dean’s word against the president’s. Tapes could settle it.',
+      citationRef: 'w2-3',
+    },
   ],
   flashcards: [
     {

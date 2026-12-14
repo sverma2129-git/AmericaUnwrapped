@@ -31,8 +31,9 @@ const chapter: ChapterFile = {
         kicker: '1850s–1860s',
         headline: 'Across the Pacific',
         body: [
-          'Chinese workers began coming in the 1850s. They mined gold, farmed and worked in factories.[^we2-1]',
-          'Many planned to earn money and go home to their families.',
+          'In the 1850s, Chinese workers began crossing the Pacific to work in California’s gold mines. They mined gold, farmed and worked in factories, especially making clothes.[^we2-1]',
+          'Most came to earn money to send home to their families. Many also had to pay back merchants who had loaned them the cost of the trip.[^we2-1] That debt left them little choice but to take whatever pay they were offered.',
+          'Some saved enough to open their own businesses.[^we2-1]',
         ],
         checkId: 'we2-q1',
       },
@@ -42,8 +43,9 @@ const chapter: ChapterFile = {
         kicker: '1860s',
         headline: 'Building the railroad',
         body: [
-          'About 12,000 Chinese workers helped build the Central Pacific line over the mountains. About 1,200 of them died.[^we2-2]',
-          'The work meant blasting tunnels and cutting ledges in hard rock.',
+          'The Central Pacific Railroad needed thousands of workers to build its line east from California over the Sierra Nevada mountains. It hired Chinese workers. Up to 12,000 worked on the line at one time.[^we2-5]',
+          'The work meant blasting tunnels through solid rock and cutting ledges into cliffs.',
+          'Many died. The company kept no count of the dead. Estimates run from about 50 to more than 1,000.[^we2-5]',
         ],
         checkId: 'we2-q2',
       },
@@ -52,7 +54,9 @@ const chapter: ChapterFile = {
         kicker: '1870s',
         headline: 'Rivals and scapegoats',
         body: [
-          'Many white workers resented the Chinese for working at low pay. California passed laws aimed at them.[^we2-1] Not everyone agreed. Mark Twain wrote of Chinese residents: “They are quiet, peaceable, tractable, free from drunkenness, and they are as industrious as the day is long.”[^WE04]',
+          'As more Chinese arrived, many white workers turned against them. Because the Chinese worked for less, white workers feared losing their jobs or seeing their pay cut.[^we2-1]',
+          'Some critics spread false stories about Chinese neighborhoods. Others argued openly that Chinese people were a lesser race.[^we2-1] California passed laws that made Chinese businesses and workers buy special licenses and kept them from becoming citizens.[^we2-1]',
+          'Not everyone agreed. Mark Twain wrote of Chinese residents: “They are quiet, peaceable, tractable, free from drunkenness, and they are as industrious as the day is long.”[^WE04] Tractable means easy to manage.',
         ],
         visual: { kind: 'quote', citationId: 'WE04' },
         checkId: 'we2-q3',
@@ -62,8 +66,9 @@ const chapter: ChapterFile = {
         kicker: '1882',
         headline: 'The Exclusion Act',
         body: [
-          'In 1882, Congress banned Chinese laborers from entering for ten years.[^we2-3] The law claimed that “the coming of Chinese laborers to this country endangers the good order of certain localities”.[^WE03]',
-          'It was the first major law to limit immigration. Congress later made the ban permanent. It lasted until 1943.[^we2-3]',
+          'Western politicians pushed Congress to stop Chinese immigration. In 1879 President Hayes vetoed one limit because it broke a treaty with China.[^we2-1]',
+          'In 1882, Congress banned Chinese laborers from entering the country for ten years.[^we2-3] The law claimed that “the coming of Chinese laborers to this country endangers the good order of certain localities”.[^WE03] The law blamed Chinese workers for trouble in western towns.',
+          'It was the first major law to shut out people because of where they came from. Congress later made the ban permanent. It lasted until 1943.[^we2-3]',
         ],
         visual: { kind: 'quote', citationId: 'WE03' },
         checkId: 'we2-q4',
@@ -74,8 +79,9 @@ const chapter: ChapterFile = {
         kicker: '1885–1886',
         headline: 'Violence and a court case',
         body: [
-          'In 1885, white miners in Rock Springs, Wyoming, killed 28 Chinese and burned their homes. No one was charged.[^we2-2]',
-          'In 1886, the Supreme Court did side with Chinese laundry owners in San Francisco. A law applied “with an evil eye and an unequal hand” broke the promise of equal protection.[^WE05][^we2-4]',
+          'Violence went on. In Rock Springs, Wyoming, the Union Pacific railroad owned the coal mines. It had hired Chinese miners for lower pay, and white miners resented it.[^we2-2]',
+          'In 1885, after a fight in a mine, a white mob attacked the town’s Chinese neighborhood. They killed 28 Chinese and burned their homes. Sixteen miners were arrested, but no one was charged.[^we2-2]',
+          'Chinese Americans also fought back in court. San Francisco officials refused laundry permits to Chinese owners while granting them to others. In 1886 the Supreme Court ruled that a law applied “with an evil eye and an unequal hand” broke the promise of equal protection.[^WE05][^we2-4]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'we2-q5',
@@ -212,7 +218,7 @@ const chapter: ChapterFile = {
   },
   whatHappened: {
     narrative: [
-      'Chinese workers mined, farmed and built railroads.[^we2-1][^we2-2]',
+      'Chinese workers mined, farmed and built railroads.[^we2-1][^we2-5]',
       'Hostility led to violence and to the Exclusion Act of 1882.[^we2-2][^we2-3]',
     ],
     keyEvents: [
@@ -251,7 +257,7 @@ const chapter: ChapterFile = {
     question: 'What pulled people west?',
     framing: 'Free land, silver and railroads drew newcomers by the thousands. Chapter 3 follows them.',
   },
-  citations: ['WE03', 'WE04', 'WE05', 'we2-1', 'we2-2', 'we2-3', 'we2-4'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['WE03', 'WE04', 'WE05', 'we2-1', 'we2-2', 'we2-3', 'we2-4', 'we2-5'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

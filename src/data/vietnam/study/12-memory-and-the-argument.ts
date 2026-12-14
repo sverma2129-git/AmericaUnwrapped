@@ -161,6 +161,19 @@ export const MEMORY_ARGUMENT_STUDY_DATA: ChapterStudyData = {
       correctIndex: 2,
       rationale: 'Bao Ninh’s novel shows the war as grief and trauma, not the heroic story the state told. Vietnamese writers like him and Duong Thu Huong have challenged the official version too.',
     },
+    {
+      id: 'c12-q9',
+      question: 'Ronald and Nancy Reagan visited the Vietnam Veterans Memorial on Veterans Day 1988, as shown here. What is cut into its black wall?',
+      imageId: 'reagan-wall-1988',
+      options: [
+        'A list of the presidents who sent troops',
+        'The names of about 58,000 Americans who died',
+        'The name of every battle in the war',
+        'The text of the Gulf of Tonkin Resolution',
+      ],
+      correctIndex: 1,
+      rationale: 'The wall lists the Americans who died in the war. It opened in 1982.',
+    },
   ],
   flashcards: [
     {

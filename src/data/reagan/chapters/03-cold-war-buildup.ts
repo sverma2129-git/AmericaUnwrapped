@@ -32,8 +32,8 @@ const chapter: ChapterFile = {
         kicker: 'March 8, 1983',
         headline: 'An evil empire',
         body: [
-          'Reagan spoke to a group of church leaders in Orlando, Florida. Some Americans wanted a freeze on building new nuclear weapons.',
-          'Reagan urged the leaders not to treat both sides as equally at fault. He warned them not “to ignore the facts of history and the aggressive impulses of an evil empire”.[^RG12]',
+          'Reagan came into office sure that the Soviet Union would end up, as he put it in 1982, on the ash heap of history. He wanted to speed that day along. Defense spending rose from $171 billion in 1981 to $229 billion in 1985, the highest since the Vietnam War. Reagan called his approach peace through strength.[^r3-4]',
+          'In March 1983 Reagan spoke to a group of church leaders in Orlando, Florida. A movement for a freeze on building new nuclear weapons was growing, and in 1982 almost a million people had rallied for it in New York’s Central Park.[^r3-4] Reagan urged the church leaders not to treat both sides as equally at fault. He warned them not “to ignore the facts of history and the aggressive impulses of an evil empire”.[^RG12]',
         ],
         visual: { kind: 'quote', citationId: 'RG12' },
         checkId: 'r3-q1',
@@ -44,9 +44,8 @@ const chapter: ChapterFile = {
         kicker: 'March 23, 1983',
         headline: 'A shield in space',
         body: [
-          'Two weeks later, Reagan spoke on television. He asked scientists to find a way to stop enemy missiles before they landed.',
-          'The goal was “to give us the means of rendering these nuclear weapons impotent and obsolete.”[^RG13]',
-          'The plan was called the Strategic Defense Initiative. Critics called it Star Wars. The Soviets disliked it. The State Department’s historians say it was something “which Soviet leaders found highly threatening”.[^RG16]',
+          'Two weeks later, Reagan spoke on television. He asked scientists to find a way to stop enemy missiles before they landed. The goal was “to give us the means of rendering these nuclear weapons impotent and obsolete.”[^RG13] Obsolete means out of date and useless.',
+          'The plan was called the Strategic Defense Initiative. Critics called it Star Wars, and even Secretary of State George Shultz privately doubted the technology existed.[^r3-4] The Soviets disliked it. The State Department’s historians say it was something “which Soviet leaders found highly threatening”.[^RG16]',
         ],
         checkId: 'r3-q2',
       },
@@ -55,7 +54,7 @@ const chapter: ChapterFile = {
         kicker: 'Fall 1983',
         headline: 'A dangerous season',
         body: [
-          'By late 1983, things were tense. The Soviets shot down a Korean passenger plane. NATO placed new missiles in Western Europe. Soviet negotiators walked out of arms talks.[^r3-1]',
+          'By late 1983 things were tense. The Soviets shot down a Korean passenger plane. After arms talks broke down, NATO placed new Pershing II missiles in Western Europe to answer Soviet missiles in the East, and Soviet negotiators walked out.[^r3-1][^r3-4]',
           'The two superpowers had almost stopped talking.[^r3-1]',
         ],
         checkId: 'r3-q3',
@@ -66,8 +65,8 @@ const chapter: ChapterFile = {
         kicker: 'October 23, 1983',
         headline: 'Beirut',
         body: [
-          'U.S. Marines were in Lebanon, a country torn by civil war. A truck bomb hit their barracks. It killed 241 American service members.[^r3-2]',
-          'Four days later, Reagan spoke to the country. “More than 200 of the sleeping men were killed in that one hideous, insane attack.”[^RG15]',
+          'In 1982 Reagan had sent U.S. Marines to Lebanon, a country torn by civil war, as peacekeepers.[^r3-4] On October 23, 1983, a truck bomb hit their barracks in Beirut. It killed 241 American service members.[^r3-2]',
+          'Four days later, Reagan spoke to the country. “More than 200 of the sleeping men were killed in that one hideous, insane attack.”[^RG15] Under pressure from Congress and the public, he pulled the Marines out of Lebanon in March 1984.[^r3-4]',
         ],
         checkId: 'r3-q4',
       },
@@ -77,8 +76,8 @@ const chapter: ChapterFile = {
         kicker: 'October 1983',
         headline: 'Grenada',
         body: [
-          'In the same week, U.S. forces invaded Grenada, a small island in the Caribbean. About 1,000 Americans were there, 800 of them medical students. Reagan said Caribbean neighbors had asked for help.[^r3-3]',
-          '“These small, peaceful nations needed our help.”[^RG14]',
+          'In the same week, U.S. forces invaded Grenada, a small island in the Caribbean, after a group with ties to Cuba seized power there. About 1,000 Americans were on the island, 800 of them medical students. Reagan said Caribbean neighbors had asked for help.[^r3-3][^r3-4] “These small, peaceful nations needed our help.”[^RG14]',
+          'The fighting was over in less than a week, and most Americans cheered. In Central America, Reagan backed anticommunist forces instead of sending troops. From 1981 to 1990 the United States gave more than $4 billion to the government of El Salvador to fight left-wing rebels.[^r3-4]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'r3-q5',
@@ -263,6 +262,7 @@ const chapter: ChapterFile = {
     CITATION_REGISTRY['r3-1'],
     CITATION_REGISTRY['r3-2'],
     CITATION_REGISTRY['r3-3'],
+    CITATION_REGISTRY['r3-4'],
   ],
 };
 

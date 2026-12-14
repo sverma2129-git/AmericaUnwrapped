@@ -60,6 +60,58 @@ describe('quiz questions', () => {
     expect(q.correctIndex).toBeGreaterThanOrEqual(0);
     expect(q.correctIndex).toBeLessThan(q.options.length);
     if (q.citationRef) expect(CITATION_REGISTRY).toHaveProperty([q.citationRef]);
+    if (q.quoteId) expect(isVerbatimQuotation(CITATION_REGISTRY[q.quoteId]), q.quoteId).toBe(true);
+    if (q.imageId) expect(IMAGE_REGISTRY[q.imageId], q.imageId).toBeDefined();
+  });
+
+  it('give every chapter at least one question built on a source', () => {
+    const missing = ALL_CHAPTERS.filter((c) => !ALL_CHAPTERS_STUDY_DATA[c.id].quiz.some((q) => q.imageId || q.quoteId));
+    expect(missing.map((c) => c.id)).toEqual([]);
+  });
+});
+
+describe('AP exam practice', () => {
+  it('names a College Board unit for every unit', () => {
+    for (const unit of UNITS) {
+      expect(unit.ap.unit, unit.id).toBeGreaterThanOrEqual(1);
+      expect(unit.ap.unit, unit.id).toBeLessThanOrEqual(9);
+    }
+  });
+
+  it('follows the May 2027 short-answer order: historian, primary source, picture', () => {
+    for (const unit of UNITS) {
+      const exam = unit.guide.apExam;
+      if (!exam) continue;
+      expect(exam.saqs.map((t) => t.source), unit.id).toEqual(['secondary', 'primary', 'visual']);
+      for (const task of exam.saqs) {
+        const ids = task.citationIds ?? (task.citationId ? [task.citationId] : []);
+        if (task.source === 'visual') {
+          expect(task.imageId && IMAGE_REGISTRY[task.imageId], `${unit.id} visual`).toBeTruthy();
+        } else {
+          expect(ids.length, `${unit.id} ${task.source}`).toBeGreaterThan(0);
+        }
+        for (const id of ids) {
+          const c = CITATION_REGISTRY[id];
+          expect(c && isVerbatimQuotation(c), `${unit.id}: ${id}`).toBe(true);
+          if (task.source === 'secondary') expect(c.sourceType, `${unit.id}: ${id}`).toBe('SCHOLARLY_SECONDARY_SOURCE');
+          if (task.source === 'primary') expect(c.sourceType, `${unit.id}: ${id}`).toBe('PRIMARY_SOURCE');
+        }
+        expect(task.parts.map((p) => p.label), unit.id).toEqual(['a', 'b', 'c']);
+      }
+      expect(exam.leq.intro, `${unit.id} long essay intro`).toBeTruthy();
+    }
+  });
+
+  it('builds document sets only from verified quotations and registered pictures', () => {
+    for (const unit of UNITS) {
+      for (const dbq of unit.guide.dbqPrompts) {
+        for (const d of dbq.documents ?? []) {
+          if (d.citationId) expect(isVerbatimQuotation(CITATION_REGISTRY[d.citationId]), `${unit.id}: ${d.citationId}`).toBe(true);
+          if (d.imageId) expect(IMAGE_REGISTRY[d.imageId], `${unit.id}: ${d.imageId}`).toBeDefined();
+          expect(Boolean(d.citationId) !== Boolean(d.imageId), `${unit.id} DBQ ${dbq.number}`).toBe(true);
+        }
+      }
+    }
   });
 });
 
@@ -106,7 +158,8 @@ describe('layered chapter stories', () => {
         }
       }
       for (const task of [...(story.tasks?.ah1 ?? []), ...(story.tasks?.apush ?? [])]) {
-        if (task.kind === 'stimulus' || task.kind === 'saq') quoted.push(task.citationId);
+        if (task.kind === 'stimulus') quoted.push(task.citationId);
+        if (task.kind === 'saq') quoted.push(...(task.citationIds ?? (task.citationId ? [task.citationId] : [])));
       }
       for (const id of quoted) {
         const citation = CITATION_REGISTRY[id];
@@ -264,6 +317,16 @@ function shortStudyText(chapterId: string): string[] {
 }
 
 describe('plain wording', () => {
+  it('keeps stock machine-made phrasing out of chapter stories (VOICE.md)', () => {
+    const stock = [/\bin plain words\b/i, /\bin other words\b/i, /\bhere is why\b/i, /\bwhy (this|it) matter(s|ed)\b/i, /\bwhat happened next\b/i, /\bkeep this (speech |in )?in mind\b/i];
+    const hits: string[] = [];
+    for (const chapter of ALL_CHAPTERS) {
+      const beats = (chapter as { story?: { beats?: { body: string[] }[] } }).story?.beats ?? [];
+      for (const beat of beats) for (const para of beat.body) for (const re of stock) if (re.test(para)) hits.push(`${chapter.id}: ${para.slice(0, 70)}`);
+    }
+    expect(hits).toEqual([]);
+  });
+
   it('keeps jargon out of chapter titles, summaries and study text', () => {
     for (const chapter of ALL_CHAPTERS) {
       const texts = [

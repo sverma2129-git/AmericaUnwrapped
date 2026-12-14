@@ -8,13 +8,14 @@ import { imageSrc } from '@/components/common/Figure';
 import ContentsGrid from '@/components/vietnam/ContentsGrid';
 import { IMAGE_REGISTRY } from '@/data/site/images';
 import { chapterHref, getChapter, studyGuideHref, unitParts } from '@/data/units';
-import { socialMeta } from '@/lib/social';
+import { canonical, socialMeta } from '@/lib/social';
 
 export function unitMetadata(unit: UnitContent): Metadata {
   return {
     title: { absolute: `${unit.title} for high school students | America Unwrapped` },
     description: unit.description,
     ...socialMeta(`${unit.title}, ${unit.from}–${unit.to}`, unit.description, unit.card),
+    ...canonical(`/${unit.id}`),
   };
 }
 
@@ -78,7 +79,10 @@ export default function UnitPage({ unit }: { unit: UnitContent }) {
         <div className="absolute inset-x-0 bottom-0">
           <div className="hero-rise mx-auto max-w-6xl px-4 pb-8 sm:px-6 sm:pb-10 lg:px-8">
             <p className="mb-3 text-base font-semibold text-white">
-              {unit.title}, {unit.from}–{unit.to}
+              {unit.title}, {unit.from}–{unit.to}{' '}
+              <Link href="/ap" className="font-normal underline decoration-white/60 underline-offset-4 hover:decoration-white">
+                (AP U.S. History Unit {unit.ap.unit})
+              </Link>
             </p>
             {/* color is set inline because the base heading style is navy */}
             <h1

@@ -31,8 +31,8 @@ const chapter: ChapterFile = {
         kicker: 'June 19, 1865',
         headline: 'The news reaches Texas',
         body: [
-          'In June 1865, a Union general arrived in Texas with an order. It said that “all slaves are free. This involves an absolute equality of personal rights and rights of property between former masters and slaves”.[^RC01]',
-          'The same order told freed people to stay where they were and work for wages.[^rc1-1] Americans now mark June 19 as Juneteenth. In December, the 13th Amendment ended slavery across the country.[^rc1-3]',
+          'The war left much of the South in ruins, and news of freedom traveled slowly. In June 1865 a Union general arrived in Texas with an order. It said that “all slaves are free. This involves an absolute equality of personal rights and rights of property between former masters and slaves”.[^RC01][^rc1-5]',
+          'The same order told freed people to stay where they were and work for wages.[^rc1-1] Americans now mark June 19 as Juneteenth. In December 1865 the 13th Amendment ended slavery everywhere in the country.[^rc1-3]',
         ],
         visual: { kind: 'quote', citationId: 'RC01' },
         checkId: 'rc1-q1',
@@ -42,8 +42,8 @@ const chapter: ChapterFile = {
         kicker: '1865',
         headline: 'Family and pay',
         body: [
-          'Slavery had split many families apart. After the war, people traveled to find them, and many made their marriages legal.[^rc1-2]',
-          'Jourdon Anderson had moved to Ohio. His old owner asked him to come back. Anderson answered with a test: “we have concluded to test your sincerity by asking you to send us our wages for the time we served you.”[^RC02]',
+          'Slavery had torn families apart through sales. After the war, freed people left plantations to search for husbands, wives, parents and children. Some placed newspaper ads looking for lost relatives, and those ads kept appearing for decades. Many couples held weddings to make their marriages legal. Some people chose new last names, such as Freeman or Lincoln.[^rc1-2][^rc1-5]',
+          'Freedom also meant being paid. Jourdon Anderson had moved to Ohio, and his former owner wrote asking him to come back to work. Anderson answered with a test: “we have concluded to test your sincerity by asking you to send us our wages for the time we served you.”[^RC02]',
         ],
         checkId: 'rc1-q2',
       },
@@ -53,8 +53,8 @@ const chapter: ChapterFile = {
         kicker: '1865–1866',
         headline: 'Going to school',
         body: [
-          'In most of the South, it had been hard or illegal for enslaved people to learn to read. Now teachers and churches opened schools. People of every age came to learn.[^rc1-4]',
-          'Anderson wrote that “the great desire of my life now is to give my children an education”.[^RC03]',
+          'In most of the South it had been hard or illegal for enslaved people to learn to read. Now teachers and churches opened schools, and people of every age came. A single classroom might hold more than fifty students, from three-year-olds to people of eighty.[^rc1-4][^rc1-5]',
+          'Booker T. Washington later called it a whole race trying to go to school.[^rc1-5] Jourdon Anderson wrote that “the great desire of my life now is to give my children an education”.[^RC03] Black churches often doubled as schoolhouses, and many of the first Black political leaders were ministers.[^rc1-5]',
         ],
         checkId: 'rc1-q3',
       },
@@ -65,7 +65,7 @@ const chapter: ChapterFile = {
         headline: 'The Freedmen’s Bureau',
         body: [
           'Congress set up the Freedmen’s Bureau to help people move from slavery to freedom. It handed out food, ran hospitals and helped start schools.[^rc1-2]',
-          'It also watched over work contracts between planters and freed people.[^rc1-2] The Bureau was small, and the job was huge.',
+          'It also oversaw work contracts between planters and freed people. Its agents sometimes pressured freed people to sign contracts with their former owners, but the Bureau also ran courts where workers could complain about abuse or unpaid wages.[^rc1-2][^rc1-5] It was small, and its job was huge.',
         ],
         checkId: 'rc1-q4',
       },
@@ -74,8 +74,8 @@ const chapter: ChapterFile = {
         kicker: 'January 1865',
         headline: 'Forty acres',
         body: [
-          'Many freed people believed land was the key to real freedom. In January 1865, General Sherman set aside coastal land for them. His order said “each family shall have a plot of not more than (40) forty acres of tillable ground”.[^RC04] Tillable means fit for farming.',
-          'The promise did not last. Chapter 5 shows what happened to the land.',
+          'Many freed people believed land was the key to real freedom. In January 1865 General Sherman set aside coastal land in Georgia and South Carolina for them. His order said “each family shall have a plot of not more than (40) forty acres of tillable ground”.[^RC04] Tillable means fit for farming.',
+          'Sherman did not have the legal power to give the land away, and the promise did not last.[^rc1-5] Chapter 5 shows what happened to the land.',
         ],
         visual: { kind: 'consequence' },
         checkId: 'rc1-q5',
@@ -200,7 +200,7 @@ const chapter: ChapterFile = {
     question: 'Who would set the terms of peace?',
     framing: 'Lincoln was dead, and the new president had his own plan. Chapter 2 turns to Andrew Johnson and the Black Codes.',
   },
-  citations: ['RC01', 'RC02', 'RC03', 'RC04', 'rc1-1', 'rc1-2', 'rc1-3', 'rc1-4'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['RC01', 'RC02', 'RC03', 'RC04', 'rc1-1', 'rc1-2', 'rc1-3', 'rc1-4', 'rc1-5'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

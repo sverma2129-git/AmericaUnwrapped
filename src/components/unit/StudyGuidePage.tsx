@@ -16,7 +16,8 @@ import PracticeQuiz from '@/components/study/guide/PracticeQuiz';
 import DbqOutlines from '@/components/study/guide/DbqOutlines';
 import WritingPractice from '@/components/study/guide/WritingPractice';
 import Glossary from '@/components/study/guide/Glossary';
-import { socialMeta } from '@/lib/social';
+import { canonical, socialMeta } from '@/lib/social';
+import { LeqTask, SaqTask } from '@/components/vietnam/layered/CourseTasks';
 import PhotoHero from '@/components/common/PhotoHero';
 
 export function studyGuideMetadata(unit: UnitContent): Metadata {
@@ -31,14 +32,16 @@ export function studyGuideMetadata(unit: UnitContent): Metadata {
       `A ${questions}-question practice quiz with explanations, flashcards, the turning points and writing practice for the ${unit.shortTitle} unit test. Free, no account.`,
       unit.guide.card,
     ),
+    ...canonical(`/${unit.id}/study-guide`),
   };
 }
 
-const SECTIONS = [
+const sectionsFor = (unit: UnitContent) => [
   { id: 'presidents', label: 'Presidents' },
   { id: 'turning-points', label: 'Turning points' },
   { id: 'flashcards', label: 'Flashcards' },
   { id: 'quiz', label: 'Practice quiz' },
+  ...(unit.guide.apExam ? [{ id: 'ap-exam', label: 'AP exam practice' }] : []),
   { id: 'essays', label: 'Writing' },
   { id: 'glossary', label: 'Glossary' },
 ];
@@ -64,7 +67,7 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
     const c = getChapter(unit, id);
     return c && { href: chapterHref(c), number: c.number, title: c.title };
   };
-  const sourceBased = quizItems.filter((i) => i.question.imageId).length;
+  const sourceBased = quizItems.filter((i) => i.question.imageId || i.question.quoteId).length;
 
   const counts = {
     chapters: unit.chapters.length,
@@ -95,6 +98,12 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
               </li>
             </ol>
           </nav>
+          <p className="mt-3 text-sm text-ink-muted">
+            For AP classes, this is part of AP U.S. History Unit {unit.ap.unit} ({unit.ap.years}).{' '}
+            <Link href="/ap" className="underline decoration-rule-strong underline-offset-4 hover:text-brand hover:decoration-brand">
+              See how our units match the AP units
+            </Link>
+          </p>
 
           <div className="mt-6 grid gap-10 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-14">
             <div>
@@ -131,7 +140,7 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
           </div>
         </header>
 
-        <SectionBar sections={SECTIONS} />
+        <SectionBar sections={sectionsFor(unit)} />
 
         {/* Understand */}
         <section id="presidents" aria-labelledby="presidents-title" className="pt-14 sm:pt-20">
@@ -163,7 +172,7 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
         <section id="quiz" aria-labelledby="quiz-title" className="pt-16 sm:pt-24">
           <div className="-mx-4 sm:mx-0 bg-parchment px-4 py-10 sm:rounded-sm sm:px-10 sm:py-12">
             <SectionHeader id="quiz" title="Practice quiz">
-              {counts.questions} questions. {sourceBased} start with a photo or document, like the AP exam.
+              {counts.questions} questions. {sourceBased} start with a picture or a quotation, like the AP exam.
             </SectionHeader>
             <CopyLinkButton anchor="quiz" label="Copy link to the quiz" className="mt-4" />
             <div className="mt-8">
@@ -171,6 +180,22 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
             </div>
           </div>
         </section>
+
+        {guide.apExam && (
+          <section id="ap-exam" aria-labelledby="ap-exam-title" className="pt-16 sm:pt-24">
+            <SectionHeader id="ap-exam" title="AP exam practice">
+              The free-response section changed for the May 2027 exam. Each short-answer question now starts with a
+              source: a historian&rsquo;s argument, then a primary source, then a picture or map. The long essay covers
+              about half the course. These follow that format.
+            </SectionHeader>
+            <div className="mt-10 space-y-14">
+              {guide.apExam.saqs.map((task, i) => (
+                <SaqTask key={i} task={task} />
+              ))}
+              <LeqTask task={guide.apExam.leq} wide />
+            </div>
+          </section>
+        )}
 
         <section id="essays" aria-labelledby="essays-title" className="pt-16 sm:pt-24">
           <SectionHeader id="essays" title="Writing practice" />

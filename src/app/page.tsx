@@ -1,9 +1,9 @@
 import React from 'react';
 import Link from 'next/link';
-import { imageSrc } from '@/components/common/Figure';
+import { thumbSrc } from '@/components/common/Figure';
 import { IMAGE_REGISTRY } from '@/data/site/images';
 import { SITE_SPAN, UNITS, chapterCount, chapterHref, studyGuideHref, unitHref } from '@/data/units';
-import { socialMeta } from '@/lib/social';
+import { canonical, jsonLd, siteUrl, socialMeta } from '@/lib/social';
 
 export const metadata = {
   title: { absolute: 'America Unwrapped: U.S. history for high school students' },
@@ -13,6 +13,7 @@ export const metadata = {
     'Free U.S. history units for high school students, built from the records of the time, each with a study guide.',
     'home',
   ),
+  ...canonical('/'),
 };
 
 const textLink = 'font-medium text-brand underline decoration-brand-rule underline-offset-4 hover:decoration-brand';
@@ -49,6 +50,18 @@ function labelGroups() {
 export default function HomePage() {
   return (
     <div className="mx-auto max-w-6xl px-4 pb-24 pt-14 sm:px-6 sm:pt-20 lg:px-8">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: jsonLd({
+            '@type': 'WebSite',
+            name: 'America Unwrapped',
+            url: siteUrl('/'),
+            description: metadata.description,
+            inLanguage: 'en-US',
+          }),
+        }}
+      />
       <header>
         <h1 className="font-display max-w-[18ch] text-hero text-navy">U.S. history for high school students</h1>
       </header>
@@ -92,7 +105,7 @@ export default function HomePage() {
             return (
               <p
                 key={g.from}
-                className={`absolute bottom-full whitespace-nowrap text-sm font-semibold text-brand ${index % 2 ? 'mb-1 sm:-mb-4' : '-mb-4'} ${nearEnd ? '' : '-translate-x-1/2'}`}
+                className={`absolute bottom-full hidden whitespace-nowrap text-sm font-semibold text-brand sm:block ${index % 2 ? 'mb-1 xl:-mb-4' : '-mb-4'} ${nearEnd ? '' : '-translate-x-1/2'}`}
                 style={nearEnd ? { right: `${100 - at(g.to)}%` } : { left: `${middle}%` }}
               >
                 {g.units.map((u, i) => (
@@ -107,6 +120,24 @@ export default function HomePage() {
             );
           })}
         </div>
+        {/* On a phone the names do not fit above the bars, so they are listed below. */}
+        <ul className="mt-6 space-y-2 text-sm sm:hidden">
+          {labelGroups().map((g) => (
+            <li key={g.from}>
+              <span className="tabular-nums text-ink-soft">
+                {g.from}–{g.to}:{' '}
+              </span>
+              {g.units.map((u, i) => (
+                <React.Fragment key={u.id}>
+                  {i > 0 && ', '}
+                  <Link href={unitHref(u.id)} className="font-semibold text-brand hover:underline">
+                    {u.shortTitle}
+                  </Link>
+                </React.Fragment>
+              ))}
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section aria-labelledby="units-title" className="mt-14 border-t-2 border-ink pt-5">
@@ -114,14 +145,23 @@ export default function HomePage() {
           Units
         </h2>
         <ul className="mt-8 space-y-16">
-          {UNITS.map((u) => {
+          {UNITS.map((u, unitIndex) => {
             const photo = IMAGE_REGISTRY[u.photo.imageId];
             return (
               <li key={u.id} className="grid gap-x-12 gap-y-6 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:items-center">
                 <figure>
                   <Link href={unitHref(u.id)} className="zoom-photo block overflow-hidden rounded-sm" tabIndex={-1} aria-hidden="true">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={imageSrc(photo)} alt="" className="aspect-[16/10] w-full object-cover" style={{ objectPosition: u.photo.focus }} />
+                    <img
+                      src={thumbSrc(photo.file, 'md')}
+                      width={photo.width}
+                      height={photo.height}
+                      loading={unitIndex === 0 ? 'eager' : 'lazy'}
+                      decoding="async"
+                      alt=""
+                      className="aspect-[16/10] w-full object-cover"
+                      style={{ objectPosition: u.photo.focus }}
+                    />
                   </Link>
                   <figcaption className="mt-2 text-sm text-ink-muted">
                     {photo.caption} Photo: {photo.creator}, {photo.date}.{' '}

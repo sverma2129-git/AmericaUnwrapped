@@ -85,6 +85,20 @@ export const REAGANOMICS_STUDY_DATA: ChapterStudyData = {
       rationale: 'The deficit was 6.0 percent of the economy in 1983.',
       citationRef: 'r2-2',
     },
+    {
+      id: 'r2-q6',
+      question: 'The passage above describes which 1986 law?',
+      quoteId: 'RG10',
+      options: [
+        'The Economic Recovery Tax Act',
+        'The Tax Reform Act',
+        'The Gramm-Rudman Act',
+        'The Social Security Act',
+      ],
+      correctIndex: 1,
+      rationale: 'The 1981 law cut the top rate from 70 to 50 percent. The 1986 law cut it to 28.',
+      citationRef: 'RG10',
+    },
   ],
   flashcards: [
     { id: 'r2-fc1', term: 'Recession of 1981–82', definition: 'A deep downturn that began in mid-1981.', significance: 'Unemployment reached nearly 11 percent.' },

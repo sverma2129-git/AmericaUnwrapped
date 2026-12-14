@@ -85,6 +85,20 @@ export const GORBACHEV_STUDY_DATA: ChapterStudyData = {
       rationale: 'The history credits Gorbachev with the first move and Reagan with readiness.',
       citationRef: 'RG43',
     },
+    {
+      id: 'r6-q6',
+      question: 'According to the State Department historians above, who made the first moves toward ending the arms race?',
+      quoteId: 'RG43',
+      options: [
+        'Reagan alone, through military pressure',
+        'Congress, by cutting defense spending',
+        'The United Nations, by ordering talks',
+        'Gorbachev, though Reagan was ready to talk',
+      ],
+      correctIndex: 3,
+      rationale: 'Both leaders mattered, but Gorbachev took the initiative.',
+      citationRef: 'RG43',
+    },
   ],
   flashcards: [
     { id: 'r6-fc1', term: 'Mikhail Gorbachev', imageId: 'reagan-gorbachev-geneva-1985', definition: 'Soviet leader from 1985.', significance: 'Reformer and negotiator.' },
