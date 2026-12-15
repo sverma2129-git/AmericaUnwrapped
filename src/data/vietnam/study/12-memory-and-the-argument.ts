@@ -85,20 +85,6 @@ export const MEMORY_ARGUMENT_STUDY_DATA: ChapterStudyData = {
       citationRef: 'c12-2',
     },
     {
-      id: 'c12-q3',
-      question:
-        'What did the Vietnam Syndrome mean for U.S. foreign policy in the late 1970s and 1980s?',
-      options: [
-        'A push to expand U.S. bases across Southeast Asia to prevent new dominoes',
-        'Reluctance to commit U.S. troops to long, uncertain wars overseas',
-        'Renewed support for a peacetime draft to rebuild American combat power',
-        'A belief that air power alone could win any future war without ground troops',
-      ],
-      correctIndex: 1,
-      rationale:
-        'The Vietnam Syndrome is the deep reluctance that kept Americans wary of foreign wars for two decades. After the 1991 Gulf War, President George H.W. Bush declared that the country had finally put the Vietnam Syndrome behind it.',
-    },
-    {
       id: 'c12-q4',
       question: 'According to the Revisionist school, why did South Vietnam fall in 1975?',
       options: [

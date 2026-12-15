@@ -45,7 +45,7 @@ export const CATTLE_STUDY_DATA: ChapterStudyData = {
     ],
   },
   quiz: [
-    { id: 'we4-q1', question: 'Why did cattle drives begin after the Civil War?', options: ['Texas banned cattle ranching after the war', 'A Texas steer sold for far more in Northern markets', 'The army needed beef for its forts in Mexico', 'Railroads paid ranchers to move their herds out of Texas'], correctIndex: 1, rationale: 'A steer worth under $10 in Texas sold for $86 in Massachusetts.', citationRef: 'we4-1' },
+    { id: 'we4-q1', question: 'Why did cattle drives begin after the Civil War?', options: ['Texas banned cattle ranching after the war', 'A Texas steer sold for far more in Eastern markets', 'The army needed beef for its forts in Mexico', 'Railroads paid ranchers to move their herds out of Texas'], correctIndex: 1, rationale: 'A steer worth under $10 in Texas sold for $86 in Massachusetts.', citationRef: 'we4-1' },
     { id: 'we4-q2', question: 'Where did the Chisholm Trail lead?', options: ['Abilene, Kansas', 'Dodge City, Kansas', 'Omaha, Nebraska', 'Denver, Colorado'], correctIndex: 0, rationale: 'Cattle were loaded on trains at Abilene. Dodge City was the end of a later trail.', citationRef: 'we4-2' },
     { id: 'we4-q3', question: 'About what share of cowboys was Black?', options: ['About one in fifty', 'About one in two', 'Almost none', 'About one in four'], correctIndex: 3, rationale: 'Historians estimate one in four.', citationRef: 'we4-3' },
     { id: 'we4-q4', question: 'What did Joseph Glidden patent in 1874?', options: ['The steel plow', 'The windmill pump', 'Barbed wire', 'The refrigerated railcar'], correctIndex: 2, rationale: 'Fences ended the open range and the long drives.', citationRef: 'we4-4' },

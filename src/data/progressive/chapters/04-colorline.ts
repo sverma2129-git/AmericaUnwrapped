@@ -47,7 +47,6 @@ const chapter: ChapterFile = {
           'In fact, the laws kept white Democrats in power.[^pe4-1] They also fit a wider system called Jim Crow. In 1896, in Plessy v. Ferguson, the Supreme Court allowed segregation if the facilities were separate but equal. In practice they almost never were equal.[^pe4-6]',
           'So Black Americans faced a hard question. How could they move forward when they could not vote and the law kept them apart?',
         ],
-        checkId: 'pe4-q2',
       },
       {
         id: 'washington',
@@ -59,7 +58,7 @@ const chapter: ChapterFile = {
           'He believed that skills and hard work would bring Black Americans money, independence and respect, even under Jim Crow. In an 1895 speech in Atlanta, he urged them to improve their lives within segregation for now.[^pe4-6]',
           'Rich white donors such as Andrew Carnegie gave money to Tuskegee.[^pe4-6] Many praised Washington as a leader. Critics said he accepted segregation.[^pe4-2]',
         ],
-        checkId: 'pe4-q3',
+        checkId: 'pe4-q2',
       },
       {
         id: 'dubois',
@@ -72,7 +71,7 @@ const chapter: ChapterFile = {
           'Du Bois said Black Americans should make no compromises and demand equal rights now.[^pe4-6] In 1905 he and other leaders formed the Niagara Movement. It declared: “Persistent manly agitation is the way to liberty.”[^PE09] The members meant that steady, open protest would win their rights.',
         ],
         visual: { kind: 'quote', citationId: 'PE08' },
-        checkId: 'pe4-q4',
+        checkId: 'pe4-q3',
       },
       {
         id: 'naacp',
@@ -85,7 +84,7 @@ const chapter: ChapterFile = {
           'The NAACP fought in the courts. In 1915 the Supreme Court struck down grandfather clauses.[^pe4-5] It was a first step in a long legal fight against Jim Crow.',
         ],
         visual: { kind: 'consequence' },
-        checkId: 'pe4-q5',
+        checkId: 'pe4-q4',
       },
     ],
     debate: {

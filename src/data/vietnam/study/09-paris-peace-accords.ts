@@ -87,21 +87,6 @@ export const PARIS_ACCORDS_STUDY_DATA: ChapterStudyData = {
       citationRef: 'c9-2',
     },
     {
-      id: 'c9-q3',
-      question:
-        'What made it impossible for Nixon to keep his promise to defend South Vietnam?',
-      options: [
-        'A Senate vote recognizing North Vietnam as the only Vietnamese government',
-        'A Supreme Court ruling that the Vietnam War was unconstitutional',
-        'The Senate’s refusal to confirm Henry Kissinger as secretary of state',
-        'Congress’s Case-Church Amendment and the Watergate scandal',
-      ],
-      correctIndex: 3,
-      rationale:
-        'In June 1973, Congress passed the Case-Church Amendment, which barred all military action in Indochina. At the same time, the Watergate scandal weakened Nixon until he resigned in August 1974. President Gerald Ford had no legal power to send air support.',
-      citationRef: 'c10-1',
-    },
-    {
       id: 'c9-q4',
       question: 'Who held secret talks with Henry Kissinger outside Paris starting in 1970?',
       options: [

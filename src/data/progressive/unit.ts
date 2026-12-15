@@ -20,6 +20,7 @@ export const PROGRESSIVE_UNIT: UnitContent = {
   chapters: PROGRESSIVE_CHAPTERS,
   parts: PROGRESSIVE_PARTS,
   study: PROGRESSIVE_STUDY_DATA,
+  testReview: true,
   timeline: PROGRESSIVE_TIMELINE,
   guide: {
     card: 'progressive-study-guide',

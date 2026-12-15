@@ -45,6 +45,8 @@ export interface UnitContent {
   parts: PartDef[];
   /** Study data for each chapter, by chapter id. */
   study: Record<string, ChapterStudyData>;
+  /** True when the unit has a one-page test review at /<id>/test-review. */
+  testReview?: boolean;
   timeline: TimelineEventItem[];
   guide: {
     card: string;

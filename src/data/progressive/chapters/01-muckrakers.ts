@@ -38,7 +38,7 @@ const chapter: ChapterFile = {
           'Lincoln Steffens wrote about crooked city governments. He wrote: “The misgovernment of the American people is misgovernment by the American people.”[^PE01] He meant that voters who let corruption happen shared the blame.',
         ],
         visual: { kind: 'quote', citationId: 'PE01' },
-        checkId: 'pe1-q1',
+        checkId: 'pe1-q2',
       },
       {
         id: 'tarbell',
@@ -61,7 +61,7 @@ const chapter: ChapterFile = {
           'But he also warned them not to go too far.[^PE03] The name stuck anyway.',
         ],
         visual: { kind: 'quote', citationId: 'PE03' },
-        checkId: 'pe1-q2',
+        checkId: 'pe1-q1',
       },
       {
         id: 'gospel',
@@ -72,7 +72,7 @@ const chapter: ChapterFile = {
           'They preached the social gospel: Christians must save society, not only souls.[^pe1-2] That meant helping the poor and challenging unfair rules in business and government.[^pe1-7]',
           'Walter Rauschenbusch preached the social gospel after serving a church in New York’s poor Hell’s Kitchen neighborhood. Charles Sheldon’s best-selling 1896 novel In His Steps asked readers to act as Jesus would.[^pe1-2]',
         ],
-        checkId: 'pe1-q3',
+        checkId: 'pe1-q4',
       },
       {
         id: 'hull',
@@ -85,7 +85,7 @@ const chapter: ChapterFile = {
           'Addams said “the dependence of classes on each other is reciprocal”.[^PE02] She meant rich and poor needed each other. Hull House workers such as Florence Kelley also pushed for laws to limit the hours women and children could be made to work.[^pe1-3]',
         ],
         visual: { kind: 'quote', citationId: 'PE02' },
-        checkId: 'pe1-q4',
+        checkId: 'pe1-q3',
       },
       {
         id: 'children',

@@ -57,7 +57,7 @@ const chapter: ChapterFile = {
           'The welcome did not last. In 1921 and 1924 Congress set quotas, limits on how many people could come from each country, and immigration dropped sharply.[^ga4-3]',
         ],
         visual: { kind: 'quote', citationId: 'GA05' },
-        checkId: 'ga4-q3',
+        checkId: 'ga4-q5',
       },
       {
         id: 'ellis',
@@ -68,7 +68,7 @@ const chapter: ChapterFile = {
           'Most European immigrants landed in New York. In 1892 the federal government opened an immigration station on Ellis Island in the harbor, where officials examined each newcomer before letting anyone in. Before a ship sailed, the steamship company had to list every passenger and answer questions about each one. People with contagious diseases could be held in hospital wards on the island.[^ga4-3]',
           'The first person processed was Annie Moore, from Ireland. More than 400,000 people passed through in the first year, and in the busiest year, 1907, 1.2 million did.[^ga4-3]',
         ],
-        checkId: 'ga4-q4',
+        checkId: 'ga4-q3',
       },
       {
         id: 'neighborhoods',
@@ -80,7 +80,7 @@ const chapter: ChapterFile = {
           'Then they wrote home and urged relatives to follow, a pattern called chain migration.[^ga4-5] Historians say immigrants both blended into American life and held on to their old ways. Many of their neighborhoods were also crowded slums, as the next chapter shows.[^ga4-5]',
         ],
         visual: { kind: 'consequence' },
-        checkId: 'ga4-q5',
+        checkId: 'ga4-q4',
       },
     ],
     debate: {

@@ -59,7 +59,7 @@ const chapter: ChapterFile = {
           'He also wanted direct primaries, so voters could choose candidates, and taxes that took a bigger share of large incomes and inheritances.[^pe6-7]',
         ],
         visual: { kind: 'quote', citationId: 'PE12' },
-        checkId: 'pe6-q3',
+        checkId: 'pe6-q6',
       },
       {
         id: 'bullmoose',
@@ -71,10 +71,11 @@ const chapter: ChapterFile = {
           'But Taft’s supporters ran the party’s national committee. It decided which delegates could vote at the convention, and it seated mostly Taft delegates. Taft won the nomination.[^pe6-7]',
           'Roosevelt led his followers out and formed the Progressive Party. He said he felt as strong as a bull moose, so people called it the Bull Moose Party. Reformers rallied to him, and Jane Addams of Hull House spoke for his nomination.[^pe6-3][^pe6-4]',
         ],
-        checkId: 'pe6-q4',
+        checkId: 'pe6-q3',
       },
       {
         id: 'newfreedom',
+        checkId: 'pe6-q7',
         kicker: '1912',
         headline: 'Wilson’s New Freedom',
         body: [
@@ -94,7 +95,7 @@ const chapter: ChapterFile = {
           'Wilson, Roosevelt and Debs together won about three of every four votes, and each promised big changes. Wilson now had his chance to put the New Freedom into practice.',
         ],
         visual: { kind: 'consequence' },
-        checkId: 'pe6-q5',
+        checkId: 'pe6-q4',
       },
     ],
     debate: {

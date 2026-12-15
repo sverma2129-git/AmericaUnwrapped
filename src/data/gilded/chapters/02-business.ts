@@ -68,7 +68,6 @@ const chapter: ChapterFile = {
           'The law had a weakness. Congress never defined its key words, such as trust and monopoly, so judges would decide what it meant.[^ga2-7]',
         ],
         visual: { kind: 'quote', citationId: 'GA03' },
-        checkId: 'ga2-q4',
       },
       {
         id: 'knight',
@@ -79,7 +78,7 @@ const chapter: ChapterFile = {
           'The ruling seemed to end federal action against trusts for years, and a wave of mergers followed.[^ga2-7][^ga2-6] In 1901 the banker J. P. Morgan combined eight steel companies into U.S. Steel, the first company worth a billion dollars.[^ga2-1]',
         ],
         visual: { kind: 'consequence' },
-        checkId: 'ga2-q5',
+        checkId: 'ga2-q4',
       },
     ],
     debate: {

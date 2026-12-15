@@ -65,7 +65,6 @@ const chapter: ChapterFile = {
           'Railroads changed even what Americans ate. From 1866 to 1886, ranchers drove about a million cattle a year from Texas to railroad towns in Kansas. Trains carried them to Chicago’s giant meatpacking plants, and refrigerated rail cars carried the beef to butcher shops across the country.[^ga1-4]',
           'A family in Boston could now eat beef from a steer raised on the Plains and packed in Chicago. In meatpacking, as in steel and oil, a few giant companies took over work that many small ones used to do.[^ga1-4]',
         ],
-        checkId: 'ga1-q4',
       },
       {
         id: 'gilded',

@@ -57,7 +57,7 @@ const chapter: ChapterFile = {
           'Critics later called the speech the Atlanta Compromise, because it seemed to accept segregation. Historians still argue about whether it was a smart choice or a surrender.[^ga6-6]',
         ],
         visual: { kind: 'quote', citationId: 'GA08' },
-        checkId: 'ga6-q3',
+        checkId: 'ga6-q5',
       },
       {
         id: 'plessy',
@@ -69,7 +69,7 @@ const chapter: ChapterFile = {
           'In 1896 the Supreme Court ruled against him, saying separate cars did not mark Black Americans as inferior.[^ga6-4][^ga6-8] Only Justice John Harlan disagreed: “Our constitution is color-blind, and neither knows nor tolerates classes among citizens.”[^GA09] Segregation laws stood until the 1950s and 1960s.[^ga6-8]',
         ],
         visual: { kind: 'quote', citationId: 'GA09' },
-        checkId: 'ga6-q4',
+        checkId: 'ga6-q3',
       },
       {
         id: 'wilmington',
@@ -80,7 +80,6 @@ const chapter: ChapterFile = {
           'By 1900 segregation, lost voting rights and violence had shut most Black Southerners out of power. White Southerners also built monuments to the Confederacy and taught a story called the Lost Cause, which claimed the war had not been about slavery.[^ga6-7]',
         ],
         visual: { kind: 'consequence' },
-        checkId: 'ga6-q5',
       },
     ],
     debate: {

@@ -66,7 +66,7 @@ const chapter: ChapterFile = {
         body: [
           'In 1893 a financial panic set off a deep depression. More than 600 banks and 16,000 businesses failed that year, and unemployment may have reached 20 percent.[^ga7-5] Hard times made the Populists look right to many voters, and in 1894 they elected six senators and seven members of the House.[^ga7-8] The depression also put the money question at the center of the next election.[^ga7-6]',
         ],
-        checkId: 'ga7-q4',
+        checkId: 'ga7-q6',
       },
       {
         id: 'bryan',
@@ -78,7 +78,7 @@ const chapter: ChapterFile = {
           'In 1896 the Democrats chose William Jennings Bryan, a young Nebraska congressman and a powerful speaker, who wanted free silver.[^ga7-6] He ended his speech at the party convention: “You shall not crucify mankind upon a cross of gold.”[^GA12] The crowd went wild.[^ga7-6] The Populists backed him too, but Republicans outspent him about five to one, and William McKinley won. In 1900 Congress put the country firmly on the gold standard.[^ga7-6] The Populist Party faded, but many of its ideas, such as the income tax and the direct election of senators, later became law.[^ga7-8]',
         ],
         visual: { kind: 'consequence' },
-        checkId: 'ga7-q5',
+        checkId: 'ga7-q4',
       },
     ],
     debate: {

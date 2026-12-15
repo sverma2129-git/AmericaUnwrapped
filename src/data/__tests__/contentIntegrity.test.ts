@@ -187,6 +187,35 @@ describe('layered chapter stories', () => {
       }
     }
   });
+
+  // A check question must not get ahead of the story. Every name and year in its answer has to
+  // appear in the beats a student has read by then: this beat and the ones before it.
+  it('only ask about what the story has already told', () => {
+    const norm = (s: string) => s.toLowerCase().replace(/[’‘]/g, "'");
+    const shown = (beat: object) => {
+      const ids = JSON.stringify(beat).match(/"(?:citationId|imageId)":"[^"]+"/g) ?? [];
+      const extra = ids.map((m) => {
+        const id = m.split(':')[1].slice(1, -1);
+        return `${CITATION_REGISTRY[id]?.exactQuotation ?? ''} ${IMAGE_REGISTRY[id]?.caption ?? ''}`;
+      });
+      return `${JSON.stringify(beat)} ${extra.join(' ')}`;
+    };
+    const early: string[] = [];
+    for (const chapter of layered) {
+      const quiz = ALL_CHAPTERS_STUDY_DATA[chapter.id].quiz;
+      let read = '';
+      for (const beat of chapter.story!.beats) {
+        read += norm(shown(beat));
+        const q = quiz.find((x) => x.id === beat.checkId);
+        if (!q) continue;
+        const answer = q.options[q.correctIndex];
+        const names = (answer.match(/(?<=\s)[A-Z][A-Za-z’'.-]+|\b1[5-9]\d\d\b/g) ?? []).map((w) => norm(w).replace(/[’'.]s?$/, '').replace(/s$/, ''));
+        const missing = names.filter((w) => !read.includes(w));
+        if (missing.length) early.push(`${chapter.id}/${beat.id} asks ${q.id} before teaching ${missing.join(', ')}: ${answer}`);
+      }
+    }
+    expect(early).toEqual([]);
+  });
 });
 
 describe('landmark quotes', () => {

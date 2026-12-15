@@ -35,7 +35,6 @@ const chapter: ChapterFile = {
           'Most came to earn money to send home to their families. Many also had to pay back merchants who had loaned them the cost of the trip.[^we2-1] That debt left them little choice but to take whatever pay they were offered.',
           'Some saved enough to open their own businesses.[^we2-1]',
         ],
-        checkId: 'we2-q1',
       },
       {
         id: 'rails',
@@ -47,7 +46,7 @@ const chapter: ChapterFile = {
           'The work meant blasting tunnels through solid rock and cutting ledges into cliffs.',
           'Many died. The company kept no count of the dead. Estimates run from about 50 to more than 1,000.[^we2-5]',
         ],
-        checkId: 'we2-q2',
+        checkId: 'we2-q1',
       },
       {
         id: 'hostility',
@@ -59,7 +58,6 @@ const chapter: ChapterFile = {
           'Not everyone agreed. Mark Twain wrote of Chinese residents: “They are quiet, peaceable, tractable, free from drunkenness, and they are as industrious as the day is long.”[^WE04] Tractable means easy to manage.',
         ],
         visual: { kind: 'quote', citationId: 'WE04' },
-        checkId: 'we2-q3',
       },
       {
         id: 'exclusion',
@@ -71,7 +69,7 @@ const chapter: ChapterFile = {
           'It was the first major law to shut out people because of where they came from. Congress later made the ban permanent. It lasted until 1943.[^we2-3]',
         ],
         visual: { kind: 'quote', citationId: 'WE03' },
-        checkId: 'we2-q4',
+        checkId: 'we2-q3',
       },
       {
         id: 'after',
@@ -81,7 +79,7 @@ const chapter: ChapterFile = {
         body: [
           'Violence went on. In Rock Springs, Wyoming, the Union Pacific railroad owned the coal mines. It had hired Chinese miners for lower pay, and white miners resented it.[^we2-2]',
           'In 1885, after a fight in a mine, a white mob attacked the town’s Chinese neighborhood. They killed 28 Chinese and burned their homes. Sixteen miners were arrested, but no one was charged.[^we2-2]',
-          'Chinese Americans also fought back in court. San Francisco officials refused laundry permits to Chinese owners while granting them to others. In 1886 the Supreme Court ruled that a law applied “with an evil eye and an unequal hand” broke the promise of equal protection.[^WE05][^we2-4]',
+          'Chinese Americans also fought back in court. San Francisco officials refused laundry permits to Chinese owners while granting them to others. In 1886 the Supreme Court ruled that a law applied “with an evil eye and an unequal hand” broke the 14th Amendment’s promise of equal protection.[^WE05][^we2-4]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'we2-q5',

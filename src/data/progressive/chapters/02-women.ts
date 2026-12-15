@@ -35,7 +35,6 @@ const chapter: ChapterFile = {
           'Few clubs let Black and white women work together.[^pe2-1] So Black women built their own. In 1896 Mary Church Terrell and others formed the National Association of Colored Women.[^pe2-1][^pe2-8]',
           'Black women’s clubs fought for civil rights for all Black Americans and for equal rights for women at the same time.[^pe2-8]',
         ],
-        checkId: 'pe2-q1',
       },
       {
         id: 'wctu',
@@ -47,7 +46,7 @@ const chapter: ChapterFile = {
           'The Woman’s Christian Temperance Union, or WCTU, began in 1874. Under Frances Willard it grew into a large political group.[^pe2-2] It took up many causes, such as helping the poor, an eight-hour workday and laws against child labor.[^pe2-8]',
           'Its main cause was still ending the sale of alcohol.[^pe2-2] By the 1890s the WCTU was the largest women’s group in the country, and it backed votes for women.[^pe2-8]',
         ],
-        checkId: 'pe2-q2',
+        checkId: 'pe2-q1',
       },
       {
         id: 'dry',
@@ -58,7 +57,7 @@ const chapter: ChapterFile = {
           'From 1913 it led the fight for a prohibition amendment to the Constitution.[^pe2-3] Prohibition means a ban, in this case on making and selling alcohol.',
           'Congress passed the amendment in early 1918. It was ratified as the 18th Amendment in January 1919, and national prohibition began in January 1920.[^pe2-4]',
         ],
-        checkId: 'pe2-q3',
+        checkId: 'pe2-q2',
       },
       {
         id: 'march',

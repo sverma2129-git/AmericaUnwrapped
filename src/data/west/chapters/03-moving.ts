@@ -60,7 +60,6 @@ const chapter: ChapterFile = {
           'Kansas looked like a way out. It was linked with freedom because of the fight over slavery there in the 1850s, and the Homestead Act offered land.[^we3-4]',
           'Benjamin Singleton, known as Pap, had escaped slavery in Tennessee. After the war he urged freed people to move to Kansas and buy land. In 1873 he led a group of 300 there. Another group built the town of Nicodemus, which prospered until the railroad passed it by.[^we3-4]',
         ],
-        checkId: 'we3-q3',
       },
       {
         id: 'newlife',

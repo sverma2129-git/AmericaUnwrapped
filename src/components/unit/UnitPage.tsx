@@ -105,6 +105,14 @@ export default function UnitPage({ unit }: { unit: UnitContent }) {
               >
                 Study for your test
               </Link>
+              {unit.testReview && (
+                <Link
+                  href={`/${unit.id}/test-review`}
+                  className="rounded-sm border border-white/80 px-6 py-3 text-base font-semibold text-white hover:bg-white/10"
+                >
+                  Test tomorrow? Review every term
+                </Link>
+              )}
             </div>
             <p className="mt-5 max-w-[62ch] text-sm text-white">
               {hero.caption} Photo: {hero.creator}, {hero.date}.{' '}

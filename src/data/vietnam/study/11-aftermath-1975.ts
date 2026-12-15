@@ -85,20 +85,6 @@ export const AFTERMATH_STUDY_DATA: ChapterStudyData = {
       citationRef: 'c11-1',
     },
     {
-      id: 'c11-q3',
-      question:
-        'Which two senators, both Vietnam veterans, led the push to restore relations with Vietnam in 1995?',
-      options: [
-        'Senators Bob Dole and Strom Thurmond',
-        'James Baker and Senator Sam Nunn',
-        'Senators John McCain and John Kerry',
-        'Senators Daniel Inouye and Ted Stevens',
-      ],
-      correctIndex: 2,
-      rationale:
-        'Republican Senator John McCain spent five and a half years as a POW in the Hanoi Hilton, where he was tortured. Democratic Senator John Kerry was a decorated Navy swift boat commander who later opposed the war. Together they worked to find out what happened to missing soldiers. That gave President Clinton the political support to restore relations.',
-    },
-    {
       id: 'c11-q4',
       question: 'What was Doi Moi, which Vietnam’s Communist Party adopted in December 1986?',
       options: [

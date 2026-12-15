@@ -98,6 +98,16 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
               </li>
             </ol>
           </nav>
+          {unit.testReview && (
+            <p className="mt-3 text-base">
+              <Link
+                href={`/${unit.id}/test-review`}
+                className="font-semibold text-brand underline decoration-brand-rule underline-offset-4 hover:decoration-brand"
+              >
+                Test tomorrow? Review every term in time order, then take a practice test
+              </Link>
+            </p>
+          )}
           <p className="mt-3 text-sm text-ink-muted">
             For AP classes, this is part of AP U.S. History Unit {unit.ap.unit} ({unit.ap.years}).{' '}
             <Link href="/ap" className="underline decoration-rule-strong underline-offset-4 hover:text-brand hover:decoration-brand">

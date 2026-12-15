@@ -55,20 +55,6 @@ export const SECRET_WAR_STUDY_DATA: ChapterStudyData = {
   },
   quiz: [
     {
-      id: 'c6-q1',
-      question:
-        'Why did the United States keep its bombing campaigns in Laos, such as Barrel Roll and Steel Tiger, secret from the public and Congress?',
-      options: [
-        'Congress had passed a law banning all U.S. military action inside Laos',
-        'The U.S. had signed the 1962 Geneva agreement guaranteeing Laos’s neutrality',
-        'The missions dropped only leaflets and supplies, not explosives',
-        'The Soviet Union had warned it would treat any strike on Laos as an act of war',
-      ],
-      correctIndex: 1,
-      rationale:
-        'In 1962, the U.S. signed the Declaration on the Neutrality of Laos in Geneva. North Vietnam broke the agreement by running the Ho Chi Minh Trail through Laos. The U.S. answered with massive air strikes that it hid from the public through false record-keeping and CIA cover.',
-    },
-    {
       id: 'c6-q2',
       question:
         'Who was the main target of the Phoenix Program?',

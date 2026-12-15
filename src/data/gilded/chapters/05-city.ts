@@ -43,7 +43,7 @@ const chapter: ChapterFile = {
           'Jacob Riis, a Danish immigrant and police reporter, photographed these rooms using exploding flash powder.[^ga5-9] In 1890 he published a book whose title came from an old saying, that “one half of the world does not know how the other half lives”.[^GA06][^ga5-3] Riis blamed greedy landlords and weak laws, and his pictures helped bring new state housing laws.[^ga5-9]',
         ],
         visual: { kind: 'quote', citationId: 'GA06' },
-        checkId: 'ga5-q2',
+        checkId: 'ga5-q3',
       },
       {
         id: 'middle-class',
@@ -82,7 +82,7 @@ const chapter: ChapterFile = {
           'City governments could not keep up with all the newcomers, and political machines filled the gap. A machine was a party organization that traded help for votes. New York’s Tammany Hall was the most famous.[^ga5-2]',
           'A 1903 book followed one Tammany boss, George Washington Plunkitt, through a single day. He bailed a saloonkeeper out of jail, found rooms for families burned out by a fire, got four men jobs, and went to an Italian funeral and a Jewish wedding. Machines also stole, above all under William Tweed, known as Boss Tweed.[^ga5-2]',
         ],
-        checkId: 'ga5-q3',
+        checkId: 'ga5-q2',
       },
       {
         id: 'graft',
