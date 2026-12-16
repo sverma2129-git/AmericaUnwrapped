@@ -83,6 +83,18 @@ const chapter: ChapterFile = {
         visual: { kind: 'consequence' },
         checkId: 'pe7-q5',
       },
+      {
+        id: 'divided',
+        kicker: '1890–1920',
+        headline: 'Where progressives split',
+        body: [
+          'Progressives agreed that industrial America needed fixing. They did not agree on how, or for whom.',
+          'They split over race. Many white progressives called the Southern laws that took the vote from Black men a reform.[^pe4-5] Wilson, a progressive, segregated federal offices.[^pe7-6] Du Bois and the Niagara Movement called for open protest for equal rights.[^PE09]',
+          'They split over who should govern. Some trusted trained experts and put a few in charge of cities.[^pe3-2] Others gave voters more power with the direct primary, the initiative and the referendum.[^pe3-7][^pe3-3]',
+          'They split over immigration too. Many wanted fewer newcomers, and in 1917 Congress made immigrants pass a reading test. Wilson blocked a quota bill, but quotas became law in 1921.[^pe3-9]',
+        ],
+        checkId: 'pe7-q10',
+      },
     ],
     debate: {
       question: 'Was Wilson a great reformer?',

@@ -20,6 +20,8 @@ export interface QuizQuestion {
   imageId?: string;
   /** Id of a verified quotation the question is about, shown above it (a stimulus). */
   quoteId?: string;
+  /** A second verified quotation shown beside the first, for paired-source questions. */
+  pairQuoteId?: string;
 }
 
 export interface ChapterStudyData {

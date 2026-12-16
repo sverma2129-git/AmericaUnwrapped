@@ -29,6 +29,24 @@ function spreadPick<T>(list: T[], n: number): T[] {
   return Array.from({ length: n }, (_, k) => list[Math.floor(((k + 0.5) * list.length) / n)]);
 }
 
+/** The stimulus a question is built on, so neighbours on the same source form one set, as on the AP exam. */
+function stimulusKey(item: QuizItem | undefined): string | null {
+  const q = item?.question;
+  if (!q || !(q.imageId || q.quoteId)) return null;
+  return `${q.imageId ?? ''}|${q.quoteId ?? ''}|${q.pairQuoteId ?? ''}`;
+}
+
+/** Where the question at index sits among the neighbouring questions that share its source. */
+function sourceSet(round: QuizItem[], index: number): { position: number; size: number } {
+  const key = stimulusKey(round[index]);
+  if (!key) return { position: 1, size: 1 };
+  let start = index;
+  while (start > 0 && stimulusKey(round[start - 1]) === key) start--;
+  let end = index;
+  while (end < round.length - 1 && stimulusKey(round[end + 1]) === key) end++;
+  return { position: index - start + 1, size: end - start + 1 };
+}
+
 /**
  * The unit practice test. A question is answered, then checked; the answer and
  * explanation appear only after checking. Students can skip, go back, finish
@@ -97,6 +115,7 @@ function QuizRun({ pool, total, showChapter }: { pool: QuizItem[]; total: number
 
   const item = round[index];
   const q = item?.question;
+  const set = sourceSet(round, index);
   const answer = q ? answers[q.id] : undefined;
   const checked = answer !== undefined;
   const answeredCount = round.filter((i) => answers[i.question.id]).length;
@@ -200,11 +219,14 @@ function QuizRun({ pool, total, showChapter }: { pool: QuizItem[]; total: number
           )}
           {(q.imageId || q.quoteId) && (
             <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
-              <span className="rounded-sm bg-navy px-3 py-1 text-sm font-bold text-white">Source question</span>
+              <span className="rounded-sm bg-navy px-3 py-1 text-sm font-bold text-white">
+                {set.size > 1 ? `Source set, question ${set.position} of ${set.size}` : 'Source question'}
+              </span>
             </div>
           )}
           {q.imageId && <Figure key={q.imageId} imageId={q.imageId} variant="compact" className="mt-4" />}
           {q.quoteId && <QuoteCard key={q.quoteId} citationId={q.quoteId} className="mt-4 max-w-[66ch]" />}
+          {q.pairQuoteId && <QuoteCard key={q.pairQuoteId} citationId={q.pairQuoteId} className="mt-3 max-w-[66ch]" />}
           <h3
             ref={questionRef}
             id={`question-${q.id}`}

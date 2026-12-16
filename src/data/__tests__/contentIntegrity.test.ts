@@ -61,6 +61,10 @@ describe('quiz questions', () => {
     expect(q.correctIndex).toBeLessThan(q.options.length);
     if (q.citationRef) expect(CITATION_REGISTRY).toHaveProperty([q.citationRef]);
     if (q.quoteId) expect(isVerbatimQuotation(CITATION_REGISTRY[q.quoteId]), q.quoteId).toBe(true);
+    if (q.pairQuoteId) {
+      expect(q.quoteId, `${q.id} pairs with a first quotation`).toBeTruthy();
+      expect(isVerbatimQuotation(CITATION_REGISTRY[q.pairQuoteId]), q.pairQuoteId).toBe(true);
+    }
     if (q.imageId) expect(IMAGE_REGISTRY[q.imageId], q.imageId).toBeDefined();
   });
 

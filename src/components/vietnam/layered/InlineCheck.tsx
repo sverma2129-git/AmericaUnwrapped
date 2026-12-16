@@ -18,6 +18,7 @@ export default function InlineCheck({ question }: { question: QuizQuestion }) {
     <section aria-labelledby={labelId} className="bg-parchment rounded-sm p-5 sm:p-6">
       {question.imageId && <Figure imageId={question.imageId} variant="compact" className="mb-4" />}
       {question.quoteId && <QuoteCard citationId={question.quoteId} className="mb-4" />}
+      {question.pairQuoteId && <QuoteCard citationId={question.pairQuoteId} className="mb-4" />}
       <p className="text-sm text-ink-muted">Check yourself</p>
       <p id={labelId} className="mt-1 font-display text-lg font-semibold text-ink leading-snug">
         {question.question}
