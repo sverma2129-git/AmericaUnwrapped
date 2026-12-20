@@ -5,4 +5,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"global-digital","s":["study-guide"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"globalization","h":64,"c":"$Q2"}]]
-0:{"b":"u5qL4Wq_1_y30qWejSW1h","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"Rgmql01VBNvZjf22eXwH4","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
