@@ -21,6 +21,18 @@ export interface PartDef {
  * and its place on the home page. Each unit defines one of these in
  * src/data/<unit>/unit.ts and is listed in src/data/units.ts.
  */
+/** How the study guide names the stretches of years it is grouped by. */
+export interface LeaderLabels {
+  /** Section heading: "The presidents" */
+  title: string;
+  /** Short plural label: "Presidents" */
+  label: string;
+  /** Heading over what each one did: "What he did" */
+  did: string;
+}
+
+export const PRESIDENT_LABELS: LeaderLabels = { title: 'The presidents', label: 'Presidents', did: '' };
+
 export interface UnitContent {
   /** Also the unit's address: /vietnam. */
   id: string;
@@ -55,6 +67,11 @@ export interface UnitContent {
     figureId?: string;
     bigIdeas: BigIdea[];
     presidencies: PresidencySummary[];
+    /**
+     * Words for the presidencies section when a unit groups its years another way,
+     * such as eras before the presidency existed. Leave out to say "presidents".
+     */
+    leaders?: LeaderLabels;
     /** One line under "Presidents and turning points" on the unit page. */
     presidentsDetail: string;
     turningPoints: TurningPoint[];

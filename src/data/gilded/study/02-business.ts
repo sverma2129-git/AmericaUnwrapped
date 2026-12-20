@@ -44,6 +44,27 @@ export const GA_BUSINESS_STUDY_DATA: ChapterStudyData = {
         significance: 'It was the first federal antitrust law.',
         examTip: 'It was weak until the 1900s.',
       },
+      {
+        id: 'ga-laissez-faire',
+        term: 'Laissez-faire',
+        definition: 'The idea that government should stay out of the economy and let markets work.',
+        significance: 'Business leaders used it to fight regulation, though they welcomed land grants and tariffs.',
+        examTip: 'Trace it to Adam Smith and pair it with social Darwinism.',
+      },
+      {
+        id: 'ga-robber-barons',
+        term: 'Robber barons and captains of industry',
+        definition: 'Two names for the same tycoons. Robber barons was the insult; captains of industry was the praise.',
+        significance: 'The labels sum up the debate over whether men like Rockefeller and Carnegie hurt or helped the country.',
+        examTip: 'Give evidence for both sides, such as rebates and low wages against cheaper goods and new industries.',
+      },
+      {
+        id: 'ga-integration',
+        term: 'Horizontal and vertical integration',
+        definition: 'Horizontal integration buys rivals in the same business. Vertical integration buys the businesses that supply and ship a product.',
+        significance: 'Rockefeller used both to control oil refining.',
+        examTip: 'Do not mix them up: horizontal means rivals, vertical means suppliers.',
+      },
     ],
   },
   quiz: [
@@ -54,6 +75,9 @@ export const GA_BUSINESS_STUDY_DATA: ChapterStudyData = {
     { id: 'ga2-q5', question: 'What was U.S. Steel?', options: ['A union of steelworkers', 'The first billion-dollar company', 'A federal steel agency', 'A trust Roosevelt broke up'], correctIndex: 1, rationale: 'J. P. Morgan formed it in 1901.', citationRef: 'ga2-1' },
     { id: 'ga2-q6', question: 'What is the cartoonist’s point in The Bosses of the Senate (1889)?', imageId: 'bosses-senate', options: ['The Senate was breaking up the trusts', 'Workers had too much power in Congress', 'Big trusts controlled the Senate', 'Senators were elected by the people'], correctIndex: 2, rationale: 'Giant money bags tower over the senators, and the doors for the public are shut.', citationRef: 'ga2-2' },
     { id: 'ga2-q7', question: 'The 1890 law above was weak at first mainly because', quoteId: 'GA03', options: ['courts read it narrowly, as in the E. C. Knight case', 'Congress repealed it within a year', 'it applied only to railroads and never to factories or banks', 'presidents refused to sign it'], correctIndex: 0, rationale: 'The Court ruled that manufacturing was not commerce.', citationRef: 'ga2-3' },
+    { id: 'ga2-q8', question: 'Why did critics call men like Jay Gould robber barons?', options: ['They were believed to exploit workers and bend the law', 'They gave away most of their fortunes to build libraries', 'They held titles of nobility from European kings', 'They refused to sell their companies to J. P. Morgan'], correctIndex: 0, rationale: 'The name was an insult. Midwest farmers used it for railroad owners whose rates favored big shippers over them.', citationRef: 'ga2-9' },
+    { id: 'ga2-q9', question: 'Rockefeller bought rival refineries and also barrel makers, pipelines and tank cars. What were these two strategies?', options: ['Price-fixing deals and divided markets', 'Trusts and holding companies', 'Horizontal and vertical integration', 'Rebates and lockouts'], correctIndex: 2, rationale: 'Buying rivals in the same business is horizontal integration. Buying the businesses that supply or ship a product is vertical integration.', citationRef: 'ga2-9' },
+    { id: 'ga2-q10', question: 'How did defenders of laissez-faire want the government to treat business?', options: ['Run the railroads and set fair prices for all', 'Tax large fortunes to pay for help for the poor', 'Break up the trusts into small companies', 'Stay out of the economy and let markets work'], correctIndex: 3, rationale: 'Laissez-faire meant a hands-off government. The same business leaders still welcomed land grants and a high tariff.', citationRef: 'ga2-6' },
   ],
   flashcards: [
     { id: 'ga2-fc1', term: 'Monopoly', definition: 'Control of a market by one firm.', significance: 'Trusts aimed at this.' },

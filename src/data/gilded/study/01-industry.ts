@@ -43,6 +43,13 @@ export const GA_INDUSTRY_STUDY_DATA: ChapterStudyData = {
         significance: 'It began the age of electric power.',
         examTip: 'Use it for Topic 6.5.',
       },
+      {
+        id: 'ga-bessemer',
+        term: 'Bessemer process',
+        definition: 'A method of making steel in large amounts at low cost, used along with the open-hearth process.',
+        significance: 'Cheap steel built railroads, bridges and skyscrapers and made the United States the top steel producer by 1910.',
+        examTip: 'Use it to explain why steel became the backbone of industry, and link it to Carnegie.',
+      },
     ],
   },
   quiz: [
@@ -52,6 +59,7 @@ export const GA_INDUSTRY_STUDY_DATA: ChapterStudyData = {
     { id: 'ga1-q4', question: 'What does gilded mean?', options: ['Made of solid gold all the way through', 'Run by guilds of skilled workers', 'Owned by the government', 'Covered with a thin layer of gold'], correctIndex: 3, rationale: 'Twain’s label suggested a shiny surface over deep problems.', citationRef: 'ga1-5' },
     { id: 'ga1-q5', question: 'What puzzle did Henry George describe in 1879?', quoteId: 'GA01', options: ['Why so many factories were moving to the South', 'Why poverty grew alongside progress', 'Why prices rose so quickly', 'Why immigrants left the cities'], correctIndex: 1, rationale: 'He asked why so much new wealth left so many people poor.', citationRef: 'GA01' },
     { id: 'ga1-q6', question: 'This picture shows workers beside a huge steel ingot at Carnegie Steel. Which change does it best show?', imageId: 'steel-mill', options: ['Industry grew to a huge scale', 'Most work moved back to farms', 'Skilled crafts replaced factories', 'Steel lost out to iron and wood'], correctIndex: 0, rationale: 'Giant plants made goods in amounts no workshop could.', citationRef: 'ga1-3' },
+    { id: 'ga1-q7', question: 'What did the Bessemer and open-hearth processes change?', options: ['They let workers make steel by hand in small shops', 'They made iron stronger than steel for the first time', 'They moved steelmaking from Pennsylvania to Britain', 'They made steel cheap enough to use in huge amounts'], correctIndex: 3, rationale: 'Output rose from 13,000 tons in 1860 to 10 million in 1900, and the price fell more than 80 percent.', citationRef: 'ga1-7' },
   ],
   flashcards: [
     {

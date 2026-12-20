@@ -1,0 +1,180 @@
+// Images for this unit. Files live in public/images/great-war; the site registry in
+// src/data/site/images.ts adds the folder.
+import type { ImageRecord } from '@/data/vietnam/images';
+
+const commons = (title: string) => `https://commons.wikimedia.org/wiki/${encodeURI(title.replace(/ /g, '_'))}`;
+
+const record = (
+  id: string,
+  width: number,
+  height: number,
+  fields: Pick<ImageRecord, 'alt' | 'caption' | 'creator' | 'date' | 'source'> & { title: string; rights?: ImageRecord['rights'] },
+): ImageRecord => {
+  const { title, ...rest } = fields;
+  return { id, file: `${id}.jpg`, width, height, ...rest, archiveId: 'Wikimedia Commons file', sourceUrl: commons(title), rights: rest.rights ?? 'PD_EXPIRED' };
+};
+
+export const IMAGE_REGISTRY: Record<string, ImageRecord> = Object.fromEntries(
+  [
+    record('lusitania', 1400, 900, {
+      title: 'File:RMS Lusitania coming into port, possibly in New York, 1907-13-crop.jpg',
+      alt: 'A photograph of a large ocean liner with four funnels coming into port.',
+      caption: 'The British liner Lusitania coming into port, photographed before the war.',
+      creator: 'George Grantham Bain',
+      date: '1907 to 1913',
+      source: 'Library of Congress',
+    }),
+    record('trenches', 1400, 1082, {
+      title: 'File:American soldiers in trenches, France, 1918- USASC -23056 (near Verdun) LCCN2007683016.jpg',
+      alt: 'A photograph of soldiers in a narrow trench.',
+      caption: 'American soldiers in a trench near Verdun, France, in 1918.',
+      creator: 'United States Army Signal Corps',
+      date: '1918',
+      source: 'Library of Congress',
+    }),
+    record('war-message', 1400, 1084, {
+      title: 'File:President Woodrow Wilson asking Congress to declare war on Germany, 2 April 1917.jpg',
+      alt: 'A photograph of a man speaking before a crowded chamber of Congress.',
+      caption: 'President Wilson asking Congress to declare war on Germany, April 2, 1917.',
+      creator: 'Unknown photographer',
+      date: 'April 2, 1917',
+      source: 'Wikimedia Commons',
+    }),
+    record('zimmermann', 508, 600, {
+      title: 'File:Zimmermann-telegramm-offen.jpg',
+      alt: 'A page showing the decoded and translated text of a telegram.',
+      caption: 'The Zimmermann telegram after it was decoded and put into English.',
+      creator: 'United States Department of State',
+      date: '1917',
+      source: 'National Archives',
+    }),
+    record('draft-card', 1400, 695, {
+      title: 'File:1917 Registration Card.jpg',
+      alt: 'A printed card filled in by hand with personal details.',
+      caption: 'A draft registration card from 1917.',
+      creator: 'United States Army',
+      date: '1917',
+      source: 'Wikimedia Commons',
+    }),
+    record('doughboys', 1400, 1049, {
+      title: 'File:American troops going forward to the battle line in the Forest of Argonne. France, September 26, 1918. - NARA - 530748.jpg',
+      alt: 'A photograph of American soldiers riding small tanks along a dirt road.',
+      caption: 'American troops going forward in the Argonne forest, September 26, 1918.',
+      creator: 'United States Army',
+      date: '1918',
+      source: 'National Archives',
+    }),
+    record('armistice', 1400, 903, {
+      title: 'File:The announcing of the armistice on November 11, 1918, was the occasion for a monster celebration in Philadelphia... - NARA - 533478.jpg',
+      alt: 'A photograph of a huge crowd filling a city street.',
+      caption: 'Crowds in Philadelphia celebrating the news of the armistice, November 1918.',
+      creator: 'Unknown photographer',
+      date: 'November 1918',
+      source: 'National Archives',
+    }),
+    record('food-poster', 960, 1426, {
+      title: 'File:Food will win the war - You came here seeking freedom, now you must help to preserve it - Wheat is needed for the allies - waste nothing) - C. E. Chambers LCCN2002720472.jpg',
+      alt: 'A color poster of immigrants looking toward a city, with words about saving wheat.',
+      caption: 'A 1917 food poster that asks new arrivals to waste nothing.',
+      creator: 'Charles Edward Chambers',
+      date: '1917',
+      source: 'Library of Congress',
+    }),
+    record('liberty-loan', 960, 1441, {
+      title: 'File:\u0022Beat back the HUN with LIBERTY BONDS.\u0022 - NARA - 512638.jpg',
+      alt: 'A color poster of a soldier with a bloody bayonet, urging people to buy Liberty Bonds.',
+      caption: 'A Liberty Loan poster that used fear of Germany to sell bonds.',
+      creator: 'F. Strothmann',
+      date: '1918',
+      source: 'National Archives',
+    }),
+    record('women-workers', 1400, 1134, {
+      title: 'File:Women electric welders at Hog Island shipyard. These are the first women to be engaged in actual ship construction, in t - NARA - 533763.tif',
+      alt: 'A photograph of two women welders seated with their masks and two men standing beside them.',
+      caption: 'Women electric welders at the Hog Island shipyard, about 1918.',
+      creator: 'Paul Thompson',
+      date: 'About 1918',
+      source: 'National Archives',
+    }),
+    record('uncle-sam', 690, 937, {
+      title: 'File:I want you - James Montgomery Flagg. LCCN93509735.jpg',
+      alt: 'A magazine cover with Uncle Sam pointing straight at the viewer.',
+      caption: 'James Montgomery Flagg’s Uncle Sam on the cover of Leslie’s Weekly, February 15, 1917.',
+      creator: 'James Montgomery Flagg',
+      date: '1917',
+      source: 'Library of Congress',
+    }),
+    record('goldman', 879, 1236, {
+      title: 'File:Emma Goldman seated.jpg',
+      alt: 'A portrait photograph of a woman with glasses, seated.',
+      caption: 'Emma Goldman, about 1911.',
+      creator: 'Takuma Kajiwara',
+      date: 'About 1911',
+      source: 'Library of Congress',
+    }),
+    record('debs-speech', 1077, 749, {
+      title: 'File:Eugene Debs speech in Canton.jpg',
+      alt: 'A photograph of a man speaking from a platform to a crowd.',
+      caption: 'Eugene Debs speaking in Canton, Ohio, on June 16, 1918, the speech that led to his arrest.',
+      creator: 'James V. McCann',
+      date: 'June 16, 1918',
+      source: 'Wikimedia Commons',
+    }),
+    record('wilson-points', 736, 1024, {
+      title: 'File:Woodrow Wilson in 1918.jpg',
+      alt: 'A portrait photograph of Woodrow Wilson in glasses.',
+      caption: 'Woodrow Wilson in 1918, the year he announced the Fourteen Points.',
+      creator: 'Bain News Service',
+      date: '1918',
+      source: 'Library of Congress',
+    }),
+    record('big-four', 1400, 1049, {
+      title: 'File:Council of Four of the Peace Conference. Mr. Lloyd George, Signor Orlando, M. Clemenceau, President Woodrow Wilson.... - NARA - 530791.tif',
+      alt: 'A photograph of four older men in dark coats standing together.',
+      caption: 'The Council of Four in Paris, the leaders of Britain, Italy, France and the United States.',
+      creator: 'United States Army',
+      date: '1919',
+      source: 'National Archives',
+    }),
+    record('lodge', 960, 1376, {
+      title: 'File:Henry Cabot Lodge, bust portrait LCCN2016651097.jpg',
+      alt: 'A portrait photograph of a bearded man in a suit.',
+      caption: 'Senator Henry Cabot Lodge, photographed in 1901.',
+      creator: 'Unknown photographer',
+      date: '1901',
+      source: 'Library of Congress',
+    }),
+    record('flu-ward', 1400, 1049, {
+      title: 'File:Emergency hospital during Influenza epidemic, Camp Funston, Kansas - NCP 1603.jpg',
+      alt: 'A photograph of a very large room filled with rows of hospital beds.',
+      caption: 'An emergency influenza hospital at Camp Funston, Kansas, about 1918.',
+      creator: 'United States Army',
+      date: 'About 1918',
+      source: 'National Museum of Health and Medicine',
+    }),
+    record('strikers', 1400, 1097, {
+      title: 'File:Strike leader at Gary, Ind., advising strikers LCCN2002695621.jpg',
+      alt: 'A photograph of a man speaking to a group of workers.',
+      caption: 'A strike leader advising strikers in Gary, Indiana, 1919.',
+      creator: 'National Photo Company',
+      date: '1919',
+      source: 'Library of Congress',
+    }),
+    record('veterans', 1400, 1100, {
+      title: 'File:Famous New York soldiers return home. (The) 369th Infantry (old 15th National Guard of New York City) NARA.jpg',
+      alt: 'A photograph of Black soldiers in uniform returning home.',
+      caption: 'Men of the 369th Infantry coming home to New York.',
+      creator: 'Underwood and Underwood',
+      date: 'About 1919',
+      source: 'National Archives',
+    }),
+    record('harding', 1002, 530, {
+      title: 'File:Harding front porch campaign.jpg',
+      alt: 'A photograph of a man speaking to a crowd from the porch of a house.',
+      caption: 'Warren G. Harding accepting the nomination from his front porch, July 22, 1920.',
+      creator: 'Underwood and Underwood',
+      date: '1920',
+      source: 'Wikimedia Commons',
+    }),
+  ].map((r) => [r.id, r]),
+);

@@ -32,7 +32,7 @@ const chapter: ChapterFile = {
         headline: 'A New South?',
         body: [
           'The Civil War left the South poor. In 1886 Henry Grady, editor of the Atlanta Constitution, told a New York audience that the old South of slavery and secession was dead. He promised a New South of factories and railroads, built with Northern money.[^ga6-1][^ga6-7]',
-          'In most ways the New South looked like the old one.[^ga6-7] White Southern Democrats took back their state governments after Reconstruction and passed Jim Crow laws, which separated Black and white Southerners in schools, trains, stores and theaters. From about 1890 to 1908 they also added literacy tests and poll taxes that took away the vote the Fifteenth Amendment had promised Black men. Officials could grade a literacy test however they liked.[^ga6-1][^ga6-7]',
+          'In most ways the New South looked like the old one.[^ga6-7] White Southern Democrats took back their state governments after Reconstruction and passed Jim Crow laws, which drew a color line between Black and white Southerners in schools, trains, stores and theaters. From about 1890 to 1908 they also added literacy tests and poll taxes that took away the vote the Fifteenth Amendment had promised Black men. Officials could grade a literacy test however they liked.[^ga6-1][^ga6-7]',
         ],
         checkId: 'ga6-q1',
       },

@@ -51,14 +51,7 @@ export const GORBACHEV_STUDY_DATA: ChapterStudyData = {
       rationale: 'Reform needed less military spending and less tension.',
       citationRef: 'RG42',
     },
-    {
-      id: 'r6-q3',
-      question: 'Where did Reagan and Gorbachev first meet?',
-      options: ['Washington', 'Geneva', 'Moscow', 'Berlin'],
-      correctIndex: 1,
-      rationale: 'The first summit was in Geneva in November 1985.',
-      citationRef: 'RG35',
-    },
+    { id: 'r6-q3', question: 'What did Reagan and Gorbachev’s first meeting, in Geneva, accomplish?', options: ['It produced a treaty that ended the arms race', 'It built trust, though it settled little', 'It ended in a walkout by the Soviet negotiators', 'It created a joint plan for missile defense in space'], correctIndex: 1, rationale: 'The first meeting did not settle the big questions. The two leaders began to know each other, and that trust made a real treaty possible later.', citationRef: 'RG35' },
     {
       id: 'r6-q4',
       question: 'What did the leaders discuss at Reykjavik?',
@@ -99,6 +92,7 @@ export const GORBACHEV_STUDY_DATA: ChapterStudyData = {
       rationale: 'Both leaders mattered, but Gorbachev took the initiative.',
       citationRef: 'RG43',
     },
+    { id: 'r6-q7', question: 'These historians work for the U.S. State Department. Why is it notable that they credit Gorbachev with the first moves?', quoteId: 'RG43', options: ['The State Department is required to praise Soviet leaders', 'It shows the Soviets wrote this history', 'An official U.S. source gives the rival leader credit', 'It proves Reagan opposed every summit'], correctIndex: 2, rationale: 'An American government office has reasons to credit its own president. When it gives Gorbachev the initiative anyway, that judgment carries extra weight.', citationRef: 'RG43' },
   ],
   flashcards: [
     { id: 'r6-fc1', term: 'Mikhail Gorbachev', imageId: 'reagan-gorbachev-geneva-1985', definition: 'Soviet leader from 1985.', significance: 'Reformer and negotiator.' },

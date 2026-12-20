@@ -50,6 +50,20 @@ export const BREAK_IN_STUDY_DATA: ChapterStudyData = {
         significance: 'The June 23, 1972 recording showed Nixon approving the plan to stop the FBI.',
         examTip: 'A strong example of how a private source can show what public statements hide.',
       },
+      {
+        id: 'detente',
+        term: 'Détente',
+        definition: 'An easing of Cold War tensions in the 1970s, pursued by Nixon and Henry Kissinger.',
+        significance: 'It produced the 1972 arms deals with the Soviet Union and the opening to China.',
+        examTip: 'Pair Nixon’s China trip with SALT I, and note that détente broke down after the Soviet invasion of Afghanistan in 1979.',
+      },
+      {
+        id: 'epa',
+        term: 'Environmental Protection Agency',
+        definition: 'The federal agency set up in 1970 to fight pollution.',
+        significance: 'It came the same year as the first Earth Day and a tougher Clean Air Act.',
+        examTip: 'Use it to show that Nixon expanded federal regulation even as a Republican.',
+      },
     ],
   },
   quiz: [
@@ -137,6 +151,12 @@ export const BREAK_IN_STUDY_DATA: ChapterStudyData = {
       rationale: 'A record made at the time is hard to change later. Its entries show when the guard called the police.',
       citationRef: 'w1-1',
     },
+    { id: 'w1-q7', question: 'Compare the two passages above. Nixon spoke the first in private on June 23, 1972, and the second to reporters on August 29. What do they show together?', quoteId: 'WG05', pairQuoteId: 'WG06', options: ['He learned about the cover-up only at the end of August', 'His staff acted without telling him anything', 'His public denial hid what he had ordered in private', 'He wanted the FBI to finish its work quickly'], correctIndex: 2, rationale: 'On June 23 Nixon told Haldeman to have the CIA warn the FBI off the case. Two months later he told reporters that no one working for him was involved.', citationRef: 'WG06' },
+    { id: 'w1-q8', question: 'Which passage is stronger evidence of what Nixon intended, and why?', quoteId: 'WG05', pairQuoteId: 'WG06', options: ['The June 23 tape, since he spoke in private', 'The August news conference, since reporters checked it', 'The August news conference, since it came later', 'The June 23 tape, since Haldeman wrote it down'], correctIndex: 0, rationale: 'A hidden system recorded the June 23 meeting, so Nixon did not expect his words to become public. The news conference was a statement made for the public.', citationRef: 'WG06' },
+    { id: 'w1-q9', question: 'The June 23 tape stayed secret until August 1974. How did that timing matter for the 1972 election?', quoteId: 'WG05', pairQuoteId: 'WG06', options: ['Nixon lost several states after the tape came out in October', 'McGovern used the tape in his campaign ads', 'Voters reelected Nixon without knowing what the tape showed', 'The election was delayed until the tape was heard'], correctIndex: 2, rationale: 'Nixon won 61 percent of the vote and 520 electoral votes in November 1972. The proof that he joined the cover-up came out almost two years later.', citationRef: 'WG06' },
+    { id: 'w1-q10', question: 'Why did Nixon reach out to China in 1972?', options: ['To persuade China to send troops to South Vietnam', 'To end the arms race by giving up U.S. nuclear weapons', 'To open Chinese markets to American cars and steel', 'To use the split between China and the Soviet Union'], correctIndex: 3, rationale: 'China and the Soviet Union had become rivals. Better ties with both strengthened the U.S. position against each and helped isolate North Vietnam.', citationRef: 'w1-11' },
+    { id: 'w1-q11', question: 'What does the creation of the EPA in 1970 show?', options: ['Nixon wanted to cut federal rules on business', 'Congress had already banned all new oil drilling off California', 'Public concern about pollution pushed the government to act', 'Earth Day organizers asked the states to handle pollution'], correctIndex: 2, rationale: 'About 20 million people joined the first Earth Day. That same year Nixon proposed the EPA and signed a tougher Clean Air Act.', citationRef: 'w1-15' },
+    { id: 'w1-q12', question: 'Which agreement best shows détente in action?', options: ['The Truman Doctrine of 1947', 'The SALT I limit on long-range missiles', 'The Gulf of Tonkin Resolution of August 1964', 'The Marshall Plan for Europe'], correctIndex: 1, rationale: 'Détente meant easing Cold War tension. In 1972 the United States and the Soviet Union signed the ABM Treaty and SALT I to cap their nuclear arms.', citationRef: 'w1-13' },
   ],
   flashcards: [
     {

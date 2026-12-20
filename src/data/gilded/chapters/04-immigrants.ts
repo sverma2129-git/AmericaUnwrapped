@@ -77,10 +77,20 @@ const chapter: ChapterFile = {
         headline: 'New neighborhoods',
         body: [
           'By 1890 immigrants and their children made up about 60 percent of the people in most large Northern cities.[^ga4-2][^ga4-5] Newcomers settled near people from the same country, often the same village. They built Polish Catholic churches, Italian workmen’s clubs and Jewish aid societies, and printed newspapers in dozens of languages.[^ga4-2]',
-          'Then they wrote home and urged relatives to follow, a pattern called chain migration.[^ga4-5] Historians say immigrants both blended into American life and held on to their old ways. Many of their neighborhoods were also crowded slums, as the next chapter shows.[^ga4-5]',
+          'Then they wrote home and urged relatives to follow, a pattern called chain migration.[^ga4-5] Historians say immigrants both blended into American life, a process called assimilation, and held on to their old ways. Many of their neighborhoods were also crowded slums, as the next chapter shows.[^ga4-5]',
         ],
         visual: { kind: 'consequence' },
         checkId: 'ga4-q4',
+      },
+      {
+        id: 'nativism',
+        kicker: '1885–1917',
+        headline: 'A backlash',
+        body: [
+          'Many native-born Americans resented the newcomers. Fear and dislike of immigrants is called nativism. In 1885 a minister named Josiah Strong published a bestseller, Our Country. In a later edition he named immigrants from southern and eastern Europe as a threat to the nation’s morals.[^ga4-6]',
+          'Several thousand Americans formed the American Protective Association to push Congress to limit immigration. Its main goal was a literacy test, a reading test that newcomers would have to pass. Congress finally passed one in 1917, and the group’s work helped lay the ground for the quota laws of the 1920s.[^ga4-6]',
+        ],
+        checkId: 'ga4-q7',
       },
     ],
     debate: {
@@ -241,7 +251,7 @@ const chapter: ChapterFile = {
     question: 'What was life like in the city?',
     framing: 'Cities grew up and out, with tenements, machines and skyscrapers. Chapter 5 explores them.',
   },
-  citations: ['GA05', 'ga4-1', 'ga4-2', 'ga4-3', 'ga4-4', 'ga4-5'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['GA05', 'ga4-1', 'ga4-2', 'ga4-3', 'ga4-4', 'ga4-5', 'ga4-6'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

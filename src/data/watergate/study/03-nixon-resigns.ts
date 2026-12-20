@@ -92,19 +92,7 @@ export const RESIGNATION_STUDY_DATA: ChapterStudyData = {
       rationale: 'He said portions of the June 23 tapes were at variance with certain of his previous statements. He did not say he ordered the break-in.',
       citationRef: 'WG11',
     },
-    {
-      id: 'w3-q4',
-      question: 'Who became president when Nixon resigned on August 9, 1974?',
-      options: [
-        'Gerald Ford',
-        'Nelson Rockefeller',
-        'Spiro Agnew',
-        'Elliot Richardson',
-      ],
-      correctIndex: 0,
-      rationale: 'Ford had become vice president after Agnew resigned in October 1973. He took the oath as president on August 9.',
-      citationRef: 'w3-7',
-    },
+    { id: 'w3-q4', question: 'Why did Nixon resign instead of waiting for a vote in the full House?', options: ['The Supreme Court ordered him to leave office', 'Voters had signed petitions to recall him', 'He no longer had enough support in Congress', 'The Senate had already voted to convict him'], correctIndex: 2, rationale: 'After the June 23 transcripts came out, Republican leaders met Nixon in the Oval Office. The next night he said he no longer had enough support in Congress to keep going.', citationRef: 'w3-7' },
     {
       id: 'w3-q5',
       question: 'Why was the Court’s ruling so important to ending Nixon’s presidency?',
@@ -132,6 +120,7 @@ export const RESIGNATION_STUDY_DATA: ChapterStudyData = {
       rationale: 'Executive privilege did not cover evidence needed in a criminal trial.',
       citationRef: 'WG10',
     },
+    { id: 'w3-q7', question: 'Why did the ruling above matter beyond Nixon’s own case?', quoteId: 'WG10', options: ['It gave Congress the power to try presidents in court', 'It set a limit on executive privilege for later presidents', 'It ended the separation of powers between the branches', 'It allowed presidents to destroy any recordings they had made'], correctIndex: 1, rationale: 'The Court held that no president has an absolute privilege to withhold evidence needed in a criminal trial. Later presidents could still claim privilege, but not without limits.', citationRef: 'WG10' },
   ],
   flashcards: [
     {

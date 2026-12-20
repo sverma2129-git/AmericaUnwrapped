@@ -36,6 +36,16 @@ const chapter: ChapterFile = {
         checkId: 'ga1-q1',
       },
       {
+        id: 'steel',
+        kicker: '1860–1910',
+        headline: 'The age of steel',
+        body: [
+          'Builders wanted steel, which is stronger and lasts longer than iron, but it was hard to make in large amounts. After the Civil War two new methods, the Bessemer process and the open-hearth process, let furnaces turn out steel in huge batches for less money.[^ga1-7]',
+          'The country made 13,000 tons of steel in 1860 and 10 million tons in 1900, and the price fell by more than 80 percent. Construction and other industries came to depend on cheap steel. By 1910 the United States made more of it than any other country.[^ga1-7]',
+        ],
+        checkId: 'ga1-q7',
+      },
+      {
         id: 'mass',
         imageId: 'steel-mill',
         kicker: '1880–1913',
@@ -241,7 +251,7 @@ const chapter: ChapterFile = {
     question: 'How did a few companies grow so large?',
     framing: 'Carnegie and Rockefeller built giant firms and defended their wealth. Chapter 2 follows them.',
   },
-  citations: ['GA01', 'ga1-1', 'ga1-2', 'ga1-3', 'ga1-4', 'ga1-5', 'ga1-6'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['GA01', 'ga1-1', 'ga1-2', 'ga1-3', 'ga1-4', 'ga1-5', 'ga1-6', 'ga1-7'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

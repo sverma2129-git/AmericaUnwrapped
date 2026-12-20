@@ -44,6 +44,20 @@ export const GA_IMMIGRANTS_STUDY_DATA: ChapterStudyData = {
         significance: 'It helped newcomers adjust.',
         examTip: 'Link it to chain migration.',
       },
+      {
+        id: 'ga-nativism',
+        term: 'Nativism',
+        definition: 'Fear and dislike of immigrants, along with a push to keep them out.',
+        significance: 'It drove the literacy test of 1917 and the quota laws of the 1920s.',
+        examTip: 'Name Josiah Strong and the American Protective Association as examples.',
+      },
+      {
+        id: 'ga-assimilation',
+        term: 'Assimilation',
+        definition: 'The process of immigrants blending into the culture of their new country.',
+        significance: 'Most immigrants both adapted to American life and kept parts of their old culture.',
+        examTip: 'Contrast it with nativists who said the new immigrants could not fit in.',
+      },
     ],
   },
   quiz: [
@@ -53,6 +67,7 @@ export const GA_IMMIGRANTS_STUDY_DATA: ChapterStudyData = {
     { id: 'ga4-q4', question: 'What did immigrant communities build?', options: ['Separate state governments', 'Their own private railroads', 'Their own militias to guard the neighborhood', 'Churches, newspapers and aid societies'], correctIndex: 3, rationale: 'They built ethnic neighborhoods with mutual aid societies and newspapers in many languages.', citationRef: 'ga4-2' },
     { id: 'ga4-q5', question: 'What did Emma Lazarus’s poem, quoted above, offer?', quoteId: 'GA05', options: ['A warning against new immigrants', 'A welcome to the poor of other lands', 'A promise of free land in the West', 'A call to close the nation’s ports to newcomers'], correctIndex: 1, rationale: 'A 1903 plaque with the poem sits in the Statue of Liberty’s pedestal.', citationRef: 'ga4-4' },
     { id: 'ga4-q6', question: 'This photograph shows an Italian family at Ellis Island. Where did more and more immigrants come from after 1880?', imageId: 'immigrant-family', options: ['Northern Europe and Britain', 'China and Japan', 'Southern and Eastern Europe', 'Mexico and Canada'], correctIndex: 2, rationale: 'Italians, Poles and Eastern European Jews outnumbered the Irish and Germans.', citationRef: 'ga4-1' },
+    { id: 'ga4-q7', question: 'Why did the American Protective Association push for a literacy test?', options: ['To help newcomers learn English faster', 'To train new immigrants for factory jobs', 'To cut the number of immigrants coming in', 'To bring more teachers to the cities'], correctIndex: 2, rationale: 'Nativists such as Josiah Strong saw immigrants from southern and eastern Europe as a threat. A reading test would keep many out. Congress passed one in 1917.', citationRef: 'ga4-6' },
   ],
   flashcards: [
     {

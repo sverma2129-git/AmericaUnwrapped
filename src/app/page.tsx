@@ -18,10 +18,22 @@ export const metadata = {
 
 const textLink = 'font-medium text-brand underline decoration-brand-rule underline-offset-4 hover:decoration-brand';
 
+/**
+ * The years before independence get a narrow stretch at the left of the
+ * timeline, so the units after 1776 keep room for their names. A gap in the
+ * line marks the change of scale.
+ */
+const BREAK_YEAR = 1776;
+const BREAK_AT = 20;
+
 /** Where a year falls on the home page timeline, as a percentage. */
-const at = (year: number) => ((year - SITE_SPAN.from) / (SITE_SPAN.to - SITE_SPAN.from)) * 100;
+const at = (year: number) =>
+  year <= BREAK_YEAR
+    ? ((year - SITE_SPAN.from) / (BREAK_YEAR - SITE_SPAN.from)) * BREAK_AT
+    : BREAK_AT + ((year - BREAK_YEAR) / (SITE_SPAN.to - BREAK_YEAR)) * (100 - BREAK_AT);
 
 const TICKS = [
+  { year: 1491, wide: false },
   { year: 1776, wide: false },
   { year: 1850, wide: true },
   { year: 1900, wide: false },
@@ -72,7 +84,8 @@ export default function HomePage() {
           Units on the timeline
         </h2>
         <div className="relative h-16">
-          <div className="absolute inset-x-0 top-7 h-px bg-rule-strong" />
+          <div className="absolute left-0 top-7 h-px bg-rule-strong" style={{ width: `${BREAK_AT - 1}%` }} />
+          <div className="absolute right-0 top-7 h-px bg-rule-strong" style={{ left: `${BREAK_AT}%` }} />
           {TICKS.map((t) => (
             <div
               key={t.year}

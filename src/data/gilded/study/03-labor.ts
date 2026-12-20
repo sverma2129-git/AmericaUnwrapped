@@ -43,6 +43,13 @@ export const GA_LABOR_STUDY_DATA: ChapterStudyData = {
         significance: 'Federal troops and a court order broke it.',
         examTip: 'Use it to show government siding with owners.',
       },
+      {
+        id: 'ga-molly-maguires',
+        term: 'Molly Maguires',
+        definition: 'A secret group of Irish coal miners in eastern Pennsylvania who used violence against mine owners in the 1870s.',
+        significance: 'Detectives exposed them, and ten were hanged in 1877.',
+        examTip: 'Use them to show why most workers turned to unions instead of secret violence.',
+      },
     ],
   },
   quiz: [
@@ -53,6 +60,7 @@ export const GA_LABOR_STUDY_DATA: ChapterStudyData = {
     { id: 'ga3-q5', question: 'What broke the Pullman strike in 1894?', options: ['A vote by the strikers to go back to work', 'Federal troops and a court order', 'A raise from George Pullman', 'State militia from Michigan'], correctIndex: 1, rationale: 'The government used an injunction and troops against Debs’s union.', citationRef: 'ga3-6' },
     { id: 'ga3-q6', question: 'Hayes wrote the words above in his diary. What had he done to end the strike?', quoteId: 'GA04', options: ['He raised railroad wages', 'He arrested railroad owners', 'He sent federal troops', 'He let the strike run its course'], correctIndex: 2, rationale: 'Federal troops helped put the strike down.', citationRef: 'ga3-1' },
     { id: 'ga3-q7', question: 'This picture shows Pinkerton guards surrendering to strikers at Homestead in 1892. How did the strike end?', imageId: 'homestead-1892', options: ['State troops came, and the union was broken', 'The workers won higher pay', 'Carnegie sold the mill to the workers who ran it', 'Congress banned private guards'], correctIndex: 0, rationale: 'The governor sent the militia, and the union was largely destroyed.', citationRef: 'ga3-5' },
+    { id: 'ga3-q8', question: 'What did the fate of the Molly Maguires teach many workers?', options: ['Secret violence would be met with harsher force', 'Mine owners would raise pay to avoid trouble', 'Courts would protect unions that went on strike', 'Irish miners could win by working with owners'], correctIndex: 0, rationale: 'Owners planted detectives, and ten men were hanged in 1877. Without an organized union behind them, violent protest only brought harsher punishment.', citationRef: 'ga3-10' },
   ],
   flashcards: [
     { id: 'ga3-fc1', term: 'Strike', definition: 'When workers stop work to win demands.', significance: 'Thousands took place in this era.' },

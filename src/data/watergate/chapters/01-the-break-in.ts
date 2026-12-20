@@ -28,6 +28,26 @@ const chapter: ChapterFile = {
     },
     beats: [
       {
+        id: 'china',
+        kicker: '1972',
+        headline: 'Nixon goes to China',
+        body: [
+          'Before the scandal, Nixon was best known for his foreign policy. He and his national security adviser, Henry Kissinger, pursued détente, an easing of Cold War tensions. China and the Soviet Union had become rivals, and Nixon tried to improve relations with both to strengthen the U.S. position against each.[^w1-12][^w1-11]',
+          'In February 1972 Nixon became the first U.S. president to visit Communist China while in office. He met Mao Zedong, and the two governments issued the Shanghai Communiqué, which led to formal relations in 1979.[^w1-11] Later that year Nixon became the first president since Franklin Roosevelt to visit the Soviet Union. The two sides signed the Anti-Ballistic Missile Treaty and SALT I, which capped the number of long-range missiles each could build.[^w1-12][^w1-13]',
+        ],
+        checkId: 'w1-q10',
+      },
+      {
+        id: 'earth-day',
+        kicker: '1970',
+        headline: 'Earth Day and clean air',
+        body: [
+          'On April 22, 1970, some 20 million Americans took part in the first Earth Day at colleges, schools and towns across the country. Senator Gaylord Nelson of Wisconsin came up with the idea after a huge oil spill off Santa Barbara, California, in 1969.[^w1-14]',
+          'Nixon answered the new mood. That year he proposed the Environmental Protection Agency, which opened in December, and signed a stronger Clean Air Act that called for cutting car exhaust. He also created OSHA to prevent injuries and deaths on the job. Environmentalists still faulted him for holding back billions of dollars Congress had set aside for clean air.[^w1-15][^w1-16]',
+        ],
+        checkId: 'w1-q11',
+      },
+      {
         id: 'the-team',
         imageId: 'chapstick-microphones-1972',
         kicker: 'May 1972',
@@ -352,6 +372,12 @@ const chapter: ChapterFile = {
     CITATION_REGISTRY['w1-8'],
     CITATION_REGISTRY['w1-9'],
     CITATION_REGISTRY['w1-10'],
+    CITATION_REGISTRY['w1-11'],
+    CITATION_REGISTRY['w1-12'],
+    CITATION_REGISTRY['w1-13'],
+    CITATION_REGISTRY['w1-14'],
+    CITATION_REGISTRY['w1-15'],
+    CITATION_REGISTRY['w1-16'],
   ],
 };
 

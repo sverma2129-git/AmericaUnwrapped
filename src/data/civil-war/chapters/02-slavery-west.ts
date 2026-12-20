@@ -62,6 +62,17 @@ const chapter: ChapterFile = {
         checkId: 'cw2-q8',
       },
       {
+        id: 'positive-good',
+        kicker: '1837–1854',
+        headline: 'A positive good',
+        body: [
+          'White Southerners answered the abolitionists by defending slavery more boldly.[^cw2-10] In 1837 Senator John C. Calhoun of South Carolina told the Senate that slavery was “instead of an evil, a good—a positive good”.[^CW37]',
+          'Others attacked the North’s own way of working. They said factory workers lived in wage slavery and were worse off than enslaved people. In 1854 the Virginia writer George Fitzhugh claimed that masters cared for enslaved people from birth to death, while Northern workers were left at the mercy of hard times. Historians call this view paternalism.[^cw2-10]',
+        ],
+        visual: { kind: 'quote', citationId: 'CW37' },
+        checkId: 'cw2-q10',
+      },
+      {
         id: 'douglass',
         imageId: 'douglass-portrait',
         kicker: 'July 5, 1852',
@@ -238,7 +249,7 @@ const chapter: ChapterFile = {
     question: 'What pushed the South to leave the Union?',
     framing: 'A raid and an election were coming. Chapter 3 follows John Brown, Lincoln and secession.',
   },
-  citations: ['CW05', 'CW06', 'CW07', 'CW08', 'CW09', 'cw2-1', 'cw2-2', 'cw2-3', 'cw2-4', 'cw2-5', 'cw2-6', 'cw2-7', 'cw2-8', 'cw2-9'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['CW05', 'CW06', 'CW07', 'CW08', 'CW09', 'cw2-1', 'cw2-2', 'cw2-3', 'cw2-4', 'cw2-5', 'cw2-6', 'cw2-7', 'cw2-8', 'cw2-9', 'CW37', 'cw2-10'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

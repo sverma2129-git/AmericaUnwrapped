@@ -28,12 +28,24 @@ const chapter: ChapterFile = {
     },
     beats: [
       {
+        id: 'grant',
+        kicker: '1868–1872',
+        headline: 'Grant and the bloody shirt',
+        body: [
+          'In 1868 the Republicans ran the war hero Ulysses S. Grant for president. His supporters waved the bloody shirt. They reminded voters of the war’s terrible toll and tied the Democrats to the Confederacy. Grant won easily, helped by new Black voters in the South.[^rc7-8][^rc7-9]',
+          'Scandals soon hit the people around him. In 1869 two speculators, Jay Gould and James Fisk, tried to corner the gold market, buying up gold to drive its price up. The government broke their scheme by selling $4 million in gold, but the crash on Black Friday hurt Grant’s name. In 1872 the public learned of the Crédit Mobilier scandal. Railroad builders had overcharged the government and paid members of Congress with cash and stock.[^rc7-7][^rc7-9]',
+          'That year some Republicans broke away and called themselves Liberal Republicans. They opposed Grant’s use of federal power to protect Black rights and wanted to leave the South to local self-government, which meant white rule. They and the Democrats both nominated the editor Horace Greeley. Grant won 56 percent of the vote.[^rc7-8]',
+        ],
+        checkId: 'rc7-q8',
+      },
+      {
         id: 'hard-times',
         kicker: '1873–1875',
         headline: 'Hard times',
         body: [
-          'In September 1873 a big bank, Jay Cooke and Company, went bankrupt. Its failure set off a depression that lasted six years. In the South, loans dried up and wages fell. In New York, police broke up a crowd of more than 7,000 jobless people who asked the government for work.[^rc7-6] Scandals in Grant’s government hurt the Republicans too.[^rc7-1]',
+          'In September 1873 a big bank, Jay Cooke and Company, went bankrupt. Its failure set off a depression that lasted six years. In the South, loans dried up and wages fell. In New York, police broke up a crowd of more than 7,000 jobless people who asked the government for work.[^rc7-6] Scandals in Grant’s government hurt the Republicans too. In 1875 officials uncovered the Whiskey Ring, distillers who cheated on federal liquor taxes with help from federal agents. Grant himself was never investigated.[^rc7-1][^rc7-7]',
           'Many Northern voters now cared more about jobs and prices than about the South. Democrats won control of the House in 1874.[^rc7-6] In the South, Democrats who called themselves Redeemers promised rule by white men, and by 1871 they had already taken back Tennessee, Virginia and Georgia.[^rc7-6]',
+          'Hard times also set off a fight over money. During the war the government had printed paper dollars called greenbacks. Many people now wanted more of them, saying more money would help end the depression. Grant believed money should be backed by gold. He vetoed a bill to add greenbacks, and in 1875 he signed the Specie Resumption Act, which put the currency back on gold and slowly took greenbacks out of use.[^rc7-7]',
         ],
         checkId: 'rc7-q1',
       },
@@ -210,7 +222,7 @@ const chapter: ChapterFile = {
     question: 'Who would shape the West?',
     framing: 'While Reconstruction ended in the South, settlers, railroads and the army pushed west. That is a later unit.',
   },
-  citations: ['RC21', 'RC22', 'RC23', 'rc7-1', 'rc7-2', 'rc7-3', 'rc7-4', 'rc7-5', 'rc7-6'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['RC21', 'RC22', 'RC23', 'rc7-1', 'rc7-2', 'rc7-3', 'rc7-4', 'rc7-5', 'rc7-6', 'rc7-7', 'rc7-8', 'rc7-9'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

@@ -86,21 +86,7 @@ export const GENEVA_STUDY_DATA: ChapterStudyData = {
         'During the war against France, the Viet Minh gave French-held farmland to poor farmers. Diem’s policy made them give the land back to wealthy absentee landlords and pay rent they had missed. That drove thousands to join the rebels.',
       citationRef: 'c2-2',
     },
-    {
-      id: 'c2-q3',
-      question:
-        'The group Americans called the Viet Cong formed in December 1960. What was its official name?',
-      options: [
-        'The National Liberation Front (NLF)',
-        'The Provisional Revolutionary Government',
-        'The Vietnam Workers’ Party (Lao Dong)',
-        'The Viet Minh League for Independence',
-      ],
-      correctIndex: 0,
-      rationale:
-        'The National Liberation Front (NLF) was formed on December 20, 1960. It brought together southern nationalists, communists and farmers’ groups, with guidance from the North, to fight a guerrilla war against the Saigon government.',
-      citationRef: 'c2-3',
-    },
+    { id: 'c2-q3', question: 'Why did southern communists led by Le Duan push Hanoi to approve armed struggle in 1959?', options: ['Diem’s anticommunist campaign was destroying their network', 'The Soviet Union and China had urged Hanoi to attack at once', 'American combat troops had begun landing in South Vietnam', 'The 1956 elections had given the South to Diem by a wide margin'], correctIndex: 0, rationale: 'Le Duan argued that waiting while Diem hunted down southern communists would destroy them. The Soviet Union and China urged patience, and no 1956 election was held. Resolution 15 approved armed struggle in January 1959.', citationRef: 'c2-3' },
     {
       id: 'c2-q4',
       imageId: 'diem-eisenhower-1957',
@@ -116,45 +102,8 @@ export const GENEVA_STUDY_DATA: ChapterStudyData = {
       rationale:
         'President Eisenhower welcomed Ngo Dinh Diem to Washington in person in May 1957. The United States had backed Diem’s government in South Vietnam since 1954 as a barrier to communism.',
     },
-    {
-      id: 'c2-q5',
-      question: 'About how many people moved from North to South Vietnam in Operation Passage to Freedom?',
-      imageId: 'passage-to-freedom-1954',
-      options: [
-        'About 90,000',
-        'About 890,000',
-        'About 2 million',
-        'About 8 million',
-      ],
-      correctIndex: 1,
-      rationale: 'With help from U.S. Navy ships, about 890,000 people moved south, most of them Catholics, government workers and families who opposed the communists. About 100,000 Viet Minh fighters went north.',
-    },
-    {
-      id: 'c2-q6',
-      question: 'With American money and advisers, whom did Ngo Dinh Diem defeat to take control in Saigon?',
-      options: [
-        'The Viet Minh army that had crossed into the South after Geneva',
-        'French paratroopers who refused to leave Saigon',
-        'Buddhist monks and student protesters in Saigon and Hue',
-        'The Binh Xuyen crime syndicate and armed religious sects',
-      ],
-      correctIndex: 3,
-      rationale: 'Diem used U.S. support to defeat the Binh Xuyen crime syndicate and the armed religious sects. In 1955 he then held a rigged vote that removed Bao Dai and declared the Republic of Vietnam.',
-      citationRef: 'c2-2',
-    },
-    {
-      id: 'c2-q7',
-      question: 'What did President Eisenhower later write about an election held during the war with France?',
-      options: [
-        'Ho Chi Minh might have won about 80 percent',
-        'Bao Dai would have won in a landslide',
-        'The vote would have been too close to call',
-        'The Soviet Union would have blocked the vote',
-      ],
-      correctIndex: 0,
-      rationale: 'Eisenhower wrote that possibly 80 percent would have voted for Ho Chi Minh over Emperor Bao Dai. He was describing the war years, not the 1956 election Diem refused to hold.',
-      citationRef: 'c2-1',
-    },
+    { id: 'c2-q5', question: 'About 890,000 people moved south during the 300 days when anyone could cross the Geneva line. What does the movement in the photograph suggest?', imageId: 'passage-to-freedom-1954', options: ['Many, mostly Catholics, feared living under communist rule', 'Most Vietnamese expected the North to lose the 1956 elections', 'France was forcing its old supporters to leave the North', 'The North was sending its army south disguised as refugees'], correctIndex: 0, rationale: 'Most of the people who moved south were Catholics, government workers and families who opposed the communists. They chose to leave rather than live under Ho Chi Minh’s government.' },
+    { id: 'c2-q7', question: 'Eisenhower wrote in his memoirs, years later, that Ho Chi Minh might have won about 80 percent of a wartime vote. What should a historian keep in mind about this source?', options: ['It was a secret estimate that Eisenhower never meant to publish', 'It is one leader’s later judgment about a vote never held', 'It is an official count from the elections held in 1956', 'It comes from Ho Chi Minh’s own government records'], correctIndex: 1, rationale: 'A memoir is written after the fact, and this figure is Eisenhower’s guess about an election that never took place. It is still strong evidence, because it comes from the president who backed Diem.', citationRef: 'c2-1' },
     {
       id: 'c2-q8',
       question: 'In January 1959 Hanoi’s leaders passed Resolution 15. What did it approve?',
@@ -168,19 +117,9 @@ export const GENEVA_STUDY_DATA: ChapterStudyData = {
       rationale: 'Resolution 15 approved armed struggle in the South. Group 559 then began building the Ho Chi Minh Trail, and the National Liberation Front formed in December 1960.',
       citationRef: 'c2-1',
     },
-    {
-      id: 'c2-q9',
-      question: 'This CIA map shows the demilitarized zone created by the 1954 Geneva Accords. Which river did the dividing line follow?',
-      imageId: 'dmz-map-1957',
-      options: [
-        'The Mekong River',
-        'The Red River',
-        'The Perfume River',
-        'The Ben Hai River',
-      ],
-      correctIndex: 3,
-      rationale: 'The line ran along the Ben Hai River near the 17th parallel. The Geneva Accords called it temporary, but when the 1956 elections never happened it hardened into a Cold War border.',
-    },
+    { id: 'c2-q9', question: 'This CIA map shows the line that split Vietnam in 1954. Why did the United States back a separate South Vietnam below it?', imageId: 'dmz-map-1957', options: ['It had promised France to defend the line forever', 'The Geneva accords required it to guard the line', 'It saw a united Vietnam under Ho as a loss', 'It expected southern voters to choose Ho Chi Minh'], correctIndex: 2, rationale: 'Washington decided that a divided Vietnam was better than a united one under Ho Chi Minh, which it counted as a Cold War loss. So it built up a non-communist state in the South with money and advisers.' },
+    { id: 'c2-q10', question: 'The Geneva conference’s final declaration, quoted above, describes the line at the 17th parallel. What did the conference mean it to be?', quoteId: 'Q026', options: ['The permanent border between two countries', 'A line the United States had promised France it would defend', 'A temporary military line, not a political border', 'The edge of the zone France would keep'], correctIndex: 2, rationale: 'The declaration called the line provisional and said it was not a political or territorial boundary. Nationwide elections in 1956 were supposed to reunite the country.', citationRef: 'Q026' },
+    { id: 'c2-q11', question: 'The declaration was a compromise among many countries. What was its main weakness, as events after 1954 showed?', quoteId: 'Q026', options: ['Nobody would enforce the vote it called for', 'It handed Ho Chi Minh control of the whole country', 'It required American troops to guard the line', 'It banned the French from leaving Vietnam'], correctIndex: 0, rationale: 'Neither the United States nor the Soviet Union was willing to enforce a vote, and no neutral body existed to run one. When Diem refused to talk with Hanoi in 1956, nothing made him.', citationRef: 'Q026' },
   ],
   flashcards: [
     {

@@ -104,6 +104,7 @@ export const REVOLUTION_STUDY_DATA: ChapterStudyData = {
       rationale: 'They were federal workers on an illegal strike. Those who stayed out lost their jobs.',
       citationRef: 'RG04',
     },
+    { id: 'r1-q7', question: 'Reagan fired more than 11,000 controllers two days after the warning above. What message did that send beyond the airports?', quoteId: 'RG04', options: ['That federal workers would get raises soon', 'That this president would not back down', 'That he planned to end air travel for a time', 'That unions would help write his budget'], correctIndex: 1, rationale: 'The controllers were federal workers, and Reagan carried out his threat. Unions, Congress and foreign leaders could see that he would not back down.', citationRef: 'RG04' },
   ],
   flashcards: [
     { id: 'r1-fc1', term: 'Economic Recovery Tax Act', imageId: 'reagan-erta-signing-1981', definition: 'The 1981 law that cut income tax rates.', significance: 'The top rate fell from 70 to 50 percent.' },

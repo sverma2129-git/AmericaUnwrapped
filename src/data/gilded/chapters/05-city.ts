@@ -70,8 +70,18 @@ const chapter: ChapterFile = {
         kicker: '1869–1905',
         headline: 'Time off',
         body: [
-          'City workers found new ways to spend free time. The Cincinnati Red Stockings became the first professional baseball team in 1869. Vaudeville theaters mixed singing, comedy and magic, the first Coney Island amusement park opened in 1895, and the first nickelodeon movie theater opened in Pittsburgh in 1905.[^ga5-6]',
+          'City workers found new ways to spend free time. The Cincinnati Red Stockings became the first professional baseball team in 1869, and the National League formed in 1876. A day at the ballpark could cost less than a dollar. Vaudeville theaters mixed singing, comedy and magic, the first Coney Island amusement park opened in 1895, and the first nickelodeon movie theater opened in Pittsburgh in 1905.[^ga5-6]',
         ],
+      },
+      {
+        id: 'realism',
+        kicker: '1880s–1900s',
+        headline: 'Showing the city as it was',
+        body: [
+          'Writers and artists tried to show American life as it really was, a style called realism. Stephen Crane wrote stark stories about life in the slums. Painters of the Ashcan School, such as Robert Henri, George Bellows and Edward Hopper, painted working-class city streets, tenements and crowds at play.[^ga5-10]',
+          'Mark Twain mocked Horatio Alger’s rags-to-riches tales. Other critics went further. Edward Bellamy’s 1888 novel Looking Backward pictured a peaceful America in the year 2000 that had given up capitalism for socialism. Among books of the late 1800s, only Uncle Tom’s Cabin and Ben-Hur sold more copies. Eugene Debs later said it helped turn him toward socialism.[^ga5-10]',
+        ],
+        checkId: 'ga5-q9',
       },
       {
         id: 'machine',
@@ -264,7 +274,7 @@ const chapter: ChapterFile = {
     question: 'Was there a New South?',
     framing: 'Southern leaders promised a new economy, but Jim Crow laws took hold. Chapter 6 looks south.',
   },
-  citations: ['GA06', 'GA07', 'ga5-1', 'ga5-2', 'ga5-3', 'ga5-4', 'ga5-5', 'ga5-6', 'ga5-7', 'ga5-8', 'ga5-9'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['GA06', 'GA07', 'ga5-1', 'ga5-2', 'ga5-3', 'ga5-4', 'ga5-5', 'ga5-6', 'ga5-7', 'ga5-8', 'ga5-9', 'ga5-10'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

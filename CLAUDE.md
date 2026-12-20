@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 # America Unwrapped
 
-Digital history publication for high-school U.S. History and APUSH students (currently eight units: the Civil War, 1844–1865; Reconstruction, 1865–1877; the West, 1865–1898; the Gilded Age, 1865–1900; the Progressive Era, 1890–1920; the Vietnam War, 1945–1975; Watergate and the 1970s, 1972–1981; and Reagan and the end of the Cold War, 1981–1991; each with chapters and a study guide). Next.js 16 (App Router), React 19, Tailwind 4, TypeScript. Deployed as a static export to GitHub Pages: https://sverma2129-git.github.io/AmericaUnwrapped/ (page URLs have no trailing slash).
+Digital history publication for high-school U.S. History and APUSH students (currently 23 units, from contact and the colonies, 1491–1700, through the age of globalization, 1989–2015; `UNITS` in `src/data/units.ts` is the list, in time order; each with chapters and a study guide). Next.js 16 (App Router), React 19, Tailwind 4, TypeScript. Deployed as a static export to GitHub Pages: https://sverma2129-git.github.io/AmericaUnwrapped/ (page URLs have no trailing slash).
 
 ## Commands
 

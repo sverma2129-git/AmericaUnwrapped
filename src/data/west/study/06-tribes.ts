@@ -18,7 +18,7 @@ export const TRIBES_STUDY_DATA: ChapterStudyData = {
         term: 'Dawes Act',
         definition: 'The 1887 law dividing tribal land into plots.',
         significance: 'It led to large land loss.',
-        examTip: 'It aimed at assimilation.',
+        examTip: 'It aimed at assimilation. Its full title called for allotting land in severalty, meaning to individuals rather than tribes, so it is also called the Dawes Severalty Act or the General Allotment Act.',
       },
       {
         id: 'we-assimilation',

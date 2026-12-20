@@ -78,19 +78,7 @@ export const CARTER_STUDY_DATA: ChapterStudyData = {
       rationale: 'He said, “It is a crisis of confidence.” The speech is often called the malaise speech, but the word is not in it.',
       citationRef: 'WG24',
     },
-    {
-      id: 'w6-q3',
-      question: 'When did Iranian students seize the U.S. embassy in Tehran?',
-      options: [
-        'April 25, 1980',
-        'January 20, 1981',
-        'November 4, 1979',
-        'July 15, 1979',
-      ],
-      correctIndex: 2,
-      rationale: 'The embassy was seized on November 4, 1979. The hostages were held for 444 days.',
-      citationRef: 'w6-2',
-    },
+    { id: 'w6-q3', question: 'Which earlier U.S. policy helps explain why Iranian students seized the American embassy in 1979?', options: ['The Camp David deal between Israel and Egypt', 'Years of U.S. backing for the shah', 'The U.S. embargo on Iranian oil in 1973', 'U.S. arms sales to Iraq during its war with Iran'], correctIndex: 1, rationale: 'The United States had long backed the shah, and Carter had praised him in January 1978. After Iranians overthrew the shah, students seized the embassy on November 4, 1979.', citationRef: 'w6-2' },
     {
       id: 'w6-q4',
       question: 'What happened to the April 1980 rescue attempt?',
@@ -103,19 +91,6 @@ export const CARTER_STUDY_DATA: ChapterStudyData = {
       correctIndex: 1,
       rationale: 'Carter said on April 25 that he had decided to attempt the rescue and to cancel it. He took responsibility.',
       citationRef: 'w6-4',
-    },
-    {
-      id: 'w6-q5',
-      question: 'When were the hostages released?',
-      options: [
-        'January 20, 1981',
-        'November 4, 1980',
-        'April 25, 1980',
-        'July 15, 1979',
-      ],
-      correctIndex: 0,
-      rationale: 'They were released minutes after Reagan was sworn in as president.',
-      citationRef: 'w6-2',
     },
     {
       id: 'w6-q6',
@@ -131,6 +106,7 @@ export const CARTER_STUDY_DATA: ChapterStudyData = {
       rationale: 'He spoke about a loss of confidence, not one shortage.',
       citationRef: 'WG24',
     },
+    { id: 'w6-q7', question: 'Carter said the words above, but people later called it the malaise speech. What does that show about using labels for sources?', quoteId: 'WG24', options: ['Carter used the word malaise several times in the speech itself', 'A later nickname may not match the words actually spoken', 'Newspapers printed the full text under that title', 'The speech was never actually given on television'], correctIndex: 1, rationale: 'Carter never used the word malaise in the speech. A label that others attach later can shape how a source is remembered, so historians go back to the words themselves.', citationRef: 'WG24' },
   ],
   flashcards: [
     {

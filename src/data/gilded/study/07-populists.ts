@@ -44,6 +44,27 @@ export const GA_POPULISTS_STUDY_DATA: ChapterStudyData = {
         significance: 'It would help debtors.',
         examTip: 'Central to the 1896 election.',
       },
+      {
+        id: 'ga-stalwarts',
+        term: 'Stalwarts and Half-Breeds',
+        definition: 'Two Republican groups. Stalwarts defended the spoils system; Half-Breeds wanted some reform.',
+        significance: 'Their fight shaped the 1880 election and the push for the Pendleton Act.',
+        examTip: 'Pair them with the Mugwumps, Republicans who backed the Democrat Cleveland in 1884.',
+      },
+      {
+        id: 'ga-grange',
+        term: 'Grange',
+        definition: 'A farmers’ group, founded in 1867, that set up cooperatives and pushed state laws to limit railroad rates.',
+        significance: 'The Supreme Court struck down state rate laws in the Wabash case of 1886.',
+        examTip: 'Show the line from the Grange to the Farmers’ Alliances and the Populists.',
+      },
+      {
+        id: 'ga-coxey',
+        term: 'Coxey’s Army',
+        definition: 'An 1894 march of jobless workers to Washington to ask for public works jobs.',
+        significance: 'Congress ignored them, which pushed some workers toward the Populists.',
+        examTip: 'Use it to show the hardship of the 1893 depression.',
+      },
     ],
   },
   quiz: [
@@ -53,6 +74,10 @@ export const GA_POPULISTS_STUDY_DATA: ChapterStudyData = {
     { id: 'ga7-q4', question: 'In the speech above, what was William Jennings Bryan attacking?', quoteId: 'GA12', options: ['High tariffs', 'Free silver', 'Labor unions in the cities', 'The gold standard'], correctIndex: 3, rationale: 'He wanted free coinage of silver to ease farmers’ debts.', citationRef: 'ga7-6' },
     { id: 'ga7-q5', question: 'Who won the 1896 presidential election?', options: ['William Jennings Bryan', 'William McKinley', 'Grover Cleveland', 'James B. Weaver'], correctIndex: 1, rationale: 'McKinley’s win ended the Populist surge.', citationRef: 'ga7-6' },
     { id: 'ga7-q6', question: 'The 1892 platform above spoke mainly for which group?', quoteId: 'GA11', options: ['Bankers in Eastern cities', 'Factory owners and railroad men', 'Farmers in debt and some workers', 'Southern planters who wanted slavery back'], correctIndex: 2, rationale: 'The Farmers’ Alliance helped create the People’s Party.', citationRef: 'ga7-4' },
+    { id: 'ga7-q7', question: 'Who benefited most from a high protective tariff?', options: ['Farmers who sold their crops overseas', 'Working families who bought imported clothes and tools', 'Merchants who shipped goods to Europe', 'American manufacturers facing foreign rivals'], correctIndex: 3, rationale: 'A tariff raised the price of imports, so American companies faced less competition. Farmers and working families paid higher prices.', citationRef: 'ga7-9' },
+    { id: 'ga7-q8', question: 'What split the Stalwarts from the Half-Breeds?', options: ['Whether to keep the spoils system for jobs', 'Whether to coin silver dollars along with gold ones', 'Whether to annex Hawaii and Cuba', 'Whether to regulate railroad rates'], correctIndex: 0, rationale: 'Conkling’s Stalwarts defended the spoils system, and Blaine’s Half-Breeds wanted some reform. Garfield’s murder by a disappointed office seeker pushed Congress to act.', citationRef: 'ga7-9' },
+    { id: 'ga7-q9', question: 'Why did the Wabash ruling of 1886 hurt the Grangers?', options: ['It banned farmers from forming cooperatives', 'It ended federal loans and land grants to farmers on the Plains', 'It said states could not regulate trade across state lines', 'It raised tariffs on imported farm machines'], correctIndex: 2, rationale: 'Granger laws in Illinois and other states had capped railroad rates. The Court said only Congress could regulate interstate commerce, which led to the Interstate Commerce Act of 1887.', citationRef: 'ga7-10' },
+    { id: 'ga7-q10', question: 'What did Coxey’s Army show about the depression of the 1890s?', options: ['Farmers and factory workers had joined together in a general strike', 'The government quickly hired the jobless to build roads', 'Most unemployed people had found work again by 1895', 'Jobless workers wanted federal help, and Congress gave none'], correctIndex: 3, rationale: 'Coxey asked Congress for public works jobs. The marchers were ignored, and Coxey was arrested for walking on the Capitol grass. Many angry workers turned to the Populists.', citationRef: 'ga7-11' },
   ],
   flashcards: [
     {

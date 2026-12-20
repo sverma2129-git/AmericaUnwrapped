@@ -130,6 +130,7 @@ export const HEARINGS_STUDY_DATA: ChapterStudyData = {
       rationale: 'Until then it was Dean’s word against the president’s. Tapes could settle it.',
       citationRef: 'w2-3',
     },
+    { id: 'w2-q7', question: 'The passage above comes from the Senate’s own history office. What is a limit of using it to learn what Butterfield said?', quoteId: 'WG07', options: ['It was written by Nixon’s lawyers to defend him', 'It sums up his testimony instead of giving his full words', 'It was written in 1973, before most of the facts were known', 'It comes from a newspaper that opposed the hearings'], correctIndex: 1, rationale: 'The Senate history office summarizes the testimony in its own words. To study exactly what Butterfield said, a historian would read the hearing transcript.', citationRef: 'WG07' },
   ],
   flashcards: [
     {

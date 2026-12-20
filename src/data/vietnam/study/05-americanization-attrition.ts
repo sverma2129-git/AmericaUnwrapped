@@ -155,19 +155,7 @@ export const ATTRITION_STUDY_DATA: ChapterStudyData = {
       rationale: 'Johnson said U.S. forces would rise from 75,000 to 125,000 and doubled the monthly draft, without declaring a national emergency. The war grew quickly, but he did not ask Congress for a declaration of war.',
       citationRef: 'c5-2',
     },
-    {
-      id: 'c5-q8',
-      question: 'By the mid-1960s, who made the big decisions in Hanoi?',
-      options: [
-        'Ho Chi Minh, the president',
-        'General Vo Nguyen Giap',
-        'Prime Minister Pham Van Dong',
-        'First Secretary Le Duan',
-      ],
-      correctIndex: 3,
-      rationale: 'Ho Chi Minh’s role was mostly ceremonial by then. Le Duan wanted big offensives, while Giap and others wanted a slow guerrilla war. Le Duan won by arresting hundreds of moderates in what became known as the Anti-Party Affair.',
-      citationRef: 'c5-1',
-    },
+    { id: 'c5-q8', question: 'How did Hanoi’s leaders plan to beat a far stronger United States?', options: ['Outlast America’s patience while keeping the trail open', 'Win a naval battle that would close South Vietnam’s ports', 'Get China to send its own army into South Vietnam', 'Build enough planes to stop the American bombing'], correctIndex: 0, rationale: 'Hanoi planned to fight a long war, take the bombing, keep the Ho Chi Minh Trail open and outlast America’s patience. Its leaders bet that American voters would not accept a long, bloody war.', citationRef: 'c5-1' },
     {
       id: 'c5-q9',
       question: 'This 1965 U.S. government poster says nearly 37,000 trained Viet Cong had slipped into South Vietnam since 1959. What was it trying to show?',
@@ -181,6 +169,7 @@ export const ATTRITION_STUDY_DATA: ChapterStudyData = {
       correctIndex: 2,
       rationale: 'The poster, called Aggression from the North, was meant to make the case that North Vietnam was invading South Vietnam. It was a government message made to persuade people, so it states a claim that historians weigh against other evidence.',
     },
+    { id: 'c5-q10', question: 'The U.S. government made this poster in 1965. Why should a historian treat its numbers with care?', imageId: 'aggression-north-1965', options: ['It was made by North Vietnam to frighten Americans', 'It was made to build support for the war it describes', 'It was made after the war ended, from faulty memory', 'It was made by antiwar protesters to mock the government'], correctIndex: 1, rationale: 'A government poster argues a case. This one aimed to show that North Vietnam was invading the South, so its figures should be checked against other sources.' },
   ],
   flashcards: [
     {

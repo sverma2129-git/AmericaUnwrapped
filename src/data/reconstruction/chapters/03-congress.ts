@@ -86,6 +86,16 @@ const chapter: ChapterFile = {
         visual: { kind: 'consequence' },
         checkId: 'rc3-q5',
       },
+      {
+        id: 'alaska',
+        kicker: '1867',
+        headline: 'Seward’s Icebox',
+        body: [
+          'While Congress fought Johnson, his secretary of state, William Seward, looked abroad. Russia offered to sell Alaska. On March 30, 1867, Seward agreed to pay $7.2 million. For less than 2 cents an acre, the country gained nearly 600,000 square miles.[^rc3-8]',
+          'Opponents mocked the deal as Seward’s Folly or Seward’s Icebox. They kept at it, the National Archives says, “until 1896, when the great Klondike Gold Strike convinced even the harshest critics that Alaska was a valuable addition to American territory.”[^RC25]',
+        ],
+        checkId: 'rc3-q8',
+      },
     ],
     debate: {
       question: 'Was impeaching Johnson justified?',
@@ -215,7 +225,7 @@ const chapter: ChapterFile = {
     question: 'What changed when Black men could vote?',
     framing: 'Within a few years, Black men held office across the South. Chapter 4 turns to voting, officeholding and the fight over women’s suffrage.',
   },
-  citations: ['RC09', 'RC10', 'rc3-1', 'rc3-2', 'rc3-3', 'rc3-4', 'rc3-5', 'rc3-6', 'rc3-7'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['RC09', 'RC10', 'rc3-1', 'rc3-2', 'rc3-3', 'rc3-4', 'rc3-5', 'rc3-6', 'rc3-7', 'RC25', 'rc3-8'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

@@ -104,19 +104,8 @@ export const GAS_LINES_STUDY_DATA: ChapterStudyData = {
       rationale: 'The Federal Reserve’s history says prices more than doubled in that year.',
       citationRef: 'w5-3',
     },
-    {
-      id: 'w5-q5',
-      question: 'When did inflation begin to rise, according to the Federal Reserve?',
-      options: [
-        'The mid-1960s',
-        '1973',
-        '1979',
-        '1980',
-      ],
-      correctIndex: 0,
-      rationale: 'Inflation began ratcheting upward in the mid-1960s, years before the embargo.',
-      citationRef: 'WG22',
-    },
+    { id: 'w5-q5', question: 'The Federal Reserve’s historians wrote the words above. Why do they matter for explaining the hard times of the 1970s?', quoteId: 'WG22', options: ['The oil shocks worsened a problem already under way', 'It proves the oil embargo had no effect on prices', 'It shows inflation ended before the oil embargo began', 'It means Carter caused the inflation of the 1960s'], correctIndex: 0, rationale: 'Inflation had been rising since the mid-1960s. The oil shocks of 1973 and 1979 made it worse, but they did not start it.', citationRef: 'WG22' },
+    { id: 'w5-q7', question: 'Besides oil, which development helps explain the economic trouble the passage describes?', quoteId: 'WG22', options: ['A nationwide strike that closed American steel mills', 'A Supreme Court ruling that banned new factories', 'New competition from Japan and West Germany', 'The end of all trade with the Soviet Union'], correctIndex: 2, rationale: 'Japan and West Germany had become major makers of cars, steel and electronics. By 1970 the United States was buying more from abroad than it sold.', citationRef: 'WG22' },
     {
       id: 'w5-q6',
       question: 'Nixon set the goal above in November 1973. What crisis was he answering?',

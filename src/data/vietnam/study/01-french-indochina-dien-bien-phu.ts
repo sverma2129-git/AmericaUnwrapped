@@ -100,29 +100,8 @@ export const DIEN_BIEN_PHU_STUDY_DATA: ChapterStudyData = {
         'With the Korean War fresh in mind, Eisenhower refused to act alone. He wanted approval from Congress and British troops alongside. British Prime Minister Churchill said no, and congressional leaders such as Lyndon B. Johnson rejected another land war in Asia.',
       citationRef: 'c1-1',
     },
-    {
-      id: 'c1-q4',
-      question: 'By 1954, about how much of France’s war costs in Indochina was the United States paying?',
-      options: ['About 10 percent', 'About 25 percent', 'About 50 percent', 'About 80 percent'],
-      correctIndex: 3,
-      rationale:
-        'By 1954 the United States was paying roughly 78 to 80 percent of France’s war costs, nearly $2 billion in all. Washington paid most of the bill but had almost no say in how France fought.',
-      citationRef: 'c1-3',
-    },
-    {
-      id: 'c1-q5',
-      question: 'On September 2, 1945, Ho Chi Minh declared Vietnam independent. Which document did he quote in his speech?',
-      options: [
-        'The Magna Carta',
-        'The French Declaration of the Rights of Man',
-        'The American Declaration of Independence',
-        'The Communist Manifesto',
-      ],
-      correctIndex: 2,
-      rationale:
-        'Ho spoke in Hanoi’s Ba Dinh Square and quoted the American Declaration of Independence directly. He was claiming Vietnam’s independence in language Americans would recognize.',
-      citationRef: 'c1-1',
-    },
+    { id: 'c1-q4', question: 'By 1954 the United States was paying most of France’s war costs in Indochina. Why did Washington pay for a colonial war?', options: ['It wanted France to keep its empire for the sake of American trade', 'It hoped France would grant Vietnam its independence sooner', 'It had signed a treaty that bound it to defend every French colony', 'It saw Ho as part of the communist expansion it meant to contain'], correctIndex: 3, rationale: 'After the communist victory in China and the Korean War, American leaders stopped seeing Ho as a nationalist fighting a colonial power. They saw him as the leading edge of Soviet and Chinese expansion, and paying for France’s war was a way to contain it.', citationRef: 'c1-3' },
+    { id: 'c1-q5', question: 'Ho Chi Minh quoted the American Declaration of Independence when he declared Vietnam independent in 1945. What did that choice suggest?', options: ['He meant to copy the American system of government in full', 'He was breaking with communism for good', 'He was framing his cause as a fight against colonial rule', 'He was asking France to stay on as a partner'], correctIndex: 2, rationale: 'Ho was a communist, but by quoting the Declaration he tied Vietnam’s fight against France to America’s own revolution against a colonial power. He was presenting his cause as national independence.', citationRef: 'c1-1' },
     {
       id: 'c1-q6',
       question: 'In early 1950 Moscow and Beijing recognized Ho Chi Minh’s government. What did President Truman do?',
@@ -137,29 +116,9 @@ export const DIEN_BIEN_PHU_STUDY_DATA: ChapterStudyData = {
         'After the communist victory in China and the start of the Korean War, Truman saw the Viet Minh as part of a communist push across Asia. He approved the first direct military aid for France in May 1950.',
       citationRef: 'c1-1',
     },
-    {
-      id: 'c1-q7',
-      question: 'About how long did the siege of Dien Bien Phu last before the French fortress fell on May 7, 1954?',
-      options: ['55 days', '13 days', 'Six months', 'Two years'],
-      correctIndex: 0,
-      rationale:
-        'The siege ran from March 13 to May 7, 1954, about 55 days. Giap’s guns in the hills wrecked the French airstrips and strongpoints, and the garrison surrendered.',
-      citationRef: 'c1-2',
-    },
-    {
-      id: 'c1-q8',
-      question: 'Which two U.S. leaders wanted carrier air strikes, called Operation Vulture, to save Dien Bien Phu?',
-      options: [
-        'President Eisenhower and Army chief Matthew Ridgway',
-        'Former president Truman and Dean Acheson',
-        'Senator Lyndon Johnson and British leader Winston Churchill',
-        'Secretary of State Dulles and Admiral Radford',
-      ],
-      correctIndex: 3,
-      rationale:
-        'Dulles and Admiral Radford pushed for air strikes. Eisenhower and Ridgway refused to act without Britain and Congress, because both remembered Korea. The strikes never happened.',
-      citationRef: 'c1-1',
-    },
+    { id: 'c1-q7', question: 'What was the main result of the French defeat at Dien Bien Phu in May 1954?', options: ['France gave up, and Geneva split Vietnam at the 17th parallel', 'The United States sent ground troops to take over the fighting', 'China sent its army south to occupy the northern half of Vietnam', 'France and the Viet Minh agreed to share power in one government'], correctIndex: 0, rationale: 'The fortress fell on May 7, just as the Geneva conference turned to Indochina. France left, and the conference split Vietnam at the 17th parallel. Washington then decided to replace France rather than rescue it.', citationRef: 'c1-2' },
+    { id: 'c1-q8', question: 'The National Security Council wrote the passage above in February 1950. How did it describe Indochina?', quoteId: 'Q002', options: ['As a French problem with no link to American security', 'As a key place to stop communism from spreading in Asia', 'As a colony that should be given its independence at once', 'As a region the United States should leave to the Soviets'], correctIndex: 1, rationale: 'NSC 64 called it important to American security to stop further communist expansion in Southeast Asia, and named Indochina a key area. That reasoning is containment applied to Asia.', citationRef: 'Q002' },
+    { id: 'c1-q11', question: 'The passage above comes from a National Security Council report written for the president. What is it most useful as evidence of?', quoteId: 'Q002', options: ['What the public was told about Vietnam in 1950', 'What policymakers believed as they decided to aid France', 'How Vietnamese leaders saw the war at the time', 'What France had promised Washington in return for its aid money'], correctIndex: 1, rationale: 'A planning report for the president shows the reasoning officials used inside the government. It says less about what the public heard or how the Vietnamese saw the war.', citationRef: 'Q002' },
     {
       id: 'c1-q9',
       question: 'This telegram was sent by Ho Chi Minh to President Truman in 1946. What did he ask the United States to do?',
@@ -174,6 +133,8 @@ export const DIEN_BIEN_PHU_STUDY_DATA: ChapterStudyData = {
       rationale:
         'Ho asked the United States to support Vietnamese independence. Truman did not reply.',
     },
+    { id: 'c1-q12', question: 'Ho Chi Minh was a communist, yet he sent this appeal to Washington. What does the telegram best show about his goals in 1946?', imageId: 'ho-telegram-1946', options: ['He expected the Soviet Union to refuse him any help', 'He wanted American troops to run Vietnam for a few years', 'He put independence first and looked for help anywhere', 'He had already given up on talks with the French'], correctIndex: 2, rationale: 'Ho asked the American president to support Vietnamese independence. Asking an anticommunist government for help shows that winning independence from France came first for him.' },
+    { id: 'c1-q13', question: 'Truman never answered Ho Chi Minh’s appeals. What does that silence best show about American priorities?', imageId: 'ho-telegram-1946', options: ['Truman had never heard of Ho Chi Minh', 'Truman put rebuilding France as an ally first', 'Congress had banned contact with Asian leaders', 'The telegrams were lost before they reached him'], correctIndex: 1, rationale: 'Truman was focused on rebuilding France as a European ally. Backing Vietnamese independence would have meant working against France, so the appeals went unanswered.' },
     {
       id: 'c1-q10',
       question: 'What was the main problem with how the United States helped France before Dien Bien Phu?',

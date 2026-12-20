@@ -129,19 +129,6 @@ export const THE_COLLAPSE_STUDY_DATA: ChapterStudyData = {
       citationRef: 'c10-1',
     },
     {
-      id: 'c10-q6',
-      question: 'Congress cut military aid to South Vietnam from $2.3 billion to less than what?',
-      options: [
-        '$1.5 billion',
-        '$1 billion',
-        '$700 million',
-        '$100 million',
-      ],
-      correctIndex: 2,
-      rationale: 'Aid fell from $2.3 billion to less than $700 million. South Vietnamese units had to ration artillery shells and bullets, and helicopters sat on the ground for lack of spare parts.',
-      citationRef: 'c10-1',
-    },
-    {
       id: 'c10-q7',
       question: 'Why did communist forces attack Phuoc Long province in December 1974?',
       options: [
@@ -154,19 +141,7 @@ export const THE_COLLAPSE_STUDY_DATA: ChapterStudyData = {
       rationale: 'Hanoi wanted to see if the United States would start bombing again. Congress turned down Ford’s requests for emergency aid and no air strikes came, so Hanoi concluded the Americans would not come back.',
       citationRef: 'c10-2',
     },
-    {
-      id: 'c10-q8',
-      question: 'What was the Column of Tears?',
-      options: [
-        'The panicked retreat down Route 7B from the Highlands',
-        'A march of Buddhist monks to the Presidential Palace',
-        'The airlift of Vietnamese children to the United States',
-        'The march of North Vietnamese prisoners back to the North',
-      ],
-      correctIndex: 0,
-      rationale: 'After Thieu ordered the army out of the Central Highlands, about 60,000 soldiers and 180,000 civilians fled down an unpaved road, Route 7B, and were shelled along the way.',
-      citationRef: 'c10-1',
-    },
+    { id: 'c10-q8', question: 'Why did the retreat from the Central Highlands down Route 7B, the Column of Tears, turn into a rout?', options: ['American planes bombed the column by mistake', 'Shelled soldiers left their posts to save their families', 'The road had been mined by the retreating troops themselves', 'Thieu ordered the army to surrender at the start of the march'], correctIndex: 1, rationale: 'About 60,000 soldiers and 180,000 civilians crowded one unpaved road under shelling. With their families on the same road, soldiers left their posts, and units short of fuel and ammunition fell apart.', citationRef: 'c10-1' },
     {
       id: 'c10-q9',
       question: 'What did the ARVN 18th Division’s stand at Xuan Loc in April 1975 show?',

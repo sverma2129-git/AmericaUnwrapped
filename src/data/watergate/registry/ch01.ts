@@ -1,4 +1,5 @@
 import { ChapterCitation, SourceRegistryEntry } from '@/types/vietnam';
+import { c } from './helpers';
 
 // Watergate Chapter 1 entries, aggregated by ../sourceRegistry.ts.
 // Quotations from the June 23, 1972 tape were checked word for word against
@@ -385,4 +386,53 @@ export const citations: Record<string, ChapterCitation> = {
     verificationCategory: 'VERIFIED_QUOTATION',
     exactQuotation: sources[5].exactQuotation,
   },
+  'w1-11': c(
+    'w1-11', 11,
+    'Office of the Historian, U.S. Department of State. Rapprochement with China, 1972.',
+    'Rapprochement with China, 1972', 'Office of the Historian, U.S. Department of State', 'U.S. Department of State, Milestones series',
+    'Nixon traveled to Communist China February 21–28, 1972, the first U.S. president to visit mainland China while in office, and met Mao Zedong and Zhou Enlai. The two governments issued the Shanghai Communiqué, which laid the basis for formal diplomatic relations in 1979. U.S. officials hoped better relations would weaken alliances between Communist countries, isolate North Vietnam and increase U.S. leverage against the Soviet Union, and Sino-Soviet tension made China want better relations too. Rapprochement changed the Cold War and helped lead to détente with the Soviet Union.',
+    'The State Department has retired this series and no longer updates it.',
+    'https://history.state.gov/milestones/1969-1976/rapprochement-china',
+  ),
+  'w1-12': c(
+    'w1-12', 12,
+    'The American Yawp. The Unraveling.',
+    'The Unraveling', 'The American Yawp', 'Stanford University Press, open textbook',
+    'Nixon turned from active anticommunist containment toward détente, promoted by Henry Kissinger, which sought to thaw relations with Cold War rivals and freeze arms levels. Using tensions between China and the Soviet Union, Nixon pursued closer relations with both to strengthen the U.S. position relative to each. In 1972 he became the first American president to visit Communist China and the first since Franklin Roosevelt to visit the Soviet Union, and the United States and the Soviet Union signed the ABM treaty and SALT I.',
+    'A college textbook chapter written by historians.',
+    'https://www.americanyawp.com/text/28-the-unraveling/',
+    'SCHOLARLY_SECONDARY_SOURCE',
+  ),
+  'w1-13': c(
+    'w1-13', 13,
+    'Office of the Historian, U.S. Department of State. Détente and Arms Control, 1969–1979.',
+    'Détente and Arms Control, 1969–1979', 'Office of the Historian, U.S. Department of State', 'U.S. Department of State, Milestones series',
+    'From the late 1960s to the late 1970s the Cold War thawed in a détente that included arms control talks. The arms race was very expensive, and the Sino-Soviet split and the war in Vietnam gave both sides reasons to talk. In 1972 the first Strategic Arms Limitation Talks produced the Antiballistic Missile Treaty and an interim agreement capping the number of intercontinental ballistic missiles each side could build. Détente broke down by the end of the decade, after the Soviet invasion of Afghanistan in 1979.',
+    'The State Department has retired this series and no longer updates it.',
+    'https://history.state.gov/milestones/1969-1976/detente',
+  ),
+  'w1-14': c(
+    'w1-14', 14,
+    'U.S. Senate Historical Office. Gaylord Nelson Promotes the First Earth Day.',
+    'Gaylord Nelson Promotes the First Earth Day', 'U.S. Senate Historical Office', 'United States Senate',
+    'Senator Gaylord Nelson of Wisconsin helped launch the first Earth Day on April 22, 1970. After touring the damage from a major 1969 oil spill off Santa Barbara, he modeled the event on antiwar teach-ins. Some 20 million Americans took part on 2,000 college campuses, at 10,000 schools and in hundreds of communities.',
+    'A short official history.',
+    'https://www.senate.gov/artandhistory/history/minute/Gaylord_Nelson_Promotes_the_First_Earth_Day.htm',
+  ),
+  'w1-15': c(
+    'w1-15', 15,
+    'Miller Center. Richard Nixon: Domestic Affairs.',
+    'Richard Nixon: Domestic Affairs', 'Miller Center, University of Virginia', 'millercenter.org',
+    'In 1970 Nixon signed the law creating the Occupational Safety and Health Administration. That year, rising concern about the environment led him to propose an Environmental Protection Agency and to sign amendments to the Clean Air Act calling for cuts in automobile emissions. Environmentalists criticized him for impounding billions of dollars Congress had approved to carry out the Clean Air Act.',
+    'A summary by a university center on the presidency.',
+    'https://millercenter.org/president/nixon/domestic-affairs',
+  ),
+  'w1-16': c(
+    'w1-16', 16,
+    'U.S. Environmental Protection Agency. The Origins of EPA.',
+    'The Origins of EPA', 'U.S. Environmental Protection Agency', 'epa.gov, EPA History',
+    'In July 1970 Nixon sent Congress a plan to set up the Environmental Protection Agency. The Senate confirmed its first administrator, William Ruckelshaus, on December 2, 1970, the date usually given as the agency’s birth.',
+    'The agency’s own account of its history.',
+    'https://www.epa.gov/history/origins-epa',
+  ),
 };

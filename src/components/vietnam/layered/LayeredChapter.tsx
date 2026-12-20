@@ -169,7 +169,7 @@ export default function LayeredChapter({ chapter, study, place }: LayeredChapter
 
           <div className="mt-10 space-y-2 rounded-sm bg-parchment p-2">
             {story?.evidence && story.evidence.length > 0 && (
-              <Disclosure title="Read the sources yourself" detail={`${story.evidence.length} quotations`}>
+              <Disclosure title="Read the sources yourself" detail={`${story.evidence.length} ${story.evidence.length === 1 ? 'quotation' : 'quotations'}`}>
                 <EvidenceLocker citationIds={story.evidence} />
               </Disclosure>
             )}

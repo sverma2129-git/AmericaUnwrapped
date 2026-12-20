@@ -15,7 +15,7 @@ interface Counts {
  * Entry points by what the student came to do. Nobody has to start at the top:
  * each row jumps straight to the part of the page that fits.
  */
-export default function StartHere({ counts }: { counts: Counts }) {
+export default function StartHere({ counts, leadersTitle = 'The presidents' }: { counts: Counts; leadersTitle?: string }) {
   const rows: { need: string; what: string; href?: string; action?: () => void }[] = [
     {
       need: 'Practice for the test',
@@ -38,7 +38,7 @@ export default function StartHere({ counts }: { counts: Counts }) {
     { need: 'Memorize the vocabulary', what: `${counts.terms} flashcards you can shuffle and sort`, href: '#flashcards' },
     {
       need: 'Learn the whole story',
-      what: `The presidents, then ${counts.turningPoints} turning points in order`,
+      what: `${leadersTitle}, then ${counts.turningPoints} turning points in order`,
       href: '#presidents',
     },
     {

@@ -33,10 +33,22 @@ const chapter: ChapterFile = {
         headline: 'A house divided',
         body: [
           'By 1858 the fight over slavery had turned violent in Kansas. The Supreme Court had ruled in the Dred Scott case that Black Americans could not be citizens.[^cw3-5] That June, Illinois Republicans picked Abraham Lincoln to run for the Senate. His rival was Stephen Douglas, a powerful Democrat.[^cw3-6]',
-          'Lincoln began his speech with a line from the Bible: “A house divided against itself cannot stand.”[^CW10] He went on: “I believe this government cannot endure, permanently half slave and half free.”[^CW36] He wanted to stop slavery from spreading so it would one day die out.[^cw3-6] Lincoln lost, but the race made him famous among Republicans.[^cw3-5]',
+          'Lincoln began his speech with a line from the Bible: “A house divided against itself cannot stand.”[^CW10] He went on: “I believe this government cannot endure, permanently half slave and half free.”[^CW36] He wanted to stop slavery from spreading so it would one day die out.[^cw3-6]',
         ],
         visual: { kind: 'quote', citationId: 'CW10' },
         checkId: 'cw3-q1',
+      },
+      {
+        id: 'debates',
+        kicker: 'August–October 1858',
+        headline: 'Lincoln and Douglas debate',
+        body: [
+          'That summer and fall, Lincoln and Douglas met in seven debates across Illinois. Huge crowds came to listen, and newspapers around the country printed their speeches. Douglas was already famous. Most Americans had never heard of Lincoln.[^cw3-7]',
+          'At Freeport, Lincoln asked whether the people of a territory could still keep slavery out after the Dred Scott ruling. Douglas said they could, because “slavery cannot exist a day or an hour anywhere, unless it is supported by local police regulations.”[^CW38] If settlers refused to pass those local laws, slavery could not take root. His answer became known as the Freeport Doctrine.[^cw3-7]',
+          'The answer helped Douglas at home, where most voters opposed the spread of slavery, and the state legislature chose him for the Senate. But it angered Southerners who supported slavery, because it gave settlers a way around the Dred Scott ruling, and it split the Democratic Party. The debates also made Lincoln known across the country.[^cw3-7]',
+        ],
+        visual: { kind: 'quote', citationId: 'CW38' },
+        checkId: 'cw3-q8',
       },
       {
         id: 'harpers-ferry',
@@ -213,7 +225,7 @@ const chapter: ChapterFile = {
     question: 'What happened at Fort Sumter?',
     framing: 'A fort in Charleston harbor was running out of food. Chapter 4 begins the war.',
   },
-  citations: ['CW10', 'CW11', 'CW12', 'CW13', 'CW14', 'CW15', 'cw3-1', 'cw3-2', 'cw3-3', 'cw3-4', 'cw3-5', 'CW36', 'cw3-6'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['CW10', 'CW11', 'CW12', 'CW13', 'CW14', 'CW15', 'cw3-1', 'cw3-2', 'cw3-3', 'cw3-4', 'cw3-5', 'CW36', 'cw3-6', 'CW38', 'cw3-7'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

@@ -55,6 +55,18 @@ const chapter: ChapterFile = {
         checkId: 'cw4-q3',
       },
       {
+        id: 'cotton',
+        kicker: '1861',
+        headline: 'Cotton and Britain',
+        body: [
+          'Confederate leaders hoped Europe would help them win. The mills of Britain and France ran on Southern cotton. In 1858 Senator James Hammond of South Carolina had boasted: “No, you dare not make war on cotton. No power on earth dares to make war upon it. Cotton is king.”[^CW39] The South expected Britain and France to keep buying its cotton, lend it money and perhaps recognize it as a nation.[^cw4-5][^cw4-6]',
+          'In November 1861 a Union navy captain, Charles Wilkes, stopped a British mail ship, the Trent, and seized two Confederate envoys, James Mason and John Slidell. They were on their way to ask Britain and France for recognition. Britain called the seizure an attack on its neutrality and sent troops to Canada. On December 26 Secretary of State William Seward agreed to free the two men, and the crisis passed.[^cw4-6]',
+          'The bet on cotton failed. Britain did not want a war with the United States that could cost it Canada, and it depended on American grain. The blockade made trade with the South hard, and British mills found cotton in India and Egypt.[^cw4-5]',
+        ],
+        visual: { kind: 'quote', citationId: 'CW39' },
+        checkId: 'cw4-q6',
+      },
+      {
         id: 'year-of-blood',
         imageId: 'lincoln-mcclellan-1862',
         kicker: '1862',
@@ -197,7 +209,7 @@ const chapter: ChapterFile = {
     question: 'How did the war become a fight for freedom?',
     framing: 'Enslaved people were already acting on their own. Chapter 5 follows emancipation.',
   },
-  citations: ['CW16', 'CW17', 'CW18', 'CW19', 'CW20', 'cw4-1', 'cw4-2', 'cw4-3', 'cw4-4'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['CW16', 'CW17', 'CW18', 'CW19', 'CW20', 'cw4-1', 'cw4-2', 'cw4-3', 'cw4-4', 'CW39', 'cw4-5', 'cw4-6'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

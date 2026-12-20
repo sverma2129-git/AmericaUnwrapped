@@ -167,7 +167,7 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
       'Forgetting the Gulf of Tonkin Resolution as context',
       'Listing reforms without judging how far they went',
     ],
-    documents: [{ citationId: 'WG10' }, { citationId: 'WG13' }, { citationId: 'WG19' }, { citationId: 'WG18' }, { citationId: 'WG15' }, { imageId: 'ford-pardon-signing-1974' }],
+    documents: [{ citationId: 'WG10' }, { citationId: 'WG13' }, { citationId: 'WG19' }, { citationId: 'WG18' }, { citationId: 'WG15' }, { imageId: 'ford-pardon-signing-1974' }, { citationId: 'WG14' }],
   },
   {
     number: 3,

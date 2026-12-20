@@ -157,7 +157,8 @@ export const TET_OFFENSIVE_STUDY_DATA: ChapterStudyData = {
     },
     {
       id: 'c7-q8',
-      question: 'What did CBS anchor Walter Cronkite tell viewers about the war on February 27, 1968?',
+      quoteId: 'Q014',
+      question: 'CBS anchor Walter Cronkite closed his February 1968 report from Vietnam with the words above. What was his conclusion?',
       options: [
         'That the United States was clearly winning',
         'That the United States should invade North Vietnam',
@@ -168,6 +169,7 @@ export const TET_OFFENSIVE_STUDY_DATA: ChapterStudyData = {
       rationale: 'Cronkite gave his own view that the war was stuck in a stalemate, and many Americans agreed. Tet shook the public’s belief that the war was being won.',
       citationRef: 'c7-2',
     },
+    { id: 'c7-q12', question: 'Cronkite’s report came weeks after Tet. Which context best explains why many viewers agreed with him?', quoteId: 'Q014', options: ['Tet had undercut officials’ claims that the war was being won', 'Johnson had already announced he would not run again', 'Communist forces had captured Saigon and held it for several weeks', 'Congress had just voted to cut off money for the war'], correctIndex: 0, rationale: 'Johnson’s officials had kept saying the war was being won. Tet shook that belief, even though communist forces were pushed out of every city. Johnson’s announcement came a month after the report.', citationRef: 'Q014' },
     {
       id: 'c7-q9',
       question: 'The military asked for 206,000 more troops after Tet. What did Johnson’s senior civilian advisers, the Wise Men, tell him?',
@@ -181,6 +183,8 @@ export const TET_OFFENSIVE_STUDY_DATA: ChapterStudyData = {
       rationale: 'The Wise Men told Johnson to scale back. On March 31, 1968, he announced a partial halt to the bombing and said he would not run for reelection.',
       citationRef: 'c7-2',
     },
+    { id: 'c7-q10', question: 'A reporter quoted the words above from an American officer at Ben Tre in February 1968. What do they suggest about how the war was being fought?', quoteId: 'Q025', options: ['The town had been saved without the loss of any civilians', 'American firepower could destroy what it was there to protect', 'The Viet Cong had won the battle and kept control of the town', 'The officer planned to leave the army after the battle'], correctIndex: 1, rationale: 'The officer said destroying the town had been necessary to save it. The statement points to a war in which heavy American firepower wrecked the places it was meant to defend.', citationRef: 'Q025' },
+    { id: 'c7-q11', question: 'The quotation comes from the reporter Peter Arnett, citing an officer he did not name. What is the main limit of this source?', quoteId: 'Q025', options: ['It was written decades after the battle ended', 'It comes from a North Vietnamese propaganda radio broadcast', 'No one can check the words with the unnamed speaker', 'It describes a battle that never took place'], correctIndex: 2, rationale: 'Arnett reported the words the day they were said, but the officer was never named. Historians cannot confirm the exact wording with the person who spoke it.', citationRef: 'Q025' },
   ],
   flashcards: [
     {

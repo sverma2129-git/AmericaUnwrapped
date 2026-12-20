@@ -100,7 +100,7 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
     thesis: 'Southern violence did the most damage, because it could succeed once courts and Northern voters stopped backing federal protection.',
     evidence: ['The Panic of 1873', 'The Colfax Massacre', 'United States v. Cruikshank', 'The election of 1876'],
     commonErrors: ['Blaming only the 1876 election', 'Saying the amendments were repealed', 'Leaving out Southern resistance'],
-    documents: [{ imageId: 'klan-nast-1874' }, { imageId: 'black-congressmen-1872' }, { citationId: 'RC19' }, { citationId: 'RC20' }, { citationId: 'RC21' }, { imageId: 'electoral-commission-1877' }],
+    documents: [{ imageId: 'klan-nast-1874' }, { imageId: 'black-congressmen-1872' }, { citationId: 'RC19' }, { citationId: 'RC20' }, { citationId: 'RC21' }, { imageId: 'electoral-commission-1877' }, { imageId: 'hayes-inauguration-1877' }],
   },
 ];
 

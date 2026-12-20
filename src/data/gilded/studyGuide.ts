@@ -95,7 +95,7 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
     thesis: 'Industry brought cheaper goods and new jobs, but long hours, low pay and violent strike defeats left most workers with little power.',
     evidence: ['Henry George, Progress and Poverty', 'The Great Railroad Strike', 'The Knights of Labor and the AFL', 'The Pullman strike'],
     commonErrors: ['Describing only inventions', 'Leaving out government force', 'Mixing up the Knights and the AFL'],
-    documents: [{ citationId: 'GA01' }, { citationId: 'GA02' }, { citationId: 'GA04' }, { imageId: 'homestead-1892' }, { citationId: 'GA06' }, { imageId: 'steel-mill' }],
+    documents: [{ citationId: 'GA01' }, { citationId: 'GA02' }, { citationId: 'GA04' }, { imageId: 'homestead-1892' }, { citationId: 'GA06' }, { imageId: 'steel-mill' }, { imageId: 'railroad-strike-1877' }],
   },
   {
     number: 2,
@@ -104,7 +104,7 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
     thesis: 'Congress passed the first laws on railroads and trusts, but weak wording and narrow court rulings limited them.',
     evidence: ['The Interstate Commerce Act', 'The Sherman Antitrust Act', 'United States v. E. C. Knight', 'The Pullman injunction'],
     commonErrors: ['Saying trusts were broken up in the 1890s', 'Ignoring the courts', 'Leaving out the Populists'],
-    documents: [{ citationId: 'GA03' }, { citationId: 'WE13' }, { imageId: 'bosses-senate' }, { citationId: 'GA11' }, { citationId: 'GA12' }, { citationId: 'GA02' }],
+    documents: [{ citationId: 'GA03' }, { citationId: 'WE13' }, { imageId: 'bosses-senate' }, { citationId: 'GA11' }, { citationId: 'GA12' }, { citationId: 'GA02' }, { imageId: 'pullman-troops' }],
   },
   {
     number: 3,

@@ -33,8 +33,20 @@ const chapter: ChapterFile = {
         body: [
           'By the 1870s factories could make far more than customers would buy, so companies slashed prices to win sales. Owners called these price wars cutthroat competition. They tried pools, deals to split up markets and keep prices up, but the deals often broke down.[^ga2-1][^ga2-6]',
           'John D. Rockefeller’s Standard Oil went further. Railroads gave it rebates, money back on its shipping costs, so it could undersell rivals. By 1880 it refined 90 to 95 percent of the nation’s oil.[^ga2-8] In 1882 Rockefeller formed the Standard Oil Trust: the owners of dozens of oil companies handed their shares to nine trustees, who ran them all as one.[^ga2-2][^ga2-7] It was now a monopoly, a single company that controls a whole market, and other industries copied the trust.[^ga2-7]',
+          'Rockefeller grew in two directions. He bought up rival refineries, a strategy called horizontal integration. He also bought the businesses that served his refineries, from barrel makers to pipelines and tank cars, a strategy called vertical integration. When an Ohio court ordered the trust broken up, he turned to a holding company, one corporation that owned most of the stock of the others.[^ga2-9]',
         ],
         checkId: 'ga2-q1',
+      },
+      {
+        id: 'barons',
+        kicker: '1870s–1900',
+        headline: 'Robber barons or captains of industry',
+        body: [
+          'Americans called the new tycoons captains of industry or robber barons, depending on how they saw them.[^ga2-12] Robber baron was the insult. It meant a rich man who cheated workers and bent the law. Midwest farmers used it for the railroad owners who charged them high rates. Jay Gould, who controlled more than 10,000 miles of track, was one of the first to get the label.[^ga2-9]',
+          'Admirers pointed to what the same men built. Cornelius Vanderbilt joined small railroads into the New York Central and linked New York City to Chicago. Rockefeller crushed his rivals, but he also cut the price of kerosene by as much as 80 percent.[^ga2-9]',
+          'Horatio Alger wrote popular novels about poor boys who got rich through luck and pluck. Carnegie, who started work at 13 changing spools of thread in a Pittsburgh factory, seemed to prove the story. But historians say lives like his were rare, and the rags-to-riches story was more myth than fact.[^ga2-9]',
+        ],
+        checkId: 'ga2-q8',
       },
       {
         id: 'fittest',
@@ -42,7 +54,7 @@ const chapter: ChapterFile = {
         headline: 'Survival of the fittest',
         body: [
           'Many of the rich defended their fortunes with social Darwinism, which applied Charles Darwin’s idea of survival of the fittest to people and businesses.[^ga2-4] The British writer Herbert Spencer argued that the fittest proved themselves by getting rich, and that helping the poor only kept the weak alive. His books sold nearly 400,000 copies in the United States.[^ga2-6][^ga2-4]',
-          'The idea gave business leaders a reason to tell the government to stay out of the economy. The same leaders still welcomed government help when it came as land grants or a tariff.[^ga2-6]',
+          'The idea gave business leaders a reason to tell the government to stay out of the economy, a policy called laissez-faire.[^ga2-6][^ga2-10] Laissez-faire drew on the Scottish economist Adam Smith. In The Wealth of Nations, published in 1776, Smith explained how people pursuing their own interest in a free market could make a whole economy richer.[^ga2-11] The same leaders still welcomed government help when it came as land grants or a tariff.[^ga2-6]',
         ],
         checkId: 'ga2-q2',
       },
@@ -226,7 +238,7 @@ const chapter: ChapterFile = {
     question: 'How did workers fight back?',
     framing: 'Workers struck and formed unions, and the fights turned violent. Chapter 3 follows them.',
   },
-  citations: ['GA02', 'GA03', 'ga2-1', 'ga2-2', 'ga2-3', 'ga2-4', 'ga2-5', 'ga2-6', 'ga2-7', 'ga2-8'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['GA02', 'GA03', 'ga2-1', 'ga2-2', 'ga2-3', 'ga2-4', 'ga2-5', 'ga2-6', 'ga2-7', 'ga2-8', 'ga2-9', 'ga2-10', 'ga2-11', 'ga2-12'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

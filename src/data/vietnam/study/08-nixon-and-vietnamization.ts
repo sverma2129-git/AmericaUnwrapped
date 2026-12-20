@@ -84,6 +84,8 @@ export const VIETNAMIZATION_STUDY_DATA: ChapterStudyData = {
         'Lam Son 719 was a test of whether the ARVN could fight on its own. With no American advisers on the ground, three South Vietnamese divisions were badly beaten by North Vietnamese tanks and heavy artillery. Their retreat down Route 9 turned into a rout that was shown on television.',
       citationRef: 'c8-3',
     },
+    { id: 'c8-q10', question: 'The State Department’s historians describe the question above. What was being asked?', quoteId: 'Q030', options: ['Whether North Vietnam would ever accept a cease-fire deal', 'Whether South Vietnam could fight without U.S. troops', 'Whether Congress would pay for the war after 1972', 'Whether China would join the peace talks in Paris'], correctIndex: 1, rationale: 'Vietnamization depended on South Vietnam building its own combat strength, supply system and planning. The historians call that a constant question for the rest of Nixon’s time in office.', citationRef: 'Q030' },
+    { id: 'c8-q11', question: 'Which events give the strongest evidence on that question?', quoteId: 'Q030', options: ['The leak of the Pentagon Papers by Daniel Ellsberg in June 1971', 'Nixon’s visit to Beijing and his deals with Moscow in 1972', 'The retreat from Laos and the need for U.S. bombing in 1972', 'The secret B-52 bombing of neutral Cambodia beginning in 1969'], correctIndex: 2, rationale: 'In Laos in 1971, South Vietnamese troops without Americans beside them fell back in a panicked retreat. In 1972 they held only with massive American bombing. Both suggested the South could not fight alone.', citationRef: 'Q030' },
     {
       id: 'c8-q3',
       question:
@@ -114,19 +116,7 @@ export const VIETNAMIZATION_STUDY_DATA: ChapterStudyData = {
       rationale:
         'Nixon announced the move into Cambodia on April 30, 1970. Protests spread across college campuses within days, and on May 4 National Guard troops shot and killed four students at Kent State.',
     },
-    {
-      id: 'c8-q5',
-      question: 'Nixon began bringing American ground troops home. About how many were left in Vietnam by late 1972, down from a peak of 543,000 in 1969?',
-      options: [
-        'About 24,000',
-        'About 124,000',
-        'About 224,000',
-        'About 324,000',
-      ],
-      correctIndex: 0,
-      rationale: 'Under Vietnamization, the number of American ground troops fell from a peak of 543,000 in 1969 to about 24,000 by late 1972. The plan was to hand the fighting to South Vietnam’s army.',
-      citationRef: 'c8-1',
-    },
+    { id: 'c8-q5', question: 'Nixon cut U.S. troops in Vietnam from 543,000 in 1969 to 24,000 by late 1972. What was the main aim of this policy?', options: ['Hand the ground war to South Vietnam’s own army', 'Force Thieu to resign so a new government could form', 'Free up soldiers for a planned invasion of North Vietnam', 'Meet a deadline set by a peace treaty signed in 1969'], correctIndex: 0, rationale: 'Under Vietnamization, South Vietnam’s army took over the fighting while American ground troops came home. Americans wanted the casualties to stop.', citationRef: 'c8-1' },
     {
       id: 'c8-q6',
       question: 'What was kept secret about Operation Menu, which began in March 1969?',

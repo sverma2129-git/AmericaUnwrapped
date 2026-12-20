@@ -10,14 +10,29 @@ import { RECONSTRUCTION_UNIT } from '@/data/reconstruction/unit';
 import { WEST_UNIT } from '@/data/west/unit';
 import { GILDED_UNIT } from '@/data/gilded/unit';
 import { PROGRESSIVE_UNIT } from '@/data/progressive/unit';
+import { COLONIES_UNIT } from '@/data/colonies/unit';
+import { PROVINCIAL_UNIT } from '@/data/provincial/unit';
+import { REVOLUTION_UNIT } from '@/data/revolution/unit';
+import { GLOBALIZATION_UNIT } from '@/data/globalization/unit';
+import { SIXTIES_UNIT } from '@/data/sixties/unit';
+import { COLD_WAR_UNIT } from '@/data/cold-war/unit';
+import { WORLD_WAR_2_UNIT } from '@/data/world-war-2/unit';
+import { NEW_DEAL_UNIT } from '@/data/new-deal/unit';
+import { TWENTIES_UNIT } from '@/data/twenties/unit';
+import { GREAT_WAR_UNIT } from '@/data/great-war/unit';
+import { EMPIRE_UNIT } from '@/data/empire/unit';
+import { ANTEBELLUM_UNIT } from '@/data/antebellum/unit';
+import { JACKSON_UNIT } from '@/data/jackson/unit';
+import { JEFFERSON_UNIT } from '@/data/jefferson/unit';
+import { NEW_REPUBLIC_UNIT } from '@/data/new-republic/unit';
 import { STUDY_DATA } from '@/data/site/study';
 import { chapterCount, chapterHref, studyGuideHref, unitHref } from '@/lib/unitPaths';
 
 /** Every live unit, in the order of the history they cover. */
-export const UNITS: UnitContent[] = [CIVIL_WAR_UNIT, RECONSTRUCTION_UNIT, WEST_UNIT, GILDED_UNIT, PROGRESSIVE_UNIT, VIETNAM_UNIT, WATERGATE_UNIT, REAGAN_UNIT];
+export const UNITS: UnitContent[] = [COLONIES_UNIT, PROVINCIAL_UNIT, REVOLUTION_UNIT, NEW_REPUBLIC_UNIT, JEFFERSON_UNIT, JACKSON_UNIT, ANTEBELLUM_UNIT, CIVIL_WAR_UNIT, RECONSTRUCTION_UNIT, WEST_UNIT, GILDED_UNIT, EMPIRE_UNIT, PROGRESSIVE_UNIT, GREAT_WAR_UNIT, TWENTIES_UNIT, NEW_DEAL_UNIT, WORLD_WAR_2_UNIT, COLD_WAR_UNIT, SIXTIES_UNIT, VIETNAM_UNIT, WATERGATE_UNIT, REAGAN_UNIT, GLOBALIZATION_UNIT];
 
 /** The span of American history the site will cover, for the timeline on the home page. */
-export const SITE_SPAN = { from: 1776, to: 2001 };
+export const SITE_SPAN = { from: 1491, to: 2001 };
 
 export function getUnit(id: string): UnitContent {
   const unit = UNITS.find((u) => u.id === id);

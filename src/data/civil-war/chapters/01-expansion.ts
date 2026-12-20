@@ -42,7 +42,7 @@ const chapter: ChapterFile = {
         kicker: '1845–1846',
         headline: 'A disputed border',
         body: [
-          'Texans said their border was the Rio Grande. Mexico said it was the Nueces River, farther north. Polk sent an envoy to buy the land and California too. Mexico would not meet him. So Polk sent troops under Zachary Taylor into the land between the rivers.[^cw1-1][^cw1-4]',
+          'Texans said their border was the Rio Grande. Mexico said it was the Nueces River, farther north. In late 1845 Polk sent an envoy, John Slidell, to buy the land and California too. Mexico would not meet him. So Polk sent troops under Zachary Taylor into the land between the rivers.[^cw1-1][^cw1-4]',
           'In April 1846 Mexican troops attacked and killed eleven of Taylor’s men.[^cw1-4] Polk told Congress: “Mexico has passed the boundary of the United States, has invaded our territory and shed American blood upon the American soil.”[^CW01] State Department historians see it another way: “Polk used news of skirmishes inside disputed territory between Mexican troops and Taylor’s army to gain Congressional support for a declaration of war against Mexico.”[^CW02] Congress declared war on May 13, 1846.[^cw1-1]',
         ],
         visual: { kind: 'quote', citationId: 'CW01' },

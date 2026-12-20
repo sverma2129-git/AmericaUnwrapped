@@ -1,4 +1,4 @@
-import type { UnitContent } from '@/types/unit';
+import { PRESIDENT_LABELS, type UnitContent } from '@/types/unit';
 import { UNITS, chapterCount, chapterHref, studyGuideHref, unitHref } from '@/data/units';
 import { buildGlossaryEntries, splitPresidencyName, visualText } from '@/lib/study';
 import type { SearchEntry } from '@/lib/search';
@@ -38,13 +38,13 @@ function unitPages(unit: UnitContent): SearchEntry[] {
       t: `${unit.shortTitle} study guide`,
       k: 'Page',
       u: study,
-      s: `Practice quiz, flashcards, glossary, writing practice, presidents and turning points for the ${unit.shortTitle} unit test.`,
+      s: `Practice quiz, flashcards, glossary, writing practice, ${(guide.leaders ?? PRESIDENT_LABELS).label.toLowerCase()} and turning points for the ${unit.shortTitle} unit test.`,
     },
     { t: 'Practice quiz', k: `${unit.shortTitle} study guide`, u: `${study}#quiz`, s: 'Answer practice questions, then read why. A quick review of ten questions, or all of them.' },
     { t: 'Flashcards', k: `${unit.shortTitle} study guide`, u: `${study}#flashcards`, s: 'Flip cards and sort them into Got it and Still learning.' },
     { t: 'Glossary', k: `${unit.shortTitle} study guide`, u: `${study}#glossary`, s: 'Every key term in the unit, with definitions.' },
     { t: 'Writing practice', k: `${unit.shortTitle} study guide`, u: `${study}#essays`, s: 'Short paragraph answers with samples, plus longer prompts for AP classes. Essay, DBQ.' },
-    { t: 'Presidents and turning points', k: `${unit.shortTitle} study guide`, u: `${study}#presidents`, s: `${guide.presidentsDetail} ${presidents}.` },
+    { t: `${(guide.leaders ?? PRESIDENT_LABELS).label} and turning points`, k: `${unit.shortTitle} study guide`, u: `${study}#presidents`, s: `${guide.presidentsDetail} ${presidents}.` },
   ];
 }
 

@@ -3,13 +3,16 @@
 // src/data/__tests__ fail if a file in public/images/vietnam has no entry here
 // or an entry has no source, credit or rights status.
 
-export type ImageRights = 'PD_US_GOV' | 'PD_NARA' | 'NO_KNOWN_RESTRICTIONS' | 'PD_EXPIRED';
+export type ImageRights = 'PD_US_GOV' | 'PD_NARA' | 'NO_KNOWN_RESTRICTIONS' | 'PD_EXPIRED' | 'PD_COMMONS' | 'CC0' | 'CC_BY_2_0';
 
 export const RIGHTS_LABEL: Record<ImageRights, string> = {
   PD_US_GOV: 'Public domain (U.S. government work)',
   PD_NARA: 'Public domain (National Archives: free of known copyright restrictions)',
   NO_KNOWN_RESTRICTIONS: 'No known restrictions on publication (Library of Congress)',
   PD_EXPIRED: 'Public domain (copyright expired)',
+  PD_COMMONS: 'Public domain (as listed by Wikimedia Commons)',
+  CC0: 'Public domain (CC0 dedication)',
+  CC_BY_2_0: 'Creative Commons Attribution 2.0, resized (creativecommons.org/licenses/by/2.0)',
 };
 
 export interface ImageRecord {

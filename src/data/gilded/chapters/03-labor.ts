@@ -32,6 +32,7 @@ const chapter: ChapterFile = {
         body: [
           'The new factories made owners rich, but their workers saw little of it. A typical industrial worker put in about sixty hours a week and could still earn less than a family needed, so wives and children often took jobs too. Most workers also lost about a month of pay each year when business slowed.[^ga3-7][^ga3-8]',
           'A worker who complained alone could simply be fired, so workers acted together. Their main tool was the strike: everyone walked off the job until the owner gave in. Owners answered with lockouts, shutting workers out of the plant. From 1880 to 1900 there were more than 20,000 strikes and lockouts.[^ga3-7][^ga3-8]',
+          'Some workers turned to violence. In the 1870s Irish coal miners in eastern Pennsylvania formed a secret group, the Molly Maguires, that used kidnappings, beatings and even murder to pressure the mine owners. The owners hired detectives who posed as miners and learned the members’ names. Twenty-four men were convicted, and ten were hanged in 1877. The harsh punishment crushed the group.[^ga3-10]',
         ],
         checkId: 'ga3-q1',
       },
@@ -225,7 +226,7 @@ const chapter: ChapterFile = {
   },
   primaryDocuments: [],
   nextQuestion: { question: 'Who were the new workers?', framing: 'Millions of immigrants came to work in American factories. Chapter 4 meets them.' },
-  citations: ['GA04', 'ga3-1', 'ga3-2', 'ga3-3', 'ga3-4', 'ga3-5', 'ga3-6', 'ga3-7', 'ga3-8', 'ga3-9'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['GA04', 'ga3-1', 'ga3-2', 'ga3-3', 'ga3-4', 'ga3-5', 'ga3-6', 'ga3-7', 'ga3-8', 'ga3-9', 'ga3-10'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

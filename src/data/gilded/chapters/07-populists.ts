@@ -32,17 +32,30 @@ const chapter: ChapterFile = {
         kicker: '1881–1883',
         headline: 'Jobs by merit',
         body: [
-          'For decades, the party that won an election handed out government jobs to its supporters. People called this the spoils system. In 1881 a man angry that he had not gotten a job shot President James Garfield.[^ga7-1]',
-          'Garfield’s death pushed Congress to pass the Pendleton Act in 1883. Some federal jobs now went to people who passed a test, an idea called the merit system, and those workers could not be fired for political reasons. At first it covered only about one job in ten.[^ga7-1]',
+          'For decades, the party that won an election handed out government jobs to its supporters. People called this the spoils system.[^ga7-1] Every president elected from 1876 to 1892 won with less than half the popular vote, and each paid back his backers with jobs. Republicans split over the system. The Stalwarts, led by Senator Roscoe Conkling of New York, defended it. The Half-Breeds, led by Senator James Blaine of Maine, wanted some reform.[^ga7-9]',
+          'In 1881 Charles Guiteau, who had wanted to be named an ambassador, shot President James Garfield. Many people blamed the spoils system.[^ga7-1][^ga7-9]',
+          'Garfield’s death pushed Congress to pass the Pendleton Act, which the new president, Chester Arthur, signed in 1883. Some federal jobs now went to people who passed a test, an idea called the merit system, and those workers could not be fired for political reasons. At first it covered only about one job in ten.[^ga7-1]',
         ],
         checkId: 'ga7-q1',
       },
       {
+        id: 'tariff',
+        kicker: '1884–1893',
+        headline: 'Tariffs and silver',
+        body: [
+          'In 1884 some Republicans broke with their party over stories of Blaine’s corrupt deals. These Mugwumps helped the Democrat Grover Cleveland win by fewer than 30,000 votes.[^ga7-9]',
+          'The parties fought hardest over the tariff. A high tariff raised the price of imports. It protected American companies but cost farmers and working families more. Cleveland wanted lower rates. The Republican Benjamin Harrison ran on a high tariff and won in 1888, and in 1890 the McKinley Tariff raised some rates as much as 50 percent.[^ga7-9]',
+          'Farmers cared even more about money. In 1873 the government had stopped coining silver and kept the country on gold alone, which held down how much money there was. An 1890 law had the Treasury buy 4.5 million ounces of silver a month for coins, but Cleveland, back in office, had it repealed in 1893.[^ga7-9]',
+        ],
+        checkId: 'ga7-q7',
+      },
+      {
         id: 'icc',
-        kicker: '1887',
+        kicker: '1867–1887',
         headline: 'Railroad rates',
         body: [
-          'Farmers needed railroads to ship their crops, and they paid high rates while big companies got secret rebates.[^ga7-2] When states tried to set rates, the Supreme Court ruled in 1886 that only the national government could regulate shipping between states.[^ga7-2]',
+          'Farmers needed railroads to ship their crops, and they paid high rates while big companies got secret rebates.[^ga7-2] In 1867 farmers founded the Patrons of Husbandry, known as the Grange. Within ten years it had more than 1.5 million members, who set up cooperatives to buy supplies and ship crops together. Grangers got four Midwestern states to pass laws limiting railroad and grain elevator rates. Some also backed the Greenback Party, which wanted more paper money and elected fifteen members of Congress.[^ga7-10]',
+          'But in the Wabash case of 1886 the Supreme Court ruled that states could not regulate shipping between states. Only the national government could.[^ga7-2][^ga7-10]',
           'So in 1887 Congress passed the Interstate Commerce Act. Rates had to be reasonable and just, rebates were banned, and the Interstate Commerce Commission, the first federal agency of its kind, would enforce the law.[^ga7-2]',
         ],
         checkId: 'ga7-q2',
@@ -65,6 +78,7 @@ const chapter: ChapterFile = {
         headline: 'The Panic of 1893',
         body: [
           'In 1893 a financial panic set off a deep depression. More than 600 banks and 16,000 businesses failed that year, and unemployment may have reached 20 percent.[^ga7-5] Hard times made the Populists look right to many voters, and in 1894 they elected six senators and seven members of the House.[^ga7-8] The depression also put the money question at the center of the next election.[^ga7-6]',
+          'In the spring of 1894 a businessman, Jacob Coxey, led a march of jobless Ohioans to Washington. They asked Congress to hire unemployed workers to build roads. Coxey’s Army grew from 100 to 500 marchers on the way. Congress ignored them, and Coxey was arrested for walking on the Capitol grass.[^ga7-11]',
         ],
         checkId: 'ga7-q6',
       },
@@ -238,7 +252,7 @@ const chapter: ChapterFile = {
     question: 'What came next?',
     framing: 'Many Populist ideas were taken up by Progressive reformers after 1900. That story comes in a later unit.',
   },
-  citations: ['GA11', 'GA12', 'ga7-1', 'ga7-2', 'ga7-3', 'ga7-4', 'ga7-5', 'ga7-6', 'ga7-7', 'ga7-8'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['GA11', 'GA12', 'ga7-1', 'ga7-2', 'ga7-3', 'ga7-4', 'ga7-5', 'ga7-6', 'ga7-7', 'ga7-8', 'ga7-9', 'ga7-10', 'ga7-11'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

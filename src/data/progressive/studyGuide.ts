@@ -97,7 +97,7 @@ export const DBQ_PROMPTS: DbqPrompt[] = [
     thesis: 'Women led settlement houses, temperance and suffrage campaigns, and won two constitutional amendments, though race divided their movement.',
     evidence: ['Hull House', 'The WCTU', 'The National Woman’s Party', 'The 19th Amendment'],
     commonErrors: ['Starting with the 19th Amendment only', 'Ignoring Black women’s clubs', 'Leaving out prohibition'],
-    documents: [{ citationId: 'PE02' }, { citationId: 'PE05' }, { citationId: 'PE07' }, { citationId: 'PE04' }, { imageId: 'suffrage-parade' }, { imageId: 'triangle-fire' }],
+    documents: [{ citationId: 'PE02' }, { citationId: 'PE05' }, { citationId: 'PE07' }, { citationId: 'PE04' }, { imageId: 'suffrage-parade' }, { imageId: 'triangle-fire' }, { imageId: 'silent-sentinels' }],
   },
 ];
 

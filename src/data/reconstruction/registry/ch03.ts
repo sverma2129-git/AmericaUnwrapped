@@ -69,6 +69,19 @@ export const sources: SourceRegistryEntry[] = [
     claim: 'Harper said Black women faced harms white women did not.',
     limits: 'A speech to a women’s rights convention.',
   }),
+  quote('RC25', 3, {
+    text: 'until 1896, when the great Klondike Gold Strike convinced even the harshest critics that Alaska was a valuable addition to American territory.',
+    source: 'Check for the Purchase of Alaska (1868)',
+    who: 'National Archives staff',
+    institution: 'National Archives, Milestone Documents',
+    date: 'Undated archive summary',
+    url: 'https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska',
+    locator: 'Second paragraph of the summary',
+    type: 'REFERENCE_SOURCE',
+    claim: 'Critics mocked the Alaska Purchase until the 1896 Klondike gold strike changed their minds.',
+    limits: 'An archive summary written long after the events, not a source from the time.',
+    note: 'Checked against the page named in the source link on December 17, 2026. Nothing changed.',
+  }),
 ];
 
 export const citations: Record<string, ChapterCitation> = {
@@ -80,6 +93,8 @@ export const citations: Record<string, ChapterCitation> = {
   'rc3-4': c('rc3-4', 6, 'Miller Center. Andrew Johnson: Domestic Affairs.', 'Andrew Johnson: Domestic Affairs', 'Miller Center, University of Virginia', 'millercenter.org', 'Johnson offered pardons to most Southerners who swore a loyalty oath. Top leaders and rich rebels had to apply to him, and he gave out thousands of pardons, which let many planters and Confederate leaders return to power in their states.', 'A scholarly summary.', 'https://millercenter.org/president/johnson/domestic-affairs'),
   'rc3-5': c('rc3-5', 7, 'Teaching American History. Black Codes of Mississippi.', 'Black Codes of Mississippi', 'Mississippi Legislature', 'Teaching American History', 'Mississippi’s 1865 laws required Black residents to show proof of a home or a job, barred them from renting farmland and banned marriage between Black and white people.', 'Excerpted text of the laws.', 'https://teachingamericanhistory.org/document/black-codes-of-mississippi/', 'PRIMARY_SOURCE'),
   'rc3-6': c('rc3-6', 8, 'U.S. House of Representatives. The Civil Rights Bill of 1866.', 'The Civil Rights Bill of 1866', 'Office of the Historian', 'history.house.gov', 'The bill declared people born in the United States, except American Indians, to be citizens. Johnson vetoed it, and Congress passed it over his veto in April 1866.', 'A short history note.', 'https://history.house.gov/Historical-Highlights/1851-1900/The-Civil-Rights-Bill-of-1866/'),
+  RC25: q('RC25', 10, sources[5]),
+  'rc3-8': c('rc3-8', 11, 'National Archives. Check for the Purchase of Alaska (1868).', 'Check for the Purchase of Alaska', 'National Archives', 'National Archives, Milestone Documents', 'In 1866 Russia offered to sell Alaska. Secretary of State William H. Seward negotiated for the United States and Edouard de Stoeckl for Russia. On March 30, 1867, they agreed that the United States would pay $7.2 million. For less than 2 cents an acre, the United States gained nearly 600,000 square miles. Opponents called it Seward’s Folly or Seward’s Icebox until the Klondike gold strike of 1896.', 'An archive summary.', 'https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska'),
   'rc3-7': c('rc3-7', 9, 'National Archives. Brown v. Board of Education (1954).', 'Brown v. Board of Education', 'National Archives', 'National Archives, Milestone Documents', 'In 1954 the Supreme Court ruled unanimously that state-sanctioned segregation of public schools denied Black children the equal protection of the laws guaranteed by the 14th Amendment, ending the separate but equal rule of Plessy v. Ferguson.', 'An archive summary with the text of the ruling.', 'https://www.archives.gov/milestone-documents/brown-v-board-of-education'),
   'rc4-1': c('rc4-1', 1, 'U.S. House of Representatives. Reconstruction and Black Political Activism.', 'Reconstruction and Black Political Activism', 'Office of the Historian', HOUSE, 'Black voters built the Republican Party in the South. By 1877, about 2,000 Black men held local, state and federal offices there. In South Carolina, Black lawmakers held a majority in the state house from 1868 to 1876.', 'A historical essay.', ESSAY),
   'rc4-2': c('rc4-2', 2, 'U.S. House of Representatives. REVELS, Hiram Rhodes.', 'Hiram Rhodes Revels', 'Office of the Historian', HOUSE, 'Hiram Revels, a minister from Mississippi, took the oath on February 25, 1870, as the first African American senator.', 'A biography.', REVELS),

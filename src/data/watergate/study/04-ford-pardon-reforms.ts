@@ -51,19 +51,7 @@ export const FORD_REFORMS_STUDY_DATA: ChapterStudyData = {
     ],
   },
   quiz: [
-    {
-      id: 'w4-q1',
-      question: 'What were Gerald Ford’s first words as president?',
-      options: [
-        'Our long national nightmare is over',
-        'I am not a crook',
-        'The buck stops here',
-        'Let us begin anew',
-      ],
-      correctIndex: 0,
-      rationale: 'Ford said, “My fellow Americans, our long national nightmare is over,” at 12:05 p.m. on August 9, 1974.',
-      citationRef: 'WG17',
-    },
+    { id: 'w4-q1', question: 'Ford’s first words as president were that the long national nightmare was over. What did he mean?', options: ['The scandal that drove Nixon out was over', 'The war in Vietnam had finally come to an end that day', 'The oil embargo against the United States was lifted', 'The economy had recovered from a long recession at last'], correctIndex: 0, rationale: 'Ford took office the day Nixon resigned. He was telling Americans that the crisis over the cover-up and the tapes had ended with a new president.', citationRef: 'WG17' },
     {
       id: 'w4-q2',
       question: 'What did Ford’s Proclamation 4311 do?',
@@ -90,19 +78,7 @@ export const FORD_REFORMS_STUDY_DATA: ChapterStudyData = {
       rationale: 'The resolution requires a written report to the Speaker of the House and the Senate’s president pro tempore within 48 hours.',
       citationRef: 'WG19',
     },
-    {
-      id: 'w4-q4',
-      question: 'Which candidate won the 1976 presidential election?',
-      options: [
-        'Gerald Ford',
-        'Ronald Reagan',
-        'Jimmy Carter',
-        'George Wallace',
-      ],
-      correctIndex: 2,
-      rationale: 'Carter won 297 electoral votes and Ford 240.',
-      citationRef: 'w4-6',
-    },
+    { id: 'w4-q4', question: 'Why did Jimmy Carter, a former governor of Georgia, win the 1976 election?', options: ['He promised to pardon Nixon if elected', 'He had served as vice president under Johnson', 'Distrustful voters wanted an honest outsider', 'Ford had ended the draft and lost the military vote'], correctIndex: 2, rationale: 'Trust in the government in Washington had fallen from 77 percent in 1964 to 36 percent in 1974. Carter ran on his own honesty, and his clean image stood in sharp contrast to Nixon.', citationRef: 'w4-6' },
     {
       id: 'w4-q5',
       question: 'Why did the Church Committee matter?',
@@ -130,6 +106,8 @@ export const FORD_REFORMS_STUDY_DATA: ChapterStudyData = {
       rationale: 'The War Powers Resolution made the president report to Congress within 48 hours.',
       citationRef: 'WG19',
     },
+    { id: 'w4-q7', question: 'What did the pardon above mean for Nixon?', quoteId: 'WG14', options: ['He could run for president again in 1976', 'He had to repay the government for the tapes', 'He would serve a short term in a federal prison', 'He would never stand trial for Watergate'], correctIndex: 3, rationale: 'The pardon covered any federal offense Nixon may have committed in office. He never faced a trial and never had to admit what he had done.', citationRef: 'WG14' },
+    { id: 'w4-q8', question: 'How did the pardon affect Ford politically?', quoteId: 'WG14', options: ['It won him wide praise and an easy victory in the 1976 race', 'It had no effect, since few voters heard of it', 'It led the House to open impeachment hearings on him', 'It became a burden that followed him into the 1976 race'], correctIndex: 3, rationale: 'Democrats won big gains in the congressional elections that fall, and the pardon followed Ford into 1976. He lost a close race to Jimmy Carter.', citationRef: 'WG14' },
   ],
   flashcards: [
     {

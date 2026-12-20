@@ -69,21 +69,7 @@ export const SECRET_WAR_STUDY_DATA: ChapterStudyData = {
         'The Phoenix Program went after the Viet Cong’s civilian network, not its soldiers in the jungle. These were the people who collected taxes, recruited young people, spread propaganda and ran villages at night.',
       citationRef: 'c6-3',
     },
-    {
-      id: 'c6-q3',
-      question:
-        'Which group in the mountains of Laos did the CIA recruit, train and pay to fight North Vietnamese troops?',
-      options: [
-        'The Hmong, led by General Vang Pao',
-        'The Montagnards of the Central Highlands',
-        'The Khmer Krom of the Mekong Delta',
-        'The Karen people of eastern Burma',
-      ],
-      correctIndex: 0,
-      rationale:
-        'The CIA recruited thousands of Hmong fighters led by General Vang Pao. This Secret Army fought North Vietnamese regular divisions, rescued American pilots who had been shot down, and took very heavy losses.',
-      citationRef: 'c6-4',
-    },
+    { id: 'c6-q3', question: 'The CIA armed thousands of Hmong fighters in Laos to raid North Vietnamese supply lines. What does that show about the war?', options: ['It was fought mainly by American draftees sent to Laos', 'The war spread in secret into a neighboring country', 'Laos had joined the war openly on Hanoi’s side', 'The CIA had stopped working with South Vietnam'], correctIndex: 1, rationale: 'The CIA ran a large secret war in Laos, with Hmong fighters, Air America planes and secret B-52 raids. Laos became the most heavily bombed country per person in history.', citationRef: 'c6-4' },
     {
       id: 'c6-q4',
       imageId: 'ranch-hand',
@@ -112,19 +98,7 @@ export const SECRET_WAR_STUDY_DATA: ChapterStudyData = {
       rationale: 'About 87 percent of those killed died in regular military operations and artillery fire, not in targeted police actions. Monthly quotas led officials to pad their reports with ordinary combat deaths.',
       citationRef: 'c6-3',
     },
-    {
-      id: 'c6-q6',
-      question: 'Agent Orange, sprayed in Operation Ranch Hand, was contaminated with what?',
-      options: [
-        'Radioactive waste from American nuclear tests in the Pacific',
-        'A nerve agent also used in bombs and artillery shells',
-        'A dioxin that causes cancer and lingers in the soil',
-        'Napalm left over from earlier burning missions',
-      ],
-      correctIndex: 2,
-      rationale: 'Agent Orange was contaminated with a dioxin called 2,3,7,8-TCDD. About 11 million gallons were sprayed, and the harm lasted for decades, with higher rates of cancer and birth defects among Vietnamese civilians and American veterans.',
-      citationRef: 'c6-2',
-    },
+    { id: 'c6-q6', question: 'Why did Agent Orange cause harm long after Operation Ranch Hand ended in 1971?', options: ['The spray planes kept flying over Vietnam until the 1990s', 'Its dioxin causes cancer and lingers for years', 'It poisoned the water supply of every American base', 'It was used again in the war with China in 1979'], correctIndex: 1, rationale: 'Agent Orange was contaminated with a dioxin that causes cancer and stays in the environment. Vietnamese civilians and American veterans had higher rates of cancer, birth defects and long-term illness for decades.', citationRef: 'c6-2' },
     {
       id: 'c6-q7',
       question: 'What did CORDS, set up under Robert Komer in May 1967, do?',
@@ -139,19 +113,6 @@ export const SECRET_WAR_STUDY_DATA: ChapterStudyData = {
       citationRef: 'c6-3',
     },
     {
-      id: 'c6-q8',
-      question: 'Who led the army of Hmong fighters that the CIA organized in Laos?',
-      options: [
-        'Nguyen Van Thieu',
-        'General Vang Pao',
-        'Le Duan',
-        'William Colby',
-      ],
-      correctIndex: 1,
-      rationale: 'General Vang Pao led the Hmong army, which the CIA organized to fight North Vietnamese forces in Laos. With Air America planes and secret B-52 raids, Laos became the most heavily bombed country per person in history.',
-      citationRef: 'c6-4',
-    },
-    {
       id: 'c6-q9',
       question: 'This CIA map of South Vietnam uses figures from the Hamlet Evaluation System. What did U.S. officials use that system for?',
       imageId: 'hamlet-population-map-1972',
@@ -164,6 +125,7 @@ export const SECRET_WAR_STUDY_DATA: ChapterStudyData = {
       correctIndex: 2,
       rationale: 'The Hamlet Evaluation System was how U.S. officials rated how secure each village was. Its ratings, like body counts, were used to show progress in the war, and historians debate how reliable they were.',
     },
+    { id: 'c6-q10', question: 'U.S. officials rated the villages on this map to measure their own programs. What is a limit of the map as evidence?', imageId: 'hamlet-population-map-1972', options: ['It covers only the provinces of North Vietnam', 'Officials judging their own work may have rated villages too well', 'It was drawn from captured Viet Cong records, not American reports', 'It shows bombing targets rather than villages'], correctIndex: 1, rationale: 'People measuring their own success have reason to report progress. The Phoenix Program shows the risk: monthly quotas led officials to pad their reports with ordinary combat deaths.' },
   ],
   flashcards: [
     {

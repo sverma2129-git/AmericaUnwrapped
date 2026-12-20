@@ -60,6 +60,20 @@ export const GA_CITY_STUDY_DATA: ChapterStudyData = {
         significance: 'It opened college to more farmers and working people. An 1890 law led to Black land-grant colleges.',
         examTip: 'Much of the land had been taken from Native nations.',
       },
+      {
+        id: 'ga-ashcan',
+        term: 'Ashcan School',
+        definition: 'Painters such as Robert Henri, George Bellows and Edward Hopper who painted working-class city life.',
+        significance: 'They brought realism to art, as Stephen Crane did to fiction.',
+        examTip: 'Use their work as evidence about city life around 1900.',
+      },
+      {
+        id: 'ga-bellamy',
+        term: 'Looking Backward',
+        definition: 'Edward Bellamy’s 1888 novel about a peaceful, socialist America in the year 2000.',
+        significance: 'It was a bestseller and showed how many readers doubted big business.',
+        examTip: 'Use it with Henry George as an example of Gilded Age critics.',
+      },
     ],
   },
   quiz: [
@@ -71,6 +85,8 @@ export const GA_CITY_STUDY_DATA: ChapterStudyData = {
     { id: 'ga5-q6', question: 'In this 1871 cartoon, each man points to the next. What is Thomas Nast saying about the Tammany Ring?', imageId: 'tweed-cartoon', options: ['Its leaders all shared the blame for theft', 'Its leaders were innocent of any crime', 'It was fighting corruption in the city', 'It had already been broken up by the state courts'], correctIndex: 0, rationale: 'Asked who stole the people’s money, each man blames the next.', citationRef: 'ga5-2' },
     { id: 'ga5-q7', question: 'What did the Morrill Act of 1862 do?', options: ['It set an eight-hour workday for federal workers', 'It gave free land in the West to families who farmed it', 'It gave states federal land to start public colleges', 'It paid for a railroad across the whole continent'], correctIndex: 2, rationale: 'Land-grant colleges opened higher education to many farmers and working people. Much of the land had been taken from Native nations. Free farms came from the Homestead Act.', citationRef: 'ga5-7' },
     { id: 'ga5-q8', question: 'How did many farm families buy goods from big companies after 1872?', options: ['They traded crops at company stores in the city', 'They ordered from mail-order catalogs', 'They shopped at stores run by the federal government', 'They waited for traveling fairs to visit their towns'], correctIndex: 1, rationale: 'Montgomery Ward began its mail-order business in 1872, and Sears followed in 1886.', citationRef: 'ga5-5' },
+    { id: 'ga5-q9', question: 'What did Ashcan School painters choose to show?', options: ['Grand portraits of wealthy families', 'Wild western landscapes with no people in them', 'Scenes from ancient history and myth', 'Working-class city streets and tenements'], correctIndex: 3, rationale: 'Like realist writers, they painted the city as it was, from slums to crowds at play.', citationRef: 'ga5-10' },
+    { id: 'ga5-q10', question: 'Why did Looking Backward appeal to so many readers in 1888?', options: ['It pictured a peaceful future without capitalism', 'It praised the self-made men of big business', 'It told readers how to get rich in the stock market', 'It celebrated life on the western frontier'], correctIndex: 0, rationale: 'Bellamy imagined a socialist America in 2000. Readers unhappy with big business bought it in huge numbers, and it later helped turn Eugene Debs toward socialism.', citationRef: 'ga5-10' },
   ],
   flashcards: [
     {

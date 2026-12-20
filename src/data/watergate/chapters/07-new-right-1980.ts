@@ -38,6 +38,16 @@ const chapter: ChapterFile = {
         checkId: 'w7-q1',
       },
       {
+        id: 'sun-belt',
+        kicker: '1969–1978',
+        headline: 'The Sun Belt and the backlash',
+        body: [
+          'Conservatives also gained from a shift in where Americans lived and worked. Factories closed in the North and Midwest, later called the Rust Belt, and companies moved to Southern and Western states with low taxes and few unions. A writer named Kevin Phillips called this region the Sun Belt in 1969. By 1972 the Sun Belt states had more electoral votes than the Northeast and Midwest, and many of their voters liked the Republicans’ message of small government.[^w7-16]',
+          'Affirmative action stirred anger too. These programs opened jobs and schools to groups that had faced discrimination. Along with court-ordered busing, they set off a white backlash even in Northern cities known for liberal politics.[^w7-15] The medical school at the University of California at Davis held 16 seats for minority students. Allan Bakke, a white applicant who was turned down, sued. In 1978 the Supreme Court upheld affirmative action in general but ruled that racial quotas were unconstitutional, and it ordered Bakke admitted.[^w7-17]',
+        ],
+        checkId: 'w7-q9',
+      },
+      {
         id: 'taxes-and-faith',
         kicker: '1978–1979',
         headline: 'Taxes and faith',
@@ -310,6 +320,8 @@ const chapter: ChapterFile = {
     CITATION_REGISTRY['WG30'],
     CITATION_REGISTRY['WG31'],
     CITATION_REGISTRY['w7-15'],
+    CITATION_REGISTRY['w7-16'],
+    CITATION_REGISTRY['w7-17'],
   ],
 };
 

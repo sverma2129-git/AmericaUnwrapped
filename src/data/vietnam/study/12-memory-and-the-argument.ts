@@ -111,31 +111,6 @@ export const MEMORY_ARGUMENT_STUDY_DATA: ChapterStudyData = {
       citationRef: 'c12-4',
     },
     {
-      id: 'c12-q6',
-      question: 'Which historians belong to the Orthodox school?',
-      options: [
-        'Guenter Lewy, Harry Summers and Lewis Sorley',
-        'Fredrik Logevall, Lien-Hang Nguyen and Pierre Asselin',
-        'Walter Cronkite, Daniel Ellsberg and Henry Kissinger',
-        'David Halberstam, Arthur Schlesinger Jr. and George Herring',
-      ],
-      correctIndex: 3,
-      rationale: 'The Orthodox school, also called the liberal realist school, sees the war as a quagmire that could never be won. Its historians say American leaders mistook a nationalist revolution for part of a single Soviet and Chinese plot.',
-      citationRef: 'c12-1',
-    },
-    {
-      id: 'c12-q7',
-      question: 'The war museum in Ho Chi Minh City has changed its name twice since 1975. What is it called now?',
-      options: [
-        'War Remnants Museum',
-        'Exhibition House for US and Puppet Crimes',
-        'War Crimes Museum',
-        'Museum of the Republic of Vietnam',
-      ],
-      correctIndex: 0,
-      rationale: 'It began as the Exhibition House for US and Puppet Crimes. It became the Exhibition House for Crimes of War and Aggression in 1990 and the War Remnants Museum in 1995.',
-    },
-    {
       id: 'c12-q8',
       question: 'What did Bao Ninh’s 1990 novel The Sorrow of War, by a North Vietnamese veteran, show?',
       options: [
@@ -147,19 +122,7 @@ export const MEMORY_ARGUMENT_STUDY_DATA: ChapterStudyData = {
       correctIndex: 2,
       rationale: 'Bao Ninh’s novel shows the war as grief and trauma, not the heroic story the state told. Vietnamese writers like him and Duong Thu Huong have challenged the official version too.',
     },
-    {
-      id: 'c12-q9',
-      question: 'Ronald and Nancy Reagan visited the Vietnam Veterans Memorial on Veterans Day 1988, as shown here. What is cut into its black wall?',
-      imageId: 'reagan-wall-1988',
-      options: [
-        'A list of the presidents who sent troops',
-        'The names of about 58,000 Americans who died',
-        'The name of every battle in the war',
-        'The text of the Gulf of Tonkin Resolution',
-      ],
-      correctIndex: 1,
-      rationale: 'The wall lists the Americans who died in the war. It opened in 1982.',
-    },
+    { id: 'c12-q9', question: 'Ronald and Nancy Reagan visited the Vietnam Veterans Memorial in 1988, as shown here. Its black wall lists the names of about 58,000 Americans who died. How does it fit the way Americans remembered the war?', imageId: 'reagan-wall-1988', options: ['It celebrates a clear victory that most Americans agreed on', 'It honors the dead of a war that left Americans divided', 'It shows the war ended Americans’ arguments over force', 'It marks the end of the draft and nothing more'], correctIndex: 1, rationale: 'World War II left most Americans agreed that it was right. Vietnam left them divided, so the memorial honors those who died without settling the argument over the war.' },
   ],
   flashcards: [
     {

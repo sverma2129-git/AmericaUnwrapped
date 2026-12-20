@@ -43,6 +43,13 @@ export const GA_SOUTH_STUDY_DATA: ChapterStudyData = {
         significance: 'It accepted separation for economic progress.',
         examTip: 'Know the debate over it.',
       },
+      {
+        id: 'ga-color-line',
+        term: 'Color line',
+        definition: 'The legal and social line that separated Black and white Americans after Reconstruction.',
+        significance: 'Jim Crow laws drew it in schools, trains, stores and theaters across the South.',
+        examTip: 'Link it to Plessy v. Ferguson, which upheld separate but equal.',
+      },
     ],
   },
   quiz: [

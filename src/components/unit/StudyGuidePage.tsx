@@ -2,7 +2,7 @@ import React from 'react';
 import CopyLinkButton from '@/components/common/CopyLinkButton';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import type { UnitContent } from '@/types/unit';
+import { PRESIDENT_LABELS, type UnitContent } from '@/types/unit';
 import { chapterHref, getChapter, unitHref } from '@/data/units';
 import { buildGlossaryEntries, collectQuizItems } from '@/lib/study';
 import Figure from '@/components/common/Figure';
@@ -26,7 +26,7 @@ export function studyGuideMetadata(unit: UnitContent): Metadata {
   const title = `${unit.shortTitle} study guide`;
   return {
     title,
-    description: `Review the ${unit.shortTitle} unit from ${unit.from} to ${unit.to}: the presidents, the turning points, ${terms} flashcards, a ${questions}-question practice quiz with explanations, writing practice and a searchable glossary.`,
+    description: `Review the ${unit.shortTitle} unit from ${unit.from} to ${unit.to}: the ${(unit.guide.leaders ?? PRESIDENT_LABELS).label.toLowerCase()}, the turning points, ${terms} flashcards, a ${questions}-question practice quiz with explanations, writing practice and a searchable glossary.`,
     ...socialMeta(
       title,
       `A ${questions}-question practice quiz with explanations, flashcards, the turning points and writing practice for the ${unit.shortTitle} unit test. Free, no account.`,
@@ -37,7 +37,7 @@ export function studyGuideMetadata(unit: UnitContent): Metadata {
 }
 
 const sectionsFor = (unit: UnitContent) => [
-  { id: 'presidents', label: 'Presidents' },
+  { id: 'presidents', label: (unit.guide.leaders ?? PRESIDENT_LABELS).label },
   { id: 'turning-points', label: 'Turning points' },
   { id: 'flashcards', label: 'Flashcards' },
   { id: 'quiz', label: 'Practice quiz' },
@@ -57,7 +57,7 @@ function SectionHeader({ id, title, children }: { id: string; title: string; chi
   );
 }
 
-/** A unit's study guide: presidents, turning points, flashcards, quiz, writing and glossary. */
+/** A unit's study guide: presidents (or eras), turning points, flashcards, quiz, writing and glossary. */
 export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
   const { guide } = unit;
   const quizItems = collectQuizItems(unit.chapters, unit.study);
@@ -138,7 +138,7 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
                   </li>
                 ))}
               </ul>
-              <StartHere counts={counts} />
+              <StartHere counts={counts} leadersTitle={(guide.leaders ?? PRESIDENT_LABELS).title} />
             </div>
 
             {/* After the start list on small screens, beside the intro on wide ones */}
@@ -154,9 +154,9 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
 
         {/* Understand */}
         <section id="presidents" aria-labelledby="presidents-title" className="pt-14 sm:pt-20">
-          <SectionHeader id="presidents" title="The presidents" />
+          <SectionHeader id="presidents" title={(guide.leaders ?? PRESIDENT_LABELS).title} />
           <div className="mt-8">
-            <PresidentsExplorer presidencies={guide.presidencies} from={unit.from} to={unit.to} />
+            <PresidentsExplorer presidencies={guide.presidencies} from={unit.from} to={unit.to} labels={guide.leaders} />
           </div>
         </section>
 

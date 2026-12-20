@@ -2,20 +2,23 @@
 
 import React, { useRef, useState } from 'react';
 import type { PresidencySummary } from '@/types/studyGuide';
+import type { LeaderLabels } from '@/types/unit';
 import { splitPresidencyName } from '@/lib/study';
 
 /**
- * The five presidencies on one proportional 1945–1975 bar. Each segment is a
- * tab: its width shows how long that administration owned the war, and
- * choosing it opens what the president did, the turning point and the
- * mistake students make about him.
+ * The unit's presidencies (or eras) on one proportional bar. Each segment is a
+ * tab: its width shows how many years it covers, and choosing it opens what
+ * happened, the turning point and the mistake students make about it.
  */
 export default function PresidentsExplorer({
   presidencies,
   from: UNIT_START,
   to: UNIT_END,
+  labels,
 }: {
   presidencies: PresidencySummary[];
+  /** Set when the unit is grouped by something other than presidencies, such as eras. */
+  labels?: LeaderLabels;
   from: number;
   to: number;
 }) {
@@ -38,7 +41,7 @@ export default function PresidentsExplorer({
 
   return (
     <div>
-      <div role="tablist" aria-label={`Presidents, ${UNIT_START} to ${UNIT_END}`} className="flex flex-col md:flex-row md:items-stretch gap-px md:gap-1">
+      <div role="tablist" aria-label={`${labels?.label ?? 'Presidents'}, ${UNIT_START} to ${UNIT_END}`} className="flex flex-col md:flex-row md:items-stretch gap-px md:gap-1">
         {rows.map((r, i) => {
           const selected = r.id === active.id;
           const years = Math.max(r.end - r.start, 0.7);
@@ -103,7 +106,7 @@ export default function PresidentsExplorer({
 
         <dl className="mt-6 grid max-w-[66ch] gap-x-10 gap-y-6 lg:max-w-none lg:grid-cols-3">
           <div>
-            <dt className="font-display text-sm font-semibold text-ink">{active.name.includes(' and ') ? 'What they did' : 'What he did'}</dt>
+            <dt className="font-display text-sm font-semibold text-ink">{labels?.did || (active.name.includes(' and ') ? 'What they did' : 'What he did')}</dt>
             <dd className="mt-1.5 font-serif text-base leading-relaxed text-ink">{active.keyActions}</dd>
           </div>
           <div>

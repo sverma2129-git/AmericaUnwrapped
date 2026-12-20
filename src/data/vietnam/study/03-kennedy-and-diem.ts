@@ -99,19 +99,7 @@ export const KENNEDY_DIEM_STUDY_DATA: ChapterStudyData = {
         'Diem’s death did not steady South Vietnam. It left no one clearly in charge. Over the next eighteen months, rival generals overthrew one another again and again, and the Viet Cong spread through the countryside.',
       citationRef: 'c3-3',
     },
-    {
-      id: 'c3-q4',
-      question: 'By late 1963, about how many U.S. military personnel were in South Vietnam?',
-      options: [
-        'About 900',
-        'About 5,000',
-        'More than 16,300',
-        'More than 500,000',
-      ],
-      correctIndex: 2,
-      rationale: 'Kennedy sent Green Berets and helicopter units, and the number of U.S. military personnel grew from about 900 to more than 16,300. That buildup happened well before Diem was killed.',
-      citationRef: 'c3-2',
-    },
+    { id: 'c3-q4', question: 'U.S. military personnel in South Vietnam grew from about 900 to more than 16,300 under Kennedy. What does that growth show?', options: ['Kennedy had decided to send combat divisions like those in Korea', 'Diem’s death in 1963 led Washington to expand its role', 'The American commitment deepened well before Diem was killed', 'Congress had declared war on North Vietnam in 1962'], correctIndex: 2, rationale: 'The buildup of advisers, Special Forces and helicopter units came before the November 1963 coup. Kennedy wanted to fight guerrillas without sending large army units into combat.', citationRef: 'c3-2' },
     {
       id: 'c3-q5',
       question: 'What was the Strategic Hamlet Program, which began in 1962?',
@@ -127,7 +115,8 @@ export const KENNEDY_DIEM_STUDY_DATA: ChapterStudyData = {
     },
     {
       id: 'c3-q6',
-      question: 'What did State Department Cable 243 signal to South Vietnamese generals in August 1963?',
+      quoteId: 'Q004',
+      question: 'Cable 243, quoted above, went to the embassy in Saigon in August 1963. What did it signal to South Vietnamese generals?',
       options: [
         'That the U.S. would pull out of Vietnam by 1965 unless Diem agreed to hold nationwide elections',
         'That the U.S. would back a new government if Diem did not get rid of his brother Nhu',
@@ -138,19 +127,8 @@ export const KENNEDY_DIEM_STUDY_DATA: ChapterStudyData = {
       rationale: 'Drafted by Roger Hilsman, Cable 243 told the generals that Washington would not stand in the way of removing Diem. On November 1–2, the generals overthrew and killed him and Nhu.',
       citationRef: 'c3-3',
     },
-    {
-      id: 'c3-q7',
-      question: 'Who ran Diem’s security forces and led the August 1963 raids on Buddhist pagodas?',
-      options: [
-        'General Paul Harkins, the American commander',
-        'Roger Hilsman of the State Department',
-        'Ngo Dinh Nhu, Diem’s brother',
-        'Emperor Bao Dai, the former ruler',
-      ],
-      correctIndex: 2,
-      rationale: 'Ngo Dinh Nhu, Diem’s brother, ran the security forces and raided Buddhist pagodas across the country. Washington’s Cable 243 aimed at getting Diem to get rid of Nhu.',
-      citationRef: 'c3-1',
-    },
+    { id: 'c3-q9', question: 'Cable 243 was drafted over a weekend when Kennedy, Rusk and McNamara were away from Washington. Why does that detail matter to historians?', quoteId: 'Q004', options: ['It proves that someone outside the government forged it', 'It raises doubt about how fully top leaders backed it', 'It shows that Kennedy drafted every word of it himself', 'It means the embassy in Saigon never received it'], correctIndex: 1, rationale: 'Roger Hilsman drafted the cable, and others cleared it while the top leaders were away. The records show what was said, but historians still argue over who was most to blame for the coup.', citationRef: 'Q004' },
+    { id: 'c3-q7', question: 'Why did the August 1963 raids on Buddhist pagodas turn Washington against Diem’s government?', options: ['They killed several American advisers inside the pagodas', 'They showed Nhu held power and Diem had lost his people', 'They showed that the Viet Cong controlled the Buddhist movement', 'They broke a treaty Diem had signed with the United States'], correctIndex: 1, rationale: 'Diem’s brother Nhu led the raids. Officials such as Harriman, Hilsman and Lodge argued that Diem had lost his people, and Cable 243 said Washington could not accept power in Nhu’s hands.', citationRef: 'c3-1' },
     {
       id: 'c3-q8',
       question: 'This photo shows Madame Nhu in Washington on October 16, 1963. About two weeks later, what happened to Diem?',

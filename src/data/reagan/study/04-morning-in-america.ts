@@ -33,32 +33,8 @@ export const MORNING_STUDY_DATA: ChapterStudyData = {
       rationale: 'The Senate confirmed O’Connor 99 to 0 on September 21, 1981.',
       citationRef: 'RG23',
     },
-    {
-      id: 'r4-q2',
-      question: 'How did Walter Mondale do in the 1984 election?',
-      options: [
-        'He won a close race by a handful of states',
-        'He tied Reagan in the electoral college',
-        'He won only Minnesota and the District of Columbia',
-        'He won most states but lost the popular vote',
-      ],
-      correctIndex: 2,
-      rationale: 'Reagan won 525 electoral votes to 13.',
-      citationRef: 'r4-1',
-    },
-    {
-      id: 'r4-q3',
-      question: 'Which law did Reagan sign in October 1986?',
-      options: [
-        'A law ending the war on drugs for good',
-        'A law creating a national health service for all',
-        'The Voting Rights Act and its new extension',
-        'The Anti-Drug Abuse Act',
-      ],
-      correctIndex: 3,
-      rationale: 'He signed it six weeks after the joint television address.',
-      citationRef: 'r4-3',
-    },
+    { id: 'r4-q2', question: 'What did Reagan’s 1984 landslide over Walter Mondale show?', options: ['Voters wanted a sharp turn away from his policies', 'The election was too close to call until December', 'Voters rewarded him for the economic recovery', 'Most voters stayed home to protest both parties'], correctIndex: 2, rationale: 'By 1984 unemployment and inflation had both fallen. Reagan won 525 electoral votes to 13, and Mondale carried only Minnesota and the District of Columbia.', citationRef: 'r4-1' },
+    { id: 'r4-q3', question: 'How did Reagan answer drug abuse in 1986?', options: ['He made several drugs legal to reduce street crime', 'He left drug policy entirely to the states', 'He cut federal money for police fighting drugs', 'He signed tougher penalties for drug crimes'], correctIndex: 3, rationale: 'Six weeks after the Reagans spoke on television about drugs, he signed the Anti-Drug Abuse Act, which set tougher penalties for drug crimes.', citationRef: 'r4-3' },
     {
       id: 'r4-q4',
       question: 'What did the 1986 immigration law do?',
@@ -87,7 +63,8 @@ export const MORNING_STUDY_DATA: ChapterStudyData = {
     },
     {
       id: 'r4-q6',
-      question: 'Reagan signed the 1986 law described above. What did it do?',
+      pairQuoteId: 'RG22',
+      question: 'Reagan signed the 1986 law described in the passages above. What did it do?',
       quoteId: 'RG21',
       options: [
         'Ended all immigration from Latin America',
@@ -99,6 +76,7 @@ export const MORNING_STUDY_DATA: ChapterStudyData = {
       rationale: 'Employer sanctions were the keystone of the law.',
       citationRef: 'RG22',
     },
+    { id: 'r4-q7', question: 'According to the second passage, which part of the law mattered most, and what happened in practice?', quoteId: 'RG21', pairQuoteId: 'RG22', options: ['Legal status; almost all of the applicants were turned away', 'Punishing employers; new unauthorized immigration went on', 'A border wall; it was finished by 1990', 'Visa quotas; they ended all immigration'], correctIndex: 1, rationale: 'Reagan called employer sanctions the keystone of the law. Nearly three million people gained legal status, but the law did not stop new unauthorized immigration.', citationRef: 'RG22' },
   ],
   flashcards: [
     { id: 'r4-fc1', term: 'Sandra Day O’Connor', imageId: 'oconnor-reagan-1981', definition: 'First woman on the Supreme Court.', significance: 'Confirmed in 1981.' },

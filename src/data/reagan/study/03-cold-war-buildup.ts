@@ -25,19 +25,7 @@ export const BUILDUP_STUDY_DATA: ChapterStudyData = {
     ],
   },
   quiz: [
-    {
-      id: 'r3-q1',
-      question: 'To whom did Reagan give the evil empire speech?',
-      options: [
-        'The United Nations General Assembly in New York',
-        'A joint session of Congress',
-        'Soviet leaders at a summit meeting',
-        'A group of church leaders in Florida',
-      ],
-      correctIndex: 3,
-      rationale: 'He spoke to the National Association of Evangelicals in Orlando.',
-      citationRef: 'RG12',
-    },
+    { id: 'r3-q1', question: 'Reagan gave his evil empire speech to church leaders while a movement for a nuclear freeze was growing. What was he urging them to do?', options: ['Join the freeze movement and march for it in New York', 'Pray for a quick end to the arms talks in Geneva', 'Support a treaty banning all nuclear weapons', 'Refuse to blame both sides equally for the arms race'], correctIndex: 3, rationale: 'In 1982 almost a million people had rallied for a freeze. Reagan urged the church leaders not to treat both sides as equally at fault.', citationRef: 'RG12' },
     {
       id: 'r3-q2',
       question: 'What did the Strategic Defense Initiative aim to do?',
@@ -104,6 +92,7 @@ export const BUILDUP_STUDY_DATA: ChapterStudyData = {
       rationale: 'It matched his military buildup and tough talk in his first term.',
       citationRef: 'RG12',
     },
+    { id: 'r3-q7', question: 'Reagan chose a meeting of evangelical church leaders for the words above. How did the audience shape the speech?', quoteId: 'RG12', options: ['He spoke in technical terms about missile counts', 'He framed the Cold War as a moral struggle', 'He avoided any mention of the Soviet Union', 'He promised to cut the defense budget'], correctIndex: 1, rationale: 'Speaking to religious leaders, Reagan cast the Soviet Union as an evil empire. Moral language fit the audience and made a freeze look like neutrality between good and evil.', citationRef: 'RG12' },
   ],
   flashcards: [
     { id: 'r3-fc1', term: 'Evil empire', definition: 'Reagan’s 1983 phrase for the Soviet Union.', significance: 'A harder tone than détente.' },

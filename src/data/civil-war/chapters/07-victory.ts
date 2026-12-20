@@ -44,7 +44,7 @@ const chapter: ChapterFile = {
         kicker: '1864–1865',
         headline: 'Lincoln again',
         body: [
-          'By the summer of 1864 many Northerners were sick of the war, and Lincoln expected to lose. The Democrats ran George McClellan on a promise to seek an immediate peace. Then Atlanta fell, and Northern hopes rose. Soldiers voted heavily for Lincoln, and he won about 55 percent of the vote.[^cw7-6][^cw7-7]',
+          'By the summer of 1864 many Northerners were sick of the war, and Lincoln expected to lose. Antiwar Northern Democrats, whom Republicans called Copperheads, attacked Lincoln and the war.[^cw7-9] The Democrats ran George McClellan on a promise to seek an immediate peace. Then Atlanta fell, and Northern hopes rose. Soldiers voted heavily for Lincoln, and he won about 55 percent of the vote.[^cw7-6][^cw7-7]',
           'In his second inaugural address, in March 1865, Lincoln spoke plainly about slavery: “All knew that this interest was somehow the cause of the war.”[^CW31] Then he looked ahead to peace, “With malice toward none, with charity for all”.[^CW32] Malice means the wish to harm.',
         ],
         visual: { kind: 'quote', citationId: 'CW32' },
@@ -70,6 +70,17 @@ const chapter: ChapterFile = {
           'Vice President Andrew Johnson of Tennessee became president.[^cw7-7] Lincoln, who had called for charity toward the South, would not lead the peace.',
         ],
         checkId: 'cw7-q4',
+      },
+      {
+        id: 'why-won',
+        kicker: '1861–1865',
+        headline: 'Why the North won',
+        body: [
+          'The North began with big advantages. It had more than 20 million people. The South had fewer than 9 million, and nearly 4 million of them were enslaved. The North also had most of the factories and railroads, and its farms fed its armies. Immigrants from Europe kept adding to its numbers.[^cw7-8]',
+          'The South had to fight with less and less. The blockade cut off its cotton sales and its imports. Its government printed paper money, and prices soared. By 1864 it was short of soldiers, factories and food.[^cw7-8][^cw7-9] Grant understood that the Union could replace the men it lost, and the Confederacy could not.[^cw7-9]',
+          'Slavery hurt the South abroad. Britain had ended slavery in 1833, and after the Emancipation Proclamation many Britons cheered for the Union.[^cw7-9] Still, the North’s victory was never certain. It had to invade and hold a huge region, and in the summer of 1864 most Northerners expected Lincoln to lose.[^cw7-8][^cw7-9]',
+        ],
+        checkId: 'cw7-q8',
       },
       {
         id: 'legacy',
@@ -204,7 +215,7 @@ const chapter: ChapterFile = {
     question: 'How would the country be put back together?',
     framing: 'That question is Reconstruction, the next unit of American history.',
   },
-  citations: ['CW30', 'CW31', 'CW32', 'CW33', 'CW34', 'cw7-1', 'cw7-2', 'cw7-3', 'cw7-4', 'cw7-5', 'cw7-6', 'cw7-7'].map((id) => CITATION_REGISTRY[id]),
+  citations: ['CW30', 'CW31', 'CW32', 'CW33', 'CW34', 'cw7-1', 'cw7-2', 'cw7-3', 'cw7-4', 'cw7-5', 'cw7-6', 'cw7-7', 'cw7-8', 'cw7-9'].map((id) => CITATION_REGISTRY[id]),
 };
 
 export default chapter;

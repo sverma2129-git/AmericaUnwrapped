@@ -87,19 +87,6 @@ export const PARIS_ACCORDS_STUDY_DATA: ChapterStudyData = {
       citationRef: 'c9-2',
     },
     {
-      id: 'c9-q4',
-      question: 'Who held secret talks with Henry Kissinger outside Paris starting in 1970?',
-      options: [
-        'Le Duan, First Secretary of the Vietnamese Workers’ Party',
-        'Pham Van Dong, Hanoi’s prime minister and chief negotiator',
-        'Le Duc Tho, a member of Hanoi’s Politburo',
-        'Vo Nguyen Giap, Hanoi’s defense minister and top general',
-      ],
-      correctIndex: 2,
-      rationale: 'Kissinger began meeting Le Duc Tho in a house outside Paris in February 1970. For years the talks were stuck on two demands neither side would drop.',
-      citationRef: 'c9-1',
-    },
-    {
       id: 'c9-q5',
       question: 'For three years the Paris talks were stuck. What did Hanoi insist on before any political deal?',
       options: [
@@ -138,20 +125,7 @@ export const PARIS_ACCORDS_STUDY_DATA: ChapterStudyData = {
       rationale: 'The signed accords were almost the same as the October draft, even though more than 20,000 tons of bombs fell on Hanoi and Haiphong in between. Historians argue about why, but the bombing’s main effect was on Thieu, who was pushed into signing.',
       citationRef: 'c9-1',
     },
-    {
-      id: 'c9-q8',
-      question: 'This is page one of the Paris Peace Accords. How long did the agreement give the United States to pull out completely?',
-      imageId: 'paris-accords-text-1973',
-      options: [
-        '10 days',
-        '30 days',
-        '60 days',
-        'Six months',
-      ],
-      correctIndex: 2,
-      rationale: 'All four sides signed on January 27, 1973, and the United States agreed to pull out completely within 60 days. The last U.S. forces left by March 29, 1973, and 591 American prisoners of war came home.',
-      citationRef: 'c9-3',
-    },
+    { id: 'c9-q8', question: 'This is page one of the Paris Peace Accords. Why did the agreement end America’s war but not Vietnam’s?', imageId: 'paris-accords-text-1973', options: ['It required both Vietnams to hold elections within 60 days', 'U.S. troops left, but North Vietnamese troops stayed', 'It turned the South over to the Viet Cong right away', 'It left U.S. bases in the South to guard the cease-fire'], correctIndex: 1, rationale: 'The United States pulled out within 60 days, while about 150,000 North Vietnamese troops stayed inside South Vietnam. North and South kept fighting over villages, and the war went on without Americans.', citationRef: 'c9-3' },
   ],
   flashcards: [
     {

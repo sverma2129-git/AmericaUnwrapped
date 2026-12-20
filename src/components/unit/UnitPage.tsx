@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import type { UnitContent } from '@/types/unit';
+import { PRESIDENT_LABELS, type UnitContent } from '@/types/unit';
 import { buildGlossary, collectQuizQuestions } from '@/lib/study';
 import DocumentFacsimile from '@/components/common/DocumentFacsimile';
 import { imageSrc } from '@/components/common/Figure';
@@ -55,7 +55,7 @@ export default function UnitPage({ unit }: { unit: UnitContent }) {
       href: `${studyHref}#essays`,
     },
     {
-      title: 'Presidents and turning points',
+      title: `${(guide.leaders ?? PRESIDENT_LABELS).label} and turning points`,
       count: `${guide.turningPoints.length} turning points`,
       detail: guide.presidentsDetail,
       action: 'See the timeline',

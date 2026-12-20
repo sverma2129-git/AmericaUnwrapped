@@ -55,20 +55,7 @@ export const AFTERMATH_STUDY_DATA: ChapterStudyData = {
     ],
   },
   quiz: [
-    {
-      id: 'c11-q1',
-      question:
-        'In 1995 Vietnam’s government released its count of North Vietnamese and Viet Cong soldiers killed. What was it?',
-      options: [
-        'About 58,000 soldiers killed',
-        'About 250,000 soldiers killed',
-        'About 3 million soldiers killed',
-        'About 1.1 million soldiers killed',
-      ],
-      correctIndex: 3,
-      rationale:
-        'In April 1995, on the 20th anniversary of Saigon’s fall, Hanoi broke twenty years of silence. It announced that 1.1 million North Vietnamese and Viet Cong fighters had died fighting American and South Vietnamese forces, along with about 2 million civilians.',
-    },
+    { id: 'c11-q1', question: 'Vietnam’s 1995 figures listed 1.1 million North Vietnamese and Viet Cong soldiers killed and about 2 million civilians dead. What do these figures show?', options: ['Most of the dead were American soldiers', 'Civilians made up a large share of the war’s dead', 'Few civilians died, since fighting stayed in the jungle', 'The two Vietnams lost about the same number of soldiers'], correctIndex: 1, rationale: 'By Hanoi’s own 1995 count, civilian deaths across Vietnam outnumbered the soldiers it lost. Historians still report the civilian toll with competing ranges.' },
     {
       id: 'c11-q2',
       question:
@@ -97,32 +84,7 @@ export const AFTERMATH_STUDY_DATA: ChapterStudyData = {
       rationale: 'Doi Moi, or Renovation, was adopted at the 6th Party Congress. With the economy failing, it moved the country toward a market economy. By 1988, farmers no longer had to join collectives.',
       citationRef: 'c11-3',
     },
-    {
-      id: 'c11-q5',
-      question: 'How long were officers and senior officials of the old South Vietnamese government held in re-education camps?',
-      options: [
-        'A few days of political lectures',
-        'About six months',
-        'From 3 to more than 10 years',
-        'Exactly one year',
-      ],
-      correctIndex: 2,
-      rationale: 'Former South Vietnamese military officers, government workers and religious leaders had been told to expect a few political lectures. Instead, officers and senior officials were held for 3 to more than 10 years of forced labor and political lessons.',
-      citationRef: 'c11-1',
-    },
-    {
-      id: 'c11-q6',
-      question: 'Between 1975 and 1995, about how many refugees fled Indochina by sea?',
-      options: [
-        'Fewer than 100,000 people in all twenty years',
-        'Between 100,000 and 200,000 people in total',
-        'More than 20 million, almost all of them from the South',
-        'Between 800,000 and nearly 2 million',
-      ],
-      correctIndex: 3,
-      rationale: 'Estimates run from 800,000 to nearly 2 million, and the crisis peaked in 1978–1979. The UN refugee agency has estimated that 200,000 to 400,000 people died at sea.',
-      citationRef: 'c11-1',
-    },
+    { id: 'c11-q5', question: 'Former South Vietnamese officers were told to expect a few political lectures, then held for 3 to more than 10 years. What were the camps mainly for?', options: ['Training former officers to join the new national army', 'Punishing and controlling people tied to the old South', 'Holding prisoners until the United States paid ransom', 'Teaching farming to city people sent to new zones'], correctIndex: 1, rationale: 'The new government locked up hundreds of thousands of its former enemies, including officers, officials and religious leaders. They did forced labor and took political lessons.', citationRef: 'c11-1' },
     {
       id: 'c11-q7',
       question: 'In 1978–1979, which group did Vietnam’s government seize property from and drive into boats on the South China Sea?',
@@ -136,20 +98,7 @@ export const AFTERMATH_STUDY_DATA: ChapterStudyData = {
       rationale: 'As relations with China broke down, the government turned on its ethnic Chinese citizens, the Hoa. In some months they made up 50 to 80 percent of new arrivals at refugee camps.',
       citationRef: 'c11-1',
     },
-    {
-      id: 'c11-q8',
-      question: 'This 1979 photo shows a refugee being rescued from a boat in the South China Sea. About how many boat people are estimated to have died at sea?',
-      imageId: 'cargo-net-rescue-1979',
-      options: [
-        'About 2,000 to 5,000',
-        'About 20,000 to 50,000',
-        '200,000 to 400,000',
-        'More than 5 million',
-      ],
-      correctIndex: 2,
-      rationale: 'The UN refugee agency has estimated that 200,000 to 400,000 people died at sea from drowning, exposure and pirate attacks. This ship, the USS White Plains, picked up 29 refugees from a 35-foot wooden boat.',
-      citationRef: 'c11-1',
-    },
+    { id: 'c11-q8', question: 'This 1979 photo shows a refugee being rescued from a boat in the South China Sea. What does it suggest about the boat people’s journey?', imageId: 'cargo-net-rescue-1979', options: ['Most refugees traveled safely on large passenger ships', 'The crossing was short, calm and well protected', 'Many risked death at sea to escape life in Vietnam', 'Only a few hundred people left Vietnam after 1975'], correctIndex: 2, rationale: 'The UN refugee agency estimates that 200,000 to 400,000 people died at sea from drowning, exposure and pirate attacks. People took that risk to escape persecution and hunger.', citationRef: 'c11-1' },
   ],
   flashcards: [
     {
