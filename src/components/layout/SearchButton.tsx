@@ -4,7 +4,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { searchEntries, type SearchEntry } from '@/lib/search';
 
-const SUGGESTIONS = ['Tet', 'Gulf of Tonkin', 'domino theory', 'Diem', 'Kent State', 'Fall of Saigon'];
+const SUGGESTIONS = ['mercantilism', 'Great Awakening', 'Marbury v. Madison', 'nullification', 'Manifest Destiny', 'habeas corpus', 'laissez-faire', 'Open Door policy', 'Dust Bowl', 'containment', 'Great Society'];
 
 type Status = 'idle' | 'loading' | 'ready' | 'error';
 
