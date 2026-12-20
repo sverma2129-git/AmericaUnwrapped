@@ -111,6 +111,8 @@ export const KW_CULTURE_STUDY_DATA: ChapterStudyData = {
       rationale: 'Barriers.',
       citationRef: 'KW10',
     },
+    { id: 'kw5-s1', question: 'Which development helped make the change described by the authors possible?', quoteId: 'KW10', options: ['A federal law that required mixed dance halls', 'Young people with money seeking out music on radio and records', 'A decline in the number of homes that owned a radio', 'Record companies ending all sales to teenagers'], correctIndex: 1, rationale: 'Young people had money and time, and many white listeners began seeking out Black music on radio and records.', citationRef: 'KW10' },
+    { id: 'kw5-s2', question: 'Which limit on this change would a historian most likely point out?', quoteId: 'KW10', options: ['No white singer ever performed the new style', 'The music was popular only in Europe', 'Teenagers stopped listening by 1951', 'Shared taste did not end unequal laws'], correctIndex: 3, rationale: 'The music loosened some attitudes, but segregation laws stayed until courts, protesters and lawmakers acted.', citationRef: 'KW10' },
     {
       id: 'kw5-q6',
       question: 'How did some banks limit Black families?',

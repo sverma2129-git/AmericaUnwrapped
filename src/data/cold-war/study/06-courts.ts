@@ -88,6 +88,8 @@ export const KW_COURTS_STUDY_DATA: ChapterStudyData = {
       rationale: 'Brown.',
       citationRef: 'KW11',
     },
+    { id: 'kw6-s1', question: 'The ruling overturned a principle set by which earlier case?', quoteId: 'KW11', options: ['Morgan v. Virginia', 'Shelley v. Kraemer', 'Plessy v. Ferguson', 'Marbury v. Madison'], correctIndex: 2, rationale: 'Plessy, decided in 1896, had allowed separate facilities if they were called equal.', citationRef: 'KW11' },
+    { id: 'kw6-s2', question: 'Which was a direct response to this ruling in much of the South?', quoteId: 'KW11', options: ['Delay and resistance, including new private academies', 'Quick and full integration of nearly every school', 'A constitutional amendment restoring the old rule', 'An end to all public education across the region'], correctIndex: 0, rationale: 'A second ruling allowed gradual change, and many places stalled, closed schools or opened private academies.', citationRef: 'KW11' },
     {
       id: 'kw6-q4',
       question: 'What limited the ruling’s effect?',

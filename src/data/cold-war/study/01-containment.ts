@@ -103,6 +103,8 @@ export const KW_CONTAINMENT_STUDY_DATA: ChapterStudyData = {
       rationale: 'Recovery.',
       citationRef: 'KW02',
     },
+    { id: 'kw1-s1', question: 'Which conditions led to the proposal in this speech?', quoteId: 'KW02', options: ['A boom in Europe that worried American exporters', 'Ruined economies, hunger and strong Communist parties', 'A Soviet invasion of France and Italy by land', 'The outbreak of war between North and South Korea'], correctIndex: 1, rationale: 'Europe was still in ruins, people were hungry and Communist parties were strong in France and Italy.', citationRef: 'KW02' },
+    { id: 'kw1-s2', question: 'Which was a result of the program announced in this speech?', quoteId: 'KW02', options: ['The Soviet Union joined it and shared its costs', 'Western European nations refused to plan together', 'It replaced any need for a military alliance', 'Western European economies began to recover'], correctIndex: 3, rationale: 'The plan helped revive western European economies. The Soviet Union stayed out, and NATO still followed in 1949.', citationRef: 'KW02' },
     {
       id: 'kw1-q5',
       question: 'How did the West answer the blockade?',

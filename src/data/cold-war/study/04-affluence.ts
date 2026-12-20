@@ -129,6 +129,8 @@ export const KW_AFFLUENCE_STUDY_DATA: ChapterStudyData = {
       rationale: 'Kitchen.',
       citationRef: 'KW08',
     },
+    { id: 'kw4-s1', question: 'Which broader trend does the speaker’s claim draw on?', quoteId: 'KW08', options: ['A postwar boom that let many families buy homes and appliances', 'A long depression that pushed families back onto farms', 'Wartime rationing that limited what people could buy', 'A government program that gave each family the same house'], correctIndex: 0, rationale: 'After 1945 the economy grew for years, helped by the GI Bill, cheap home loans and mass produced suburbs.', citationRef: 'KW08' },
+    { id: 'kw4-s2', question: 'Which evidence would best challenge the speaker’s claim?', quoteId: 'KW08', options: ['Levittown houses sold quickly after 1947', 'Congress funded interstate highways in 1956', 'Many Black families were refused home loans', 'Colleges filled with veterans after the war'], correctIndex: 2, rationale: 'Unequal access to loans and redlining kept many Black families out of the prosperity he described.', citationRef: 'KW08' },
     {
       id: 'kw4-q7',
       question: 'What best sums up this period?',

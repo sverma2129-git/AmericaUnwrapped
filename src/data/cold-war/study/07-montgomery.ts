@@ -77,6 +77,8 @@ export const KW_MONTGOMERY_STUDY_DATA: ChapterStudyData = {
       rationale: 'Pattern.',
       citationRef: 'KW13',
     },
+    { id: 'kw7-s1', question: 'Which system is the writer describing?', quoteId: 'KW13', options: ['A national draft of young men into the army', 'Laws and customs that separated people by race', 'A loyalty program for federal employees', 'The sharing of farm work between neighbors'], correctIndex: 1, rationale: 'Segregation separated schools, waiting rooms and bus seats and reached into daily life.', citationRef: 'KW13' },
+    { id: 'kw7-s2', question: 'Which action was the most direct challenge to what the writer describes?', quoteId: 'KW13', options: ['The building of new suburbs on Long Island', 'The passage of the GI Bill for veterans', 'The airlift of supplies into West Berlin', 'A year long boycott of the city’s buses'], correctIndex: 3, rationale: 'Black residents stayed off the buses for more than a year while a court case went forward.', citationRef: 'KW13' },
     {
       id: 'kw7-q3',
       question: 'Why was Parks arrested?',

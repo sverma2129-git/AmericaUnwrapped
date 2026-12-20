@@ -122,6 +122,8 @@ export const KW_KOREA_STUDY_DATA: ChapterStudyData = {
       rationale: 'Complex.',
       citationRef: 'KW04',
     },
+    { id: 'kw2-s1', question: 'Which development best explains why the speaker raised this concern?', quoteId: 'KW04', options: ['The country had built a large, permanent arms industry', 'The army had been almost entirely disbanded after 1945', 'Congress had refused to pay for any new weapons', 'Arms makers had moved most factories to Europe'], correctIndex: 0, rationale: 'The Cold War kept military spending high, and many towns and jobs came to depend on it.', citationRef: 'KW04' },
+    { id: 'kw2-s2', question: 'Which position would be most consistent with the speaker’s warning?', quoteId: 'KW04', options: ['The nation should give up its weapons at once', 'Generals should decide when the country goes to war', 'Citizens should keep watch over military influence', 'Private firms should set the size of the defense budget'], correctIndex: 2, rationale: 'He did not call for disarming. He asked citizens to stay alert so that this alliance did not gain too much power.', citationRef: 'KW04' },
     {
       id: 'kw2-q7',
       question: 'What was a lasting effect of this period?',

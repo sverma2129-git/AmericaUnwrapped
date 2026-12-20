@@ -117,6 +117,8 @@ export const KW_RED_SCARE_STUDY_DATA: ChapterStudyData = {
       rationale: 'Rights.',
       citationRef: 'KW06',
     },
+    { id: 'kw3-s1', question: 'The speaker was responding most directly to which development?', quoteId: 'KW06', options: ['The Senate’s vote to censure a fellow senator', 'Charges of disloyalty made without solid proof', 'The televised hearings on the United States Army', 'A court ruling that ended all loyalty checks'], correctIndex: 1, rationale: 'She spoke in June 1950, months after McCarthy began making charges. The Army hearings and censure came in 1954.', citationRef: 'KW06' },
+    { id: 'kw3-s2', question: 'What does the later history of the Red Scare show about this speech?', quoteId: 'KW06', options: ['It ended the accusations within a few weeks', 'It led her party to remove McCarthy at once', 'It persuaded Congress to stop investigating anyone', 'Opposition existed early but took years to prevail'], correctIndex: 3, rationale: 'Few in her party joined her, and McCarthy was not censured until 1954.', citationRef: 'KW06' },
     {
       id: 'kw3-q6',
       question: 'What helped bring McCarthy down?',
