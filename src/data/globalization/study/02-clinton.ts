@@ -98,6 +98,8 @@ export const GZ_CLINTON_STUDY_DATA: ChapterStudyData = {
       rationale: 'Adapt.',
       citationRef: 'GZ03',
     },
+    { id: 'gz2-s1', question: 'What did the new Republican majority in Congress want?', quoteId: 'GZ03', options: ['A much larger welfare program', 'A smaller federal government', 'A ban on foreign trade', 'A new draft'], correctIndex: 1, rationale: 'The new majority wanted to shrink federal programs.', citationRef: 'GZ03' },
+    { id: 'gz2-s2', question: 'What did the 1996 welfare law require of most recipients?', quoteId: 'GZ03', options: ['College', 'Military service', 'Work', 'Moving abroad'], correctIndex: 2, rationale: 'Most recipients had to work.', citationRef: 'GZ03' },
     {
       id: 'gz2-q5',
       question: 'What did the new majority in Congress want?',

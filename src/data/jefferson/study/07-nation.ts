@@ -76,6 +76,21 @@ export const JE_NATION_STUDY_DATA: ChapterStudyData = {
       citationRef: 'JE16',
     },
     {
+      id: 'je7-q7',
+      question: 'The passage about children born in Missouri is best read as a plan for',
+      quoteId: 'JE16',
+      options: [
+        'an immediate end to slavery everywhere',
+        'a ban on free Black people moving west',
+        'the sale of western land to Britain',
+        'gradual emancipation in a new state',
+      ],
+      correctIndex: 3,
+      rationale: 'Freedom would come at age twenty-five.',
+      citationRef: 'JE16',
+    },
+    { id: 'je7-s1', question: 'Which later arrangement settled the dispute over Missouri?', quoteId: 'JE16', options: ['Admitting Maine and Missouri together', 'Banning slavery in every state', 'Letting the president choose', 'Delaying all new states for years'], correctIndex: 0, rationale: 'The Missouri Compromise paired a slave state with a free state and drew a line across the West.', citationRef: 'JE16' },
+    {
       id: 'je7-q3',
       question: 'How did the Missouri Compromise handle the balance?',
       options: [
@@ -128,20 +143,6 @@ export const JE_NATION_STUDY_DATA: ChapterStudyData = {
       correctIndex: 0,
       rationale: 'The timing looked like a trade of votes for office.',
       citationRef: 'je7-6',
-    },
-    {
-      id: 'je7-q7',
-      question: 'The passage about children born in Missouri is best read as a plan for',
-      quoteId: 'JE16',
-      options: [
-        'an immediate end to slavery everywhere',
-        'a ban on free Black people moving west',
-        'the sale of western land to Britain',
-        'gradual emancipation in a new state',
-      ],
-      correctIndex: 3,
-      rationale: 'Freedom would come at age twenty-five.',
-      citationRef: 'JE16',
     },
   ],
   flashcards: [

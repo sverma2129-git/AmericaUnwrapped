@@ -141,6 +141,8 @@ export const NR_ABROAD_STUDY_DATA: ChapterStudyData = {
       rationale: 'Wayne’s victory in 1794 led to the treaty of 1795.',
       citationRef: 'NR18',
     },
+    { id: 'nr6-s1', question: 'What did Native nations lose under this treaty?', quoteId: 'NR18', options: ['Their right to trade', 'Their languages', 'Much of Ohio', 'Their seats in Congress'], correctIndex: 2, rationale: 'Peace came with a large loss of land after Fallen Timbers.', citationRef: 'NR18' },
+    { id: 'nr6-s2', question: 'Which agreement of the 1790s with Britain divided Americans sharply?', quoteId: 'NR18', options: ['Pinckney’s Treaty', 'The Treaty of Paris', 'Jay’s Treaty', 'The Treaty of Greenville'], correctIndex: 2, rationale: 'Republicans thought Jay’s Treaty sided with Britain against France and ignored sailors.', citationRef: 'NR18' },
   ],
   flashcards: [
     { id: 'nr6-fc1', term: 'Impressment', definition: 'Forcing sailors into a navy.', significance: 'Britain did it to American seamen.' },

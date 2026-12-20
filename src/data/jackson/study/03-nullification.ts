@@ -96,6 +96,8 @@ export const JA_NULLIFICATION_STUDY_DATA: ChapterStudyData = {
       rationale: 'It refused to obey the laws.',
       citationRef: 'JA05',
     },
+    { id: 'ja3-s1', question: 'Which law angered South Carolina and led to this step?', quoteId: 'JA05', options: ['The Removal Act', 'The Stamp Act', 'The high tariff', 'The Force Bill'], correctIndex: 2, rationale: 'A high tariff raised southern costs and favored northern makers.', citationRef: 'JA05' },
+    { id: 'ja3-s2', question: 'How did Jackson answer this step?', quoteId: 'JA05', options: ['He agreed that a state could void a law', 'He asked Congress to repeal every tariff', 'He called forcible disunion treason', 'He sent South Carolina a gift'], correctIndex: 2, rationale: 'Jackson rejected nullification, and a lower tariff with a Force Bill ended the crisis.', citationRef: 'JA05' },
     {
       id: 'ja3-q5',
       question: 'What was Jackson’s position?',

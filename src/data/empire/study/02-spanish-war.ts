@@ -98,6 +98,8 @@ export const EM_SPANISH_WAR_STUDY_DATA: ChapterStudyData = {
       rationale: 'It disclaimed control except to restore peace.',
       citationRef: 'EM04',
     },
+    { id: 'em2-s1', question: 'What events led the United States into war with Spain?', quoteId: 'EM04', options: ['A Cuban revolt, sensational news and the loss of the Maine', 'A Spanish invasion of Florida', 'A treaty with Britain', 'A dispute over the Philippines'], correctIndex: 0, rationale: 'A Cuban revolt, newspaper stories and the sinking of the Maine pushed Americans toward war.', citationRef: 'EM04' },
+    { id: 'em2-s2', question: 'What did the short war do for the nation’s standing?', quoteId: 'EM04', options: ['It made the nation a world power', 'It ended all trade with Spain', 'It cost the nation Cuba', 'It left the navy weaker'], correctIndex: 0, rationale: 'The war lasted about ten weeks and raised the nation’s standing.', citationRef: 'EM04' },
     {
       id: 'em2-q5',
       question: 'What did the Hartford writers argue?',

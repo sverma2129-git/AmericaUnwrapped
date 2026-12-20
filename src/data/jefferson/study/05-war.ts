@@ -75,6 +75,8 @@ export const JE_WAR_STUDY_DATA: ChapterStudyData = {
       rationale: 'He speaks of defending lands even unto death.',
       citationRef: 'JE10',
     },
+    { id: 'je5-s1', question: 'What happened to Native resistance in the East after the war?', quoteId: 'JE10', options: ['It grew stronger with British aid', 'It broke, and Native nations lost ground', 'It led to a separate Native state', 'It ended only after a treaty in 1850'], correctIndex: 1, rationale: 'Native resistance broke, and land was lost.', citationRef: 'JE10' },
+    { id: 'je5-s2', question: 'Which result for the Creeks shows the cost of this resistance?', quoteId: 'JE10', options: ['They gained a state of their own', 'They took control of Alabama', 'They lost a huge amount of land', 'They won seats in Congress'], correctIndex: 2, rationale: 'After the war against the Red Sticks, the treaty took millions of acres.', citationRef: 'JE10' },
     {
       id: 'je5-q3',
       question: 'What was a main result of the war against the Red Sticks?',

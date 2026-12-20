@@ -129,6 +129,8 @@ export const GW_NEUTRALITY_STUDY_DATA: ChapterStudyData = {
       rationale: 'Peace was popular.',
       citationRef: 'GW01',
     },
+    { id: 'gw1-s1', question: 'Which event of 1915 raised American anger over submarine attacks?', quoteId: 'GW01', options: ['The sinking of the Lusitania', 'The Zimmermann telegram', 'The Fourteen Points', 'The Treaty of Versailles'], correctIndex: 0, rationale: 'American citizens died when the Lusitania was sunk.', citationRef: 'GW01' },
+    { id: 'gw1-s2', question: 'Which fact best shows a strain on neutrality?', quoteId: 'GW01', options: ['Trade tied the country to nations at war', 'Congress banned every ship from leaving port', 'The army landed in France in 1915', 'Germany asked for an alliance'], correctIndex: 0, rationale: 'Commerce pulled the country toward the conflict.', citationRef: 'GW01' },
     {
       id: 'gw1-q7',
       question: 'Which fact best shows a strain in neutrality?',

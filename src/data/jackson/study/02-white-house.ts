@@ -62,6 +62,8 @@ export const JA_WHITE_HOUSE_STUDY_DATA: ChapterStudyData = {
       rationale: 'He said the duties of office were plain and simple.',
       citationRef: 'JA03',
     },
+    { id: 'ja2-s1', question: 'Which practice followed from this idea?', quoteId: 'JA03', options: ['Choosing officials by lottery', 'The spoils system', 'Lifetime terms for officials', 'Hiring by the courts'], correctIndex: 1, rationale: 'Jackson replaced many officials with supporters, and critics called it the spoils system.', citationRef: 'JA03' },
+    { id: 'ja2-s2', question: 'How did opponents show their fear of Jackson’s use of power?', quoteId: 'JA03', options: ['They drew him as a king', 'They asked the army to remove him', 'They moved the capital', 'They closed the courts'], correctIndex: 0, rationale: 'Critics accused him of tyranny after he used the veto freely.', citationRef: 'JA03' },
     {
       id: 'ja2-q2',
       question: 'What did critics mean by the spoils system?',

@@ -109,6 +109,8 @@ export const JA_WHIGS_STUDY_DATA: ChapterStudyData = {
       rationale: 'They reversed the insult.',
       citationRef: 'JA13',
     },
+    { id: 'ja6-s1', question: 'Which event hurt Van Buren’s chances in 1840?', quoteId: 'JA13', options: ['The Panic of 1837', 'The Trail of Tears', 'The Missouri Compromise', 'The Hartford Convention'], correctIndex: 0, rationale: 'Voters blamed the party in power for the hard times.', citationRef: 'JA13' },
+    { id: 'ja6-s2', question: 'What did the 1840 campaign show about American politics?', quoteId: 'JA13', options: ['Only policy papers could move voters', 'Parties had stopped using slogans', 'Voting had fallen to a few rich men', 'Image and spectacle could win many voters'], correctIndex: 3, rationale: 'Rallies, songs and symbols filled the campaign.', citationRef: 'JA13' },
     {
       id: 'ja6-q6',
       question: 'What did the 1840 campaign show?',

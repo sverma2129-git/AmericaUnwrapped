@@ -131,6 +131,8 @@ export const WW_ENTRY_STUDY_DATA: ChapterStudyData = {
       rationale: 'Declaration.',
       citationRef: 'WW03',
     },
+    { id: 'ww2-s1', question: 'What made the attack on Pearl Harbor a shock?', quoteId: 'WW03', options: ['It came while talks were still going on', 'It was announced a month ahead', 'It came during a declared war', 'It hit only empty fields'], correctIndex: 0, rationale: 'Surprise made the attack a shock to the public.', citationRef: 'WW03' },
+    { id: 'ww2-s2', question: 'Which step before the attack armed allies without full payment?', quoteId: 'WW03', options: ['Cash and Carry', 'Lend-Lease', 'The Washington conference', 'The neutrality laws'], correctIndex: 1, rationale: 'Lend-Lease armed allies without full payment.', citationRef: 'WW03' },
     {
       id: 'ww2-q7',
       question: 'What pattern marks 1939 to 1941?',

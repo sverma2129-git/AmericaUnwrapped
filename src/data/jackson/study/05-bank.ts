@@ -89,6 +89,8 @@ export const JA_BANK_STUDY_DATA: ChapterStudyData = {
       rationale: 'Jackson spoke of the rich and the potent.',
       citationRef: 'JA10',
     },
+    { id: 'ja5-s1', question: 'What did Jackson do after vetoing the bank’s charter?', quoteId: 'JA10', options: ['He moved federal money to state banks', 'He gave the bank more deposits', 'He named Clay to run it', 'He ended all banking'], correctIndex: 0, rationale: 'Removing the deposits weakened the bank.', citationRef: 'JA10' },
+    { id: 'ja5-s2', question: 'What was one result of the bank war?', quoteId: 'JA10', options: ['Credit became tighter and less stable', 'Credit became easy and steady', 'The bank gained a new charter', 'Paper money ended'], correctIndex: 0, rationale: 'Biddle cut loans and credit grew unstable.', citationRef: 'JA10' },
     {
       id: 'ja5-q4',
       question: 'What did Jackson claim about the Constitution?',

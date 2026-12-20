@@ -105,6 +105,8 @@ export const TW_REPUBLICANS_STUDY_DATA: ChapterStudyData = {
       rationale: 'Pro business view.',
       citationRef: 'TW15',
     },
+    { id: 'tw7-s1', question: 'Which scandal hit Harding’s team?', quoteId: 'TW15', options: ['Teapot Dome', 'The Triangle fire', 'The Scopes trial', 'The Zimmermann telegram'], correctIndex: 0, rationale: 'Officials took bribes for leases of public oil land.', citationRef: 'TW15' },
+    { id: 'tw7-s2', question: 'Which policy fit this view of government?', quoteId: 'TW15', options: ['Lower taxes and light regulation', 'Higher taxes on business', 'Federal ownership of railroads', 'Large relief programs'], correctIndex: 0, rationale: 'Republicans ruled with tax cuts and a pro-business economy.', citationRef: 'TW15' },
     {
       id: 'tw7-q5',
       question: 'What was notable about Smith?',

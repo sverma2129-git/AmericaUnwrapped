@@ -77,6 +77,8 @@ export const ND_HARD_TIMES_STUDY_DATA: ChapterStudyData = {
       rationale: 'One income was too thin.',
       citationRef: 'ND02',
     },
+    { id: 'nd2-s1', question: 'What caused the Dust Bowl?', quoteId: 'ND02', options: ['Drought and overused land', 'A great flood', 'Eight years of snow', 'Too many trees'], correctIndex: 0, rationale: 'Drought and farming methods dried out the soil.', citationRef: 'ND02' },
+    { id: 'nd2-s2', question: 'Which group was pushed out in the early 1930s?', quoteId: 'ND02', options: ['Union members', 'Many Mexican immigrants', 'Stockholders', 'Eastern farmers'], correctIndex: 1, rationale: 'Deportation drives targeted many Mexican immigrants.', citationRef: 'ND02' },
     {
       id: 'nd2-q3',
       question: 'What caused the Dust Bowl?',

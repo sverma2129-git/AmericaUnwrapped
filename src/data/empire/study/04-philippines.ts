@@ -89,6 +89,8 @@ export const EM_PHILIPPINES_STUDY_DATA: ChapterStudyData = {
       rationale: 'It frames empire as a burden to bear.',
       citationRef: 'EM08',
     },
+    { id: 'em4-s1', question: 'Which writer condemned American conduct in the Philippines?', quoteId: 'EM08', options: ['William James', 'Rudyard Kipling', 'Josiah Strong', 'Alfred Mahan'], correctIndex: 0, rationale: 'James said the country had joined the common pack of wolves.', citationRef: 'EM08' },
+    { id: 'em4-s2', question: 'Why did the war in the Philippines break out?', quoteId: 'EM08', options: ['Spain returned with a new fleet', 'Filipinos wanted independence from American rule', 'China invaded the islands', 'The Philippines asked to become a state'], correctIndex: 1, rationale: 'American control replaced Spanish control, and Filipinos fought for three years to be free.', citationRef: 'EM08' },
     {
       id: 'em4-q4',
       question: 'What does James’s image suggest?',

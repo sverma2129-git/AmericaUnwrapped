@@ -72,6 +72,8 @@ export const SX_MARCHES_STUDY_DATA: ChapterStudyData = {
       rationale: 'Power.',
       citationRef: 'SX12',
     },
+    { id: 'sx2-s1', question: 'What tactic did the Greensboro students use?', quoteId: 'SX12', options: ['A lawsuit before any protest', 'Sitting in at a segregated counter', 'Running for city office', 'Leaving college'], correctIndex: 1, rationale: 'They sat at a segregated lunch counter and refused to leave.', citationRef: 'SX12' },
+    { id: 'sx2-s2', question: 'What did many who gathered in August 1963 seek?', quoteId: 'SX12', options: ['Lower taxes', 'A return to old rules', 'Jobs and freedom', 'An end to television news'], correctIndex: 2, rationale: 'The March on Washington called for jobs and freedom and for presidential action on civil rights.', citationRef: 'SX12' },
     {
       id: 'sx2-q3',
       question: 'Why did riders travel south?',

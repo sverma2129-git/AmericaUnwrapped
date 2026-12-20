@@ -144,6 +144,8 @@ export const NR_CONVENTION_STUDY_DATA: ChapterStudyData = {
       rationale: 'He tied the survival of government to the confidence of the people.',
       citationRef: 'NR08',
     },
+    { id: 'nr3-s1', question: 'Which decision at the Convention made popular support especially important?', quoteId: 'NR08', options: ['Writing a new government instead of revising the Articles', 'Keeping the Confederation Congress as it was', 'Giving each state a single vote', 'Leaving out any rule about slavery'], correctIndex: 0, rationale: 'The delegates went beyond their task, and the new plan needed to win approval from the people.', citationRef: 'NR08' },
+    { id: 'nr3-s2', question: 'Which compromise helped win support from small states?', quoteId: 'NR08', options: ['The three fifths rule', 'The Great Compromise, with equal seats in the Senate', 'The slave trade clause', 'The Virginia Plan'], correctIndex: 1, rationale: 'The Senate gave each state equal seats, which protected the voice of small states.', citationRef: 'NR08' },
   ],
   flashcards: [
     {

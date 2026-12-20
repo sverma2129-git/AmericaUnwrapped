@@ -78,6 +78,8 @@ export const WW_RIGHTS_STUDY_DATA: ChapterStudyData = {
       rationale: 'Fair employment.',
       citationRef: 'WW08',
     },
+    { id: 'ww4-s1', question: 'How did most Black service members serve?', quoteId: 'WW08', options: ['As officers over mixed units', 'Only as pilots', 'In separate units', 'Only in factories'], correctIndex: 2, rationale: 'Segregation continued in the armed forces.', citationRef: 'WW08' },
+    { id: 'ww4-s2', question: 'What idea linked many of these struggles?', quoteId: 'WW08', options: ['Ending the war without winning', 'Victory abroad and rights at home', 'Leaving the country', 'Support for neutrality'], correctIndex: 1, rationale: 'Many groups called for a double victory, over enemies abroad and bias at home.', citationRef: 'WW08' },
     {
       id: 'ww4-q3',
       question: 'How did most Black service members serve?',

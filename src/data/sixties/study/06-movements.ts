@@ -70,6 +70,8 @@ export const SX_MOVEMENTS_STUDY_DATA: ChapterStudyData = {
       rationale: 'Aim.',
       citationRef: 'SX08',
     },
+    { id: 'sx6-s1', question: 'What happened to the Equal Rights Amendment?', quoteId: 'SX08', options: ['It passed in every state', 'It fell short of ratification', 'It was never sent to the states', 'A court struck it down'], correctIndex: 1, rationale: 'It was sent to the states but fell short.', citationRef: 'SX08' },
+    { id: 'sx6-s2', question: 'Why did many women form new groups?', quoteId: 'SX08', options: ['They had been told not to vote', 'They faced bias even in other movements', 'They opposed civil rights', 'They wanted to end protest'], correctIndex: 1, rationale: 'Women faced bias inside other movements, so they organized their own.', citationRef: 'SX08' },
     {
       id: 'sx6-q3',
       question: 'What happened to the amendment?',

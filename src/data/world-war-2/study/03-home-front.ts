@@ -118,6 +118,8 @@ export const WW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
       rationale: 'New roles.',
       citationRef: 'WW05',
     },
+    { id: 'ww3-s1', question: 'How did war demand affect the economy?', quoteId: 'WW05', options: ['It ended high unemployment', 'It caused a second crash', 'It closed most factories', 'It cut federal spending'], correctIndex: 0, rationale: 'War demand filled factories and ended high unemployment.', citationRef: 'WW05' },
+    { id: 'ww3-s2', question: 'What happened to some western cities during the war?', quoteId: 'WW05', options: ['They lost most people', 'They grew very fast', 'They banned new workers', 'They closed their ports'], correctIndex: 1, rationale: 'Migration to war jobs made some western cities grow very fast.', citationRef: 'WW05' },
     {
       id: 'ww3-q6',
       question: 'What happened to some western cities?',

@@ -77,6 +77,8 @@ export const AB_ABOLITION_STUDY_DATA: ChapterStudyData = {
       rationale: 'He would not equivocate.',
       citationRef: 'AB13',
     },
+    { id: 'ab7-s1', question: 'What did abolitionists demand, unlike those who favored colonization?', quoteId: 'AB13', options: ['Freedom and equality here', 'Removal of Black people to Africa', 'Slow change over many decades', 'Laws to regulate slavery'], correctIndex: 0, rationale: 'Abolitionists rejected the idea of removing Black people from the country.', citationRef: 'AB13' },
+    { id: 'ab7-s2', question: 'How did Congress respond to antislavery petitions?', quoteId: 'AB13', options: ['It passed the gag rule', 'It ended slavery at once', 'It debated them every day', 'It sent them to the Supreme Court'], correctIndex: 0, rationale: 'The gag rule stopped debate because petitions were stirring sectional conflict.', citationRef: 'AB13' },
     {
       id: 'ab7-q3',
       question: 'How did abolitionists try to change minds?',

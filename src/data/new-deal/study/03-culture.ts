@@ -65,6 +65,8 @@ export const ND_CULTURE_STUDY_DATA: ChapterStudyData = {
       rationale: 'Movies offered relief.',
       citationRef: 'ND04',
     },
+    { id: 'nd3-s1', question: 'What did the federal arts project do?', quoteId: 'ND04', options: ['Banned art that criticized the president', 'Sold paintings to pay off debt', 'Closed theaters', 'Gave artists paid work'], correctIndex: 3, rationale: 'It created jobs for painters, writers and actors.', citationRef: 'ND04' },
+    { id: 'nd3-s2', question: 'What did Capra’s heroes often oppose?', quoteId: 'ND04', options: ['Their families', 'Greedy and powerful interests', 'Voting', 'Helping the poor'], correctIndex: 1, rationale: 'His films often showed an ordinary person against powerful interests.', citationRef: 'ND04' },
     {
       id: 'nd3-q2',
       question: 'What theme did the authors notice?',

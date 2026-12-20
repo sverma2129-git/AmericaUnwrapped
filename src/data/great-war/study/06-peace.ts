@@ -73,6 +73,8 @@ export const GW_PEACE_STUDY_DATA: ChapterStudyData = {
       rationale: 'It was for mutual guarantees.',
       citationRef: 'GW14',
     },
+    { id: 'gw6-s1', question: 'What did Lodge and his allies fear about the League?', quoteId: 'GW14', options: ['That it would be drawn into wars', 'That it would ban all trade', 'That Germany would lead it', 'That it would raise taxes'], correctIndex: 0, rationale: 'Article X worried them, because it might draw the nation into wars.', citationRef: 'GW14' },
+    { id: 'gw6-s2', question: 'What was the larger result of the fight over the treaty?', quoteId: 'GW14', options: ['The United States led the League', 'The United States stayed out of the League', 'Congress took German colonies', 'War resumed in spring'], correctIndex: 1, rationale: 'The Senate would not approve the treaty, and the nation never joined.', citationRef: 'GW14' },
     {
       id: 'gw6-q3',
       question: 'Why was Wilson’s plan hard to win in Paris?',

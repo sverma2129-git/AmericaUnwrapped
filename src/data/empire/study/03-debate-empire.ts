@@ -76,6 +76,8 @@ export const EM_DEBATE_EMPIRE_STUDY_DATA: ChapterStudyData = {
       rationale: 'It saw imperialism as hostile to liberty.',
       citationRef: 'EM05',
     },
+    { id: 'em3-s1', question: 'Which view of McKinley’s did the league oppose?', quoteId: 'EM05', options: ['That the Philippines should become a state', 'That the islands had no value', 'That the nation had no choice but to keep them', 'That Spain should rule again'], correctIndex: 2, rationale: 'McKinley said there was nothing left to do but take the islands, and he called Filipinos unfit to govern themselves.', citationRef: 'EM05' },
+    { id: 'em3-s2', question: 'Which principle did critics of empire appeal to?', quoteId: 'EM05', options: ['Trade matters more than principle', 'Government needs the consent of the governed', 'Duty means expanding everywhere', 'Only Congress can decide'], correctIndex: 1, rationale: 'They argued that ruling people without their consent broke the nation’s own ideals.', citationRef: 'EM05' },
     {
       id: 'em3-q3',
       question: 'Why was the opposition not all idealistic?',

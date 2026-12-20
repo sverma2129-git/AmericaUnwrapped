@@ -92,6 +92,8 @@ export const SX_SOCIETY_STUDY_DATA: ChapterStudyData = {
       rationale: 'Equality.',
       citationRef: 'SX06',
     },
+    { id: 'sx4-s1', question: 'Which later case required warnings before police questioning?', quoteId: 'SX06', options: ['Miranda v. Arizona', 'Gideon v. Wainwright', 'Brown v. Board', 'Plessy v. Ferguson'], correctIndex: 0, rationale: 'The 1966 case required warnings before questioning.', citationRef: 'SX06' },
+    { id: 'sx4-s2', question: 'What was the war on poverty meant to do?', quoteId: 'SX06', options: ['Reduce poverty with new programs', 'Cut spending on the poor', 'Raise money for space', 'End state taxes'], correctIndex: 0, rationale: 'New laws fought poverty and paid for health and schools.', citationRef: 'SX06' },
     {
       id: 'sx4-q5',
       question: 'What did the 1966 case require?',

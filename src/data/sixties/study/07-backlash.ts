@@ -88,6 +88,8 @@ export const SX_BACKLASH_STUDY_DATA: ChapterStudyData = {
       rationale: 'Appeal.',
       citationRef: 'SX13',
     },
+    { id: 'sx7-s1', question: 'What was the southern strategy?', quoteId: 'SX13', options: ['Moving the capital south', 'Winning over white southerners', 'Ending cotton use', 'Banning southern lawmakers'], correctIndex: 1, rationale: 'Nixon’s campaign sought white southern voters.', citationRef: 'SX13' },
+    { id: 'sx7-s2', question: 'Which areas helped Nixon win?', quoteId: 'SX13', options: ['Mining camps', 'Foreign colonies', 'Remote islands', 'Suburbs'], correctIndex: 3, rationale: 'Many suburban voters wanted order and tradition.', citationRef: 'SX13' },
     {
       id: 'sx7-q5',
       question: 'What was the southern strategy?',

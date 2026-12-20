@@ -92,6 +92,8 @@ export const TW_NEW_WOMAN_STUDY_DATA: ChapterStudyData = {
       rationale: 'More work remained.',
       citationRef: 'TW05',
     },
+    { id: 'tw3-s1', question: 'Which amendment of 1920 gave women the vote?', quoteId: 'TW05', options: ['The 17th', 'The 18th', 'The 19th', 'The 16th'], correctIndex: 2, rationale: 'The 19th Amendment was ratified in 1920, and Eastman saw it as a beginning.', citationRef: 'TW05' },
+    { id: 'tw3-s2', question: 'What limit did working women still face?', quoteId: 'TW05', options: ['A ban on all jobs', 'Lower pay than men for similar work', 'No jobs in stores', 'A draft for women'], correctIndex: 1, rationale: 'Law and pay changed slowly, and women often earned less than men.', citationRef: 'TW05' },
     {
       id: 'tw3-q4',
       question: 'What happened to the equal rights plan?',

@@ -64,6 +64,8 @@ export const ND_LIMITS_STUDY_DATA: ChapterStudyData = {
       rationale: 'Work remained.',
       citationRef: 'ND11',
     },
+    { id: 'nd7-s1', question: 'What helped bring the recession of 1937?', quoteId: 'ND11', options: ['New job programs', 'Sharp cuts in federal spending', 'The end of business taxes', 'A flood in the East'], correctIndex: 1, rationale: 'Less federal spending slowed the economy.', citationRef: 'ND11' },
+    { id: 'nd7-s2', question: 'What was a lasting change from the New Deal?', quoteId: 'ND11', options: ['Washington took on a larger role in the economy', 'States took all federal money', 'Private firms replaced public agencies', 'Courts planned the economy'], correctIndex: 0, rationale: 'The government’s role in the economy had grown.', citationRef: 'ND11' },
     {
       id: 'nd7-q2',
       question: 'Why did the court plan fail?',

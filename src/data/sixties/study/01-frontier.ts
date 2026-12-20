@@ -77,6 +77,8 @@ export const SX_FRONTIER_STUDY_DATA: ChapterStudyData = {
       rationale: 'Service.',
       citationRef: 'SX01',
     },
+    { id: 'sx1-s1', question: 'Why did the 1961 landing in Cuba fail?', quoteId: 'SX01', options: ['The exiles were quickly defeated', 'The Soviet army landed first', 'The Cuban people rose to help', 'The navy refused to sail'], correctIndex: 0, rationale: 'The exiles were quickly defeated, and the failure was an early blow to Kennedy.', citationRef: 'SX01' },
+    { id: 'sx1-s2', question: 'How did Kennedy answer the Soviet missiles in 1962?', quoteId: 'SX01', options: ['By bombing Soviet cities', 'By a naval quarantine and a warning', 'By pulling out the navy', 'By a secret weapons gift'], correctIndex: 1, rationale: 'He ordered a quarantine of Cuba and warned the Soviets.', citationRef: 'SX01' },
     {
       id: 'sx1-q3',
       question: 'What held back domestic reform?',

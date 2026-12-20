@@ -98,6 +98,8 @@ export const GW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
       rationale: 'Gains often did not last.',
       citationRef: 'GW09',
     },
+    { id: 'gw4-s1', question: 'Which group of workers moved north for jobs in war industries?', quoteId: 'GW09', options: ['Many Black families', 'Most farmers', 'Native nations', 'Former soldiers'], correctIndex: 0, rationale: 'Factories needed workers, and Black migrants found new jobs.', citationRef: 'GW09' },
+    { id: 'gw4-s2', question: 'Why were union gains limited during the war?', quoteId: 'GW09', options: ['Unions were banned', 'Rising prices ate up much of the pay', 'Wages were frozen at 1900 levels', 'No one could join'], correctIndex: 1, rationale: 'Inflation cut the buying power of higher pay.', citationRef: 'GW09' },
     {
       id: 'gw4-q5',
       question: 'What drew many Black families north?',

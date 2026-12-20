@@ -85,6 +85,8 @@ export const TW_MASS_CULTURE_STUDY_DATA: ChapterStudyData = {
       rationale: 'It linked the country.',
       citationRef: 'TW03',
     },
+    { id: 'tw2-s1', question: 'What did radio help build?', quoteId: 'TW03', options: ['A more national culture', 'A ban on advertising', 'Cut-off regions', 'A rural-only audience'], correctIndex: 0, rationale: 'People far apart heard the same programs and stars.', citationRef: 'TW03' },
+    { id: 'tw2-s2', question: 'What was new for films in 1927?', quoteId: 'TW03', options: ['Color', 'Sound', 'Ticket sales', 'Home viewing'], correctIndex: 1, rationale: 'The first talkie joined sound to the picture.', citationRef: 'TW03' },
     {
       id: 'tw2-q4',
       question: 'Why is the Amos n Andy example important?',

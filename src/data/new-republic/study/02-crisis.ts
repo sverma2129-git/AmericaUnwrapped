@@ -144,6 +144,8 @@ export const NR_CRISIS_STUDY_DATA: ChapterStudyData = {
       rationale: 'He warned that too little authority also put liberty at risk.',
       citationRef: 'NR07',
     },
+    { id: 'nr2-s1', question: 'Which event of 1786 and 1787 showed the danger Madison describes?', quoteId: 'NR07', options: ['The Boston Massacre', 'Shays’ Rebellion in Massachusetts', 'The Stamp Act riots', 'The Whiskey Rebellion'], correctIndex: 1, rationale: 'Indebted farmers took up arms against the state, and Congress could not help.', citationRef: 'NR07' },
+    { id: 'nr2-s2', question: 'What did many leaders conclude after the rebellion?', quoteId: 'NR07', options: ['That the states should have more power', 'That farmers should be forgiven their debts', 'That a stronger national government was needed', 'That the Articles should stay as written'], correctIndex: 2, rationale: 'The rebellion strengthened calls for a new government that could handle disorder.', citationRef: 'NR07' },
   ],
   flashcards: [
     {

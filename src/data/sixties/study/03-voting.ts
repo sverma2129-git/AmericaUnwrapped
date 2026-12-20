@@ -111,6 +111,8 @@ export const SX_VOTING_STUDY_DATA: ChapterStudyData = {
       rationale: 'Shared.',
       citationRef: 'SX04',
     },
+    { id: 'sx3-s1', question: 'What barrier did the voting law remove?', quoteId: 'SX04', options: ['The secret ballot', 'Literacy tests', 'Voting by mail', 'Age limits'], correctIndex: 1, rationale: 'The law removed tests that had kept many Black citizens from voting.', citationRef: 'SX04' },
+    { id: 'sx3-s2', question: 'What was the Mississippi project of 1964 for?', quoteId: 'SX04', options: ['Registering Black voters', 'Building factories', 'Recruiting soldiers', 'Studying crops'], correctIndex: 0, rationale: 'Volunteers worked to register Black voters in Mississippi.', citationRef: 'SX04' },
     {
       id: 'sx3-q6',
       question: 'What barrier did the voting law remove?',

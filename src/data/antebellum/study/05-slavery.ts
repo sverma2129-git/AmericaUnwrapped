@@ -103,6 +103,8 @@ export const AB_SLAVERY_STUDY_DATA: ChapterStudyData = {
       rationale: 'Fighting back changed him.',
       citationRef: 'AB10',
     },
+    { id: 'ab5-s1', question: 'What kind of source is Douglass’s narrative?', quoteId: 'AB10', options: ['An account by an enslaver', 'A federal census', 'An enslaved person’s own account', 'A newspaper advertisement'], correctIndex: 2, rationale: 'Narratives like Douglass’s speak from experience.', citationRef: 'AB10' },
+    { id: 'ab5-s2', question: 'Which form of everyday resistance did many enslaved people use?', quoteId: 'AB10', options: ['Slowing the pace of work', 'Passing new laws', 'Running for office', 'Signing a treaty'], correctIndex: 0, rationale: 'Small acts such as slowing work undermined control.', citationRef: 'AB10' },
     {
       id: 'ab5-q5',
       question: 'How did Turner’s revolt change the South?',

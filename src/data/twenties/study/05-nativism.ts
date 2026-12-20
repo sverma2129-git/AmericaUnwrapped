@@ -99,6 +99,8 @@ export const TW_NATIVISM_STUDY_DATA: ChapterStudyData = {
       rationale: 'Few from those places were here in 1890.',
       citationRef: 'TW09',
     },
+    { id: 'tw5-s1', question: 'Which newcomers did nativists fear most?', quoteId: 'TW09', options: ['Settlers from the western states', 'Newcomers from southern and eastern Europe', 'Visitors on short stays', 'Farmers who moved counties'], correctIndex: 1, rationale: 'New origins worried them.', citationRef: 'TW09' },
+    { id: 'tw5-s2', question: 'What did the 1921 law do?', quoteId: 'TW09', options: ['It ended all limits', 'It set numerical limits by nation', 'It banned all travel', 'It gave newcomers land'], correctIndex: 1, rationale: 'It set the first European quotas, and the 1924 law tightened them.', citationRef: 'TW09' },
     {
       id: 'tw5-q5',
       question: 'Whom did the new Klan target?',

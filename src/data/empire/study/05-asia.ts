@@ -112,6 +112,8 @@ export const EM_ASIA_STUDY_DATA: ChapterStudyData = {
       rationale: 'Quiet talk plus power.',
       citationRef: 'EM10',
     },
+    { id: 'em5-s1', question: 'Which action showed the big stick in practice?', quoteId: 'EM10', options: ['Closing the ports of Asia', 'Making peace and sending the fleet', 'Withdrawing the navy', 'Ending all treaties'], correctIndex: 1, rationale: 'Roosevelt made peace in Asia and sent the fleet as a show of strength.', citationRef: 'EM10' },
+    { id: 'em5-s2', question: 'Which event in China led McKinley to send troops?', quoteId: 'EM10', options: ['The Boxer Rebellion', 'The Spanish-American War', 'The Open Door notes', 'The Philippine war'], correctIndex: 0, rationale: 'Boxers opposed foreign influence, and McKinley acted without Congress.', citationRef: 'EM10' },
     {
       id: 'em5-q6',
       question: 'What did the fleet’s tour mainly signal?',

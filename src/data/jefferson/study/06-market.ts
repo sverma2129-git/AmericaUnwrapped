@@ -61,6 +61,8 @@ export const JE_MARKET_STUDY_DATA: ChapterStudyData = {
       rationale: 'He saw transport as a way to strengthen the union.',
       citationRef: 'JE13',
     },
+    { id: 'je6-s1', question: 'Which project helped tie the East and the West together?', quoteId: 'JE13', options: ['The Erie Canal', 'The Hartford Convention', 'The Embargo Act', 'The Missouri Compromise'], correctIndex: 0, rationale: 'The Erie Canal moved goods cheaply between the Lakes and the East.', citationRef: 'JE13' },
+    { id: 'je6-s2', question: 'How did the Marshall Court’s rulings match this hope?', quoteId: 'JE13', options: ['They gave the states the last word on trade', 'They ended the national bank', 'They favored national power over the states', 'They banned canals'], correctIndex: 2, rationale: 'McCulloch, Dartmouth and Gibbons all restrained the states and strengthened national power.', citationRef: 'JE13' },
     {
       id: 'je6-q2',
       question: 'What was the purpose of a protective tariff?',

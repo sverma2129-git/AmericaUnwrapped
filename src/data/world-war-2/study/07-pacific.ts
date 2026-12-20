@@ -104,6 +104,8 @@ export const WW_PACIFIC_STUDY_DATA: ChapterStudyData = {
       rationale: 'New power.',
       citationRef: 'WW13',
     },
+    { id: 'ww7-s1', question: 'What started American atomic research?', quoteId: 'WW13', options: ['Fear that Germany might build the bomb first', 'A wish for cheaper power', 'A treaty with Japan', 'A public vote'], correctIndex: 0, rationale: 'The race to build it first drove the effort.', citationRef: 'WW13' },
+    { id: 'ww7-s2', question: 'What helped bring Japan’s surrender?', quoteId: 'WW13', options: ['A promise to keep its lands', 'The bombs and Soviet entry', 'A vote to join the Allies', 'The navy’s withdrawal'], correctIndex: 1, rationale: 'Two atomic bombs and the Soviet entry into the war pressed Japan to surrender.', citationRef: 'WW13' },
     {
       id: 'ww7-q5',
       question: 'What helped bring Japan’s surrender?',

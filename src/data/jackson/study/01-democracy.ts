@@ -74,6 +74,8 @@ export const JA_DEMOCRACY_STUDY_DATA: ChapterStudyData = {
       rationale: 'They said the majority had the right and ability to rule.',
       citationRef: 'JA01',
     },
+    { id: 'ja1-s1', question: 'What does this protest suggest about voting in the 1830s?', quoteId: 'JA01', options: ['Property rules for voting still existed in some states', 'Every state let all adults vote', 'Women could already vote in Rhode Island', 'The national government set voting rules'], correctIndex: 0, rationale: 'The protest shows that change was uneven, because some states still kept property tests.', citationRef: 'JA01' },
+    { id: 'ja1-s2', question: 'Which group lost the vote even as property rules fell?', quoteId: 'JA01', options: ['Many Black men', 'Factory owners', 'Western settlers', 'Army veterans'], correctIndex: 0, rationale: 'Race replaced property as the test, so many Black men lost the vote.', citationRef: 'JA01' },
     {
       id: 'ja1-q3',
       question: 'Which statement best describes the growth of voting?',

@@ -76,6 +76,8 @@ export const AB_REFORM_STUDY_DATA: ChapterStudyData = {
       rationale: 'He stressed human choice.',
       citationRef: 'AB11',
     },
+    { id: 'ab6-s1', question: 'How did this view differ from the idea of predestination?', quoteId: 'AB11', options: ['It held that God chose only a few', 'It held that people could choose salvation', 'It held that only ministers were saved', 'It held that land decided salvation'], correctIndex: 1, rationale: 'Revivalists rejected predestination and stressed free choice.', citationRef: 'AB11' },
+    { id: 'ab6-s2', question: 'Which reform did this hope for improvement help inspire?', quoteId: 'AB11', options: ['The temperance movement', 'The gag rule', 'The Know Nothing party', 'The spoils system'], correctIndex: 0, rationale: 'Reformers attacked drinking because they saw it harming families and morals.', citationRef: 'AB11' },
     {
       id: 'ab6-q3',
       question: 'Why did reformers attack drinking?',

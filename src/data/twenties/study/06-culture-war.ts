@@ -113,6 +113,8 @@ export const TW_CULTURE_WAR_STUDY_DATA: ChapterStudyData = {
       rationale: 'Civilization on trial.',
       citationRef: 'TW12',
     },
+    { id: 'tw6-s1', question: 'What did the Butler Act forbid?', quoteId: 'TW12', options: ['Teaching any science', 'Teaching that humans descended from animals', 'Reading the Bible', 'Hiring out-of-state teachers'], correctIndex: 1, rationale: 'The Tennessee law banned teaching human descent from animals.', citationRef: 'TW12' },
+    { id: 'tw6-s2', question: 'What was the legal outcome of the trial?', quoteId: 'TW12', options: ['Scopes was found not guilty', 'The case was thrown out', 'Scopes was convicted and fined', 'Bryan went to prison'], correctIndex: 2, rationale: 'Scopes had broken the law and was fined.', citationRef: 'TW12' },
     {
       id: 'tw6-q6',
       question: 'What was the legal outcome?',

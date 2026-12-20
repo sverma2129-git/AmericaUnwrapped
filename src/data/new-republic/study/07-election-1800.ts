@@ -145,6 +145,8 @@ export const NR_ELECTION_1800_STUDY_DATA: ChapterStudyData = {
       rationale: 'He reached out to the losers and stressed shared principles.',
       citationRef: 'NR24',
     },
+    { id: 'nr7-s1', question: 'Which law of 1798 helped make this election bitter?', quoteId: 'NR24', options: ['The Sedition Act', 'The Stamp Act', 'The Currency Act', 'The Declaratory Act'], correctIndex: 0, rationale: 'The Sedition Act punished attacks on the government in print, and critics said it was aimed at one party.', citationRef: 'NR24' },
+    { id: 'nr7-s2', question: 'Why is the election of 1800 often called a revolution?', quoteId: 'NR24', options: ['The army removed the president', 'A new constitution took effect that year', 'Power passed between rival parties without violence', 'Every adult was allowed to vote'], correctIndex: 2, rationale: 'Adams gave up power in peace and the losing side accepted the result.', citationRef: 'NR24' },
   ],
   flashcards: [
     {

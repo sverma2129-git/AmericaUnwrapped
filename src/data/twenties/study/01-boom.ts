@@ -98,6 +98,8 @@ export const TW_BOOM_STUDY_DATA: ChapterStudyData = {
       rationale: 'Debt carried risk.',
       citationRef: 'TW01',
     },
+    { id: 'tw1-s1', question: 'What did buyers use to pay for most cars by 1927?', quoteId: 'TW01', options: ['Cash saved over years', 'Credit', 'Trade for farm goods', 'Gifts from the government'], correctIndex: 1, rationale: 'More than 60 percent of cars were sold on credit.', citationRef: 'TW01' },
+    { id: 'tw1-s2', question: 'Who was largely left out of the boom?', quoteId: 'TW01', options: ['Farmers and many workers', 'Car owners', 'Bankers', 'Advertisers'], correctIndex: 0, rationale: 'Large groups did not share in the decade’s prosperity.', citationRef: 'TW01' },
     {
       id: 'tw1-q5',
       question: 'What was the main job of the new ads?',

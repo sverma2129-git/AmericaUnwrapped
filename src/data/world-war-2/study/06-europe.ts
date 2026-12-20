@@ -105,6 +105,8 @@ export const WW_EUROPE_STUDY_DATA: ChapterStudyData = {
       rationale: 'Genocide.',
       citationRef: 'WW12',
     },
+    { id: 'ww6-s1', question: 'What did Allied soldiers find in 1945?', quoteId: 'WW12', options: ['Hidden Nazi treasure', 'The Nazi camps', 'A new German navy', 'A peace treaty'], correctIndex: 1, rationale: 'The Allies found the camps as they moved into Germany.', citationRef: 'WW12' },
+    { id: 'ww6-s2', question: 'What ended the war in Europe?', quoteId: 'WW12', options: ['A truce that kept Hitler in power', 'A German vote', 'Germany’s surrender in May 1945', 'The Allies leaving'], correctIndex: 2, rationale: 'Germany surrendered in May 1945.', citationRef: 'WW12' },
     {
       id: 'ww6-q5',
       question: 'What did Yalta leave unsettled?',

@@ -116,6 +116,8 @@ export const WW_INCARCERATION_STUDY_DATA: ChapterStudyData = {
       rationale: 'Upheld.',
       citationRef: 'WW16',
     },
+    { id: 'ww5-s1', question: 'Which fact weakens the claim that removal was needed for security?', quoteId: 'WW16', options: ['Japanese in Hawaii were not interned', 'No one of Japanese descent lived on the coast', 'The army had no bases near the shore', 'Japan had not yet attacked'], correctIndex: 0, rationale: 'People of Japanese descent in Hawaii were not interned, so the claim was inconsistent.', citationRef: 'WW16' },
+    { id: 'ww5-s2', question: 'Who made up most of those removed?', quoteId: 'WW16', options: ['Captured soldiers', 'New visitors', 'Citizens born in this country', 'People who asked to leave'], correctIndex: 2, rationale: 'About 120,000 people were removed, and most were citizens.', citationRef: 'WW16' },
     {
       id: 'ww5-q6',
       question: 'What did Murphy argue?',

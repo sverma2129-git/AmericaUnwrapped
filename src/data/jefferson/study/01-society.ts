@@ -64,6 +64,8 @@ export const JE_SOCIETY_STUDY_DATA: ChapterStudyData = {
       rationale: 'Her six weeks on the road show how distance held regions apart.',
       citationRef: 'JE01',
     },
+    { id: 'je1-s1', question: 'Which new technology of the period began to ease the problem Dwight describes?', quoteId: 'JE01', options: ['The telegraph', 'The steamboat', 'The railroad', 'The cotton gin'], correctIndex: 1, rationale: 'Steamboats moved goods against the current with less delay, though roads stayed poor for years.', citationRef: 'JE01' },
+    { id: 'je1-s2', question: 'How should a historian treat this journal?', quoteId: 'JE01', options: ['As one traveler’s view to check against other sources', 'As a complete record of all travel in 1810', 'As a government report on the roads', 'As proof that few people moved west'], correctIndex: 0, rationale: 'A journal shows what one person saw and felt. It is strong evidence for her trip but not for all travel.', citationRef: 'JE01' },
     {
       id: 'je1-q2',
       question: 'Why was the steamboat such an important change?',

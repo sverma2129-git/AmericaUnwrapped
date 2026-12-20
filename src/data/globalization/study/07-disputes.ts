@@ -118,6 +118,8 @@ export const GZ_DISPUTES_STUDY_DATA: ChapterStudyData = {
       rationale: 'Growth.',
       citationRef: 'GZ10',
     },
+    { id: 'gz7-s1', question: 'What did the 1996 marriage law do?', quoteId: 'GZ10', options: ['It made such marriages required', 'It refused federal recognition', 'It gave couples benefits', 'It left the matter to foreign courts'], correctIndex: 1, rationale: 'It refused federal recognition, and the Court later widened marriage rights.', citationRef: 'GZ10' },
+    { id: 'gz7-s2', question: 'Which thread links these disputes?', quoteId: 'GZ10', options: ['How to mine gold', 'Who belongs and who has rights', 'Whether to build canals', 'Which king should rule'], correctIndex: 1, rationale: 'Immigration, climate and marriage rights all raised questions of who belongs and who has rights.', citationRef: 'GZ10' },
     {
       id: 'gz7-q7',
       question: 'Which thread links these disputes?',

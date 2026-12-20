@@ -115,6 +115,8 @@ export const ND_HOOVER_STUDY_DATA: ChapterStudyData = {
       rationale: 'Philosophy of government.',
       citationRef: 'ND05',
     },
+    { id: 'nd4-s1', question: 'What did Hoover rely on first?', quoteId: 'ND05', options: ['Voluntary help from business and charity', 'Federal pay for each family', 'A take over of banks', 'An end to all taxes'], correctIndex: 0, rationale: 'He relied on pledges and loans rather than direct relief.', citationRef: 'ND05' },
+    { id: 'nd4-s2', question: 'What did the 1932 election show?', quoteId: 'ND05', options: ['Voters wanted a change', 'Voters were content', 'The country was evenly split', 'Roosevelt won only the West'], correctIndex: 0, rationale: 'Roosevelt won easily.', citationRef: 'ND05' },
     {
       id: 'nd4-q6',
       question: 'What did the 1932 result show?',

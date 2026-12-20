@@ -104,6 +104,8 @@ export const GW_AFTERMATH_STUDY_DATA: ChapterStudyData = {
       rationale: 'Democracy was unfinished at home.',
       citationRef: 'GW16',
     },
+    { id: 'gw7-s1', question: 'What happened in the Red Summer of 1919?', quoteId: 'GW16', options: ['White mobs attacked Black communities', 'Black soldiers seized state capitals', 'The flu closed every school', 'Congress ended segregation'], correctIndex: 0, rationale: 'Riots swept cities, and Black communities were attacked.', citationRef: 'GW16' },
+    { id: 'gw7-s2', question: 'What did voters choose in 1920?', quoteId: 'GW16', options: ['A promise of calm from Harding', 'A new war', 'The League of Nations', 'More wartime controls'], correctIndex: 0, rationale: 'Voters wanted normal life after years of strain.', citationRef: 'GW16' },
     {
       id: 'gw7-q5',
       question: 'What fed the Red Scare?',

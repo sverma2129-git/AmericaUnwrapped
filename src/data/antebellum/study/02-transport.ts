@@ -76,6 +76,8 @@ export const AB_TRANSPORT_STUDY_DATA: ChapterStudyData = {
       rationale: 'He hoped to bind the republic together.',
       citationRef: 'AB03',
     },
+    { id: 'ab2-s1', question: 'Which project cut the cost of moving goods between West and East?', quoteId: 'AB03', options: ['The Erie Canal', 'The gag rule', 'The Lowell mills', 'The Know Nothing party'], correctIndex: 0, rationale: 'Cheaper shipping linked western farms to eastern markets.', citationRef: 'AB03' },
+    { id: 'ab2-s2', question: 'What economic change did cheaper transport help create?', quoteId: 'AB03', options: ['A market economy', 'A barter economy', 'A ban on trade', 'A king’s treasury'], correctIndex: 0, rationale: 'Farms and factories could sell to distant buyers, so a market economy grew.', citationRef: 'AB03' },
     {
       id: 'ab2-q3',
       question: 'What does Flagg’s letter show about Cincinnati?',

@@ -64,6 +64,8 @@ export const EM_DOLLARS_STUDY_DATA: ChapterStudyData = {
       rationale: 'Loans were to win influence.',
       citationRef: 'EM13',
     },
+    { id: 'em7-s1', question: 'Where did marines back up American loans?', quoteId: 'EM13', options: ['Cuba', 'Nicaragua', 'Mexico', 'Hawaii'], correctIndex: 1, rationale: 'In Nicaragua, force followed refusal.', citationRef: 'EM13' },
+    { id: 'em7-s2', question: 'Which president did the textbook say intervened most in the hemisphere?', quoteId: 'EM13', options: ['Wilson', 'Taft', 'Roosevelt', 'McKinley'], correctIndex: 0, rationale: 'Wilson spoke of principle but sent troops more often than Taft or Roosevelt.', citationRef: 'EM13' },
     {
       id: 'em7-q2',
       question: 'What happened in Nicaragua?',

@@ -89,6 +89,8 @@ export const ND_CRASH_STUDY_DATA: ChapterStudyData = {
       rationale: 'Causes were many.',
       citationRef: 'ND01',
     },
+    { id: 'nd1-s1', question: 'Which risky practice left buyers in debt when prices fell?', quoteId: 'ND01', options: ['Buying on margin', 'Paying in cash', 'Holding bonds', 'Selling short'], correctIndex: 0, rationale: 'Borrowed money magnified losses when stock prices fell.', citationRef: 'ND01' },
+    { id: 'nd1-s2', question: 'Which effect of the tariff added to the slump?', quoteId: 'ND01', options: ['World trade shrank', 'Exports doubled', 'Farm prices rose', 'Taxes ended'], correctIndex: 0, rationale: 'Other nations retaliated, and trade shrank.', citationRef: 'ND01' },
     {
       id: 'nd1-q4',
       question: 'What made the economy fragile?',

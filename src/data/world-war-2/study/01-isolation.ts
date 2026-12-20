@@ -102,6 +102,8 @@ export const WW_ISOLATION_STUDY_DATA: ChapterStudyData = {
       rationale: 'Caution.',
       citationRef: 'WW02',
     },
+    { id: 'ww1-s1', question: 'What did the neutrality laws forbid?', quoteId: 'WW02', options: ['Arms sales and loans to nations at war', 'All travel abroad', 'New navy ships', 'All trade with Asia'], correctIndex: 0, rationale: 'The laws limited involvement by banning arms sales and loans to nations at war.', citationRef: 'WW02' },
+    { id: 'ww1-s2', question: 'Which lesson shaped the neutrality laws?', quoteId: 'WW02', options: ['Pride in the Spanish war', 'Regret over the last world war', 'The success of the League', 'A wish to repeat the draft'], correctIndex: 1, rationale: 'Memories of 1917 made many Americans wary of another war.', citationRef: 'WW02' },
     {
       id: 'ww1-q5',
       question: 'What did the neutrality laws forbid?',

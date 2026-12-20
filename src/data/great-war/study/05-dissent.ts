@@ -130,6 +130,8 @@ export const GW_DISSENT_STUDY_DATA: ChapterStudyData = {
       rationale: 'Context and danger matter.',
       citationRef: 'GW12',
     },
+    { id: 'gw5-s1', question: 'Who was sent to prison for encouraging resistance to the draft?', quoteId: 'GW12', options: ['Eugene Debs', 'Woodrow Wilson', 'Oliver Holmes', 'George Creel'], correctIndex: 0, rationale: 'Debs was punished for speech against the draft.', citationRef: 'GW12' },
+    { id: 'gw5-s2', question: 'Which law of 1918 punished harsh words about the government?', quoteId: 'GW12', options: ['The Sedition Act', 'The Clayton Act', 'The Teller Amendment', 'The Selective Service Act'], correctIndex: 0, rationale: 'The Sedition Act reached speech.', citationRef: 'GW12' },
     {
       id: 'gw5-q7',
       question: 'Which conclusion is best supported?',

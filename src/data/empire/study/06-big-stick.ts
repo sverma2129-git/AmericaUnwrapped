@@ -63,6 +63,8 @@ export const EM_BIG_STICK_STUDY_DATA: ChapterStudyData = {
       rationale: 'It gave a right to step in.',
       citationRef: 'EM11',
     },
+    { id: 'em6-s1', question: 'Which earlier pledge did the Platt Amendment weaken?', quoteId: 'EM11', options: ['The Teller Amendment', 'The Monroe Doctrine', 'The Open Door notes', 'The Treaty of Paris'], correctIndex: 0, rationale: 'The Teller pledge disclaimed control of Cuba, but Platt gave the United States a right to step in.', citationRef: 'EM11' },
+    { id: 'em6-s2', question: 'How did the United States gain the canal route?', quoteId: 'EM11', options: ['By buying it from Spain', 'By backing Panama’s revolt', 'By defeating Britain', 'By a vote in Latin America'], correctIndex: 1, rationale: 'Warships blocked Colombia while Panama broke away.', citationRef: 'EM11' },
     {
       id: 'em6-q2',
       question: 'How did it compare with the Teller pledge?',

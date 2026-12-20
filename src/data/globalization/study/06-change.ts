@@ -73,6 +73,8 @@ export const GZ_CHANGE_STUDY_DATA: ChapterStudyData = {
       rationale: 'Hope.',
       citationRef: 'GZ08',
     },
+    { id: 'gz6-s1', question: 'What made the 2008 result historic?', quoteId: 'GZ08', options: ['A first Black president was elected', 'A third party won every state', 'Congress chose a king', 'No votes were counted'], correctIndex: 0, rationale: 'Obama became the first Black president.', citationRef: 'GZ08' },
+    { id: 'gz6-s2', question: 'What was the aim of the 2010 health law?', quoteId: 'GZ08', options: ['To ban private doctors', 'To end Medicare', 'To tax schools', 'To widen health coverage'], correctIndex: 3, rationale: 'The law aimed to widen health coverage.', citationRef: 'GZ08' },
     {
       id: 'gz6-q3',
       question: 'What was the 2009 law meant to do?',

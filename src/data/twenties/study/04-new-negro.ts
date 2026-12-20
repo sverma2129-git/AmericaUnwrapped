@@ -103,6 +103,8 @@ export const TW_NEW_NEGRO_STUDY_DATA: ChapterStudyData = {
       rationale: 'A new psychology.',
       citationRef: 'TW07',
     },
+    { id: 'tw4-s1', question: 'Which neighborhood became the center of this movement?', quoteId: 'TW07', options: ['Harlem', 'Chicago’s Loop', 'Greenwich Village', 'Brooklyn Heights'], correctIndex: 0, rationale: 'Migration built a large Black community in Harlem.', citationRef: 'TW07' },
+    { id: 'tw4-s2', question: 'What pulled many Black Southerners north?', quoteId: 'TW07', options: ['Free land', 'A law ordering them to move', 'Better chances than under Jim Crow', 'An end to all racism'], correctIndex: 2, rationale: 'They sought schools, votes and jobs.', citationRef: 'TW07' },
     {
       id: 'tw4-q5',
       question: 'What was Garvey’s goal?',

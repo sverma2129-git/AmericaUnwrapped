@@ -90,6 +90,8 @@ export const EM_OUTWARD_STUDY_DATA: ChapterStudyData = {
       rationale: 'He said Americans made more than they used.',
       citationRef: 'EM01',
     },
+    { id: 'em1-s1', question: 'Which other motives, besides markets, drew Americans abroad?', quoteId: 'EM01', options: ['Naval strategy and a sense of mission', 'A wish to end all trade', 'A fear of foreign goods', 'A plan to join Europe’s empires'], correctIndex: 0, rationale: 'Markets, naval strategy and a sense of mission worked together.', citationRef: 'EM01' },
+    { id: 'em1-s2', question: 'Which territory came into the nation after a coup and annexation?', quoteId: 'EM01', options: ['Cuba', 'Hawaii', 'Samoa', 'Panama'], correctIndex: 1, rationale: 'American sugar interests helped overthrow the Hawaiian queen, and Hawaii was annexed.', citationRef: 'EM01' },
     {
       id: 'em1-q4',
       question: 'Who drove the overthrow of the Hawaiian queen?',

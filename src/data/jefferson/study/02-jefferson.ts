@@ -139,6 +139,8 @@ export const JE_JEFFERSON_STUDY_DATA: ChapterStudyData = {
       rationale: 'The sentence states the role of courts in reading law.',
       citationRef: 'JE04',
     },
+    { id: 'je2-s1', question: 'What power did the Court claim in this case?', quoteId: 'JE04', options: ['The power to choose the president', 'The power to reject a law that breaks the Constitution', 'The power to write new laws for Congress', 'The power to remove any judge'], correctIndex: 1, rationale: 'Marshall lost the small case but claimed the power to reject a federal law.', citationRef: 'JE04' },
+    { id: 'je2-s2', question: 'Which action by Adams’s side helped lead to this case?', quoteId: 'JE04', options: ['Closing the courts in 1801', 'Naming new judges at the end of his term', 'Cutting the army in half', 'Ending the Alien Act'], correctIndex: 1, rationale: 'The losing Federalists placed allies in lifetime court posts, and Jefferson’s side refused to deliver some of the papers.', citationRef: 'JE04' },
   ],
   flashcards: [
     {

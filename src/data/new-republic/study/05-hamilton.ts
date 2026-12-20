@@ -144,6 +144,8 @@ export const NR_HAMILTON_STUDY_DATA: ChapterStudyData = {
       rationale: 'He insisted that powers not given were withheld.',
       citationRef: 'NR15',
     },
+    { id: 'nr5-s1', question: 'How did Hamilton answer an argument like this?', quoteId: 'NR15', options: ['He said Congress could do only what was listed', 'He wanted the states to run the bank', 'He said implied powers let Congress do more', 'He asked for an amendment first'], correctIndex: 2, rationale: 'Hamilton read the Constitution broadly, so Congress could take steps that were not listed if they served its powers.', citationRef: 'NR15' },
+    { id: 'nr5-s2', question: 'What did the quarrel over Hamilton’s plan produce?', quoteId: 'NR15', options: ['The first two political parties', 'A new national army', 'The end of the Senate', 'A treaty with Britain'], correctIndex: 0, rationale: 'The sides differed on the economy and on federal power, and they grew into Federalists and Republicans.', citationRef: 'NR15' },
   ],
   flashcards: [
     {

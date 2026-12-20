@@ -125,6 +125,8 @@ export const GW_OVER_THERE_STUDY_DATA: ChapterStudyData = {
       rationale: 'Late help can still be important.',
       citationRef: 'GW07',
     },
+    { id: 'gw3-s1', question: 'What did the American drive in the Argonne do?', quoteId: 'GW07', options: ['It ended the war at once', 'It forced a surrender in Paris', 'It helped break German lines', 'It destroyed the German navy'], correctIndex: 2, rationale: 'A large American offensive helped break German lines.', citationRef: 'GW07' },
+    { id: 'gw3-s2', question: 'When did the fighting end?', quoteId: 'GW07', options: ['November 1918', 'April 1917', 'June 1919', 'January 1918'], correctIndex: 0, rationale: 'Fighting ended in November 1918.', citationRef: 'GW07' },
     {
       id: 'gw3-q7',
       question: 'Which limit should a historian note?',

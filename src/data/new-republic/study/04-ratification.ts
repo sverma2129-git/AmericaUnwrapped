@@ -144,6 +144,8 @@ export const NR_RATIFICATION_STUDY_DATA: ChapterStudyData = {
       rationale: 'He doubted that a free republic could cover so large a country.',
       citationRef: 'NR11',
     },
+    { id: 'nr4-s1', question: 'How did Madison answer an argument like this one?', quoteId: 'NR11', options: ['Size would make it harder for one faction to rule', 'The states would soon fade away', 'Congress would limit the president', 'A large army would keep order'], correctIndex: 0, rationale: 'He argued that a large republic held many interests, so no single majority could easily oppress the rest.', citationRef: 'NR11' },
+    { id: 'nr4-s2', question: 'What change helped win over critics like Brutus?', quoteId: 'NR11', options: ['A longer term for the president', 'The addition of a bill of rights', 'A larger House of Representatives', 'An end to the Senate'], correctIndex: 1, rationale: 'Ten amendments followed in 1791 and answered a main objection of the critics.', citationRef: 'NR11' },
   ],
   flashcards: [
     {

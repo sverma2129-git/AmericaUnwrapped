@@ -63,6 +63,8 @@ export const GZ_DIGITAL_STUDY_DATA: ChapterStudyData = {
       rationale: 'Daily.',
       citationRef: 'GZ04',
     },
+    { id: 'gz3-s1', question: 'What did the budget show by 2000?', quoteId: 'GZ04', options: ['A deeper gap', 'A surplus', 'No count', 'Control by courts'], correctIndex: 1, rationale: 'The budget showed a surplus.', citationRef: 'GZ04' },
+    { id: 'gz3-s2', question: 'What made the result of the 2000 election unusual?', quoteId: 'GZ04', options: ['The winner got fewer popular votes', 'No one received electoral votes', 'The loser was sworn in', 'The winner was not on the ballot'], correctIndex: 0, rationale: 'The winner of the electoral vote lost the popular vote, and the result was very close.', citationRef: 'GZ04' },
     {
       id: 'gz3-q2',
       question: 'How did people react to the new age?',

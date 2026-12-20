@@ -112,6 +112,8 @@ export const GW_ENTRY_STUDY_DATA: ChapterStudyData = {
       rationale: 'He ranked principle first.',
       citationRef: 'GW05',
     },
+    { id: 'gw2-s1', question: 'Which event of January 1917 shifted American opinion?', quoteId: 'GW05', options: ['The Zimmermann telegram', 'The Lusitania sinking', 'The Armistice', 'The draft law'], correctIndex: 0, rationale: 'The telegram seemed to threaten American soil.', citationRef: 'GW05' },
+    { id: 'gw2-s2', question: 'How did Congress respond to Wilson’s request?', quoteId: 'GW05', options: ['It refused', 'It agreed to war, though some members voted no', 'It asked the voters first', 'It sent him to Paris'], correctIndex: 1, rationale: 'Congress voted for war, but dissent existed.', citationRef: 'GW05' },
     {
       id: 'gw2-q6',
       question: 'What shows the decision was not unanimous?',

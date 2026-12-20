@@ -76,6 +76,8 @@ export const AB_FACTORY_STUDY_DATA: ChapterStudyData = {
       rationale: 'Lower wages set off the walkout.',
       citationRef: 'AB05',
     },
+    { id: 'ab3-s1', question: 'How did mill work differ from earlier craft work?', quoteId: 'AB05', options: ['Workers built whole products from start to finish', 'Jobs became narrow, repeated tasks', 'Workers set their own hours', 'Owners worked beside every worker'], correctIndex: 1, rationale: 'Mills replaced hand craft with wage work in which tasks were broken into simple steps.', citationRef: 'AB05' },
+    { id: 'ab3-s2', question: 'What does a strike like this show about the new class order?', quoteId: 'AB05', options: ['Workers and owners had separate interests', 'All families shared equal wealth', 'The mills belonged to the workers', 'The government ran the mills'], correctIndex: 0, rationale: 'As classes formed, workers and owners often disagreed over pay.', citationRef: 'AB05' },
     {
       id: 'ab3-q3',
       question: 'What did the mill town give owners?',

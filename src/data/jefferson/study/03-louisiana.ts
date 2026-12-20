@@ -102,6 +102,8 @@ export const JE_LOUISIANA_STUDY_DATA: ChapterStudyData = {
       rationale: 'Article III promised incorporation and protection.',
       citationRef: 'JE06',
     },
+    { id: 'je3-s1', question: 'Why did Jefferson doubt his power to make this purchase?', quoteId: 'JE06', options: ['The Constitution named no power to buy land', 'The Senate had rejected the treaty', 'France had not agreed to sell', 'Spain still owned the land'], correctIndex: 0, rationale: 'Jefferson read federal power narrowly, but he went ahead.', citationRef: 'JE06' },
+    { id: 'je3-s2', question: 'What was the effect of the purchase on the size of the country?', quoteId: 'JE06', options: ['It stayed about the same', 'It grew by a small strip of land', 'It doubled', 'It shrank after the war'], correctIndex: 2, rationale: 'Buying Louisiana doubled the size of the country.', citationRef: 'JE06' },
     {
       id: 'je3-q5',
       question: 'Which was one goal of the expedition?',

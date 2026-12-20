@@ -94,6 +94,8 @@ export const GZ_TERROR_STUDY_DATA: ChapterStudyData = {
       rationale: 'Wider.',
       citationRef: 'GZ05',
     },
+    { id: 'gz4-s1', question: 'Which group carried out the attacks of September 11?', quoteId: 'GZ05', options: ['The Soviet army', 'Al-Qaeda', 'Canada’s government', 'Airline workers'], correctIndex: 1, rationale: 'Men from al-Qaeda used planes to attack the country.', citationRef: 'GZ05' },
+    { id: 'gz4-s2', question: 'Why did troops go to Afghanistan?', quoteId: 'GZ05', options: ['Its rulers had sheltered the attackers', 'It sold less oil', 'It attacked American farms', 'It broke a trade pact'], correctIndex: 0, rationale: 'The Taliban rulers had sheltered al-Qaeda.', citationRef: 'GZ05' },
     {
       id: 'gz4-q5',
       question: 'What reason was given for the 2003 invasion?',

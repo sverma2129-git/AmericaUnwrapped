@@ -144,6 +144,8 @@ export const NR_CONFEDERATION_STUDY_DATA: ChapterStudyData = {
       rationale: 'Each state kept its sovereignty.',
       citationRef: 'NR02',
     },
+    { id: 'nr1-s1', question: 'Which problem followed from this design?', quoteId: 'NR02', options: ['Congress depended on states that often did not pay', 'The president ruled without any limits', 'The states lost their right to make laws', 'National courts overruled every state law'], correctIndex: 0, rationale: 'Congress could not tax, so it asked the states for money and often did not get it.', citationRef: 'NR02' },
+    { id: 'nr1-s2', question: 'What did Congress still manage to do despite its weakness?', quoteId: 'NR02', options: ['Collect a national income tax', 'Raise a standing army for peacetime', 'Pass laws to sell western land and form new states', 'Choose a king to lead the nation'], correctIndex: 2, rationale: 'The land ordinance and the Northwest Ordinance set up land sales and a path to statehood.', citationRef: 'NR02' },
   ],
   flashcards: [
     {

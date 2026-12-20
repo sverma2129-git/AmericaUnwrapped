@@ -97,6 +97,8 @@ export const AB_PEOPLE_STUDY_DATA: ChapterStudyData = {
       rationale: 'She felt like a stranger.',
       citationRef: 'AB01',
     },
+    { id: 'ab1-s1', question: 'Which event pushed many Irish families to leave in the 1840s?', quoteId: 'AB01', options: ['A famine', 'A war with France', 'A gold rush', 'A ban on travel'], correctIndex: 0, rationale: 'Hunger and hard policies drove many Irish out of their homeland.', citationRef: 'AB01' },
+    { id: 'ab1-s2', question: 'How did some native-born Americans react to the arrival of many Catholic immigrants?', quoteId: 'AB01', options: ['They welcomed them as new voters', 'They built a nativist movement to limit immigration', 'They moved to the western territories', 'They closed every northern port'], correctIndex: 1, rationale: 'Nativists feared the growing Catholic presence, and the Know Nothings turned the movement into a party.', citationRef: 'AB01' },
     {
       id: 'ab1-q5',
       question: 'Which was a result of immigration?',

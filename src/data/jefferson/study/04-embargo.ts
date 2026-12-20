@@ -101,6 +101,8 @@ export const JE_EMBARGO_STUDY_DATA: ChapterStudyData = {
       rationale: 'He called partial sales invalid.',
       citationRef: 'JE08',
     },
+    { id: 'je4-s1', question: 'What was Tecumseh trying to build?', quoteId: 'JE08', options: ['A union of Native nations to resist land sales', 'A trading company with Britain', 'A new state inside the union', 'A treaty with Governor Harrison'], correctIndex: 0, rationale: 'He organized Native resistance and urged nations to hold land in common.', citationRef: 'JE08' },
+    { id: 'je4-s2', question: 'Why did many Westerners blame Britain for Native resistance?', quoteId: 'JE08', options: ['Britain had taken their farms', 'Weapons found at Tippecanoe pointed to British aid', 'Britain had signed a treaty with Tecumseh', 'The British navy had landed in Ohio'], correctIndex: 1, rationale: 'After Tippecanoe, Westerners believed the British armed Native resistance, which added to support for war.', citationRef: 'JE08' },
     {
       id: 'je4-q5',
       question: 'Why did Tippecanoe increase support for war with Britain?',

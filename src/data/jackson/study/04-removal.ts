@@ -88,6 +88,8 @@ export const JA_REMOVAL_STUDY_DATA: ChapterStudyData = {
       rationale: 'The Court recognized a distinct community.',
       citationRef: 'JA08',
     },
+    { id: 'ja4-s1', question: 'What happened to the Cherokee despite this ruling?', quoteId: 'JA08', options: ['They stayed on their land in Georgia', 'The army forced them west in 1838', 'Georgia gave back their gold', 'They were made citizens'], correctIndex: 1, rationale: 'The army forced them west on the Trail of Tears, and many died.', citationRef: 'JA08' },
+    { id: 'ja4-s2', question: 'Which law set up the policy of removal?', quoteId: 'JA08', options: ['The Missouri Compromise', 'The Declaratory Act', 'The Embargo Act', 'The Removal Act of 1830'], correctIndex: 3, rationale: 'Congress passed removal in 1830 to move southeastern nations west of the Mississippi.', citationRef: 'JA08' },
     {
       id: 'ja4-q4',
       question: 'Why did the Cherokee reject the treaty?',

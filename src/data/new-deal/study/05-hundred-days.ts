@@ -78,6 +78,8 @@ export const ND_HUNDRED_DAYS_STUDY_DATA: ChapterStudyData = {
       rationale: 'Pause and inspect.',
       citationRef: 'ND07',
     },
+    { id: 'nd5-s1', question: 'What did deposit insurance do?', quoteId: 'ND07', options: ['Gave families free houses', 'Protected savers if a bank failed', 'Closed all banks', 'Ended bank accounts'], correctIndex: 1, rationale: 'It rebuilt trust in banks.', citationRef: 'ND07' },
+    { id: 'nd5-s2', question: 'What marked the first hundred days?', quoteId: 'ND07', options: ['A promise of no action', 'A return to old policy', 'Fast and broad federal action', 'One law that solved everything'], correctIndex: 2, rationale: 'A bank holiday and new agencies began a rush of federal action.', citationRef: 'ND07' },
     {
       id: 'nd5-q3',
       question: 'What did deposit insurance do?',

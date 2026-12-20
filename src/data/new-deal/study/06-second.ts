@@ -98,6 +98,8 @@ export const ND_SECOND_STUDY_DATA: ChapterStudyData = {
       rationale: 'Unions protected.',
       citationRef: 'ND09',
     },
+    { id: 'nd6-s1', question: 'Which workers were left out of the old age pensions?', quoteId: 'ND09', options: ['Farm and home workers', 'Steel workers', 'City dwellers', 'Company owners'], correctIndex: 0, rationale: 'Social Security left out farm and household workers, which affected many Black and Mexican American families.', citationRef: 'ND09' },
+    { id: 'nd6-s2', question: 'Why was the sit-down strike effective?', quoteId: 'ND09', options: ['The army joined it', 'Workers held the plant itself', 'The company gave in at once', 'Workers wanted no pay'], correctIndex: 1, rationale: 'Production stopped when workers stayed inside.', citationRef: 'ND09' },
     {
       id: 'nd6-q5',
       question: 'Why was the sit down strike effective?',

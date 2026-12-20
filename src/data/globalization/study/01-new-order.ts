@@ -64,6 +64,8 @@ export const GZ_NEW_ORDER_STUDY_DATA: ChapterStudyData = {
       rationale: 'Collapse.',
       citationRef: 'GZ01',
     },
+    { id: 'gz1-s1', question: 'What happened to the Soviet Union in 1991?', quoteId: 'GZ01', options: ['It grew larger', 'It broke apart', 'It joined the United States', 'It took over Europe'], correctIndex: 1, rationale: 'The Soviet Union collapsed, ending the Cold War.', citationRef: 'GZ01' },
+    { id: 'gz1-s2', question: 'Why did the United States lead a war in 1990 and 1991?', quoteId: 'GZ01', options: ['Iraq had seized an oil-rich neighbor', 'Canada closed its border', 'The Soviets invaded Europe', 'Panama attacked Texas'], correctIndex: 0, rationale: 'Iraq had seized Kuwait, and American troops won a fast war.', citationRef: 'GZ01' },
     {
       id: 'gz1-q2',
       question: 'What happened to the Soviet Union in 1991?',

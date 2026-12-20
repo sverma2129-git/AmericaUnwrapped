@@ -77,6 +77,21 @@ export const JA_LIMITS_STUDY_DATA: ChapterStudyData = {
       citationRef: 'JA14',
     },
     {
+      id: 'ja7-q7',
+      question: 'The writers’ claim about their country suggests they',
+      quoteId: 'JA14',
+      options: [
+        'did not consider themselves part of it',
+        'hoped Britain would govern them',
+        'wished to join the Jackson party',
+        'saw themselves as Americans with rights',
+      ],
+      correctIndex: 3,
+      rationale: 'They call it their native country.',
+      citationRef: 'JA14',
+    },
+    { id: 'ja7-s1', question: 'Which change in voting rules were they protesting?', quoteId: 'JA14', options: ['Race replaced property as the test for voting', 'Property rules were raised for all men', 'Women were barred from voting', 'Voting was made secret'], correctIndex: 0, rationale: 'As property rules fell for white men, many Black men lost the vote, and Black Philadelphians protested in 1838.', citationRef: 'JA14' },
+    {
       id: 'ja7-q3',
       question: 'What was Tocqueville’s concern?',
       quoteId: 'JA15',
@@ -123,20 +138,6 @@ export const JA_LIMITS_STUDY_DATA: ChapterStudyData = {
       correctIndex: 0,
       rationale: 'Gains and limits went together.',
       citationRef: 'ja7-3',
-    },
-    {
-      id: 'ja7-q7',
-      question: 'The writers’ claim about their country suggests they',
-      quoteId: 'JA14',
-      options: [
-        'did not consider themselves part of it',
-        'hoped Britain would govern them',
-        'wished to join the Jackson party',
-        'saw themselves as Americans with rights',
-      ],
-      correctIndex: 3,
-      rationale: 'They call it their native country.',
-      citationRef: 'JA14',
     },
   ],
   flashcards: [

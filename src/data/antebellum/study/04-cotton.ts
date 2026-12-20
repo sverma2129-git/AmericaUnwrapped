@@ -101,6 +101,8 @@ export const AB_COTTON_STUDY_DATA: ChapterStudyData = {
       rationale: 'Two thirds held no one.',
       citationRef: 'AB08',
     },
+    { id: 'ab4-s1', question: 'Who gained most from the cotton boom?', quoteId: 'AB08', options: ['Western farmers', 'A small elite of planters', 'Free Black workers', 'Native nations'], correctIndex: 1, rationale: 'A small elite gained most, even though most white families held no one.', citationRef: 'AB08' },
+    { id: 'ab4-s2', question: 'How were northern businesses tied to this system?', quoteId: 'AB08', options: ['They refused to buy southern cotton', 'They grew cotton on their own farms', 'Their mills and banks depended on cotton', 'They ran the slave trade abroad'], correctIndex: 2, rationale: 'Mills spun cotton grown by enslaved people, and northern firms profited from it.', citationRef: 'AB08' },
     {
       id: 'ab4-q5',
       question: 'Why might non-slaveholders support slavery?',

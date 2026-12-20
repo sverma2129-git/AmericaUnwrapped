@@ -96,6 +96,8 @@ export const SX_FRACTURE_STUDY_DATA: ChapterStudyData = {
       rationale: 'Warning.',
       citationRef: 'SX07',
     },
+    { id: 'sx5-s1', question: 'What marked the spring of 1968?', quoteId: 'SX07', options: ['A peace treaty', 'Two assassinations', 'A moon landing', 'A new tariff'], correctIndex: 1, rationale: 'The killings of Martin Luther King Jr. and Robert Kennedy shocked the country.', citationRef: 'SX07' },
+    { id: 'sx5-s2', question: 'What happened in many cities in this era?', quoteId: 'SX07', options: ['All violence stopped', 'Riots broke out', 'Slums were rebuilt', 'Police left'], correctIndex: 1, rationale: 'Riots broke out in many cities, and the commission warned of two societies.', citationRef: 'SX07' },
     {
       id: 'sx5-q6',
       question: 'What marked the spring of 1968?',

@@ -94,6 +94,8 @@ export const GZ_HARDTIMES_STUDY_DATA: ChapterStudyData = {
       rationale: 'Severe.',
       citationRef: 'GZ07',
     },
+    { id: 'gz5-s1', question: 'What weakness lay behind the crash?', quoteId: 'GZ07', options: ['Loans that buyers could not repay', 'A shortage of houses', 'A ban on home loans', 'Too few banks'], correctIndex: 0, rationale: 'Many subprime loans went bad.', citationRef: 'GZ07' },
+    { id: 'gz5-s2', question: 'What did the government do for banks?', quoteId: 'GZ07', options: ['Closed them', 'Gave them public money', 'Seized their homes', 'Ignored the problem'], correctIndex: 1, rationale: 'A bank rescue used public money.', citationRef: 'GZ07' },
     {
       id: 'gz5-q6',
       question: 'What did the government do for banks?',
