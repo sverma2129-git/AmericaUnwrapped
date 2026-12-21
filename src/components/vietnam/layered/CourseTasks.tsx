@@ -172,19 +172,50 @@ function StimulusTask({ task }: { task: Extract<CourseTask, { kind: 'stimulus' }
   );
 }
 
-function SaqPart({ part }: { part: Extract<CourseTask, { kind: 'saq' }>['parts'][number] }) {
+function SaqPart({
+  part,
+  earned,
+  onScore,
+}: {
+  part: Extract<CourseTask, { kind: 'saq' }>['parts'][number];
+  earned: boolean;
+  onScore: (earned: boolean, revealed: boolean) => void;
+}) {
   const [text, setText] = useState('');
   const [shown, setShown] = useState(false);
+  const boxId = useId();
   return (
     <li>
       <p className="text-sm text-ink mb-2">
         <strong className="font-semibold">({part.label})</strong> {part.prompt}
       </p>
       <WritingBox label={`Part ${part.label}`} value={text} onChange={setText} rows={3} />
-      <RevealButton ready={wordCount(text) >= 8} onClick={() => setShown(true)}>
+      <RevealButton
+        ready={wordCount(text) >= 8}
+        onClick={() => {
+          setShown(true);
+          onScore(earned, true);
+        }}
+      >
         Show a model answer
       </RevealButton>
-      {shown && <p className="mt-3 rounded-sm bg-surface p-3 text-sm text-ink leading-relaxed">{part.model}</p>}
+      {shown && (
+        <>
+          <p className="mt-3 rounded-sm bg-surface p-3 text-sm text-ink leading-relaxed">{part.model}</p>
+          <div className="mt-2 flex items-center gap-2">
+            <input
+              id={boxId}
+              type="checkbox"
+              checked={earned}
+              onChange={(e) => onScore(e.target.checked, true)}
+              className="h-4 w-4 cursor-pointer accent-brand"
+            />
+            <label htmlFor={boxId} className="cursor-pointer text-sm text-ink-muted">
+              My answer made the same point
+            </label>
+          </div>
+        </>
+      )}
     </li>
   );
 }
@@ -200,6 +231,9 @@ export const saqCitationIds = (task: Extract<CourseTask, { kind: 'saq' }>) =>
   task.citationIds ?? (task.citationId ? [task.citationId] : []);
 
 export function SaqTask({ task }: { task: Extract<CourseTask, { kind: 'saq' }> }) {
+  const [marks, setMarks] = useState<Record<string, { earned: boolean; revealed: boolean }>>({});
+  const revealed = task.parts.filter((p) => marks[p.label]?.revealed).length;
+  const earned = task.parts.filter((p) => marks[p.label]?.earned).length;
   return (
     <TaskCard kicker={SAQ_KICKER[task.source ?? 'primary']} title={task.intro}>
       <div className="space-y-3">
@@ -210,10 +244,86 @@ export function SaqTask({ task }: { task: Extract<CourseTask, { kind: 'saq' }> }
       </div>
       <ol className="mt-4 space-y-5">
         {task.parts.map((p) => (
-          <SaqPart key={p.label} part={p} />
+          <SaqPart
+            key={p.label}
+            part={p}
+            earned={marks[p.label]?.earned ?? false}
+            onScore={(e, r) => setMarks((m) => ({ ...m, [p.label]: { earned: e, revealed: r } }))}
+          />
         ))}
       </ol>
+      {revealed > 0 && (
+        <p aria-live="polite" className="mt-4 text-sm font-semibold text-ink">
+          Your score: {earned} of {task.parts.length}
+          <span className="ml-2 font-normal text-ink-muted">
+            {revealed < task.parts.length ? `(${revealed} of ${task.parts.length} parts checked)` : 'Each part is worth one point on the exam.'}
+          </span>
+        </p>
+      )}
     </TaskCard>
+  );
+}
+
+const LEQ_RUBRIC: { group: string; points: { id: string; text: string }[] }[] = [
+  {
+    group: 'Thesis (1 point)',
+    points: [{ id: 'thesis', text: 'My claim answers the question and takes a position that needs proof. It does not just repeat the prompt.' }],
+  },
+  {
+    group: 'Context (1 point)',
+    points: [{ id: 'context', text: 'I describe events or trends from before or around the topic that help explain it, in more than a phrase.' }],
+  },
+  {
+    group: 'Evidence (2 points)',
+    points: [
+      { id: 'evidence-1', text: 'I name specific facts, people, laws or events that fit the topic.' },
+      { id: 'evidence-2', text: 'I use that evidence to support my claim and say how it does.' },
+    ],
+  },
+  {
+    group: 'Analysis and reasoning (2 points)',
+    points: [
+      { id: 'reasoning-1', text: 'I use the reasoning skill the prompt asks for (cause, change over time or comparison) through the whole essay.' },
+      { id: 'reasoning-2', text: 'I show more than one side, such as another cause, a limit on my claim or evidence that cuts against it.' },
+    ],
+  },
+];
+
+function LeqScore() {
+  const [checked, setChecked] = useState<Record<string, boolean>>({});
+  const total = LEQ_RUBRIC.reduce((n, g) => n + g.points.length, 0);
+  const score = Object.values(checked).filter(Boolean).length;
+  return (
+    <div className="mt-8 rounded-sm border border-rule bg-surface p-4">
+      <h5 className="font-display text-base font-semibold text-ink">Score your plan</h5>
+      <p className="mt-1 text-xs text-ink-muted">
+        The long essay has been scored out of {total}, in these four parts. Check each one only if your plan above earns it. Check the current course guide for any change.
+      </p>
+      <div className="mt-4 space-y-4">
+        {LEQ_RUBRIC.map((g) => (
+          <fieldset key={g.group}>
+            <legend className="text-sm font-semibold text-ink">{g.group}</legend>
+            <div className="mt-1.5 space-y-1.5">
+              {g.points.map((pt) => (
+                <label key={pt.id} className="flex cursor-pointer items-start gap-2 text-sm text-ink-muted">
+                  <input
+                    type="checkbox"
+                    checked={checked[pt.id] ?? false}
+                    onChange={(e) => setChecked((c) => ({ ...c, [pt.id]: e.target.checked }))}
+                    className="mt-0.5 h-4 w-4 shrink-0 cursor-pointer accent-brand"
+                  />
+                  <span>{pt.text}</span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        ))}
+      </div>
+      <p aria-live="polite" className="mt-4 text-sm font-semibold text-ink">
+        Your score: {score} of {total}
+        {score < total && score > 0 && <span className="ml-2 font-normal text-ink-muted">Revise the parts you left unchecked, then check again.</span>}
+      </p>
+    </div>
   );
 }
 
@@ -235,6 +345,7 @@ export function LeqTask({ task, wide = false }: { task: Extract<CourseTask, { ki
           </li>
         ))}
       </ol>
+      <LeqScore />
     </TaskCard>
   );
 }
