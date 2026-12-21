@@ -115,6 +115,8 @@ export const THE_COLLAPSE_STUDY_DATA: ChapterStudyData = {
       rationale:
         'In Operation Frequent Wind, April 29–30, 1975, helicopters carried Americans and South Vietnamese to Navy ships as Saigon fell. Crews pushed helicopters overboard to clear the decks.',
     },
+    { id: 'c10-s1', question: 'Why did crews push helicopters off the ship?', imageId: 'frequent-wind-1975', options: ['To make room for more evacuation flights', 'To keep them from the press', 'To repair damaged engines', 'To lighten the ship for a storm'], correctIndex: 0, rationale: 'Decks had to be cleared so more helicopters could land during the evacuation.' },
+    { id: 'c10-s2', question: 'Who did the helicopters carry to Navy ships?', imageId: 'frequent-wind-1975', options: ['Only American diplomats', 'Captured North Vietnamese soldiers', 'Americans and South Vietnamese', 'Only members of the press'], correctIndex: 2, rationale: 'Operation Frequent Wind carried Americans and South Vietnamese to Navy ships.' },
     {
       id: 'c10-q5',
       question: 'What did the Case-Church Amendment, passed in June 1973, ban?',

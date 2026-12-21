@@ -169,6 +169,7 @@ export const ATTRITION_STUDY_DATA: ChapterStudyData = {
       correctIndex: 2,
       rationale: 'The poster, called Aggression from the North, was meant to make the case that North Vietnam was invading South Vietnam. It was a government message made to persuade people, so it states a claim that historians weigh against other evidence.',
     },
+    { id: 'c5-s1', question: 'A State Department report from February 1965 had the same title as the poster. What does that suggest?', imageId: 'aggression-north-1965', options: ['The poster was copied from an enemy report', 'The report came out after the poster', 'The government was building a case for the war', 'A newspaper made both'], correctIndex: 2, rationale: 'Both the report and the poster were meant to show that North Vietnam was invading the South, so they were part of one government effort.' },
     { id: 'c5-q10', question: 'The U.S. government made this poster in 1965. Why should a historian treat its numbers with care?', imageId: 'aggression-north-1965', options: ['It was made by North Vietnam to frighten Americans', 'It was made to build support for the war it describes', 'It was made after the war ended, from faulty memory', 'It was made by antiwar protesters to mock the government'], correctIndex: 1, rationale: 'A government poster argues a case. This one aimed to show that North Vietnam was invading the South, so its figures should be checked against other sources.' },
   ],
   flashcards: [

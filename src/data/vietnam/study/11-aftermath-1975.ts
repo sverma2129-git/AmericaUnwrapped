@@ -99,6 +99,8 @@ export const AFTERMATH_STUDY_DATA: ChapterStudyData = {
       citationRef: 'c11-1',
     },
     { id: 'c11-q8', question: 'This 1979 photo shows a refugee being rescued from a boat in the South China Sea. What does it suggest about the boat people’s journey?', imageId: 'cargo-net-rescue-1979', options: ['Most refugees traveled safely on large passenger ships', 'The crossing was short, calm and well protected', 'Many risked death at sea to escape life in Vietnam', 'Only a few hundred people left Vietnam after 1975'], correctIndex: 2, rationale: 'The UN refugee agency estimates that 200,000 to 400,000 people died at sea from drowning, exposure and pirate attacks. People took that risk to escape persecution and hunger.', citationRef: 'c11-1' },
+    { id: 'c11-s1', question: 'About how many people did the UN refugee agency estimate died at sea?', imageId: 'cargo-net-rescue-1979', options: ['Fewer than 2,000', 'About 20,000', 'About 2 million', '200,000 to 400,000'], correctIndex: 3, rationale: 'The agency estimated that 200,000 to 400,000 died from drowning, exposure and pirate attacks.' },
+    { id: 'c11-s2', question: 'What does the size of the boat suggest about the journey?', imageId: 'cargo-net-rescue-1979', options: ['Refugees crossed in small, crowded boats', 'Refugees traveled on large liners', 'Crews had plenty of room to spare', 'The ship that rescued them was small'], correctIndex: 0, rationale: 'The ship picked up 29 refugees from a 35-foot wooden boat.' },
   ],
   flashcards: [
     {

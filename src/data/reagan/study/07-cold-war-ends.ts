@@ -67,6 +67,8 @@ export const COLD_WAR_ENDS_STUDY_DATA: ChapterStudyData = {
       citationRef: 'RG39',
     },
     { id: 'r7-q6', question: 'Reagan said the words above in 1987, and the wall opened in 1989. Why is it hard to call the speech the cause?', quoteId: 'RG36', options: ['Gorbachev never heard about the speech at all', 'The wall had been torn down before 1987', 'Reagan took back the words the next day', 'Changes inside the Soviet bloc mattered more'], correctIndex: 3, rationale: 'The wall opened under President Bush, after Gorbachev refused to prop up Eastern Europe’s governments and their own people rose against them. Reagan’s pressure helped, but the deepest causes lay inside the Soviet bloc.' },
+    { id: 'r7-s1', question: 'Where did Reagan speak these words in 1987?', quoteId: 'RG36', options: ['At the Brandenburg Gate in West Berlin', 'At the United Nations', 'At the Kremlin in Moscow', 'At the Lincoln Memorial'], correctIndex: 0, rationale: 'He spoke at the Brandenburg Gate in West Berlin on June 12, 1987.', citationRef: 'RG36' },
+    { id: 'r7-s2', question: 'Who was president when the wall opened in 1989?', quoteId: 'RG36', options: ['Ronald Reagan', 'Jimmy Carter', 'Gerald Ford', 'George H. W. Bush'], correctIndex: 3, rationale: 'The wall opened under President Bush, after changes inside the Soviet bloc.', citationRef: 'RG36' },
   ],
   flashcards: [
     { id: 'r7-fc1', term: 'Brandenburg Gate speech', imageId: 'reagan-brandenburg-1987', definition: 'Reagan’s 1987 challenge at the wall.', significance: 'A famous Cold War moment.' },

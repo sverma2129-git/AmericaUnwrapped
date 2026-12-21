@@ -169,6 +169,7 @@ export const TET_OFFENSIVE_STUDY_DATA: ChapterStudyData = {
       rationale: 'Cronkite gave his own view that the war was stuck in a stalemate, and many Americans agreed. Tet shook the public’s belief that the war was being won.',
       citationRef: 'c7-2',
     },
+    { id: 'c7-s1', question: 'What did Cronkite say about the optimists?', quoteId: 'Q014', options: ['They had been wrong in the past', 'They had been proved right', 'They had never seen the war', 'They were hiding the truth'], correctIndex: 0, rationale: 'He said that to claim victory was close was to believe the optimists who had been wrong in the past.', citationRef: 'Q014' },
     { id: 'c7-q12', question: 'Cronkite’s report came weeks after Tet. Which context best explains why many viewers agreed with him?', quoteId: 'Q014', options: ['Tet had undercut officials’ claims that the war was being won', 'Johnson had already announced he would not run again', 'Communist forces had captured Saigon and held it for several weeks', 'Congress had just voted to cut off money for the war'], correctIndex: 0, rationale: 'Johnson’s officials had kept saying the war was being won. Tet shook that belief, even though communist forces were pushed out of every city. Johnson’s announcement came a month after the report.', citationRef: 'Q014' },
     {
       id: 'c7-q9',

@@ -92,6 +92,7 @@ export const BUILDUP_STUDY_DATA: ChapterStudyData = {
       rationale: 'It matched his military buildup and tough talk in his first term.',
       citationRef: 'RG12',
     },
+    { id: 'r3-s1', question: 'What did Reagan say it was wrong to ignore?', quoteId: 'RG12', options: ['The facts of history and Soviet aggression', 'The cost of the arms race', 'The wishes of the allies', 'The views of Congress'], correctIndex: 0, rationale: 'He warned against ignoring the facts of history and the aggressive impulses of an evil empire.', citationRef: 'RG12' },
     { id: 'r3-q7', question: 'Reagan chose a meeting of evangelical church leaders for the words above. How did the audience shape the speech?', quoteId: 'RG12', options: ['He spoke in technical terms about missile counts', 'He framed the Cold War as a moral struggle', 'He avoided any mention of the Soviet Union', 'He promised to cut the defense budget'], correctIndex: 1, rationale: 'Speaking to religious leaders, Reagan cast the Soviet Union as an evil empire. Moral language fit the audience and made a freeze look like neutrality between good and evil.', citationRef: 'RG12' },
   ],
   flashcards: [

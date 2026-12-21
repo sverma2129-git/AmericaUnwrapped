@@ -123,6 +123,8 @@ export const MEMORY_ARGUMENT_STUDY_DATA: ChapterStudyData = {
       rationale: 'Bao Ninh’s novel shows the war as grief and trauma, not the heroic story the state told. Vietnamese writers like him and Duong Thu Huong have challenged the official version too.',
     },
     { id: 'c12-q9', question: 'Ronald and Nancy Reagan visited the Vietnam Veterans Memorial in 1988, as shown here. Its black wall lists the names of about 58,000 Americans who died. How does it fit the way Americans remembered the war?', imageId: 'reagan-wall-1988', options: ['It celebrates a clear victory that most Americans agreed on', 'It honors the dead of a war that left Americans divided', 'It shows the war ended Americans’ arguments over force', 'It marks the end of the draft and nothing more'], correctIndex: 1, rationale: 'World War II left most Americans agreed that it was right. Vietnam left them divided, so the memorial honors those who died without settling the argument over the war.' },
+    { id: 'c12-s1', question: 'How long after it opened did the Reagans visit the memorial?', imageId: 'reagan-wall-1988', options: ['One year', 'Six years', 'Twenty years', 'Ten days'], correctIndex: 1, rationale: 'The memorial opened in 1982, and the Reagans visited on Veterans Day 1988.' },
+    { id: 'c12-s2', question: 'What is cut into the wall?', imageId: 'reagan-wall-1988', options: ['Famous battles of the war', 'The names of about 58,000 Americans who died', 'The names of every veteran', 'A list of the generals'], correctIndex: 1, rationale: 'The wall lists the names of about 58,000 Americans who died in the war.' },
   ],
   flashcards: [
     {

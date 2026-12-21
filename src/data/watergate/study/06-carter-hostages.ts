@@ -106,6 +106,7 @@ export const CARTER_STUDY_DATA: ChapterStudyData = {
       rationale: 'He spoke about a loss of confidence, not one shortage.',
       citationRef: 'WG24',
     },
+    { id: 'w6-s1', question: 'What did Carter say the country faced, beyond a single shortage?', quoteId: 'WG24', options: ['A crisis of confidence', 'A failure of the banks', 'A defeat in war', 'A loss of the oil fields'], correctIndex: 0, rationale: 'He spoke about a loss of confidence, not one shortage.', citationRef: 'WG24' },
     { id: 'w6-q7', question: 'Carter said the words above, but people later called it the malaise speech. What does that show about using labels for sources?', quoteId: 'WG24', options: ['Carter used the word malaise several times in the speech itself', 'A later nickname may not match the words actually spoken', 'Newspapers printed the full text under that title', 'The speech was never actually given on television'], correctIndex: 1, rationale: 'Carter never used the word malaise in the speech. A label that others attach later can shape how a source is remembered, so historians go back to the words themselves.', citationRef: 'WG24' },
   ],
   flashcards: [

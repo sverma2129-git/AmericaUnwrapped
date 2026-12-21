@@ -107,6 +107,7 @@ export const FORD_REFORMS_STUDY_DATA: ChapterStudyData = {
       citationRef: 'WG19',
     },
     { id: 'w4-q7', question: 'What did the pardon above mean for Nixon?', quoteId: 'WG14', options: ['He could run for president again in 1976', 'He had to repay the government for the tapes', 'He would serve a short term in a federal prison', 'He would never stand trial for Watergate'], correctIndex: 3, rationale: 'The pardon covered any federal offense Nixon may have committed in office. He never faced a trial and never had to admit what he had done.', citationRef: 'WG14' },
+    { id: 'w4-s1', question: 'What period did the pardon cover?', quoteId: 'WG14', options: ['Only the night of the break-in', 'Only the 1972 campaign', 'Every crime before 1969', 'Nixon’s time in office, January 1969 to August 1974'], correctIndex: 3, rationale: 'The pardon covered offenses from January 20, 1969 through August 9, 1974.', citationRef: 'WG14' },
     { id: 'w4-q8', question: 'How did the pardon affect Ford politically?', quoteId: 'WG14', options: ['It won him wide praise and an easy victory in the 1976 race', 'It had no effect, since few voters heard of it', 'It led the House to open impeachment hearings on him', 'It became a burden that followed him into the 1976 race'], correctIndex: 3, rationale: 'Democrats won big gains in the congressional elections that fall, and the pardon followed Ford into 1976. He lost a close race to Jimmy Carter.', citationRef: 'WG14' },
   ],
   flashcards: [

@@ -125,6 +125,7 @@ export const SECRET_WAR_STUDY_DATA: ChapterStudyData = {
       correctIndex: 2,
       rationale: 'The Hamlet Evaluation System was how U.S. officials rated how secure each village was. Its ratings, like body counts, were used to show progress in the war, and historians debate how reliable they were.',
     },
+    { id: 'c6-s1', question: 'Where did most of South Vietnam’s people live, according to the map’s shading?', imageId: 'hamlet-population-map-1972', options: ['In the central highlands', 'Along the coast and in the Mekong Delta', 'Along the 17th parallel', 'In the mountains near Laos'], correctIndex: 1, rationale: 'Darker shading shows where more people lived, mostly along the coast and in the Mekong Delta.' },
     { id: 'c6-q10', question: 'U.S. officials rated the villages on this map to measure their own programs. What is a limit of the map as evidence?', imageId: 'hamlet-population-map-1972', options: ['It covers only the provinces of North Vietnam', 'Officials judging their own work may have rated villages too well', 'It was drawn from captured Viet Cong records, not American reports', 'It shows bombing targets rather than villages'], correctIndex: 1, rationale: 'People measuring their own success have reason to report progress. The Phoenix Program shows the risk: monthly quotas led officials to pad their reports with ordinary combat deaths.' },
   ],
   flashcards: [

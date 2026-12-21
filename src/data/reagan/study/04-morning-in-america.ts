@@ -76,6 +76,7 @@ export const MORNING_STUDY_DATA: ChapterStudyData = {
       rationale: 'Employer sanctions were the keystone of the law.',
       citationRef: 'RG22',
     },
+    { id: 'r4-s1', question: 'About how many people gained legal status under the 1986 law?', quoteId: 'RG21', options: ['About 30,000', 'About 300,000', 'Nearly three million', 'More than thirty million'], correctIndex: 2, rationale: 'Nearly three million people gained legal status.', citationRef: 'RG21' },
     { id: 'r4-q7', question: 'According to the second passage, which part of the law mattered most, and what happened in practice?', quoteId: 'RG21', pairQuoteId: 'RG22', options: ['Legal status; almost all of the applicants were turned away', 'Punishing employers; new unauthorized immigration went on', 'A border wall; it was finished by 1990', 'Visa quotas; they ended all immigration'], correctIndex: 1, rationale: 'Reagan called employer sanctions the keystone of the law. Nearly three million people gained legal status, but the law did not stop new unauthorized immigration.', citationRef: 'RG22' },
   ],
   flashcards: [

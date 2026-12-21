@@ -126,6 +126,8 @@ export const PARIS_ACCORDS_STUDY_DATA: ChapterStudyData = {
       citationRef: 'c9-1',
     },
     { id: 'c9-q8', question: 'This is page one of the Paris Peace Accords. Why did the agreement end America’s war but not Vietnam’s?', imageId: 'paris-accords-text-1973', options: ['It required both Vietnams to hold elections within 60 days', 'U.S. troops left, but North Vietnamese troops stayed', 'It turned the South over to the Viet Cong right away', 'It left U.S. bases in the South to guard the cease-fire'], correctIndex: 1, rationale: 'The United States pulled out within 60 days, while about 150,000 North Vietnamese troops stayed inside South Vietnam. North and South kept fighting over villages, and the war went on without Americans.', citationRef: 'c9-3' },
+    { id: 'c9-s1', question: 'Which of these did the agreement promise?', imageId: 'paris-accords-text-1973', options: ['A cease-fire and the return of prisoners', 'Free elections in the North within a year', 'Permanent U.S. bases in the South', 'The withdrawal of North Vietnamese troops from the South'], correctIndex: 0, rationale: 'The accords promised a cease-fire, the withdrawal of U.S. troops and the return of prisoners.' },
+    { id: 'c9-s2', question: 'About how many North Vietnamese troops stayed in South Vietnam after the accords?', imageId: 'paris-accords-text-1973', options: ['About 15,000', 'About 500', 'About 150,000', 'About 1 million'], correctIndex: 2, rationale: 'About 150,000 North Vietnamese troops stayed, so the fighting went on.' },
   ],
   flashcards: [
     {

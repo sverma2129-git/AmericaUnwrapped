@@ -92,6 +92,7 @@ export const GORBACHEV_STUDY_DATA: ChapterStudyData = {
       rationale: 'Both leaders mattered, but Gorbachev took the initiative.',
       citationRef: 'RG43',
     },
+    { id: 'r6-s1', question: 'What does the passage say about Reagan?', quoteId: 'RG43', options: ['He had refused every offer to talk', 'He was well prepared to negotiate', 'He wanted to leave the talks to Congress', 'He took the first step toward talks'], correctIndex: 1, rationale: 'It says that although Gorbachev took the initiative, Reagan was well prepared to adopt a policy of negotiations.', citationRef: 'RG43' },
     { id: 'r6-q7', question: 'These historians work for the U.S. State Department. Why is it notable that they credit Gorbachev with the first moves?', quoteId: 'RG43', options: ['The State Department is required to praise Soviet leaders', 'It shows the Soviets wrote this history', 'An official U.S. source gives the rival leader credit', 'It proves Reagan opposed every summit'], correctIndex: 2, rationale: 'An American government office has reasons to credit its own president. When it gives Gorbachev the initiative anyway, that judgment carries extra weight.', citationRef: 'RG43' },
   ],
   flashcards: [

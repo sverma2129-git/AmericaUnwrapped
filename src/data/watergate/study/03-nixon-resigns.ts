@@ -120,6 +120,7 @@ export const RESIGNATION_STUDY_DATA: ChapterStudyData = {
       rationale: 'Executive privilege did not cover evidence needed in a criminal trial.',
       citationRef: 'WG10',
     },
+    { id: 'w3-s1', question: 'What did the Court say was not enough, by itself, to protect the tapes?', quoteId: 'WG10', options: ['The need to protect the burglars', 'The need for confidentiality of high-level talks', 'The need to speed up impeachment', 'The need for a fair trial'], correctIndex: 1, rationale: 'The Court said a general need for confidentiality could not support an absolute privilege.', citationRef: 'WG10' },
     { id: 'w3-q7', question: 'Why did the ruling above matter beyond Nixon’s own case?', quoteId: 'WG10', options: ['It gave Congress the power to try presidents in court', 'It set a limit on executive privilege for later presidents', 'It ended the separation of powers between the branches', 'It allowed presidents to destroy any recordings they had made'], correctIndex: 1, rationale: 'The Court held that no president has an absolute privilege to withhold evidence needed in a criminal trial. Later presidents could still claim privilege, but not without limits.', citationRef: 'WG10' },
   ],
   flashcards: [
