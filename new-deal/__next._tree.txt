@@ -4,4 +4,4 @@
 :HL["/AmericaUnwrapped/images/new-deal/migrant-mother.jpg","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"new-deal","h":64,"c":"$Q2"}]]
-0:{"b":"8_fgpUZOWBHt0lRfD88Mu","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"AHBtODrNV5oHbi-wXHZ8-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
