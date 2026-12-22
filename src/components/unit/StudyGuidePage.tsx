@@ -67,6 +67,12 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
     const c = getChapter(unit, id);
     return c && { href: chapterHref(c), number: c.number, title: c.title };
   };
+  const reviewNotes = Object.fromEntries(
+    unit.chapters.flatMap((c) => {
+      const d = unit.study[c.id];
+      return d ? [[c.id, { takeaways: d.briefing.examTakeaways, terms: [...d.briefing.keyTerms, ...d.flashcards] }]] : [];
+    }),
+  );
   const sourceBased = quizItems.filter((i) => i.question.imageId || i.question.quoteId).length;
 
   const counts = {
@@ -186,7 +192,7 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
             </SectionHeader>
             <CopyLinkButton anchor="quiz" label="Copy link to the quiz" className="mt-4" />
             <div className="mt-8">
-              <PracticeQuiz items={quizItems} />
+              <PracticeQuiz items={quizItems} notes={reviewNotes} />
             </div>
           </div>
         </section>

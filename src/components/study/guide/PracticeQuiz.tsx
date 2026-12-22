@@ -8,6 +8,7 @@ import QuoteCard from '@/components/common/QuoteCard';
 import Icon from '@/components/common/Icon';
 import { useCitation } from '@/components/common/CitationContext';
 import type { QuizItem } from '@/lib/study';
+import type { KeyTerm } from '@/types/study';
 import { FocusNote, inFocus, useStudyFocus } from './StudyFocus';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E'];
@@ -15,6 +16,12 @@ const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 interface Answer {
   selected: number;
   correct: boolean;
+}
+
+/** What a chapter offers for review after a miss: its main points and its key terms. */
+export interface ChapterNotes {
+  takeaways: string[];
+  terms: KeyTerm[];
 }
 
 type Phase = 'quiz' | 'summary';
@@ -53,7 +60,16 @@ function sourceSet(round: QuizItem[], index: number): { position: number; size: 
  * early, and then retry just the questions they missed. Nothing is saved
  * between visits.
  */
-export default function PracticeQuiz({ items, showChapter = true }: { items: QuizItem[]; showChapter?: boolean }) {
+export default function PracticeQuiz({
+  items,
+  showChapter = true,
+  notes,
+}: {
+  items: QuizItem[];
+  showChapter?: boolean;
+  /** Chapter notes by chapter id, used to build the review list on the results page. */
+  notes?: Record<string, ChapterNotes>;
+}) {
   const { focus } = useStudyFocus();
   const pool = useMemo(() => inFocus(items, focus), [items, focus]);
   const [mode, setMode] = useState<Mode>('all');
@@ -96,12 +112,23 @@ export default function PracticeQuiz({ items, showChapter = true }: { items: Qui
         pool={run}
         total={active === 'all' ? items.length : run.length}
         showChapter={showChapter}
+        notes={notes}
       />
     </div>
   );
 }
 
-function QuizRun({ pool, total, showChapter }: { pool: QuizItem[]; total: number; showChapter: boolean }) {
+function QuizRun({
+  pool,
+  total,
+  showChapter,
+  notes,
+}: {
+  pool: QuizItem[];
+  total: number;
+  showChapter: boolean;
+  notes?: Record<string, ChapterNotes>;
+}) {
   const { openCitation } = useCitation();
   const [round, setRound] = useState<QuizItem[]>(pool);
   const [retrying, setRetrying] = useState(false);
@@ -175,6 +202,7 @@ function QuizRun({ pool, total, showChapter }: { pool: QuizItem[]; total: number
         answers={answers}
         retrying={retrying}
         headingRef={summaryRef}
+        notes={notes}
         onRetryMissed={(missed) => startRound(missed, true)}
         onRestart={() => startRound(pool, false)}
         onResume={() => {
@@ -362,6 +390,7 @@ function QuizSummary({
   answers,
   retrying,
   headingRef,
+  notes,
   onRetryMissed,
   onRestart,
   onResume,
@@ -370,6 +399,7 @@ function QuizSummary({
   answers: Record<string, Answer>;
   retrying: boolean;
   headingRef: React.RefObject<HTMLHeadingElement | null>;
+  notes?: Record<string, ChapterNotes>;
   onRetryMissed: (missed: QuizItem[]) => void;
   onRestart: () => void;
   onResume: () => void;
@@ -422,19 +452,50 @@ function QuizSummary({
 
       {toReread.length > 0 && (
         <div className="mt-10">
-          <h4 className="font-display text-lg font-bold text-navy">Chapters to reread</h4>
-          <ul className="mt-3 space-y-2">
-            {toReread.map(({ chapter, right, total }) => (
-              <li key={chapter.id} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-3">
-                <Link href={chapterHref(chapter)} className="font-semibold text-ink underline decoration-rule-strong underline-offset-4 hover:text-brand hover:decoration-brand">
-                  Chapter {chapter.number}: {chapter.title}
-                </Link>
-                <span className="text-sm tabular-nums text-ink-muted">
-                  {right} of {total} right
-                </span>
-              </li>
-            ))}
-          </ul>
+          <h4 className="font-display text-lg font-bold text-navy">What to review</h4>
+          <p className="mt-1 text-sm text-ink-muted">Weakest chapter first. Each one lists the terms from the questions you missed.</p>
+          <ol className="mt-4 space-y-4">
+            {toReread.map(({ chapter, right, total }) => {
+              const missedHere = missed.filter((i) => i.chapter.id === chapter.id);
+              const note = notes?.[chapter.id];
+              const text = missedHere.map((i) => [i.question.question, ...i.question.options, i.question.rationale].join(' ').toLowerCase()).join(' ');
+              const terms = (note?.terms ?? []).filter((t) => t.term.length > 3 && text.includes(t.term.toLowerCase()));
+              return (
+                <li key={chapter.id} className="rounded-sm border border-rule bg-surface px-5 py-4">
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                    <Link href={chapterHref(chapter)} className="font-semibold text-ink underline decoration-rule-strong underline-offset-4 hover:text-brand hover:decoration-brand">
+                      Chapter {chapter.number}: {chapter.title}
+                    </Link>
+                    <span className="text-sm tabular-nums text-ink-muted">
+                      {right} of {total} right
+                    </span>
+                  </div>
+                  {terms.length > 0 && (
+                    <dl className="mt-3 space-y-2">
+                      {terms.map((t) => (
+                        <div key={t.id}>
+                          <dt className="text-sm font-semibold text-ink">{t.term}</dt>
+                          <dd className="max-w-[66ch] text-sm leading-relaxed text-ink-muted">{t.definition}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  )}
+                  {note && note.takeaways.length > 0 && (
+                    <details className="mt-3">
+                      <summary className="cursor-pointer text-sm font-semibold text-brand">Main points of this chapter</summary>
+                      <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-ink">
+                        {note.takeaways.map((t) => (
+                          <li key={t} className="max-w-[66ch]">
+                            {t}
+                          </li>
+                        ))}
+                      </ul>
+                    </details>
+                  )}
+                </li>
+              );
+            })}
+          </ol>
         </div>
       )}
 
