@@ -9,6 +9,7 @@ import Icon from '@/components/common/Icon';
 import { useCitation } from '@/components/common/CitationContext';
 import type { QuizItem } from '@/lib/study';
 import type { KeyTerm } from '@/types/study';
+import { recordAnswer } from '@/lib/progress';
 import { FocusNote, inFocus, useStudyFocus } from './StudyFocus';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E'];
@@ -57,8 +58,8 @@ function sourceSet(round: QuizItem[], index: number): { position: number; size: 
 /**
  * The unit practice test. A question is answered, then checked; the answer and
  * explanation appear only after checking. Students can skip, go back, finish
- * early, and then retry just the questions they missed. Nothing is saved
- * between visits.
+ * early, and then retry just the questions they missed. Each result is kept
+ * on the student's own device so the home page can point to weak chapters.
  */
 export default function PracticeQuiz({
   items,
@@ -169,6 +170,7 @@ function QuizRun({
     e.preventDefault();
     if (selected === null || checked) return;
     setAnswers((prev) => ({ ...prev, [q.id]: { selected, correct: selected === q.correctIndex } }));
+    recordAnswer(q.id, item.chapter.id, selected === q.correctIndex);
   };
 
   const next = () => {

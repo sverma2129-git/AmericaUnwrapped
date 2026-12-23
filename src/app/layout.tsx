@@ -1,15 +1,17 @@
 import type { Metadata } from 'next';
-import { Newsreader } from 'next/font/google';
+import { Newsreader, Archivo } from 'next/font/google';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import { unitNav } from '@/data/units';
 import TouchPress from '@/components/layout/TouchPress';
 import HashScroll from '@/components/layout/HashScroll';
+import VisitCounter from '@/components/layout/VisitCounter';
 import { CitationProvider } from '@/components/common/CitationContext';
 import CitationModal from '@/components/common/CitationModal';
 import { SITE_ORIGIN, socialMeta } from '@/lib/social';
 import './globals.css';
 
+const archivo = Archivo({ subsets: ['latin'], variable: '--font-archivo', display: 'swap' });
 const newsreader = Newsreader({ subsets: ['latin'], style: ['normal', 'italic'], axes: ['opsz'], variable: '--font-newsreader', display: 'swap' });
 
 export const metadata: Metadata = {
@@ -33,7 +35,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" suppressHydrationWarning className={`h-full ${newsreader.variable}`}>
+    <html lang="en" suppressHydrationWarning className={`h-full ${newsreader.variable} ${archivo.variable}`}>
       <head>
         {/* Applies a saved text size before the page paints, so it never jumps. */}
         <script
@@ -63,6 +65,7 @@ export default function RootLayout({
           <CitationModal />
           <TouchPress />
           <HashScroll />
+          <VisitCounter />
         </CitationProvider>
       </body>
     </html>

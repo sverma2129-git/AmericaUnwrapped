@@ -1,22 +1,25 @@
 import React from 'react';
 import Link from 'next/link';
-import { thumbSrc } from '@/components/common/Figure';
-import { IMAGE_REGISTRY } from '@/data/site/images';
 import { UNITS, chapterHref, getUnit, studyGuideHref, unitHref } from '@/data/units';
 import { canonical, jsonLd, siteUrl, socialMeta } from '@/lib/social';
+import { collectQuizItems } from '@/lib/study';
+import WeakSpots, { type ChapterLookup } from '@/components/home/WeakSpots';
+import { IMAGE_REGISTRY } from '@/data/site/images';
+import Figure from '@/components/common/Figure';
+import UnitProgress from '@/components/home/UnitProgress';
+import TryQuestion, { type SampleQuestion } from '@/components/home/TryQuestion';
+
+const DESCRIPTION =
+  'Free AP U.S. History review for every unit from 1491 to today: practice quizzes with source questions like the exam, short-answer and essay practice with scoring, and a list of what to review. Every fact traces to a source.';
 
 export const metadata = {
-  title: { absolute: 'America Unwrapped: U.S. history for high school students' },
-  description: 'Free U.S. history units for high school students, built from the records of the time, each with a study guide.',
-  ...socialMeta(
-    'America Unwrapped',
-    'Free U.S. history units for high school students, built from the records of the time, each with a study guide.',
-    'home',
-  ),
+  title: { absolute: 'AP U.S. History study guides and practice quizzes | America Unwrapped' },
+  description: DESCRIPTION,
+  ...socialMeta('America Unwrapped', DESCRIPTION, 'home'),
   ...canonical('/'),
 };
 
-const textLink = 'font-medium text-brand underline decoration-brand-rule underline-offset-4 hover:decoration-brand';
+const textLink = 'font-semibold text-brand underline decoration-brand-rule underline-offset-4 hover:decoration-brand';
 
 /** The broad periods that label the timeline and group the units. */
 const PERIODS = [
@@ -28,7 +31,8 @@ const PERIODS = [
   { id: 'modern', title: 'Modern America', years: '1945–today', units: ['cold-war', 'sixties', 'vietnam', 'watergate', 'reagan', 'globalization'] },
 ];
 
-const HERO_IMAGE = 'brooklyn-bridge';
+/** Units the home page draws its sample questions from, spread across the course. */
+const SAMPLE_UNITS = ['civil-war', 'colonies', 'progressive', 'revolution', 'vietnam', 'cold-war'];
 
 export default function HomePage() {
   // A unit left out of every period would vanish from the front page without a warning.
@@ -36,11 +40,39 @@ export default function HomePage() {
   const missing = UNITS.filter((u) => !listed.includes(u.id));
   if (missing.length) throw new Error(`Units missing from the home page: ${missing.map((u) => u.id).join(', ')}`);
 
-  const hero = IMAGE_REGISTRY[HERO_IMAGE];
-  const pictures = [HERO_IMAGE, ...UNITS.map((u) => u.photo.imageId)].map((id) => IMAGE_REGISTRY[id]);
+  const chapterLookup: Record<string, ChapterLookup> = {};
+  let questionCount = 0;
+  for (const u of UNITS) {
+    questionCount += collectQuizItems(u.chapters, u.study).length;
+    for (const c of u.chapters) {
+      chapterLookup[c.id] = { title: c.title, number: c.number, unitTitle: u.title, href: chapterHref(c), quizHref: `${studyGuideHref(u.id)}#quiz` };
+    }
+  }
+
+  // One short question from the middle of each sample unit. Every other one starts with a picture, as many exam questions do.
+  const samples: SampleQuestion[] = SAMPLE_UNITS.flatMap((id, i) => {
+    const u = getUnit(id);
+    const wantPicture = i % 2 === 0;
+    const short = collectQuizItems(u.chapters, u.study).filter(
+      ({ question: q }) => !q.quoteId && q.question.length < (wantPicture ? 190 : 150) && q.options.every((o) => o.length < (wantPicture ? 120 : 90)),
+    );
+    const fits = short.filter(({ question: q }) => Boolean(q.imageId) === wantPicture);
+    const pool = fits.length ? fits : short;
+    const found = pool[Math.floor(pool.length / 2)];
+    if (!found) return [];
+    const { imageId, ...question } = found.question;
+    return [
+      {
+        ...question,
+        unitTitle: u.title,
+        quizHref: `${studyGuideHref(u.id)}#quiz`,
+        figure: imageId ? <Figure imageId={imageId} variant="compact" priority={i === 0} /> : null,
+      },
+    ];
+  });
 
   return (
-    <div className="mx-auto max-w-6xl px-4 pb-24 pt-10 sm:px-6 sm:pt-16 lg:px-8">
+    <div>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -53,127 +85,103 @@ export default function HomePage() {
           }),
         }}
       />
-      <header className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-        <div>
-          <h1 className="font-display text-hero text-navy">U.S. history for high school students</h1>
-          <p className="mt-6 max-w-[34ch] text-xl leading-snug text-ink-muted">
-            The story from 1491 to the present, told with the pictures and records of the time.
-          </p>
-          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-            <Link
-              href={chapterHref(UNITS[0].chapters[0])}
-              className="rounded-sm bg-brand px-5 py-3 text-base font-semibold text-white hover:bg-brand-hover"
-            >
-              Start at the beginning
-            </Link>
-            <a href="#units-title" className={textLink}>
-              Find your unit
-            </a>
+
+      {/* The exam question is the first thing on the page, set over a dark band like a sheet on a desk. */}
+      <section className="bg-hero text-hero-ink">
+        <div className="mx-auto grid max-w-6xl gap-12 px-4 pt-14 sm:px-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,34rem)] lg:gap-14 lg:px-8 lg:pt-20">
+          <div className="pb-14 lg:pb-24">
+            <h1 className="font-serif text-[clamp(2.75rem,7vw,5.5rem)] font-semibold leading-[1.02] tracking-tight text-hero-ink">Study for AP U.S. History</h1>
+            <p className="mt-8 max-w-[34ch] text-xl leading-relaxed text-hero-ink/85">
+              One practice quiz for every unit, with source questions like the exam&rsquo;s. Free, and no account.
+            </p>
+            <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-3">
+              <a href="#units" className="bg-marker px-6 py-3 text-base font-bold text-on-marker hover:bg-hero-ink hover:text-hero">
+                Pick a unit
+              </a>
+              <Link href="/ap" className="font-semibold text-hero-ink underline decoration-hero-ink/40 underline-offset-4 hover:decoration-hero-ink">
+                How the units match the AP units
+              </Link>
+            </div>
+          </div>
+          <div className="lg:-mb-16 lg:pb-0">
+            <TryQuestion samples={samples} />
           </div>
         </div>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={thumbSrc(hero.file, 'md')}
-          width={hero.width}
-          height={hero.height}
-          decoding="async"
-          alt={hero.caption}
-          className="aspect-[4/3] w-full rounded-sm object-cover"
-        />
-      </header>
-
-      <nav aria-label="Periods" className="mt-14 sm:mt-20">
-        <ol className="grid grid-cols-2 gap-x-1 gap-y-6 sm:grid-cols-3 lg:grid-cols-6">
-          {PERIODS.map((p, i) => (
-            <li key={p.id}>
-              <a href={`#${p.id}`} className="group block">
-                <span className={`block h-2 ${i % 2 ? 'bg-navy' : 'bg-brand'}`} />
-                <span className="mt-3 block pr-3 text-base font-semibold leading-tight text-navy group-hover:text-brand">
-                  {p.title}
-                </span>
-                <span className="mt-1 block text-sm tabular-nums text-ink-soft">{p.years}</span>
-              </a>
-            </li>
-          ))}
-        </ol>
-      </nav>
-
-      <h2 id="units-title" className="sr-only">
-        Units
-      </h2>
-      {PERIODS.map((p) => (
-        <section key={p.id} id={p.id} aria-labelledby={`${p.id}-title`} className="mt-16 border-t-2 border-ink pt-5">
-          <div className="flex flex-wrap items-baseline justify-between gap-x-6">
-            <h3 id={`${p.id}-title`} className="font-display text-2xl font-bold text-navy">
-              {p.title}
-            </h3>
-            <p className="text-sm tabular-nums text-ink-soft">{p.years}</p>
-          </div>
-          <ul className="mt-6 grid gap-x-8 gap-y-8 sm:grid-cols-2 sm:gap-y-12 lg:grid-cols-3">
-            {p.units.map((id) => {
-              const u = getUnit(id);
-              const photo = IMAGE_REGISTRY[u.photo.imageId];
-              return (
-                <li key={u.id} className="group relative flex gap-4 sm:flex-col sm:gap-0">
-                  <div className="zoom-photo h-24 w-28 shrink-0 overflow-hidden rounded-sm sm:h-auto sm:w-full">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={thumbSrc(photo.file, 'md')}
-                      width={photo.width}
-                      height={photo.height}
-                      loading="lazy"
-                      decoding="async"
-                      alt=""
-                      className="h-full w-full object-cover sm:aspect-[3/2]"
-                      style={{ objectPosition: u.photo.focus }}
-                    />
-                  </div>
-                  <div className="flex flex-1 flex-col sm:mt-3">
-                    <h4 className="font-display text-xl font-semibold text-navy group-hover:text-brand">
-                      {/* The link stretches over the whole card. */}
-                      <Link href={unitHref(u.id)} className="after:absolute after:inset-0">
-                        {u.title}
-                      </Link>
-                    </h4>
-                    <p className="mt-1 text-sm tabular-nums text-ink-soft">
-                      {u.from}–{u.to}
-                    </p>
-                    <p className="mt-2 hidden text-base text-ink-muted sm:block">{u.question}</p>
-                    <Link href={studyGuideHref(u.id)} className={`relative mt-2 self-start text-sm ${textLink}`}>
-                      Study guide<span className="sr-only">, {u.title}</span>
-                    </Link>
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-        </section>
-      ))}
-
-      <details className="mt-20 border-t border-rule pt-6 text-sm text-ink-muted">
-        <summary className="cursor-pointer font-medium text-ink">Picture credits for this page</summary>
-        <ul className="mt-4 space-y-2">
-          {pictures.map((photo, i) => (
-            <li key={`${photo.file}-${i}`}>
-              {photo.caption} Photo: {photo.creator}, {photo.date}.{' '}
-              <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer" className={textLink}>
-                Source record
-              </a>
-            </li>
-          ))}
-        </ul>
-      </details>
-
-      <section aria-label="More" className="mt-10 grid gap-8 border-t border-rule pt-8 sm:grid-cols-2">
-        <Link href="/teachers" className="group">
-          <span className="font-display text-xl font-bold text-navy group-hover:text-brand">For teachers</span>
-          <span className="mt-1 block text-base text-ink-muted">Links to post for your class, and what each chapter covers.</span>
-        </Link>
-        <Link href="/about" className="group">
-          <span className="font-display text-xl font-bold text-navy group-hover:text-brand">About</span>
-          <span className="mt-1 block text-base text-ink-muted">How the site is written, and where the facts and images come from.</span>
-        </Link>
       </section>
+
+      <div className="mx-auto max-w-6xl px-4 pb-24 pt-16 sm:px-6 lg:px-8 lg:pt-28">
+        <WeakSpots chapters={chapterLookup} />
+
+        <section id="units" aria-labelledby="units-title" className="scroll-mt-20">
+          <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-3 pb-6">
+            <h2 id="units-title" className="font-serif text-3xl font-semibold text-ink">
+              All {UNITS.length} units
+            </h2>
+            <p className="max-w-[44ch] text-base text-ink-muted">
+              {questionCount.toLocaleString('en-US')} practice questions and {Object.keys(IMAGE_REGISTRY).length.toLocaleString('en-US')} photographs and documents, each with its source.
+            </p>
+          </div>
+          {PERIODS.map((p) => (
+            <div key={p.id} id={p.id} className="grid scroll-mt-20 gap-x-12 border-t border-rule-strong py-8 lg:grid-cols-[13rem_minmax(0,1fr)]">
+              <div className="mb-3 lg:mb-0">
+                <div className="lg:sticky lg:top-24">
+                  <h3 className="font-serif text-2xl font-semibold text-ink">{p.title}</h3>
+                  <p className="mt-1 text-base text-ink-muted">{p.years}</p>
+                </div>
+              </div>
+              <ul>
+                {p.units.map((id) => {
+                  const u = getUnit(id);
+                  const questions = collectQuizItems(u.chapters, u.study).length;
+                  return (
+                    <li
+                      key={u.id}
+                      className="group relative grid gap-x-8 gap-y-2 border-t border-rule py-5 first:border-t-0 first:pt-0 lg:grid-cols-[minmax(0,1fr)_12rem_auto] lg:items-center"
+                    >
+                      <div>
+                        <h4 className="font-serif text-2xl font-semibold leading-tight text-ink">
+                          {/* The link stretches over the whole row. */}
+                          <Link href={unitHref(u.id)} className="after:absolute after:inset-0">
+                            <span className="bg-linear-to-t from-marker to-marker bg-[length:0%_45%] bg-bottom bg-no-repeat transition-[background-size] duration-200 group-hover:bg-[length:100%_45%] motion-reduce:transition-none">
+                              {u.title}
+                            </span>
+                          </Link>
+                        </h4>
+                        <p className="mt-1 text-base text-ink-muted">
+                          {u.from}&ndash;{u.to}. {u.question}
+                        </p>
+                      </div>
+                      <UnitProgress chapterIds={u.chapters.map((c) => c.id)} total={questions} barClass="bg-ink" />
+                      <div className="relative flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+                        <Link href={`${studyGuideHref(u.id)}#quiz`} className="bg-ink px-4 py-2 font-bold text-paper hover:bg-marker hover:text-on-marker">
+                          Quiz<span className="sr-only"> for {u.title}</span>
+                        </Link>
+                        <Link href={studyGuideHref(u.id)} className={textLink}>
+                          Study guide<span className="sr-only"> for {u.title}</span>
+                        </Link>
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          ))}
+        </section>
+
+        <section aria-label="More" className="mt-16 grid gap-8 sm:grid-cols-2">
+          <Link href="/teachers" className="group">
+            <span className="font-serif text-2xl font-semibold text-ink group-hover:underline">For teachers</span>
+            <span className="mt-1 block text-base text-ink-muted">Links to post for your class, and what each chapter covers.</span>
+          </Link>
+          <Link href="/about" className="group">
+            <span className="font-serif text-2xl font-semibold text-ink group-hover:underline">Where the facts come from</span>
+            <span className="mt-1 block text-base text-ink-muted">A small number after a claim opens its source. Words in quotation marks are the source&rsquo;s own.</span>
+          </Link>
+        </section>
+        <p className="mt-10 max-w-[70ch] text-sm text-ink-soft">
+          AP is a trademark registered by the College Board, which is not involved with this site.
+        </p>
+      </div>
     </div>
   );
 }

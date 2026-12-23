@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { UNITS, chapterCount, chapterHref, studyGuideHref, unitHref } from '@/data/units';
 import ReportMistakeLink from '@/components/common/ReportMistakeLink';
+import { GOATCOUNTER_CODE } from '@/lib/analytics';
 
 const linkClass = 'text-ink-muted hover:text-brand';
 
@@ -46,7 +47,12 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col gap-2 text-sm text-ink-soft sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} America Unwrapped. No ads, no tracking, no accounts.</p>
+          <p>
+            © {new Date().getFullYear()} America Unwrapped.{' '}
+            {GOATCOUNTER_CODE
+              ? 'No ads, no accounts. Visits are counted without cookies or personal data.'
+              : 'No ads, no tracking, no accounts.'}
+          </p>
           <ReportMistakeLink className="underline underline-offset-2 hover:text-brand">
             Found a mistake? Tell us.
           </ReportMistakeLink>

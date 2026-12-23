@@ -73,7 +73,7 @@ export default function Header({ units }: { units: UnitNav[] }) {
     <header ref={headerRef} className="sticky top-0 z-40 border-b border-rule bg-paper">
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:gap-6 sm:px-6 lg:px-8">
         <div className="flex min-w-0 items-baseline gap-2">
-          <Link href="/" className="header-fit min-w-0 truncate whitespace-nowrap font-display text-sm font-extrabold tracking-tight text-navy hover:text-brand sm:text-lg">
+          <Link href="/" className="header-fit shrink-0 whitespace-nowrap font-display text-base font-bold text-navy hover:text-brand sm:text-lg">
             America Unwrapped
           </Link>
           {unit && (
@@ -112,7 +112,7 @@ export default function Header({ units }: { units: UnitNav[] }) {
                 key={item.href}
                 href={item.href}
                 aria-current={active ? 'page' : undefined}
-                className={`${linkClass(active)} hidden sm:inline-flex`}
+                className={`${linkClass(active)} hidden md:inline-flex`}
               >
                 {item.label}
               </Link>

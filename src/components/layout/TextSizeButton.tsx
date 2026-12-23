@@ -95,7 +95,7 @@ export default function TextSizeButton() {
       <div
         id="text-size-panel"
         hidden={!open}
-        className="absolute right-0 top-full z-50 mt-2 w-56 rounded-sm border border-rule bg-surface p-3 shadow-lg"
+        className="absolute right-0 top-full z-50 mt-2 w-56 rounded-sm border border-rule bg-surface p-3"
       >
         <fieldset>
           <legend className="text-sm font-semibold text-ink">Text size</legend>

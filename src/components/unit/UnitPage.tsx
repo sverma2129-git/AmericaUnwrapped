@@ -87,7 +87,7 @@ export default function UnitPage({ unit }: { unit: UnitContent }) {
             {/* color is set inline because the base heading style is navy */}
             <h1
               id="unit-title"
-              className="font-display max-w-[16ch] text-hero"
+              className="font-display max-w-[20ch] text-hero"
               style={{ color: '#fff' }}
             >
               {unit.question}
