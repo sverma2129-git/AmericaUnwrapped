@@ -1,4 +1,4 @@
-:HL["/AmericaUnwrapped/_next/static/chunks/0ve0_5hk-7sfz.css","style"]
+:HL["/AmericaUnwrapped/_next/static/chunks/3zfs51rqle9g0.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"bYCUkmHs0JTA4d9zOwNSa","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"05iz8O0OW12Skl8RVS5lE","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
