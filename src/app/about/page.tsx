@@ -80,7 +80,7 @@ export default function AboutPage() {
           {images.map((image) => (
             <li key={image.id} className="flex gap-4">
               <Thumb imageId={image.id} size="sm" className="h-24 w-24 shrink-0 rounded-sm" />
-              <div className="text-sm leading-relaxed text-ink-muted">
+              <div className="min-w-0 break-words text-sm leading-relaxed text-ink-muted">
                 <p className="leading-snug text-ink">{image.caption}</p>
                 <p className="mt-1">
                   {image.creator}, {image.date}. {image.source}

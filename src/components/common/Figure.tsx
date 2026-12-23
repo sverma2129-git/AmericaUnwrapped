@@ -70,7 +70,7 @@ export default function Figure({ imageId, variant = 'full', priority = false, cl
         <PhotoViewer imageId={imageId} priority={priority} />
       )}
       <figcaption className="mt-2.5 text-xs leading-relaxed text-ink-soft">
-        {variant === 'full' && <span className="text-sm text-ink-muted block mb-0.5">{image.caption}</span>}
+        {variant === 'full' && <span className="font-serif text-sm text-ink-muted block mb-0.5">{image.caption}</span>}
         {image.creator}, {image.date}. {image.source}. {RIGHTS_LABEL[image.rights]}.{' '}
         <a href={image.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-brand">
           Source record

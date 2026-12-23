@@ -1,11 +1,21 @@
 import React from 'react';
 import CitationMarker from './CitationMarker';
 
-/** Turns *words* into italics: used for titles of books and words in another language. */
+/**
+ * Turns *words* into italics (titles of books, words in another language)
+ * and **words** into bold (the key terms of a chapter).
+ */
 function withItalics(text: string, keyPrefix: string): React.ReactNode[] {
-  return text.split(/(\*[^*\n]+\*)/g).map((piece, i) =>
-    /^\*[^*\n]+\*$/.test(piece) ? <em key={`${keyPrefix}-${i}`}>{piece.slice(1, -1)}</em> : piece,
-  );
+  return text.split(/(\*\*[^*\n]+\*\*|\*[^*\n]+\*)/g).map((piece, i) => {
+    if (/^\*\*[^*\n]+\*\*$/.test(piece)) {
+      return (
+        <strong key={`${keyPrefix}-${i}`} className="font-semibold text-navy">
+          {piece.slice(2, -2)}
+        </strong>
+      );
+    }
+    return /^\*[^*\n]+\*$/.test(piece) ? <em key={`${keyPrefix}-${i}`}>{piece.slice(1, -1)}</em> : piece;
+  });
 }
 
 /** Renders a paragraph, turning inline citation markers into citation buttons. */

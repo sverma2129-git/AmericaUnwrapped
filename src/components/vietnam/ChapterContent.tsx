@@ -23,6 +23,7 @@ import ChapterStudy from '@/components/study/ChapterStudy';
 import PhotoHero from '@/components/common/PhotoHero';
 import ChapterInfobox from './ChapterInfobox';
 import { CHAPTER_HEROES } from '@/data/site/heroes';
+import { markKeyTerms } from '@/lib/keyTerms';
 
 interface ChapterContentProps {
   chapter: ChapterData;
@@ -40,7 +41,10 @@ const h2 = 'font-display text-2xl font-extrabold tracking-tight text-navy';
  */
 export default function ChapterContent({ chapter, study, place }: ChapterContentProps) {
   const ref = { unit: chapter.unit, id: chapter.id, number: chapter.number, title: chapter.title };
-  const narrative = chapter.whatHappened.narrative;
+  const narrative = React.useMemo(
+    () => markKeyTerms(chapter.whatHappened.narrative, study?.briefing.keyTerms ?? []),
+    [chapter.whatHappened.narrative, study],
+  );
   const sections = chapter.whatHappened.sections;
   const lead = chapter.leadImageId ? IMAGE_REGISTRY[chapter.leadImageId] : undefined;
   const portraitLead = Boolean(lead && lead.height > lead.width * 1.05);

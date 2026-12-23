@@ -25,6 +25,7 @@ import PhotoHero from '@/components/common/PhotoHero';
 import ChapterInfobox from '../ChapterInfobox';
 import { CHAPTER_HEROES } from '@/data/site/heroes';
 import { LOOK_CLOSER } from '@/data/site/lookCloser';
+import { markKeyTerms } from '@/lib/keyTerms';
 
 interface LayeredChapterProps {
   chapter: ChapterData;
@@ -42,6 +43,13 @@ export default function LayeredChapter({ chapter, study, place }: LayeredChapter
   const story = chapter.story;
   const beats = story?.beats ?? [];
   const questions = new Map(study?.quiz.map((q) => [q.id, q]));
+  // Bold the first mention of each key term, reading the beats in order.
+  const marked = markKeyTerms(
+    beats.flatMap((b) => b.body),
+    study?.briefing.keyTerms ?? [],
+  );
+  const starts = beats.reduce<number[]>((acc, b, i) => [...acc, i === 0 ? 0 : acc[i - 1] + beats[i - 1].body.length], []);
+  const bodies = new Map(beats.map((b, i) => [b.id, marked.slice(starts[i], starts[i] + b.body.length)]));
   const doc = chapter.featuredDocument;
   const docInStory = doc?.afterBeatId && beats.some((b) => b.id === doc.afterBeatId);
 
@@ -128,7 +136,7 @@ export default function LayeredChapter({ chapter, study, place }: LayeredChapter
                     {beat.headline}
                   </h3>
                   <div className="reading mt-4 space-y-4 text-ink">
-                    {beat.body.map((p, j) => (
+                    {(bodies.get(beat.id) ?? beat.body).map((p, j) => (
                       <CitedParagraph key={j} text={p} />
                     ))}
                   </div>
