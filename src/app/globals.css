@@ -4,8 +4,8 @@
    .dark class (none is set), never from the device's color scheme. */
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Design direction: a dark green band over a cool grey page, white cards,
-   and one yellow marker accent. Headlines and story text are Newsreader serif; body text
+/* Design direction: a deep teal band over a cool grey page, white cards,
+   and one sand marker accent. Headlines and story text are Newsreader serif; body text
    and controls are Archivo. Crimson (brand) marks
    meaning: active states, chapter markers, callouts.
 
@@ -25,8 +25,8 @@
   --color-navy-tint: #E8EBF1;
   --color-brand: #9E2A2B;           /* muted crimson: active states and markers */
   --color-brand-hover: #7E1F20;
-  --color-marker: #FFD23F;           /* highlighter yellow: calls to action and marks */
-  --color-hero: #1F3B2F;             /* the band behind the home page headline */
+  --color-marker: #EBDDC2;           /* pale sand: calls to action on the band, and the hover mark */
+  --color-hero: #17383D;             /* deep teal: the band behind the home page headline */
   --color-hero-ink: #FFFFFF;
   --color-on-marker: #0F1A27;
   --color-brand-tint: #F5E6E3;

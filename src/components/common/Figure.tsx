@@ -16,10 +16,13 @@ export function Thumb({
   className = '',
   priority = false,
   size = 'md',
+  focus,
 }: {
   imageId: string;
   className?: string;
   priority?: boolean;
+  /** The part of the picture to keep in view when it is cropped, as a CSS object-position. */
+  focus?: string;
   /** 'sm' (320px) for tiny list pictures, 'md' (800px) for cards. Full photos load only in Figure. */
   size?: 'sm' | 'md';
 }) {
@@ -34,6 +37,7 @@ export function Thumb({
       alt={image.alt}
       loading={priority ? 'eager' : 'lazy'}
       decoding="async"
+      style={focus ? { objectPosition: focus } : undefined}
       className={`object-cover bg-parchment ${className}`}
     />
   );

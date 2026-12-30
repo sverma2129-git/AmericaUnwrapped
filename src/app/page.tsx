@@ -5,7 +5,7 @@ import { canonical, jsonLd, siteUrl, socialMeta } from '@/lib/social';
 import { collectQuizItems } from '@/lib/study';
 import WeakSpots, { type ChapterLookup } from '@/components/home/WeakSpots';
 import { IMAGE_REGISTRY } from '@/data/site/images';
-import Figure from '@/components/common/Figure';
+import Figure, { Thumb } from '@/components/common/Figure';
 import UnitProgress from '@/components/home/UnitProgress';
 import TryQuestion, { type SampleQuestion } from '@/components/home/TryQuestion';
 
@@ -23,12 +23,12 @@ const textLink = 'font-semibold text-brand underline decoration-brand-rule under
 
 /** The broad periods that label the timeline and group the units. */
 const PERIODS = [
-  { id: 'colonial', title: 'Colonial America', years: '1491–1763', units: ['colonies', 'provincial'] },
-  { id: 'founding', title: 'Revolution and early republic', years: '1763–1840', units: ['revolution', 'new-republic', 'jefferson', 'jackson'] },
-  { id: 'civil-war', title: 'Slavery and the Civil War', years: '1820–1877', units: ['antebellum', 'civil-war', 'reconstruction'] },
-  { id: 'industry', title: 'Industry and reform', years: '1865–1920', units: ['west', 'gilded', 'empire', 'progressive', 'great-war'] },
-  { id: 'crisis', title: 'Depression and world war', years: '1920–1945', units: ['twenties', 'new-deal', 'world-war-2'] },
-  { id: 'modern', title: 'Modern America', years: '1945–today', units: ['cold-war', 'sixties', 'vietnam', 'watergate', 'reagan', 'globalization'] },
+  { id: 'colonial', title: 'Colonial America', years: '1491–1763', cover: 'colonies', units: ['colonies', 'provincial'] },
+  { id: 'founding', title: 'Revolution and early republic', years: '1763–1840', cover: 'revolution', units: ['revolution', 'new-republic', 'jefferson', 'jackson'] },
+  { id: 'civil-war', title: 'Slavery and the Civil War', years: '1820–1877', cover: 'civil-war', units: ['antebellum', 'civil-war', 'reconstruction'] },
+  { id: 'industry', title: 'Industry and reform', years: '1865–1920', cover: 'gilded', units: ['west', 'gilded', 'empire', 'progressive', 'great-war'] },
+  { id: 'crisis', title: 'Depression and world war', years: '1920–1945', cover: 'new-deal', units: ['twenties', 'new-deal', 'world-war-2'] },
+  { id: 'modern', title: 'Modern America', years: '1945–today', cover: 'sixties', units: ['cold-war', 'sixties', 'vietnam', 'watergate', 'reagan', 'globalization'] },
 ];
 
 /** Units the home page draws its sample questions from, spread across the course. */
@@ -48,6 +48,8 @@ export default function HomePage() {
       chapterLookup[c.id] = { title: c.title, number: c.number, unitTitle: u.title, href: chapterHref(c), quizHref: `${studyGuideHref(u.id)}#quiz` };
     }
   }
+
+  const bandPhoto = getUnit('sixties').photo;
 
   // One short question from the middle of each sample unit. Every other one starts with a picture, as many exam questions do.
   const samples: SampleQuestion[] = SAMPLE_UNITS.flatMap((id, i) => {
@@ -88,9 +90,9 @@ export default function HomePage() {
 
       {/* The exam question is the first thing on the page, set over a dark band like a sheet on a desk. */}
       <section className="bg-hero text-hero-ink">
-        <div className="mx-auto grid max-w-6xl gap-12 px-4 pt-14 sm:px-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,34rem)] lg:gap-14 lg:px-8 lg:pt-20">
+        <div className="mx-auto grid max-w-6xl gap-12 px-4 pt-14 sm:px-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] lg:gap-14 lg:px-8 lg:pt-20">
           <div className="pb-14 lg:pb-24">
-            <h1 className="font-serif text-[clamp(2.75rem,7vw,5.5rem)] font-semibold leading-[1.02] tracking-tight text-hero-ink">Study for AP U.S. History</h1>
+            <h1 className="font-serif text-[clamp(2.75rem,6.4vw,4.25rem)] font-semibold leading-[1.02] tracking-tight text-hero-ink">Study for AP U.S. History</h1>
             <p className="mt-8 max-w-[34ch] text-xl leading-relaxed text-hero-ink/85">
               One practice quiz for every unit, with source questions like the exam&rsquo;s. Free, and no account.
             </p>
@@ -102,6 +104,13 @@ export default function HomePage() {
                 How the units match the AP units
               </Link>
             </div>
+            {/* A wide photo fills the space beside the tall question card. Phones skip it. */}
+            <figure className="mt-12 hidden lg:block">
+              <Thumb imageId={bandPhoto.imageId} focus={bandPhoto.focus} className="aspect-[16/9] w-full" priority />
+              <figcaption className="mt-2.5 text-xs leading-relaxed text-hero-ink/70">
+                {IMAGE_REGISTRY[bandPhoto.imageId].creator}, {IMAGE_REGISTRY[bandPhoto.imageId].date}. {IMAGE_REGISTRY[bandPhoto.imageId].source}.
+              </figcaption>
+            </figure>
           </div>
           <div className="lg:-mb-16 lg:pb-0">
             <TryQuestion samples={samples} />
@@ -121,6 +130,27 @@ export default function HomePage() {
               {questionCount.toLocaleString('en-US')} practice questions and {Object.keys(IMAGE_REGISTRY).length.toLocaleString('en-US')} photographs and documents, each with its source.
             </p>
           </div>
+          {/* Six eras as pictures. Each one jumps to its units below. */}
+          <ul className="mb-12 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-6">
+            {PERIODS.map((p) => {
+              const photo = getUnit(p.cover).photo;
+              return (
+                <li key={p.id} className="group">
+                  <a href={`#${p.id}`} className="block">
+                    <span className="block overflow-hidden">
+                      <Thumb
+                        imageId={photo.imageId}
+                        focus={photo.focus}
+                        className="aspect-[4/5] w-full transition-transform duration-300 group-hover:scale-[1.03] motion-reduce:transition-none"
+                      />
+                    </span>
+                    <span className="mt-3 block font-serif text-lg font-semibold leading-snug text-ink group-hover:underline">{p.title}</span>
+                    <span className="block text-base text-ink-muted">{p.years}</span>
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
           {PERIODS.map((p) => (
             <div key={p.id} id={p.id} className="grid scroll-mt-20 gap-x-12 border-t border-rule-strong py-8 lg:grid-cols-[13rem_minmax(0,1fr)]">
               <div className="mb-3 lg:mb-0">
@@ -136,8 +166,9 @@ export default function HomePage() {
                   return (
                     <li
                       key={u.id}
-                      className="group relative grid gap-x-8 gap-y-2 border-t border-rule py-5 first:border-t-0 first:pt-0 lg:grid-cols-[minmax(0,1fr)_12rem_auto] lg:items-center"
+                      className="group relative grid gap-x-8 gap-y-2 border-t border-rule py-5 first:border-t-0 first:pt-0 grid-cols-[6rem_minmax(0,1fr)] [&>*:not(img)]:col-start-2 lg:[&>*:not(img)]:col-start-auto lg:grid-cols-[7.5rem_minmax(0,1fr)_12rem_auto] lg:items-center"
                     >
+                      <Thumb imageId={u.photo.imageId} focus={u.photo.focus} size="sm" className="row-span-3 aspect-[4/3] w-full self-start lg:row-span-1 lg:self-center" />
                       <div>
                         <h4 className="font-serif text-2xl font-semibold leading-tight text-ink">
                           {/* The link stretches over the whole row. */}
