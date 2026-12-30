@@ -73,7 +73,7 @@ export default function PracticeQuiz({
 }) {
   const { focus } = useStudyFocus();
   const pool = useMemo(() => inFocus(items, focus), [items, focus]);
-  const [mode, setMode] = useState<Mode>('all');
+  const [mode, setMode] = useState<Mode>(showChapter ? 'quick' : 'all');
   const sourcePool = useMemo(() => pool.filter((i) => i.question.imageId || i.question.quoteId), [pool]);
   const quickPool = useMemo(() => spreadPick(pool, QUICK_SIZE), [pool]);
   const choices: { mode: Mode; label: string; size: number }[] = [
@@ -139,6 +139,7 @@ function QuizRun({
   const [phase, setPhase] = useState<Phase>('quiz');
   const questionRef = useRef<HTMLHeadingElement>(null);
   const summaryRef = useRef<HTMLHeadingElement>(null);
+  const feedbackRef = useRef<HTMLDivElement>(null);
   const moved = useRef(false);
 
   const item = round[index];
@@ -171,6 +172,8 @@ function QuizRun({
     if (selected === null || checked) return;
     setAnswers((prev) => ({ ...prev, [q.id]: { selected, correct: selected === q.correctIndex } }));
     recordAnswer(q.id, item.chapter.id, selected === q.correctIndex);
+    // On a phone the explanation lands below the screen, so bring it up once it is drawn.
+    requestAnimationFrame(() => feedbackRef.current?.scrollIntoView({ block: 'nearest' }));
   };
 
   const next = () => {
@@ -326,7 +329,7 @@ function QuizRun({
         </fieldset>
 
         {/* Feedback appears only after the answer is checked */}
-        <div aria-live="polite">
+        <div ref={feedbackRef} aria-live="polite">
           {checked && (
             <div className={`mt-6 border-l-[3px] pl-5 ${answer.correct ? 'border-success' : 'border-brand'}`}>
               <p className={`font-display font-semibold ${answer.correct ? 'text-success' : 'text-brand'}`}>
@@ -347,7 +350,12 @@ function QuizRun({
         </div>
 
         {/* Navigation */}
-        <div className="mt-8 flex flex-wrap items-center gap-3">
+        {/* On a phone, the buttons stay on screen while an answer waits to be checked. */}
+        <div
+          className={`mt-8 flex flex-wrap items-center gap-3 ${
+            selected !== null && !checked ? 'max-sm:sticky max-sm:bottom-0 max-sm:-mx-4 max-sm:border-t max-sm:border-rule max-sm:bg-paper max-sm:px-4 max-sm:py-3' : ''
+          }`}
+        >
           <button
             type="button"
             onClick={() => goTo(index - 1)}

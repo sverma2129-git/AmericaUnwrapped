@@ -76,7 +76,7 @@ export default function AboutPage() {
           why we can show it. Most are U.S. government works, which are in the public domain. We don’t use the famous
           news-agency photographs of the war, because those are still under copyright.
         </p>
-        <ul className="mt-8 grid gap-x-8 gap-y-6 sm:grid-cols-2">
+        <ul className="mt-8 grid grid-cols-1 gap-x-8 gap-y-6 sm:grid-cols-2">
           {images.map((image) => (
             <li key={image.id} className="flex gap-4">
               <Thumb imageId={image.id} size="sm" className="h-24 w-24 shrink-0 rounded-sm" />

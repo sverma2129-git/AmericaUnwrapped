@@ -66,18 +66,22 @@ export default function UnitPage({ unit }: { unit: UnitContent }) {
   return (
     <>
       {/* The opening: one photograph, full width */}
-      <section aria-labelledby="unit-title" className="relative isolate overflow-hidden">
+      {/* The text sets the height when it needs more room than the photograph, so nothing is cut off. */}
+      <section
+        aria-labelledby="unit-title"
+        className="relative isolate flex min-h-[max(34rem,80vh)] flex-col justify-end overflow-hidden"
+      >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={imageSrc(hero)}
           alt={hero.alt}
           fetchPriority="high"
-          className="hero-zoom h-[80vh] min-h-[34rem] w-full object-cover"
+          className="hero-zoom absolute inset-0 h-full w-full object-cover"
           style={{ objectPosition: unit.photo.focus }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
-        <div className="absolute inset-x-0 bottom-0">
-          <div className="hero-rise mx-auto max-w-6xl px-4 pb-8 sm:px-6 sm:pb-10 lg:px-8">
+        <div className="relative">
+          <div className="hero-rise mx-auto max-w-6xl px-4 pb-8 pt-10 sm:px-6 sm:pb-10 lg:px-8">
             <p className="mb-3 text-base font-semibold text-white">
               {unit.title}, {unit.from}–{unit.to}{' '}
               <Link href="/ap" className="font-normal underline decoration-white/60 underline-offset-4 hover:decoration-white">

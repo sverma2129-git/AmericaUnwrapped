@@ -89,25 +89,25 @@ export default function HomePage() {
       />
 
       {/* The exam question is the first thing on the page, set over a dark band like a sheet on a desk. */}
-      <section className="bg-hero text-hero-ink">
+      <section className="bg-band text-band-ink">
         <div className="mx-auto grid max-w-6xl gap-12 px-4 pt-14 sm:px-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] lg:gap-14 lg:px-8 lg:pt-20">
           <div className="pb-14 lg:pb-24">
-            <h1 className="font-serif text-[clamp(2.75rem,6.4vw,4.25rem)] font-semibold leading-[1.02] tracking-tight text-hero-ink">Study for AP U.S. History</h1>
-            <p className="mt-8 max-w-[34ch] text-xl leading-relaxed text-hero-ink/85">
+            <h1 className="font-serif text-[clamp(2.75rem,6.4vw,4.25rem)] font-semibold leading-[1.02] tracking-tight text-band-ink">Study for AP U.S. History</h1>
+            <p className="mt-8 max-w-[34ch] text-xl leading-relaxed text-band-ink/85">
               One practice quiz for every unit, with source questions like the exam&rsquo;s. Free, and no account.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-3">
-              <a href="#units" className="bg-marker px-6 py-3 text-base font-bold text-on-marker hover:bg-hero-ink hover:text-hero">
+              <a href="#units" className="bg-marker px-6 py-3 text-base font-bold text-on-marker hover:bg-band-ink hover:text-band">
                 Pick a unit
               </a>
-              <Link href="/ap" className="font-semibold text-hero-ink underline decoration-hero-ink/40 underline-offset-4 hover:decoration-hero-ink">
+              <Link href="/ap" className="font-semibold text-band-ink underline decoration-band-ink/40 underline-offset-4 hover:decoration-band-ink">
                 How the units match the AP units
               </Link>
             </div>
             {/* A wide photo fills the space beside the tall question card. Phones skip it. */}
             <figure className="mt-12 hidden lg:block">
               <Thumb imageId={bandPhoto.imageId} focus={bandPhoto.focus} className="aspect-[16/9] w-full" priority />
-              <figcaption className="mt-2.5 text-xs leading-relaxed text-hero-ink/70">
+              <figcaption className="mt-2.5 text-xs leading-relaxed text-band-ink/70">
                 {IMAGE_REGISTRY[bandPhoto.imageId].creator}, {IMAGE_REGISTRY[bandPhoto.imageId].date}. {IMAGE_REGISTRY[bandPhoto.imageId].source}.
               </figcaption>
             </figure>
