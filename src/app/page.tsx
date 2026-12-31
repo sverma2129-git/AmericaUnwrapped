@@ -107,7 +107,7 @@ export default function HomePage() {
             {/* A wide photo fills the space beside the tall question card. Phones skip it. */}
             <figure className="mt-12 hidden lg:block">
               <Thumb imageId={bandPhoto.imageId} focus={bandPhoto.focus} className="aspect-[16/9] w-full" priority />
-              <figcaption className="mt-2.5 text-xs leading-relaxed text-band-ink/70">
+              <figcaption className="mt-2.5 font-serif text-sm leading-relaxed text-band-ink/70">
                 {IMAGE_REGISTRY[bandPhoto.imageId].creator}, {IMAGE_REGISTRY[bandPhoto.imageId].date}. {IMAGE_REGISTRY[bandPhoto.imageId].source}.
               </figcaption>
             </figure>

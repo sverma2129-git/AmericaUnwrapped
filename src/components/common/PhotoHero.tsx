@@ -39,7 +39,7 @@ export default function PhotoHero({
           </div>
         </div>
       </div>
-      <p className={`mx-auto px-4 pt-2 text-xs leading-relaxed text-ink-soft sm:px-6 ${width}`}>
+      <p className={`mx-auto px-4 pt-2 font-serif text-sm leading-relaxed text-ink-soft sm:px-6 ${width}`}>
         {image.caption} {image.creator}, {image.date}. {RIGHTS_LABEL[image.rights]}.{' '}
         <a href={image.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-brand">
           Source record

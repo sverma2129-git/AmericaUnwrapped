@@ -21,7 +21,7 @@ function VerbatimQuote({ citationId }: { citationId: string }) {
       <blockquote className="font-serif text-xl leading-snug text-ink">
         &ldquo;{citation.exactQuotation}&rdquo;
       </blockquote>
-      <figcaption className="mt-4 text-sm text-ink-muted">
+      <figcaption className="mt-4 font-serif text-sm text-ink-muted">
         <strong className="text-ink font-semibold">{citation.authorOrInstitution}</strong>, {citation.title}, {citation.date}
         <CitationMarker id={citationId} />
       </figcaption>

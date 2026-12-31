@@ -118,7 +118,7 @@ export default function UnitPage({ unit }: { unit: UnitContent }) {
                 </Link>
               )}
             </div>
-            <p className="mt-5 max-w-[62ch] text-sm text-white">
+            <p className="mt-5 max-w-[62ch] font-serif text-sm text-white">
               {hero.caption} Photo: {hero.creator}, {hero.date}.{' '}
               <a href={hero.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
                 Source record
@@ -158,7 +158,7 @@ export default function UnitPage({ unit }: { unit: UnitContent }) {
             </span>
           </div>
         </Link>
-        <p className="mt-2 text-sm text-ink-muted">
+        <p className="mt-2 font-serif text-sm text-ink-muted">
           {deskPhoto.caption} Photo: {deskPhoto.creator}, {deskPhoto.date}.{' '}
           <a href={deskPhoto.sourceUrl} target="_blank" rel="noopener noreferrer" className={textLink}>
             Source record

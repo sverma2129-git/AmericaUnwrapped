@@ -101,6 +101,8 @@ export interface ChapterPlace {
   prev?: ChapterRef & { href: string };
   next?: NextChapterRef;
   studyHref: string;
+  /** The unit page, which lists every chapter. */
+  unitHref: string;
 }
 
 export function chapterPlace(unit: UnitContent, chapter: ChapterData): ChapterPlace {
@@ -118,6 +120,7 @@ export function chapterPlace(unit: UnitContent, chapter: ChapterData): ChapterPl
       question: STUDY_DATA[next.id]?.bigQuestion ?? next.subtitle,
     },
     studyHref: studyGuideHref(unit.id),
+    unitHref: unitHref(unit.id),
   };
 }
 

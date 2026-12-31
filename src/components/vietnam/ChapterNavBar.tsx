@@ -11,7 +11,7 @@ import { markChapterRead } from '@/lib/readingProgress';
  * have read. The full table of contents lives in the site header.
  */
 export default function ChapterNavBar({ chapter: currentChapter, place }: { chapter: ChapterRef; place: ChapterPlace }) {
-  const { prev, next, part } = place;
+  const { prev, next } = place;
   const barRef = useRef<HTMLDivElement>(null);
   const chapterId = currentChapter.id;
 
@@ -40,26 +40,30 @@ export default function ChapterNavBar({ chapter: currentChapter, place }: { chap
   return (
     <nav id="chapter-bar" aria-label="Chapter" className="sticky top-14 z-30 border-b border-rule bg-paper">
       <div className="mx-auto flex h-11 max-w-6xl items-center justify-between gap-4 px-4 text-sm sm:px-6 lg:px-8">
-        <p className="min-w-0 truncate text-ink-muted">
-          {part && <span className="hidden sm:inline">Part {part.number}, </span>}
-          Chapter {currentChapter.number}
-          <span className="hidden md:inline">
+        <p className="flex min-w-0 items-baseline gap-1.5 text-ink-muted">
+          <Link href={place.unitHref} className="min-w-0 truncate font-medium text-ink hover:text-brand">
+            {place.unitTitle}
+          </Link>
+          <span aria-hidden="true">/</span>
+          <span className="shrink-0 whitespace-nowrap">
+            Chapter {currentChapter.number} of {place.count}
+          </span>
+          <span className="hidden truncate md:inline">
             : <span className="font-medium text-ink">{currentChapter.title}</span>
           </span>
         </p>
         <div className="flex shrink-0 items-center gap-5 font-medium">
+          <Link href={place.studyHref} className="text-brand hover:text-brand-hover">
+            Study guide
+          </Link>
           {prev && (
-            <Link href={prev.href} className="text-ink-muted hover:text-brand" aria-label={`Previous: Chapter ${prev.number}, ${prev.title}`}>
+            <Link href={prev.href} className="hidden text-ink-muted hover:text-brand sm:inline" aria-label={`Previous: Chapter ${prev.number}, ${prev.title}`}>
               Previous
             </Link>
           )}
-          {next ? (
+          {next && (
             <Link href={next.href} className="text-ink hover:text-brand" aria-label={`Next: Chapter ${next.number}, ${next.title}`}>
-              Next chapter
-            </Link>
-          ) : (
-            <Link href={place.studyHref} className="text-brand hover:text-brand-hover">
-              Study guide
+              Next<span className="hidden sm:inline"> chapter</span>
             </Link>
           )}
         </div>

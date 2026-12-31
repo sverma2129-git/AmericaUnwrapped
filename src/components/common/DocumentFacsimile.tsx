@@ -53,7 +53,7 @@ export default function DocumentFacsimile({ doc, className = '' }: { doc: Featur
           </blockquote>
         </div>
       </div>
-      <figcaption className="mt-3 max-w-[60ch] text-sm leading-relaxed text-ink-muted">
+      <figcaption className="mt-3 max-w-[60ch] font-serif text-sm leading-relaxed text-ink-muted">
         {doc.note}{' '}
         <button
           type="button"

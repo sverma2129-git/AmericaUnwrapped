@@ -102,6 +102,11 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
               <li aria-current="page" className="text-ink">
                 Study guide
               </li>
+              <li className="ml-auto">
+                <Link href={chapterHref(unit.chapters[0])} className="font-semibold text-brand hover:text-brand-hover">
+                  Read the chapters
+                </Link>
+              </li>
             </ol>
           </nav>
           {unit.testReview && (

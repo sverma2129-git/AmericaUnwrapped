@@ -80,7 +80,7 @@ export default function NightScrolly({ steps }: { steps: NightStep[] }) {
                   <blockquote className="font-display text-sm sm:text-lg text-ink leading-snug">
                     &ldquo;{quote.exactQuotation}&rdquo;
                   </blockquote>
-                  <figcaption className="mt-2 text-xs text-ink-soft">
+                  <figcaption className="mt-2 font-serif text-sm text-ink-soft">
                     {quote.authorOrInstitution}, {quote.date}
                     <CitationMarker id={quote.id} />
                   </figcaption>
