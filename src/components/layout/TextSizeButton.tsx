@@ -110,6 +110,10 @@ export default function TextSizeButton() {
                   name="text-size"
                   checked={size === o.id}
                   onChange={() => choose(o.id)}
+                  // A tap or click closes the menu. Arrow keys also click a radio, with no detail, and leave it open.
+                  onClick={(e) => {
+                    if (e.detail > 0) setOpen(false);
+                  }}
                   className="h-4 w-4"
                 />
                 <span className={`font-display font-bold leading-none ${o.sample}`} aria-hidden="true">

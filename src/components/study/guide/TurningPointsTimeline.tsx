@@ -2,9 +2,11 @@ import React from 'react';
 import Link from 'next/link';
 import type { PresidencySummary, TurningPoint } from '@/types/studyGuide';
 import { splitPresidencyName } from '@/lib/study';
+import { Thumb } from '@/components/common/Figure';
+import { IMAGE_REGISTRY } from '@/data/site/images';
 
 /** A link to the chapter that teaches something, when there is one. */
-export type ChapterLink = { href: string; number: number; title: string } | undefined;
+export type ChapterLink = { href: string; number: number; title: string; imageId?: string } | undefined;
 
 /**
  * The eleven turning points on one vertical line, grouped under the
@@ -23,6 +25,11 @@ export default function TurningPointsTimeline({
     ...splitPresidencyName(p.name),
     events: turningPoints.filter((tp) => tp.presidencyId === p.id),
   })).filter((g) => g.events.length > 0);
+
+  // Several turning points can share a chapter. Its picture goes with the first only.
+  const illustrated = new Set(
+    groups.flatMap((g) => g.events).filter((tp, i, all) => all.findIndex((o) => o.chapter?.href === tp.chapter?.href) === i),
+  );
 
   return (
     <ol className="relative">
@@ -63,6 +70,14 @@ export default function TurningPointsTimeline({
                       {tp.highlight && <span className="text-sm font-medium text-brand">Often on the test</span>}
                     </div>
                     <p className="mt-1 max-w-[62ch] font-serif text-base leading-relaxed text-ink-muted">{tp.significance}</p>
+                    {chapter?.imageId && illustrated.has(tp) && (
+                      <figure className="mt-3 max-w-md">
+                        <Thumb imageId={chapter.imageId} className="aspect-[16/9] w-full rounded-sm" />
+                        <figcaption className="mt-1.5 font-serif text-sm leading-relaxed text-ink-soft">
+                          {IMAGE_REGISTRY[chapter.imageId]?.caption}
+                        </figcaption>
+                      </figure>
+                    )}
                     {chapter && (
                       <Link
                         href={chapter.href}

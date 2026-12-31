@@ -1,7 +1,7 @@
-import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import CopyLinkButton from '@/components/common/CopyLinkButton';
+import Disclosure from '@/components/common/Disclosure';
 import type { UnitContent } from '@/types/unit';
 import { UNITS, chapterCount, chapterHref, studyGuideHref, unitHref } from '@/data/units';
 import { collectQuizQuestions, storyMinutes } from '@/lib/study';
@@ -59,59 +59,60 @@ export default function TeachersPage() {
         </p>
       </header>
 
-      {UNITS.map((unit) => (
-        <React.Fragment key={unit.id}>
-      <section aria-labelledby={`post-title-${unit.id}`} className="mt-12 rounded-sm bg-parchment px-5 py-8 sm:px-8">
-        <h2 id={`post-title-${unit.id}`} className={heading}>
-          {many ? `Post ${unit.title} for your class` : 'Post it for your class'}
-        </h2>
-        <p className="mt-2 max-w-[60ch] text-base text-ink-muted">
-          Each button copies a note and link to paste into Google Classroom.
-        </p>
-        <ul className="mt-6 grid gap-6 sm:grid-cols-2">
-          {notes(unit).map((note) => (
-            <li key={note.path} className="flex flex-col rounded-sm border border-rule bg-surface p-5">
-              <h3 className="font-display text-lg font-bold text-navy">{note.title}</h3>
-              <p className="mt-2 flex-1 text-base text-ink">{note.message}</p>
-              <CopyLinkButton path={note.path} message={note.message} label={note.label} className="mt-4" />
-            </li>
-          ))}
-        </ul>
-      </section>
+      <div className="mt-12 divide-y divide-rule border-y border-rule">
+        {UNITS.map((unit) => (
+          <Disclosure key={unit.id} imageId={unit.photo.imageId} title={unit.title} detail={`${unit.from}–${unit.to}, ${chapterCount(unit.chapters.length)}`}>
+            <section aria-labelledby={`post-title-${unit.id}`} className="rounded-sm bg-parchment px-5 py-8 sm:px-8">
+              <h2 id={`post-title-${unit.id}`} className={heading}>
+                {many ? `Post ${unit.title} for your class` : 'Post it for your class'}
+              </h2>
+              <p className="mt-2 max-w-[60ch] text-base text-ink-muted">
+                Each button copies a note and link to paste into Google Classroom.
+              </p>
+              <ul className="mt-6 grid gap-6 sm:grid-cols-2">
+                {notes(unit).map((note) => (
+                  <li key={note.path} className="flex flex-col rounded-sm border border-rule bg-surface p-5">
+                    <h3 className="font-display text-lg font-bold text-navy">{note.title}</h3>
+                    <p className="mt-2 flex-1 text-base text-ink">{note.message}</p>
+                    <CopyLinkButton path={note.path} message={note.message} label={note.label} className="mt-4" />
+                  </li>
+                ))}
+              </ul>
+            </section>
 
-      <section aria-labelledby={`chapters-title-${unit.id}`} className="mt-16">
-        <h2 id={`chapters-title-${unit.id}`} className={heading}>
-          {many ? `${unit.title}, chapter by chapter` : 'Chapter by chapter'}
-        </h2>
-        <p className="mt-2 max-w-[62ch] text-base text-ink-muted">
-          Reading times cover the story only.
-        </p>
-        <ol className="mt-8 divide-y divide-rule border-y border-rule">
-          {unit.chapters.map((chapter) => {
-            const study = unit.study[chapter.id];
-            return (
-              <li key={chapter.id} className="grid gap-x-8 gap-y-3 py-6 sm:grid-cols-[minmax(0,1fr)_auto]">
-                <div>
-                  <h3 className="font-display text-lg font-bold text-navy">
-                    <Link href={chapterHref(chapter)} className="hover:text-brand">
-                      {chapter.number}. {chapter.title}
-                    </Link>
-                  </h3>
-                  <p className="mt-1 text-base text-ink">{study?.bigQuestion ?? chapter.subtitle}</p>
-                  <p className="mt-1 text-sm text-ink-muted">
-                    {chapter.timeframe}. About {storyMinutes(chapter)} minutes of reading,{' '}
-                    {study?.quiz.length ?? 0} practice questions.
-                  </p>
-                </div>
-                <CopyLinkButton path={chapterHref(chapter)} context={chapter.title} className="content-start self-start" />
-              </li>
-            );
-          })}
-        </ol>
-      </section>
-
-        </React.Fragment>
-      ))}
+            <section aria-labelledby={`chapters-title-${unit.id}`} className="mt-10">
+              <h2 id={`chapters-title-${unit.id}`} className={heading}>
+                {many ? `${unit.title}, chapter by chapter` : 'Chapter by chapter'}
+              </h2>
+              <p className="mt-2 max-w-[62ch] text-base text-ink-muted">
+                Reading times cover the story only.
+              </p>
+              <ol className="mt-8 divide-y divide-rule border-y border-rule">
+                {unit.chapters.map((chapter) => {
+                  const study = unit.study[chapter.id];
+                  return (
+                    <li key={chapter.id} className="grid gap-x-8 gap-y-3 py-6 sm:grid-cols-[minmax(0,1fr)_auto]">
+                      <div>
+                        <h3 className="font-display text-lg font-bold text-navy">
+                          <Link href={chapterHref(chapter)} className="hover:text-brand">
+                            {chapter.number}. {chapter.title}
+                          </Link>
+                        </h3>
+                        <p className="mt-1 text-base text-ink">{study?.bigQuestion ?? chapter.subtitle}</p>
+                        <p className="mt-1 text-sm text-ink-muted">
+                          {chapter.timeframe}. About {storyMinutes(chapter)} minutes of reading,{' '}
+                          {study?.quiz.length ?? 0} practice questions.
+                        </p>
+                      </div>
+                      <CopyLinkButton path={chapterHref(chapter)} context={chapter.title} className="content-start self-start" />
+                    </li>
+                  );
+                })}
+              </ol>
+            </section>
+          </Disclosure>
+        ))}
+      </div>
 
       <section aria-labelledby="know-title" className="mt-16">
         <h2 id="know-title" className={heading}>

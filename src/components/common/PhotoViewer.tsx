@@ -2,7 +2,7 @@
 
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { IMAGE_REGISTRY, RIGHTS_LABEL } from '@/data/site/images';
-import { imageSrc as src } from '@/lib/imagePaths';
+import { imageSrc as src, thumbSrc } from '@/lib/imagePaths';
 
 /** Every enlargeable photo on the page, in reading order. */
 function photoIdsOnPage(): string[] {
@@ -14,10 +14,22 @@ function photoIdsOnPage(): string[] {
  * A registered image that opens full screen when tapped. Inside the viewer you
  * can step through every photo on the page with the arrow buttons or keys.
  */
-export default function PhotoViewer({ imageId, className = '', priority = false }: { imageId: string; className?: string; priority?: boolean }) {
+export default function PhotoViewer({
+  imageId,
+  className = '',
+  priority = false,
+  preview = false,
+}: {
+  imageId: string;
+  className?: string;
+  priority?: boolean;
+  /** Show the 800px copy on the page. The full file still loads when the photo is opened. */
+  preview?: boolean;
+}) {
   const image = IMAGE_REGISTRY[imageId];
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [current, setCurrent] = useState(imageId);
+  const [opened, setOpened] = useState(false);
   const [position, setPosition] = useState<{ index: number; total: number }>({ index: 0, total: 1 });
 
   const show = useCallback((id: string) => {
@@ -57,6 +69,7 @@ export default function PhotoViewer({ imageId, className = '', priority = false 
         data-photo-id={imageId}
         onClick={() => {
           show(imageId);
+          setOpened(true);
           dialogRef.current?.showModal();
         }}
         className="group relative block w-full cursor-zoom-in text-left"
@@ -64,7 +77,7 @@ export default function PhotoViewer({ imageId, className = '', priority = false 
       >
         {/* eslint-disable-next-line @next/next/no-img-element -- static export: files are served as-is from /public */}
         <img
-          src={src(image)}
+          src={preview ? thumbSrc(image.file, 'md') : src(image)}
           width={image.width}
           height={image.height}
           alt={image.alt}
@@ -104,7 +117,7 @@ export default function PhotoViewer({ imageId, className = '', priority = false 
 
           <div className="flex min-h-0 flex-1 items-center justify-center py-4">
             {/* eslint-disable-next-line @next/next/no-img-element -- static export */}
-            <img src={src(shown)} alt={shown.alt} className="max-h-full max-w-full object-contain" />
+            {opened && <img src={src(shown)} alt={shown.alt} className="max-h-full max-w-full object-contain" />}
           </div>
 
           <div className="grid gap-4 border-t border-ink pt-4 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-start">

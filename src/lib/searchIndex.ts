@@ -74,7 +74,7 @@ function unitEntries(unit: UnitContent): SearchEntry[] {
     const base = chapterHref(chapter);
     entries.push({
       t: chapter.title,
-      k: `Chapter ${chapter.number}`,
+      k: `${unit.shortTitle}, Chapter ${chapter.number}`,
       u: base,
       s: plain(
         sentences([
@@ -91,7 +91,7 @@ function unitEntries(unit: UnitContent): SearchEntry[] {
       for (const beat of chapter.story.beats) {
         entries.push({
           t: beat.headline,
-          k: `Chapter ${chapter.number}, ${beat.kicker}`,
+          k: `${unit.shortTitle}, Chapter ${chapter.number}, ${beat.kicker}`,
           u: `${base}#beat-${beat.id}`,
           s: plain(sentences([beat.kicker, ...beat.body, ...visualText(beat.visual)])),
         });
@@ -101,7 +101,7 @@ function unitEntries(unit: UnitContent): SearchEntry[] {
         const section = chapter.whatHappened.sections?.[idx];
         entries.push({
           t: section?.heading ?? `${chapter.title}, part ${idx + 1}`,
-          k: section?.date ? `Chapter ${chapter.number}, ${section.date}` : `Chapter ${chapter.number}`,
+          k: [unit.shortTitle, `Chapter ${chapter.number}`, section?.date].filter(Boolean).join(', '),
           u: `${base}#story-${idx + 1}`,
           s: plain(sentences([section?.date ?? '', paragraph])),
         });
@@ -112,7 +112,7 @@ function unitEntries(unit: UnitContent): SearchEntry[] {
   for (const { term, chapter } of buildGlossaryEntries(unit.chapters, unit.study)) {
     entries.push({
       t: term.term,
-      k: `Term, Chapter ${chapter.number}`,
+      k: `Term, ${unit.shortTitle}, Chapter ${chapter.number}`,
       u: chapterHref(chapter),
       s: plain(sentences([term.definition, term.significance, term.examTip ?? ''])),
     });
@@ -122,7 +122,7 @@ function unitEntries(unit: UnitContent): SearchEntry[] {
     const chapter = chapterById.get(event.chapterRef);
     entries.push({
       t: event.title,
-      k: `Timeline, ${event.dateStr}`,
+      k: `Timeline, ${unit.shortTitle}, ${event.dateStr}`,
       u: chapter ? chapterHref(chapter) : studyGuideHref(unit.id),
       s: plain(sentences([event.dateStr, event.summary])),
     });

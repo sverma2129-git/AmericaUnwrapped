@@ -1,3 +1,4 @@
+import UnitGallery from './UnitGallery';
 import React from 'react';
 import Link from 'next/link';
 import type { Metadata } from 'next';
@@ -223,6 +224,8 @@ export default function UnitPage({ unit }: { unit: UnitContent }) {
           <ContentsGrid parts={unitParts(unit)} />
         </div>
       </section>
+
+      <UnitGallery unitId={unit.id} skip={[unit.photo.imageId, ...(simulation ? [simulation.imageId] : [])]} />
     </div>
     </>
   );

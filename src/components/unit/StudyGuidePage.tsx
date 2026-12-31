@@ -65,7 +65,7 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
   const chapterRefs = unit.chapters.map((c) => ({ unit: c.unit, id: c.id, number: c.number, title: c.title }));
   const chapterLink = (id: string) => {
     const c = getChapter(unit, id);
-    return c && { href: chapterHref(c), number: c.number, title: c.title };
+    return c && { href: chapterHref(c), number: c.number, title: c.title, imageId: c.leadImageId };
   };
   const reviewNotes = Object.fromEntries(
     unit.chapters.flatMap((c) => {

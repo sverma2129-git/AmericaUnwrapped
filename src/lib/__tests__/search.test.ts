@@ -9,7 +9,7 @@ const top = (q: string) => searchEntries(index, q, 5).map((h) => h.entry);
 describe('search index', () => {
   it('has a chapter entry for every chapter, linking to its page', () => {
     for (const chapter of VIETNAM_CHAPTERS) {
-      expect(index.some((e) => e.k === `Chapter ${chapter.number}` && e.u === `/vietnam/${chapter.id}`)).toBe(true);
+      expect(index.some((e) => e.k === `Vietnam War, Chapter ${chapter.number}` && e.u === `/vietnam/${chapter.id}`)).toBe(true);
     }
   });
 
