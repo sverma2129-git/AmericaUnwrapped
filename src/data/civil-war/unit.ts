@@ -18,6 +18,13 @@ export const CIVIL_WAR_UNIT: UnitContent = {
   card: 'civil-war',
   photo: UNIT_HERO,
   chapters: CIVIL_WAR_CHAPTERS,
+  simulation: {
+    href: '/civil-war/fort-sumter',
+    title: 'You’re the president. What now?',
+    detail: 'Lincoln’s decisions at Fort Sumter, March and April 1861.',
+    imageId: 'fort-sumter-1861',
+    label: 'Fort Sumter',
+  },
   parts: CIVIL_WAR_PARTS,
   study: CIVIL_WAR_STUDY_DATA,
   timeline: CIVIL_WAR_TIMELINE,

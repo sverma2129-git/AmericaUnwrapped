@@ -17,6 +17,13 @@ export const SIXTIES_UNIT: UnitContent = {
   card: 'sixties',
   photo: UNIT_HERO,
   chapters: SIXTIES_CHAPTERS,
+  simulation: {
+    href: '/sixties/missile-crisis',
+    title: 'You’re the president. What now?',
+    detail: 'Kennedy’s decisions in the Cuban Missile Crisis, October 1962.',
+    imageId: 'missile-site',
+    label: 'Thirteen days in October',
+  },
   parts: SIXTIES_PARTS,
   study: SIXTIES_STUDY_DATA,
   timeline: SIXTIES_TIMELINE,
