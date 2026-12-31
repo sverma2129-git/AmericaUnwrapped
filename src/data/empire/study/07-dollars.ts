@@ -61,10 +61,10 @@ export const EM_DOLLARS_STUDY_DATA: ChapterStudyData = {
         'Replace the navy with private merchants',
       ],
       correctIndex: 0,
-      rationale: 'Loans were to win influence.',
+      rationale: 'Taft said he would substitute dollars for bullets. American banks would lend to shaky governments, so Europe would have no reason to step in.',
       citationRef: 'EM13',
     },
-    { id: 'em7-s1', question: 'Where did marines back up American loans?', quoteId: 'EM13', options: ['Cuba', 'Nicaragua', 'Mexico', 'Hawaii'], correctIndex: 1, rationale: 'In Nicaragua, force followed refusal.', citationRef: 'EM13' },
+    { id: 'em7-s1', question: 'Where did marines back up American loans?', quoteId: 'EM13', options: ['Cuba', 'Nicaragua', 'Mexico', 'Hawaii'], correctIndex: 1, rationale: 'Nicaragua balked at the terms, and unrest followed. Taft sent marines, who stayed for years to protect the government that accepted the loans.', citationRef: 'EM13' },
     { id: 'em7-s2', question: 'Which president did the textbook say intervened most in the hemisphere?', quoteId: 'EM13', options: ['Wilson', 'Taft', 'Roosevelt', 'McKinley'], correctIndex: 0, rationale: 'Wilson spoke of principle but sent troops more often than Taft or Roosevelt.', citationRef: 'EM13' },
     {
       id: 'em7-q2',
@@ -76,7 +76,7 @@ export const EM_DOLLARS_STUDY_DATA: ChapterStudyData = {
         'Europe was paid to run the government',
       ],
       correctIndex: 1,
-      rationale: 'Force followed refusal.',
+      rationale: 'Taft had hoped money would take the place of troops. When Nicaragua resisted, he sent marines to protect the government that accepted American terms.',
       citationRef: 'em7-1',
     },
     {
@@ -89,7 +89,7 @@ export const EM_DOLLARS_STUDY_DATA: ChapterStudyData = {
         'He gave the canal back to Colombia',
       ],
       correctIndex: 2,
-      rationale: 'Interventions continued.',
+      rationale: 'Wilson said policy should rest on what was right and on self government. He then sent troops to Haiti, the Dominican Republic and Mexico.',
       citationRef: 'em7-2',
     },
     {
@@ -103,7 +103,7 @@ export const EM_DOLLARS_STUDY_DATA: ChapterStudyData = {
         'Wilson intervened more than his predecessors',
       ],
       correctIndex: 3,
-      rationale: 'Wilson used force often.',
+      rationale: 'Wilson criticized Roosevelt and Taft before he took office. The textbook authors say he went on to intervene in the hemisphere more than either of them.',
       citationRef: 'EM14',
     },
     {
@@ -111,7 +111,7 @@ export const EM_DOLLARS_STUDY_DATA: ChapterStudyData = {
       question: 'Why did Villa strike at the United States?',
       options: ['He wanted to join the Union', 'He had been hired by Spain', 'Wilson had turned against him', 'He opposed the Open Door notes'],
       correctIndex: 2,
-      rationale: 'Support shifted to Carranza.',
+      rationale: 'Wilson had begun to back Venustiano Carranza, one of Villa’s rivals. Villa felt betrayed and raided Columbus, New Mexico, in March 1916.',
       citationRef: 'em7-2',
     },
     {
@@ -119,7 +119,7 @@ export const EM_DOLLARS_STUDY_DATA: ChapterStudyData = {
       question: 'What did the three presidents share?',
       options: ['Using power to shape the region', 'A refusal to send any troops', 'A plan to leave the Americas', 'A wish to end the Monroe Doctrine'],
       correctIndex: 0,
-      rationale: 'Each acted in the region.',
+      rationale: 'Roosevelt spoke of police power, Taft of dollars and Wilson of morality. All of them assumed the United States had a right to shape events in the region.',
       citationRef: 'em7-2',
     },
     {
@@ -132,7 +132,7 @@ export const EM_DOLLARS_STUDY_DATA: ChapterStudyData = {
         'Force was still needed and rivals resisted',
       ],
       correctIndex: 3,
-      rationale: 'Marines and rivals showed limits.',
+      rationale: 'In Nicaragua the loans had to be backed by marines. In Manchuria, Russia and Japan pushed back, and the plan mostly failed.',
       citationRef: 'em7-1',
     },
   ],

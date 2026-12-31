@@ -97,7 +97,7 @@ export const EM_OUTWARD_STUDY_DATA: ChapterStudyData = {
       question: 'Who drove the overthrow of the Hawaiian queen?',
       options: ['Japanese fishing companies', 'American sugar interests', 'Russian fur traders in Alaska', 'British naval officers in Asia'],
       correctIndex: 1,
-      rationale: 'Sugar planters acted with American help.',
+      rationale: 'American planters had built the sugar industry in Hawaii and sold to the United States. In 1893 they removed Queen Liliuokalani with help from an American official and marines.',
       citationRef: 'em1-1',
     },
     {
@@ -110,7 +110,7 @@ export const EM_OUTWARD_STUDY_DATA: ChapterStudyData = {
         'An end to shipping and a ban on exports',
       ],
       correctIndex: 1,
-      rationale: 'Several motives worked together.',
+      rationale: 'Factories wanted buyers abroad, Mahan wanted a strong navy with bases, and missionaries wanted to spread their faith. Those aims supported each other.',
       citationRef: 'em1-1',
     },
     {
@@ -123,7 +123,7 @@ export const EM_OUTWARD_STUDY_DATA: ChapterStudyData = {
         'Critics saw little value in a distant land',
       ],
       correctIndex: 3,
-      rationale: 'Newspapers called it a folly.',
+      rationale: 'Alaska was far away and had few settlers, so newspapers called the purchase Seward’s folly. Later discoveries of gold changed many minds.',
       citationRef: 'em1-1',
     },
     {
@@ -136,7 +136,7 @@ export const EM_OUTWARD_STUDY_DATA: ChapterStudyData = {
         'it reports official census figures',
       ],
       correctIndex: 0,
-      rationale: 'It is campaign rhetoric.',
+      rationale: 'Beveridge was a politician trying to win people over. His speech is good evidence of the arguments used for expansion, but it isn’t a neutral record.',
       citationRef: 'em1-2',
     },
   ],

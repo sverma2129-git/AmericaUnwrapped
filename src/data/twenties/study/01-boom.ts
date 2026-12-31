@@ -60,7 +60,7 @@ export const TW_BOOM_STUDY_DATA: ChapterStudyData = {
         'Factories stopped using machines at all',
       ],
       correctIndex: 2,
-      rationale: 'It split the job.',
+      rationale: 'On an assembly line the car moved past the workers, and each one did a single simple step over and over. Machines didn’t disappear. The work was arranged around them.',
       citationRef: 'tw1-1',
     },
     {
@@ -68,7 +68,7 @@ export const TW_BOOM_STUDY_DATA: ChapterStudyData = {
       question: 'Why did more people buy the Model T?',
       options: ['Its price fell sharply', 'The government gave cars away', 'Roads were closed to horses', 'Banks refused all other loans'],
       correctIndex: 0,
-      rationale: 'Mass production cut cost.',
+      rationale: 'Faster production made each car cheaper to build. The Model T fell from 850 dollars in 1908 to 300 dollars in 1924, so many more families could afford one.',
       citationRef: 'tw1-1',
     },
     {
@@ -81,7 +81,7 @@ export const TW_BOOM_STUDY_DATA: ChapterStudyData = {
         'Roads, fuel businesses and suburbs',
       ],
       correctIndex: 3,
-      rationale: 'Cars changed where people lived.',
+      rationale: 'Drivers needed roads, gas stations and repair shops, so all of them spread. Cars also let people live beyond the streetcar lines, which helped new suburbs grow.',
       citationRef: 'tw1-1',
     },
     {
@@ -95,7 +95,7 @@ export const TW_BOOM_STUDY_DATA: ChapterStudyData = {
         'Cars had to be returned after one week',
       ],
       correctIndex: 1,
-      rationale: 'Debt carried risk.',
+      rationale: 'Buying on credit meant taking the car home and owing money every month. If the buyer lost a job, the payments stopped, and that risk mattered greatly after 1929.',
       citationRef: 'TW01',
     },
     { id: 'tw1-s1', question: 'What did buyers use to pay for most cars by 1927?', quoteId: 'TW01', options: ['Cash saved over years', 'Credit', 'Trade for farm goods', 'Gifts from the government'], correctIndex: 1, rationale: 'More than 60 percent of cars were sold on credit.', citationRef: 'TW01' },
@@ -105,7 +105,7 @@ export const TW_BOOM_STUDY_DATA: ChapterStudyData = {
       question: 'What was the main job of the new ads?',
       options: ['To warn people against buying', 'To make people want more goods', 'To report the news of the war', 'To teach farmers to grow wheat'],
       correctIndex: 1,
-      rationale: 'Ads created demand.',
+      rationale: 'Factories could make more than people had planned to buy. Ads tied products to youth, beauty and success so that people would want them.',
       citationRef: 'tw1-1',
     },
     {
@@ -119,7 +119,7 @@ export const TW_BOOM_STUDY_DATA: ChapterStudyData = {
         'Large groups did not share it',
       ],
       correctIndex: 3,
-      rationale: 'Gains were uneven.',
+      rationale: 'Farmers, many minorities and union workers were left out. Farm prices fell after the war, coal and textile towns struggled, and wealth gathered at the top.',
       citationRef: 'TW02',
     },
     {
@@ -132,7 +132,7 @@ export const TW_BOOM_STUDY_DATA: ChapterStudyData = {
         'Families gave up electricity',
       ],
       correctIndex: 0,
-      rationale: 'Making and buying grew together.',
+      rationale: 'Factories turned out cars and appliances in huge numbers, and credit let families take them home before they had the full price. Each kept the other going.',
       citationRef: 'tw1-2',
     },
   ],

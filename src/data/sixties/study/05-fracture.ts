@@ -60,7 +60,7 @@ export const SX_FRACTURE_STUDY_DATA: ChapterStudyData = {
         'Comfort mixed with unease',
       ],
       correctIndex: 3,
-      rationale: 'Mood.',
+      rationale: 'The students said they had been raised in at least modest comfort. Even so, racism, the arms race and their own lack of a voice in politics troubled them.',
       citationRef: 'SX02',
     },
     {
@@ -68,7 +68,7 @@ export const SX_FRACTURE_STUDY_DATA: ChapterStudyData = {
       question: 'What issue came to dominate campus protest?',
       options: ['The price of food', 'The building of highways', 'The war', 'The space program'],
       correctIndex: 2,
-      rationale: 'War.',
+      rationale: 'Early protests were about free speech on campus. As the war in Vietnam grew, the draft made it personal for young men, and antiwar marches took over.',
       citationRef: 'sx5-1',
     },
     {
@@ -76,7 +76,7 @@ export const SX_FRACTURE_STUDY_DATA: ChapterStudyData = {
       question: 'What did Black Power activists seek?',
       options: ['A return to separate schools', 'A tougher stand for change', 'An end to all voting', 'A truce with the Klan'],
       correctIndex: 1,
-      rationale: 'Militancy.',
+      rationale: 'Some young activists had lost patience with nonviolence and slow gains. Black Power could mean pride, political control of Black neighborhoods or armed self defense.',
       citationRef: 'sx5-2',
     },
     {
@@ -84,7 +84,7 @@ export const SX_FRACTURE_STUDY_DATA: ChapterStudyData = {
       question: 'What happened in many cities in this era?',
       options: ['Riots broke out', 'All violence stopped', 'Every slum was rebuilt', 'Police departments closed'],
       correctIndex: 0,
-      rationale: 'Riots.',
+      rationale: 'Between 1964 and 1968 there were 329 riots in 257 cities. Joblessness, poor housing and harsh policing had left many neighborhoods angry.',
       citationRef: 'sx5-2',
     },
     {
@@ -93,7 +93,7 @@ export const SX_FRACTURE_STUDY_DATA: ChapterStudyData = {
       quoteId: 'SX07',
       options: ['Racial division was deepening', 'Segregation had ended completely', 'Cities had no problems left', 'The war would soon end'],
       correctIndex: 0,
-      rationale: 'Warning.',
+      rationale: 'The Kerner Commission warned that the nation was becoming two societies, one Black and one white. It put much of the blame on white racism.',
       citationRef: 'SX07',
     },
     { id: 'sx5-s1', question: 'What marked the spring of 1968?', quoteId: 'SX07', options: ['A peace treaty', 'Two assassinations', 'A moon landing', 'A new tariff'], correctIndex: 1, rationale: 'The killings of Martin Luther King Jr. and Robert Kennedy shocked the country.', citationRef: 'SX07' },
@@ -103,7 +103,7 @@ export const SX_FRACTURE_STUDY_DATA: ChapterStudyData = {
       question: 'What marked the spring of 1968?',
       options: ['A lasting peace treaty', 'Two assassinations', 'A moon landing', 'A new tariff'],
       correctIndex: 1,
-      rationale: 'Shocks.',
+      rationale: 'Martin Luther King, Jr., was shot in April and Robert Kennedy in June. Many people had looked to both men for hope, and riots followed King’s death.',
       citationRef: 'sx5-3',
     },
     {
@@ -116,7 +116,7 @@ export const SX_FRACTURE_STUDY_DATA: ChapterStudyData = {
         'They made protest unnecessary',
       ],
       correctIndex: 2,
-      rationale: 'Mood.',
+      rationale: 'The Tet Offensive, the riots and two killings came within months of each other. Many Americans felt that the country was coming apart.',
       citationRef: 'sx5-3',
     },
   ],

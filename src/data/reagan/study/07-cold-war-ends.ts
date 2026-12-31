@@ -48,7 +48,7 @@ export const COLD_WAR_ENDS_STUDY_DATA: ChapterStudyData = {
         'It gave Berlin back to East Germany',
       ],
       correctIndex: 1,
-      rationale: 'The treaty eliminated intermediate-range missiles.',
+      rationale: 'The treaty got rid of missiles with a middle range, which could hit cities in Europe within minutes. Both countries still kept their longest-range nuclear missiles.',
       citationRef: 'RG38',
     },
     { id: 'r7-q3', question: 'Why did the Berlin Wall open in November 1989?', options: ['Reagan’s 1987 speech ordered East Germany to open it', 'NATO troops crossed into East Berlin and opened it', 'Gorbachev would not send troops to save those regimes', 'The Soviet Union had already broken apart that summer'], correctIndex: 2, rationale: 'Gorbachev had loosened Soviet control over Eastern Europe and made clear he would not send troops. The governments fell one after another, and East German guards opened the crossings.', citationRef: 'r7-3' },

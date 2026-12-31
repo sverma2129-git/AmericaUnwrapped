@@ -86,7 +86,7 @@ export const JA_DEMOCRACY_STUDY_DATA: ChapterStudyData = {
         'It widened for white men and narrowed for Black men',
       ],
       correctIndex: 3,
-      rationale: 'Race replaced property as the test.',
+      rationale: 'New York dropped its property rule for white men but made Black men own property worth 250 dollars. Other northern states barred Black voters altogether.',
       citationRef: 'ja1-3',
     },
     {
@@ -112,7 +112,7 @@ export const JA_DEMOCRACY_STUDY_DATA: ChapterStudyData = {
         'He had lost a famous battle at New Orleans',
       ],
       correctIndex: 1,
-      rationale: 'Opponents called his projects elitist.',
+      rationale: 'Adams wanted roads, canals and a national university. Critics said this helped a privileged few, and he did little to win over ordinary voters.',
       citationRef: 'ja1-1',
     },
     {
@@ -139,7 +139,7 @@ export const JA_DEMOCRACY_STUDY_DATA: ChapterStudyData = {
         'the national government set all voting rules',
       ],
       correctIndex: 0,
-      rationale: 'The protest shows change was uneven.',
+      rationale: 'Rhode Island still let only landowners vote, even as its towns filled with factory workers. Many other states had already dropped rules like that.',
       citationRef: 'ja1-4',
     },
   ],

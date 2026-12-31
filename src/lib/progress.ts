@@ -4,6 +4,8 @@
  * retry that goes right replaces an earlier miss.
  */
 
+import { ROUNDS_KEY } from './quizRounds';
+
 const KEY = 'au-practice-v1';
 const CHANGED = 'au-practice-changed';
 
@@ -69,6 +71,7 @@ export function recordAnswer(questionId: string, chapterId: string, ok: boolean)
 export function clearResults(): void {
   try {
     window.localStorage.removeItem(KEY);
+    window.localStorage.removeItem(ROUNDS_KEY);
     window.dispatchEvent(new Event(CHANGED));
   } catch {
     // Nothing to clear.

@@ -59,7 +59,7 @@ export const JA_BANK_STUDY_DATA: ChapterStudyData = {
         'He saw it as a privilege for the few',
       ],
       correctIndex: 3,
-      rationale: 'He distrusted it and its director.',
+      rationale: 'The bank was a private company that held the government’s money. Jackson thought it made rich stockholders richer, and he disliked its president, Nicholas Biddle.',
       citationRef: 'ja5-1',
     },
     {
@@ -89,7 +89,7 @@ export const JA_BANK_STUDY_DATA: ChapterStudyData = {
       rationale: 'Jackson spoke of the rich and the potent.',
       citationRef: 'JA10',
     },
-    { id: 'ja5-s1', question: 'What did Jackson do after vetoing the bank’s charter?', quoteId: 'JA10', options: ['He moved federal money to state banks', 'He gave the bank more deposits', 'He named Clay to run it', 'He ended all banking'], correctIndex: 0, rationale: 'Removing the deposits weakened the bank.', citationRef: 'JA10' },
+    { id: 'ja5-s1', question: 'What did Jackson do after vetoing the bank’s charter?', quoteId: 'JA10', options: ['He moved federal money to state banks', 'He gave the bank more deposits', 'He named Clay to run it', 'He ended all banking'], correctIndex: 0, rationale: 'The bank’s charter ran until 1836, but Jackson didn’t want to wait. In 1833 he began putting federal money into state banks, which critics called pet banks.', citationRef: 'JA10' },
     { id: 'ja5-s2', question: 'What was one result of the bank war?', quoteId: 'JA10', options: ['Credit became tighter and less stable', 'Credit became easy and steady', 'The bank gained a new charter', 'Paper money ended'], correctIndex: 0, rationale: 'Biddle cut loans and credit grew unstable.', citationRef: 'JA10' },
     {
       id: 'ja5-q4',
@@ -128,7 +128,7 @@ export const JA_BANK_STUDY_DATA: ChapterStudyData = {
         'Return land to Native nations',
       ],
       correctIndex: 1,
-      rationale: 'It demanded gold or silver.',
+      rationale: 'Specie means gold and silver coin. Jackson worried that buyers were using doubtful paper money, so in 1836 he made them pay for public land in coin.',
       citationRef: 'ja5-1',
     },
     {
@@ -141,7 +141,7 @@ export const JA_BANK_STUDY_DATA: ChapterStudyData = {
         'favored high tariffs on imports',
       ],
       correctIndex: 2,
-      rationale: 'It speaks to suspicion of privilege.',
+      rationale: 'Jackson warned against laws that made the rich richer. That would appeal to voters who thought bankers had too much power, and it would worry people who owned bank stock.',
       citationRef: 'ja5-2',
     },
   ],

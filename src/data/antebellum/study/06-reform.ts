@@ -59,7 +59,7 @@ export const AB_REFORM_STUDY_DATA: ChapterStudyData = {
         'People could choose it',
       ],
       correctIndex: 3,
-      rationale: 'They rejected predestination.',
+      rationale: 'Older Calvinist teaching said God had already chosen who would be saved. Revival preachers said each person was free to accept salvation or turn it down.',
       citationRef: 'ab6-1',
     },
     {
@@ -73,7 +73,7 @@ export const AB_REFORM_STUDY_DATA: ChapterStudyData = {
         'Their wickedness came from the government',
       ],
       correctIndex: 1,
-      rationale: 'He stressed human choice.',
+      rationale: 'Finney said that sinners make their own hearts wicked. If people had caused their own sin, they could also decide to turn away from it.',
       citationRef: 'AB11',
     },
     { id: 'ab6-s1', question: 'How did this view differ from the idea of predestination?', quoteId: 'AB11', options: ['It held that God chose only a few', 'It held that people could choose salvation', 'It held that only ministers were saved', 'It held that land decided salvation'], correctIndex: 1, rationale: 'Revivalists rejected predestination and stressed free choice.', citationRef: 'AB11' },
@@ -102,7 +102,7 @@ export const AB_REFORM_STUDY_DATA: ChapterStudyData = {
         'Improve care for people in custody',
       ],
       correctIndex: 3,
-      rationale: 'She sought law to help them.',
+      rationale: 'Dix had found people with mental illness chained in jails and poorhouses without heat. She asked Massachusetts lawmakers for better care, and several states built or enlarged hospitals.',
       citationRef: 'AB12',
     },
     {
@@ -115,7 +115,7 @@ export const AB_REFORM_STUDY_DATA: ChapterStudyData = {
         'It ended interest in moral questions entirely',
       ],
       correctIndex: 0,
-      rationale: 'Personal change led to social change.',
+      rationale: 'If one person could give up sin, many converts thought a whole society could too. They joined groups against drinking, slavery and other wrongs.',
       citationRef: 'ab6-1',
     },
     {
@@ -128,7 +128,7 @@ export const AB_REFORM_STUDY_DATA: ChapterStudyData = {
         'An end to all religious belief in America',
       ],
       correctIndex: 2,
-      rationale: 'They hoped to perfect relations.',
+      rationale: 'These groups set up small communities where people tried to share work and property more fairly. Most didn’t last long.',
       citationRef: 'ab6-2',
     },
     {
@@ -141,7 +141,7 @@ export const AB_REFORM_STUDY_DATA: ChapterStudyData = {
         'Trust your own inner judgment',
       ],
       correctIndex: 3,
-      rationale: 'They prized the self.',
+      rationale: 'Emerson and other transcendentalists told people to trust their own inner sense. They valued it above custom, the crowd or a minister’s orders.',
       citationRef: 'ab6-1',
     },
   ],

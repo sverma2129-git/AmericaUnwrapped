@@ -58,7 +58,7 @@ export const KW_COURTS_STUDY_DATA: ChapterStudyData = {
         'Bus and housing rules',
       ],
       correctIndex: 3,
-      rationale: 'Early wins.',
+      rationale: 'Morgan v. Virginia in 1946 dealt with buses that crossed state lines. Shelley v. Kraemer in 1948 stopped courts from enforcing agreements that kept Black buyers out of homes.',
       citationRef: 'kw6-1',
     },
     {
@@ -71,7 +71,7 @@ export const KW_COURTS_STUDY_DATA: ChapterStudyData = {
         'Only the courts could change sports',
       ],
       correctIndex: 1,
-      rationale: 'Symbol.',
+      rationale: 'Major league baseball had shut out Black players for decades. Robinson joined the Brooklyn Dodgers in 1947, and millions saw an integrated team, though segregation went on elsewhere.',
       citationRef: 'kw6-1',
     },
     {
@@ -85,7 +85,7 @@ export const KW_COURTS_STUDY_DATA: ChapterStudyData = {
         'The hiring of women as teachers',
       ],
       correctIndex: 1,
-      rationale: 'Brown.',
+      rationale: 'The Court ruled in Brown v. Board of Education that separate schools are unequal by nature. That overturned the rule from the 1896 Plessy case for public schools.',
       citationRef: 'KW11',
     },
     { id: 'kw6-s1', question: 'The ruling overturned a principle set by which earlier case?', quoteId: 'KW11', options: ['Morgan v. Virginia', 'Shelley v. Kraemer', 'Plessy v. Ferguson', 'Marbury v. Madison'], correctIndex: 2, rationale: 'Plessy, decided in 1896, had allowed separate facilities if they were called equal.', citationRef: 'KW11' },
@@ -100,7 +100,7 @@ export const KW_COURTS_STUDY_DATA: ChapterStudyData = {
         'Slow and resisted enforcement',
       ],
       correctIndex: 3,
-      rationale: 'Delay.',
+      rationale: 'A second decision told states to act with care and gave no firm deadline. Opponents used that to stall, and some places closed schools to avoid integrating.',
       citationRef: 'kw6-1',
     },
     {
@@ -113,7 +113,7 @@ export const KW_COURTS_STUDY_DATA: ChapterStudyData = {
         'To run the local elections that fall',
       ],
       correctIndex: 0,
-      rationale: 'Enforcement.',
+      rationale: 'Governor Faubus used the National Guard to keep nine Black students out of Central High School in Little Rock. Eisenhower sent army troops to escort them in.',
       citationRef: 'kw6-1',
     },
     {
@@ -127,7 +127,7 @@ export const KW_COURTS_STUDY_DATA: ChapterStudyData = {
         'Troops were sent to stop the integration',
       ],
       correctIndex: 2,
-      rationale: 'Turn.',
+      rationale: 'It was the first time since Reconstruction that federal troops had been sent to protect Black rights in the South. Arkansas had openly defied a federal court.',
       citationRef: 'KW12',
     },
     {
@@ -140,7 +140,7 @@ export const KW_COURTS_STUDY_DATA: ChapterStudyData = {
         'Using courts to attack segregation',
       ],
       correctIndex: 3,
-      rationale: 'Legal fight.',
+      rationale: 'The NAACP brought cases on buses, housing and schools, one after another. Each win weakened the legal basis for segregation a little more.',
       citationRef: 'kw6-1',
     },
   ],

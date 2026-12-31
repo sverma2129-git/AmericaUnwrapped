@@ -58,7 +58,7 @@ export const JE_NATION_STUDY_DATA: ChapterStudyData = {
         'A vote by the settlers to join the union',
       ],
       correctIndex: 0,
-      rationale: 'Jackson’s raid pressed Spain to settle.',
+      rationale: 'Jackson marched into Florida in 1818 and showed that Spain couldn’t control it. Spain gave it up in the Adams-Onís Treaty of 1819.',
       citationRef: 'je7-1',
     },
     {
@@ -86,7 +86,7 @@ export const JE_NATION_STUDY_DATA: ChapterStudyData = {
         'gradual emancipation in a new state',
       ],
       correctIndex: 3,
-      rationale: 'Freedom would come at age twenty-five.',
+      rationale: 'Under Tallmadge’s plan, children born in Missouri after it became a state would be free at age twenty-five. People already enslaved there would not have been freed.',
       citationRef: 'JE16',
     },
     { id: 'je7-s1', question: 'Which later arrangement settled the dispute over Missouri?', quoteId: 'JE16', options: ['Admitting Maine and Missouri together', 'Banning slavery in every state', 'Letting the president choose', 'Delaying all new states for years'], correctIndex: 0, rationale: 'The Missouri Compromise paired a slave state with a free state and drew a line across the West.', citationRef: 'JE16' },
@@ -100,7 +100,7 @@ export const JE_NATION_STUDY_DATA: ChapterStudyData = {
         'It refused to admit any new state for years',
       ],
       correctIndex: 2,
-      rationale: 'Maine and Missouri entered together.',
+      rationale: 'Missouri came in as a slave state and Maine as a free state, so the Senate stayed evenly split. A line across the Louisiana Purchase divided the rest of that land.',
       citationRef: 'je7-2',
     },
     {

@@ -71,7 +71,7 @@ export const JA_WHIGS_STUDY_DATA: ChapterStudyData = {
         'Giving all power to the state courts',
       ],
       correctIndex: 1,
-      rationale: 'They backed an active federal role.',
+      rationale: 'Whigs wanted the federal government to help the economy grow with roads, canals, a protective tariff and a national bank. Democrats generally wanted it to do less.',
       citationRef: 'ja6-2',
     },
     {
@@ -92,7 +92,7 @@ export const JA_WHIGS_STUDY_DATA: ChapterStudyData = {
       question: 'Why did the panic hurt Van Buren?',
       options: ['He had vetoed the Removal Act', 'He had joined the Whig Party', 'He had declared war on Britain', 'Voters blamed the party in power'],
       correctIndex: 3,
-      rationale: 'Hard times came on his watch.',
+      rationale: 'The Panic of 1837 struck just after he took office, and he said the government shouldn’t rescue businesses. Some causes were in Britain, but voters blamed him.',
       citationRef: 'ja6-2',
     },
     {
@@ -106,7 +106,7 @@ export const JA_WHIGS_STUDY_DATA: ChapterStudyData = {
         'They dropped Harrison from the national ticket',
       ],
       correctIndex: 0,
-      rationale: 'They reversed the insult.',
+      rationale: 'A Democrat sneered that Harrison would be happy in a log cabin. The Whigs made the cabin their badge and sold him as a plain man, though he came from a rich family.',
       citationRef: 'JA13',
     },
     { id: 'ja6-s1', question: 'Which event hurt Van Buren’s chances in 1840?', quoteId: 'JA13', options: ['The Panic of 1837', 'The Trail of Tears', 'The Missouri Compromise', 'The Hartford Convention'], correctIndex: 0, rationale: 'Voters blamed the party in power for the hard times.', citationRef: 'JA13' },
@@ -121,7 +121,7 @@ export const JA_WHIGS_STUDY_DATA: ChapterStudyData = {
         'Voting had fallen to a few rich men',
       ],
       correctIndex: 2,
-      rationale: 'Rallies and symbols filled the campaign.',
+      rationale: 'Whigs held huge rallies with songs, slogans and log cabins, and turnout was far higher than before. The show told voters little about what Harrison would do.',
       citationRef: 'ja6-3',
     },
     {

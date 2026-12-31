@@ -59,7 +59,7 @@ export const ND_HOOVER_STUDY_DATA: ChapterStudyData = {
         'An end to all taxes and all spending for good',
       ],
       correctIndex: 2,
-      rationale: 'Voluntarism.',
+      rationale: 'Hoover believed direct federal aid would weaken people’s self reliance. He asked business leaders to keep wages up and counted on charities and local governments for relief.',
       citationRef: 'nd4-1',
     },
     {
@@ -72,7 +72,7 @@ export const ND_HOOVER_STUDY_DATA: ChapterStudyData = {
         'Banks and other institutions',
       ],
       correctIndex: 3,
-      rationale: 'Aid went to institutions.',
+      rationale: 'The Reconstruction Finance Corporation lent money to banks and firms. Hoover hoped the help would flow down as jobs, and critics asked why hungry families got nothing.',
       citationRef: 'nd4-1',
     },
     {
@@ -85,7 +85,7 @@ export const ND_HOOVER_STUDY_DATA: ChapterStudyData = {
         'Free land in the western states for each man',
       ],
       correctIndex: 2,
-      rationale: 'The bonus was due in 1945.',
+      rationale: 'Congress had promised veterans of the First World War a bonus to be paid years later. Many were out of work in 1932 and wanted the money right away.',
       citationRef: 'nd4-1',
     },
     {
@@ -98,7 +98,7 @@ export const ND_HOOVER_STUDY_DATA: ChapterStudyData = {
         'It showed he had backed the marchers fully',
       ],
       correctIndex: 0,
-      rationale: 'Public image.',
+      rationale: 'Troops drove former soldiers out and burned their camp, and newsreels showed it. Hoover hadn’t ordered everything the army did, but he took the blame.',
       citationRef: 'nd4-1',
     },
     {
@@ -112,11 +112,11 @@ export const ND_HOOVER_STUDY_DATA: ChapterStudyData = {
         'A change in the role of government',
       ],
       correctIndex: 3,
-      rationale: 'Philosophy of government.',
+      rationale: 'Hoover said that Roosevelt’s plans would build a huge federal power. To him the election was a choice between two ideas of what government should do.',
       citationRef: 'ND05',
     },
     { id: 'nd4-s1', question: 'What did Hoover rely on first?', quoteId: 'ND05', options: ['Voluntary help from business and charity', 'Federal pay for each family', 'A take over of banks', 'An end to all taxes'], correctIndex: 0, rationale: 'He relied on pledges and loans rather than direct relief.', citationRef: 'ND05' },
-    { id: 'nd4-s2', question: 'What did the 1932 election show?', quoteId: 'ND05', options: ['Voters wanted a change', 'Voters were content', 'The country was evenly split', 'Roosevelt won only the West'], correctIndex: 0, rationale: 'Roosevelt won easily.', citationRef: 'ND05' },
+    { id: 'nd4-s2', question: 'What did the 1932 election show?', quoteId: 'ND05', options: ['Voters wanted a change', 'Voters were content', 'The country was evenly split', 'Roosevelt won only the West'], correctIndex: 0, rationale: 'Roosevelt won about twenty three million votes to Hoover’s fifteen million and carried all but six states. That is far from an even split or a win only in the West.', citationRef: 'ND05' },
     {
       id: 'nd4-q6',
       question: 'What did the 1932 result show?',
@@ -127,7 +127,7 @@ export const ND_HOOVER_STUDY_DATA: ChapterStudyData = {
         'Roosevelt won only the states in the west',
       ],
       correctIndex: 1,
-      rationale: 'A landslide.',
+      rationale: 'Roosevelt carried all but six states, and Democrats gained large majorities in Congress. Voters rejected Hoover, though Roosevelt’s own plans were still vague.',
       citationRef: 'nd4-2',
     },
     {
@@ -140,7 +140,7 @@ export const ND_HOOVER_STUDY_DATA: ChapterStudyData = {
         'It made no effort at all to help anyone',
       ],
       correctIndex: 1,
-      rationale: 'Indirect aid.',
+      rationale: 'Hoover did act, and he lent large sums to banks and firms. What he resisted was giving federal aid straight to people without jobs or food.',
       citationRef: 'nd4-1',
     },
   ],

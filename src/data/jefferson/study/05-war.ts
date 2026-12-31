@@ -87,7 +87,7 @@ export const JE_WAR_STUDY_DATA: ChapterStudyData = {
         'Jackson was removed from command',
       ],
       correctIndex: 1,
-      rationale: 'The treaty took millions of acres.',
+      rationale: 'After Horseshoe Bend, the treaty took fourteen million acres from the Creeks. Some of that land belonged to Creeks who had fought on Jackson’s side.',
       citationRef: 'je5-1',
     },
     {
@@ -127,7 +127,7 @@ export const JE_WAR_STUDY_DATA: ChapterStudyData = {
         'It ended impressment in clear words',
       ],
       correctIndex: 1,
-      rationale: 'The peace left boundaries unchanged.',
+      rationale: 'Neither side gained land, and the borders went back to where they had been. The treaty didn’t mention impressment at all.',
       citationRef: 'je5-2',
     },
     {

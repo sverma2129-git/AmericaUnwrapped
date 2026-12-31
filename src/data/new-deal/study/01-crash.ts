@@ -59,7 +59,7 @@ export const ND_CRASH_STUDY_DATA: ChapterStudyData = {
         'Only the government was allowed to own stock',
       ],
       correctIndex: 2,
-      rationale: 'Borrowed money magnified losses.',
+      rationale: 'A buyer on margin paid a small part of the price and borrowed the rest. When prices fell, the loan still had to be repaid, even if the shares were worth less than the debt.',
       citationRef: 'nd1-1',
     },
     {
@@ -72,7 +72,7 @@ export const ND_CRASH_STUDY_DATA: ChapterStudyData = {
         'The first day that shares could ever be bought',
       ],
       correctIndex: 0,
-      rationale: 'Mass selling.',
+      rationale: 'On October 29, 1929, investors sold over sixteen million shares. More than 14 billion dollars in value vanished that day.',
       citationRef: 'nd1-1',
     },
     {
@@ -86,11 +86,11 @@ export const ND_CRASH_STUDY_DATA: ChapterStudyData = {
         'It was not the sole cause',
       ],
       correctIndex: 3,
-      rationale: 'Causes were many.',
+      rationale: 'Only about one home in ten held any stock. The authors see the crash as a trigger that exposed deeper problems, such as uneven income, debt and weak banks.',
       citationRef: 'ND01',
     },
     { id: 'nd1-s1', question: 'Which risky practice left buyers in debt when prices fell?', quoteId: 'ND01', options: ['Buying on margin', 'Paying in cash', 'Holding bonds', 'Selling short'], correctIndex: 0, rationale: 'Borrowed money magnified losses when stock prices fell.', citationRef: 'ND01' },
-    { id: 'nd1-s2', question: 'Which effect of the tariff added to the slump?', quoteId: 'ND01', options: ['World trade shrank', 'Exports doubled', 'Farm prices rose', 'Taxes ended'], correctIndex: 0, rationale: 'Other nations retaliated, and trade shrank.', citationRef: 'ND01' },
+    { id: 'nd1-s2', question: 'Which effect of the tariff added to the slump?', quoteId: 'ND01', options: ['World trade shrank', 'Exports doubled', 'Farm prices rose', 'Taxes ended'], correctIndex: 0, rationale: 'The Smoot-Hawley Tariff taxed thousands of imported goods. Other countries raised their own tariffs in reply, so American farmers and factories sold less abroad.', citationRef: 'ND01' },
     {
       id: 'nd1-q4',
       question: 'What made the economy fragile?',
@@ -101,7 +101,7 @@ export const ND_CRASH_STUDY_DATA: ChapterStudyData = {
         'An end to all new inventions after the war',
       ],
       correctIndex: 1,
-      rationale: 'Weaknesses were deep.',
+      rationale: 'Many families bought on credit, and many investors borrowed to buy stock. When prices and wages fell, those debts couldn’t be paid, and the trouble spread.',
       citationRef: 'nd1-1',
     },
     {
@@ -114,7 +114,7 @@ export const ND_CRASH_STUDY_DATA: ChapterStudyData = {
         'The government took over all banks at once',
       ],
       correctIndex: 1,
-      rationale: 'Lost deposits cut spending.',
+      rationale: 'Deposits weren’t insured, so a failed bank could take a family’s savings with it. The banks that survived were afraid to lend, which hurt businesses too.',
       citationRef: 'nd1-3',
     },
     {
@@ -127,7 +127,7 @@ export const ND_CRASH_STUDY_DATA: ChapterStudyData = {
         'World trade shrank',
       ],
       correctIndex: 3,
-      rationale: 'Retaliation cut trade.',
+      rationale: 'The Smoot-Hawley Tariff was meant to make people buy American goods. Other nations raised their own tariffs in reply, and trade fell on all sides.',
       citationRef: 'nd1-2',
     },
     {
@@ -140,7 +140,7 @@ export const ND_CRASH_STUDY_DATA: ChapterStudyData = {
         'Too little borrowing left factories without money',
       ],
       correctIndex: 0,
-      rationale: 'A web of causes.',
+      rationale: 'Farm trouble, uneven income, debt, shaky banks and a trade war all played a part. The crash of 1929 set them off, but it can’t explain the long slump alone.',
       citationRef: 'nd1-1',
     },
   ],

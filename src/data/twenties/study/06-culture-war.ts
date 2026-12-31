@@ -61,7 +61,7 @@ export const TW_CULTURE_WAR_STUDY_DATA: ChapterStudyData = {
         'Making, selling and moving liquor',
       ],
       correctIndex: 3,
-      rationale: 'Sale and manufacture.',
+      rationale: 'The Eighteenth Amendment banned making, selling and moving liquor. It didn’t ban drinking itself.',
       citationRef: 'tw6-1',
     },
     {
@@ -75,7 +75,7 @@ export const TW_CULTURE_WAR_STUDY_DATA: ChapterStudyData = {
         'Every state repealed the law the next year',
       ],
       correctIndex: 1,
-      rationale: 'Illegal trade flourished.',
+      rationale: 'Many people kept drinking in hidden bars called speakeasies. Gangs such as Al Capone’s made fortunes supplying them, and bribery spread among police and officials.',
       citationRef: 'TW13',
     },
     {
@@ -88,7 +88,7 @@ export const TW_CULTURE_WAR_STUDY_DATA: ChapterStudyData = {
         'The end of all religious services',
       ],
       correctIndex: 1,
-      rationale: 'Old time religion.',
+      rationale: 'Fundamentalists held that the Bible was literally true and rejected ideas that seemed to challenge it. Modernists were the Protestants who tried to fit faith with new science.',
       citationRef: 'tw6-2',
     },
     {
@@ -101,7 +101,7 @@ export const TW_CULTURE_WAR_STUDY_DATA: ChapterStudyData = {
         'Teaching human descent from animals',
       ],
       correctIndex: 3,
-      rationale: 'The Butler Act.',
+      rationale: 'Tennessee’s Butler Act of 1925 barred public school teachers from teaching that people came from lower animals. It didn’t ban all science.',
       citationRef: 'tw6-2',
     },
     {
@@ -110,7 +110,7 @@ export const TW_CULTURE_WAR_STUDY_DATA: ChapterStudyData = {
       quoteId: 'TW12',
       options: ['As a test of freedom of thought', 'As a simple dispute about pay', 'As a question of local taxes', 'As a fight over school buildings'],
       correctIndex: 0,
-      rationale: 'Civilization on trial.',
+      rationale: 'Darrow said that civilization was on trial, not just Scopes. He wanted people to see a fight over whether a state could limit what a teacher taught.',
       citationRef: 'TW12',
     },
     { id: 'tw6-s1', question: 'What did the Butler Act forbid?', quoteId: 'TW12', options: ['Teaching any science', 'Teaching that humans descended from animals', 'Reading the Bible', 'Hiring out-of-state teachers'], correctIndex: 1, rationale: 'The Tennessee law banned teaching human descent from animals.', citationRef: 'TW12' },
@@ -120,7 +120,7 @@ export const TW_CULTURE_WAR_STUDY_DATA: ChapterStudyData = {
       question: 'What was the legal outcome?',
       options: ['Scopes was found not guilty', 'The case was thrown out at once', 'Scopes was convicted and fined', 'Bryan was sent to prison'],
       correctIndex: 2,
-      rationale: 'He had broken the law.',
+      rationale: 'Scopes had agreed to be charged so that the law could be tested. The jury found him guilty, and he was fined 100 dollars.',
       citationRef: 'tw6-2',
     },
     {
@@ -133,7 +133,7 @@ export const TW_CULTURE_WAR_STUDY_DATA: ChapterStudyData = {
         'A clash between rural tradition and city change',
       ],
       correctIndex: 3,
-      rationale: 'Culture war.',
+      rationale: 'Support for Prohibition and for the Tennessee law was strongest in small towns and among many Protestants. Many people in big cities opposed both.',
       citationRef: 'tw6-2',
     },
   ],

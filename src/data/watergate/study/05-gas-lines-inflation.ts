@@ -118,7 +118,7 @@ export const GAS_LINES_STUDY_DATA: ChapterStudyData = {
         'A national steel strike',
       ],
       correctIndex: 0,
-      rationale: 'Oil prices first doubled, then quadrupled.',
+      rationale: 'Arab members of OPEC cut off oil to the United States in October 1973, and prices soared. Nixon’s Project Independence aimed to end the need for foreign oil.',
       citationRef: 'WG20',
     },
   ],

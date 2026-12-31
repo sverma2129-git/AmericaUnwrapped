@@ -60,7 +60,7 @@ export const ND_HARD_TIMES_STUDY_DATA: ChapterStudyData = {
         'The government built a house for each of them',
       ],
       correctIndex: 1,
-      rationale: 'Eviction followed.',
+      rationale: 'People spent their savings and sold what they had, and then couldn’t pay for their homes. Some moved in with relatives. Others built shacks in camps called Hoovervilles.',
       citationRef: 'nd2-1',
     },
     {
@@ -74,11 +74,11 @@ export const ND_HARD_TIMES_STUDY_DATA: ChapterStudyData = {
         'Babies were paid for by the county courthouse',
       ],
       correctIndex: 0,
-      rationale: 'One income was too thin.',
+      rationale: 'The writer said her salary could keep the family going, but a baby was coming. Some employers fired pregnant women, so even that one paycheck wasn’t safe.',
       citationRef: 'ND02',
     },
     { id: 'nd2-s1', question: 'What caused the Dust Bowl?', quoteId: 'ND02', options: ['Drought and overused land', 'A great flood', 'Eight years of snow', 'Too many trees'], correctIndex: 0, rationale: 'Drought and farming methods dried out the soil.', citationRef: 'ND02' },
-    { id: 'nd2-s2', question: 'Which group was pushed out in the early 1930s?', quoteId: 'ND02', options: ['Union members', 'Many Mexican immigrants', 'Stockholders', 'Eastern farmers'], correctIndex: 1, rationale: 'Deportation drives targeted many Mexican immigrants.', citationRef: 'ND02' },
+    { id: 'nd2-s2', question: 'Which group was pushed out in the early 1930s?', quoteId: 'ND02', options: ['Union members', 'Many Mexican immigrants', 'Stockholders', 'Eastern farmers'], correctIndex: 1, rationale: 'With jobs scarce, officials pushed many Mexicans and Mexican Americans to leave. Between 1930 and 1932, 54,000 people were deported and 44,000 more left under pressure.', citationRef: 'ND02' },
     {
       id: 'nd2-q3',
       question: 'What caused the Dust Bowl?',
@@ -89,7 +89,7 @@ export const ND_HARD_TIMES_STUDY_DATA: ChapterStudyData = {
         'Too many trees planted across the dry plains',
       ],
       correctIndex: 0,
-      rationale: 'Nature and farming.',
+      rationale: 'Farmers had plowed up the grass that held the soil in place. When years of drought began in 1931, the loose earth dried out and blew away.',
       citationRef: 'nd2-1',
     },
     {
@@ -102,7 +102,7 @@ export const ND_HARD_TIMES_STUDY_DATA: ChapterStudyData = {
         'Free homes waited for every person who came',
       ],
       correctIndex: 1,
-      rationale: 'Seeking jobs.',
+      rationale: 'Crops had failed again and again on the Plains. Many families headed for California hoping for farm work, though they found low pay and crowded camps.',
       citationRef: 'nd2-2',
     },
     {
@@ -115,7 +115,7 @@ export const ND_HARD_TIMES_STUDY_DATA: ChapterStudyData = {
         'No one in the North ever heard about the case',
       ],
       correctIndex: 2,
-      rationale: 'Injustice.',
+      rationale: 'Nine Black youths were falsely accused of rape, and all white juries quickly convicted them. The Supreme Court later ruled that they had been denied fair trials.',
       citationRef: 'nd2-1',
     },
     {
@@ -128,7 +128,7 @@ export const ND_HARD_TIMES_STUDY_DATA: ChapterStudyData = {
         'Many Mexican immigrants',
       ],
       correctIndex: 3,
-      rationale: 'Deportation drives.',
+      rationale: 'Some Americans blamed immigrants for the lack of jobs. Raids and threats drove out many Mexicans and Mexican Americans, and families were broken up.',
       citationRef: 'nd2-2',
     },
     {
@@ -141,7 +141,7 @@ export const ND_HARD_TIMES_STUDY_DATA: ChapterStudyData = {
         'The Depression helped most farmers to prosper',
       ],
       correctIndex: 2,
-      rationale: 'Unequal burden.',
+      rationale: 'About half of Black workers had no job by 1932, and Mexican immigrants were pushed out of the country. Everyone felt the slump, but some groups carried much more of it.',
       citationRef: 'nd2-1',
     },
   ],

@@ -75,7 +75,7 @@ export const EM_BIG_STICK_STUDY_DATA: ChapterStudyData = {
         'It removed all American troops at once',
       ],
       correctIndex: 1,
-      rationale: 'Influence continued.',
+      rationale: 'The Teller Amendment had promised not to rule Cuba. The Platt Amendment then let the United States step in, limited Cuba’s treaties and led to a naval base there.',
       citationRef: 'em6-1',
     },
     {
@@ -88,7 +88,7 @@ export const EM_BIG_STICK_STUDY_DATA: ChapterStudyData = {
         'By winning a war against Britain',
       ],
       correctIndex: 1,
-      rationale: 'Warships blocked Colombia.',
+      rationale: 'Colombia’s senate turned down a canal treaty. When Panama revolted in 1903, American warships kept Colombian troops from landing, and the new nation signed.',
       citationRef: 'em6-2',
     },
     {
@@ -101,7 +101,7 @@ export const EM_BIG_STICK_STUDY_DATA: ChapterStudyData = {
         'It let work proceed with fewer deaths',
       ],
       correctIndex: 3,
-      rationale: 'Mosquito control saved lives.',
+      rationale: 'Yellow fever and malaria had killed thousands during the earlier French attempt. Draining standing water and screening buildings cut the deaths, so the digging could go on.',
       citationRef: 'em6-2',
     },
     {
@@ -114,7 +114,7 @@ export const EM_BIG_STICK_STUDY_DATA: ChapterStudyData = {
         'A Canadian claim on the isthmus',
       ],
       correctIndex: 0,
-      rationale: 'Gunboats raised worry.',
+      rationale: 'European powers had blockaded Venezuela to make it pay its debts. Roosevelt worried that a European navy might come to collect and then stay near the canal.',
       citationRef: 'em6-3',
     },
     {
@@ -128,7 +128,7 @@ export const EM_BIG_STICK_STUDY_DATA: ChapterStudyData = {
         'A ban on all foreign trade there',
       ],
       correctIndex: 2,
-      rationale: 'It asserted police power.',
+      rationale: 'The Monroe Doctrine had told Europe to keep out. Roosevelt’s addition claimed that the United States could step into its neighbors’ affairs itself.',
       citationRef: 'EM12',
     },
     {
@@ -141,7 +141,7 @@ export const EM_BIG_STICK_STUDY_DATA: ChapterStudyData = {
         'It trampled on their sovereignty',
       ],
       correctIndex: 3,
-      rationale: 'Rule over their affairs was imposed.',
+      rationale: 'The United States decided on its own when a neighbor was behaving badly. In the Dominican Republic, American officials even took over collecting import taxes.',
       citationRef: 'em6-3',
     },
   ],

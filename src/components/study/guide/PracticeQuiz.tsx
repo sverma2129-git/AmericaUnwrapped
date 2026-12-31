@@ -1,7 +1,8 @@
 'use client';
 
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { chapterHref } from '@/lib/unitPaths';
 import Figure from '@/components/common/Figure';
 import QuoteCard from '@/components/common/QuoteCard';
@@ -9,7 +10,8 @@ import Icon from '@/components/common/Icon';
 import { useCitation } from '@/components/common/CitationContext';
 import type { QuizItem } from '@/lib/study';
 import type { KeyTerm } from '@/types/study';
-import { recordAnswer } from '@/lib/progress';
+import { parseResults, readStoredResults, recordAnswer } from '@/lib/progress';
+import { loadMode, loadRound, pickReview, saveMode, saveRound } from '@/lib/quizRounds';
 import { FocusNote, inFocus, useStudyFocus } from './StudyFocus';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E'];
@@ -31,11 +33,10 @@ type Mode = 'quick' | 'all' | 'source';
 /** How many questions the quick review asks. */
 const QUICK_SIZE = 10;
 
-/** An even spread of n items across the list, so a short review covers every part of the unit. */
-function spreadPick<T>(list: T[], n: number): T[] {
-  if (list.length <= n) return list;
-  return Array.from({ length: n }, (_, k) => list[Math.floor(((k + 0.5) * list.length) / n)]);
-}
+const newReview = (pool: QuizItem[]) => pickReview(pool, parseResults(readStoredResults()), QUICK_SIZE);
+
+const never = () => () => {};
+const isMode = (value: string | null): value is Mode => value === 'quick' || value === 'all' || value === 'source';
 
 /** The stimulus a question is built on, so neighbours on the same source form one set, as on the AP exam. */
 function stimulusKey(item: QuizItem | undefined): string | null {
@@ -59,7 +60,8 @@ function sourceSet(round: QuizItem[], index: number): { position: number; size: 
  * The unit practice test. A question is answered, then checked; the answer and
  * explanation appear only after checking. Students can skip, go back, finish
  * early, and then retry just the questions they missed. Each result is kept
- * on the student's own device so the home page can point to weak chapters.
+ * on the student's own device so the home page can point to weak chapters, and
+ * so is their place in the quiz.
  */
 export default function PracticeQuiz({
   items,
@@ -73,16 +75,22 @@ export default function PracticeQuiz({
 }) {
   const { focus } = useStudyFocus();
   const pool = useMemo(() => inFocus(items, focus), [items, focus]);
-  const [mode, setMode] = useState<Mode>(showChapter ? 'quick' : 'all');
+  const page = usePathname();
+  // Saved work is only known in the browser, so the first paint is the same for everyone.
+  const inBrowser = useSyncExternalStore(never, () => true, () => false);
+  const savedMode = useSyncExternalStore(never, () => loadMode(page), () => null);
+  const [chosen, setChosen] = useState<Mode | null>(null);
+  const mode: Mode = !showChapter ? 'all' : (chosen ?? (isMode(savedMode) ? savedMode : 'quick'));
   const sourcePool = useMemo(() => pool.filter((i) => i.question.imageId || i.question.quoteId), [pool]);
-  const quickPool = useMemo(() => spreadPick(pool, QUICK_SIZE), [pool]);
+  const quickSize = Math.min(QUICK_SIZE, pool.length);
   const choices: { mode: Mode; label: string; size: number }[] = [
-    { mode: 'quick', label: `Quick review (${quickPool.length})`, size: quickPool.length },
+    { mode: 'quick', label: `Quick review (${quickSize})`, size: quickSize },
     { mode: 'all', label: `All questions (${pool.length})`, size: pool.length },
     { mode: 'source', label: `Source questions (${sourcePool.length})`, size: sourcePool.length },
   ];
   const active = choices.find((c) => c.mode === mode && c.size > 0)?.mode ?? 'all';
-  const run = active === 'quick' ? quickPool : active === 'source' ? sourcePool : pool;
+  const run = active === 'source' ? sourcePool : pool;
+  const place = `${page}|${focus ?? 'all'}|${active}`;
   return (
     <div>
       {showChapter && pool.length > QUICK_SIZE && (
@@ -96,7 +104,10 @@ export default function PracticeQuiz({
                   key={c.mode}
                   type="button"
                   aria-pressed={active === c.mode}
-                  onClick={() => setMode(c.mode)}
+                  onClick={() => {
+                    setChosen(c.mode);
+                    saveMode(page, c.mode);
+                  }}
                   className={`min-h-11 cursor-pointer rounded-sm border px-4 text-sm font-semibold ${
                     active === c.mode ? 'border-navy bg-navy text-white' : 'border-rule-strong bg-surface text-ink hover:border-ink'
                   }`}
@@ -109,8 +120,10 @@ export default function PracticeQuiz({
       )}
       {/* Restart whenever the chapter focus or the question set changes. */}
       <QuizRun
-        key={`${focus ?? 'all'}-${active}`}
+        key={`${place}|${inBrowser}`}
         pool={run}
+        place={inBrowser ? place : null}
+        short={active === 'quick' && run.length > QUICK_SIZE}
         total={active === 'all' ? items.length : run.length}
         showChapter={showChapter}
         notes={notes}
@@ -121,22 +134,39 @@ export default function PracticeQuiz({
 
 function QuizRun({
   pool,
+  place,
+  short,
   total,
   showChapter,
   notes,
 }: {
   pool: QuizItem[];
+  /** Where to keep the student's place, or null before the browser has taken over. */
+  place: string | null;
+  /** Ask a short review drawn from the pool, not all of it. */
+  short: boolean;
   total: number;
   showChapter: boolean;
   notes?: Record<string, ChapterNotes>;
 }) {
   const { openCitation } = useCitation();
-  const [round, setRound] = useState<QuizItem[]>(pool);
-  const [retrying, setRetrying] = useState(false);
-  const [index, setIndex] = useState(0);
-  const [selected, setSelected] = useState<number | null>(null);
-  const [answers, setAnswers] = useState<Record<string, Answer>>({});
-  const [phase, setPhase] = useState<Phase>('quiz');
+  const [restored] = useState(() => (place ? loadRound(place, pool) : null));
+  const [round, setRound] = useState<QuizItem[]>(() => restored?.round ?? (!short ? pool : place ? newReview(pool) : pool.slice(0, QUICK_SIZE)));
+  const [retrying, setRetrying] = useState(restored?.saved.retrying ?? false);
+  const [index, setIndex] = useState(restored?.saved.index ?? 0);
+  const [answers, setAnswers] = useState<Record<string, Answer>>(() =>
+    Object.fromEntries(
+      (restored?.round ?? []).flatMap(({ question }) => {
+        const picked = restored?.saved.answers[question.id];
+        return typeof picked === 'number' && question.options[picked] !== undefined
+          ? [[question.id, { selected: picked, correct: picked === question.correctIndex }]]
+          : [];
+      }),
+    ),
+  );
+  const [selected, setSelected] = useState<number | null>(() => answers[round[index]?.question.id]?.selected ?? null);
+  const [phase, setPhase] = useState<Phase>(restored?.saved.finished ? 'summary' : 'quiz');
+  const topRef = useRef<HTMLDivElement>(null);
   const questionRef = useRef<HTMLHeadingElement>(null);
   const summaryRef = useRef<HTMLHeadingElement>(null);
   const feedbackRef = useRef<HTMLDivElement>(null);
@@ -151,11 +181,26 @@ function QuizRun({
   const correctCount = round.filter((i) => answers[i.question.id]?.correct).length;
 
   // Move focus to the new question (or the results) after the student navigates,
-  // so keyboard and screen-reader users start at the top of what changed.
+  // so keyboard and screen-reader users start at the top of what changed. The
+  // page scrolls to the top of the quiz, not to the question, so a photo or
+  // quotation above the question is in view and the sticky bars cover neither.
   useEffect(() => {
     if (!moved.current) return;
-    (phase === 'summary' ? summaryRef : questionRef).current?.focus();
-  }, [index, phase]);
+    (phase === 'summary' ? summaryRef : questionRef).current?.focus({ preventScroll: true });
+    topRef.current?.scrollIntoView({ block: 'start', behavior: 'instant' });
+  }, [index, phase, round]);
+
+  // Nothing is saved until there is an answer to come back to.
+  useEffect(() => {
+    if (!place || Object.keys(answers).length === 0) return;
+    saveRound(place, {
+      ids: round.map((i) => i.question.id),
+      index,
+      answers: Object.fromEntries(Object.entries(answers).map(([id, a]) => [id, a.selected])),
+      retrying,
+      finished: phase === 'summary',
+    });
+  }, [place, round, index, answers, retrying, phase]);
 
   if (pool.length === 0) {
     return <p className="text-ink-muted">This chapter has no practice questions yet.</p>;
@@ -172,8 +217,8 @@ function QuizRun({
     if (selected === null || checked) return;
     setAnswers((prev) => ({ ...prev, [q.id]: { selected, correct: selected === q.correctIndex } }));
     recordAnswer(q.id, item.chapter.id, selected === q.correctIndex);
-    // On a phone the explanation lands below the screen, so bring it up once it is drawn.
-    requestAnimationFrame(() => feedbackRef.current?.scrollIntoView({ block: 'nearest' }));
+    // On a phone the explanation lands below the screen, so bring it and the Next button up once it is drawn.
+    requestAnimationFrame(() => feedbackRef.current?.scrollIntoView({ block: 'nearest', behavior: 'instant' }));
   };
 
   const next = () => {
@@ -202,20 +247,23 @@ function QuizRun({
 
   if (phase === 'summary') {
     return (
+      <div ref={topRef} className="scroll-mt-4">
       <QuizSummary
+        short={short}
         round={round}
         answers={answers}
         retrying={retrying}
         headingRef={summaryRef}
         notes={notes}
         onRetryMissed={(missed) => startRound(missed, true)}
-        onRestart={() => startRound(pool, false)}
+        onRestart={() => startRound(short ? newReview(pool) : pool, false)}
         onResume={() => {
           const firstOpen = round.findIndex((i) => !answers[i.question.id]);
           setPhase('quiz');
           goTo(firstOpen === -1 ? 0 : firstOpen);
         }}
       />
+      </div>
     );
   }
 
@@ -224,7 +272,7 @@ function QuizRun({
       <FocusNote shown={pool.length} total={total} noun="questions" />
 
       {/* Status: where you are and how it is going */}
-      <div className="mt-4 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+      <div ref={topRef} className="mt-4 flex scroll-mt-4 flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
         <p className="font-display text-sm font-semibold text-ink">
           {retrying ? 'Retrying missed questions: ' : ''}Question {index + 1} of {round.length}
         </p>
@@ -329,7 +377,7 @@ function QuizRun({
         </fieldset>
 
         {/* Feedback appears only after the answer is checked */}
-        <div ref={feedbackRef} aria-live="polite">
+        <div ref={feedbackRef} aria-live="polite" className="scroll-mb-40">
           {checked && (
             <div className={`mt-6 border-l-[3px] pl-5 ${answer.correct ? 'border-success' : 'border-brand'}`}>
               <p className={`font-display font-semibold ${answer.correct ? 'text-success' : 'text-brand'}`}>
@@ -396,6 +444,7 @@ function QuizRun({
 }
 
 function QuizSummary({
+  short,
   round,
   answers,
   retrying,
@@ -405,6 +454,7 @@ function QuizSummary({
   onRestart,
   onResume,
 }: {
+  short: boolean;
   round: QuizItem[];
   answers: Record<string, Answer>;
   retrying: boolean;
@@ -456,7 +506,7 @@ function QuizSummary({
           </button>
         )}
         <button type="button" onClick={onRestart} className="rounded-sm border border-rule-strong bg-surface px-5 py-2.5 text-sm font-semibold text-ink hover:border-ink cursor-pointer">
-          Start over
+          {short ? `${QUICK_SIZE} more questions` : 'Start over'}
         </button>
       </div>
 

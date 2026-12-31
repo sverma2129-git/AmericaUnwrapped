@@ -101,7 +101,7 @@ export const NR_HAMILTON_STUDY_DATA: ChapterStudyData = {
         'the president alone may create companies',
       ],
       correctIndex: 0,
-      rationale: 'He read the Constitution strictly.',
+      rationale: 'The Constitution doesn’t mention a bank, so Jefferson said Congress couldn’t create one. Hamilton answered that a bank was a fair way to carry out powers Congress did have.',
       citationRef: 'NR15',
     },
     {

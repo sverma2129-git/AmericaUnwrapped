@@ -60,7 +60,7 @@ export const EM_ASIA_STUDY_DATA: ChapterStudyData = {
         'Equal access to trade in China',
       ],
       correctIndex: 3,
-      rationale: 'No power should shut others out.',
+      rationale: 'Several powers controlled trade in their own zones of China. Hay asked them to charge every nation the same fees, so that American merchants wouldn’t be shut out.',
       citationRef: 'em5-1',
     },
     {
@@ -82,7 +82,7 @@ export const EM_ASIA_STUDY_DATA: ChapterStudyData = {
       question: 'What was the Boxer Rebellion against?',
       options: ['Japanese ownership of Hawaii', 'Foreign influence in China', 'American rule in the Philippines', 'The building of the Panama Canal'],
       correctIndex: 1,
-      rationale: 'Boxers opposed foreigners.',
+      rationale: 'The Boxers attacked foreigners and Chinese Christians in 1900 and trapped foreign diplomats in Beijing. They resented outside powers controlling parts of their country.',
       citationRef: 'em5-1',
     },
     {
@@ -95,7 +95,7 @@ export const EM_ASIA_STUDY_DATA: ChapterStudyData = {
         'It created a new department of the navy',
       ],
       correctIndex: 0,
-      rationale: 'He acted without Congress.',
+      rationale: 'McKinley sent troops to China without asking Congress. Later presidents pointed to that when they used force on their own authority.',
       citationRef: 'em5-3',
     },
     {
@@ -109,7 +109,7 @@ export const EM_ASIA_STUDY_DATA: ChapterStudyData = {
         'Let other nations settle every dispute',
       ],
       correctIndex: 0,
-      rationale: 'Quiet talk plus power.',
+      rationale: 'Roosevelt’s saying was to speak softly and carry a big stick. A country with a strong navy could be polite and wouldn’t need to threaten often.',
       citationRef: 'EM10',
     },
     { id: 'em5-s1', question: 'Which action showed the big stick in practice?', quoteId: 'EM10', options: ['Closing the ports of Asia', 'Making peace and sending the fleet', 'Withdrawing the navy', 'Ending all treaties'], correctIndex: 1, rationale: 'Roosevelt made peace in Asia and sent the fleet as a show of strength.', citationRef: 'EM10' },
@@ -124,7 +124,7 @@ export const EM_ASIA_STUDY_DATA: ChapterStudyData = {
         'American support for Spanish rule',
       ],
       correctIndex: 1,
-      rationale: 'It was a show of force.',
+      rationale: 'The Great White Fleet was friendly and stopped in many ports, including Japan’s. It also let Japan see how much naval power the United States could send into the Pacific.',
       citationRef: 'em5-2',
     },
     {
@@ -137,7 +137,7 @@ export const EM_ASIA_STUDY_DATA: ChapterStudyData = {
         'Joining Japan in a war against Britain',
       ],
       correctIndex: 2,
-      rationale: 'Open trade and balance were goals.',
+      rationale: 'The Open Door notes asked for equal trade, and Roosevelt helped end the war between Russia and Japan. The aim was to sell goods and keep any one power from taking over.',
       citationRef: 'em5-1',
     },
   ],

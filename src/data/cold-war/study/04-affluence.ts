@@ -59,7 +59,7 @@ export const KW_AFFLUENCE_STUDY_DATA: ChapterStudyData = {
         'A guaranteed seat in the Congress',
       ],
       correctIndex: 2,
-      rationale: 'Benefits.',
+      rationale: 'The GI Bill paid for school and training and helped veterans get home loans. Many went to colleges they could never have afforded.',
       citationRef: 'kw4-1',
     },
     {
@@ -72,7 +72,7 @@ export const KW_AFFLUENCE_STUDY_DATA: ChapterStudyData = {
         'Many schools would not admit them',
       ],
       correctIndex: 3,
-      rationale: 'Exclusion.',
+      rationale: 'Black veterans had the same benefits on paper. They could use them only at schools that would take them, and most white colleges in the South would not.',
       citationRef: 'kw4-1',
     },
     {
@@ -85,7 +85,7 @@ export const KW_AFFLUENCE_STUDY_DATA: ChapterStudyData = {
         'Higher prices that kept buyers away',
       ],
       correctIndex: 2,
-      rationale: 'Levitt.',
+      rationale: 'William Levitt built houses the way Ford built cars, with ready-made parts and workers who each did one task. Homes in Levittown sold for about 8,000 dollars.',
       citationRef: 'kw4-2',
     },
     {
@@ -99,7 +99,7 @@ export const KW_AFFLUENCE_STUDY_DATA: ChapterStudyData = {
         'A decline in the number of children in school',
       ],
       correctIndex: 0,
-      rationale: 'Boom.',
+      rationale: 'Young couples married early and had many children. The baby boom lasted from 1946 to 1964 and created demand for houses, schools and toys.',
       citationRef: 'KW09',
     },
     {
@@ -112,7 +112,7 @@ export const KW_AFFLUENCE_STUDY_DATA: ChapterStudyData = {
         'Growth of suburbs and car travel',
       ],
       correctIndex: 3,
-      rationale: 'Roads.',
+      rationale: 'Congress funded a system of interstate highways in 1956. They made it easier to live far from work, and they drew people and business away from city centers.',
       citationRef: 'kw4-3',
     },
     {
@@ -126,7 +126,7 @@ export const KW_AFFLUENCE_STUDY_DATA: ChapterStudyData = {
         'A proposal to end the sale of cars',
       ],
       correctIndex: 1,
-      rationale: 'Kitchen.',
+      rationale: 'Nixon stood beside a model kitchen in Moscow and argued that ordinary American workers could afford one. He was using daily life to say his country’s system was better.',
       citationRef: 'KW08',
     },
     { id: 'kw4-s1', question: 'Which broader trend does the speaker’s claim draw on?', quoteId: 'KW08', options: ['A postwar boom that let many families buy homes and appliances', 'A long depression that pushed families back onto farms', 'Wartime rationing that limited what people could buy', 'A government program that gave each family the same house'], correctIndex: 0, rationale: 'After 1945 the economy grew for years, helped by the GI Bill, cheap home loans and mass produced suburbs.', citationRef: 'KW08' },
@@ -141,7 +141,7 @@ export const KW_AFFLUENCE_STUDY_DATA: ChapterStudyData = {
         'A second great depression in the economy',
       ],
       correctIndex: 1,
-      rationale: 'Affluence.',
+      rationale: 'Many families gained houses, schooling and steady pay. Black veterans and others were often shut out of the same loans, colleges and suburbs.',
       citationRef: 'kw4-1',
     },
   ],

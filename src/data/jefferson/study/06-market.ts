@@ -73,7 +73,7 @@ export const JE_MARKET_STUDY_DATA: ChapterStudyData = {
         'To give farmers free land in the West',
       ],
       correctIndex: 1,
-      rationale: 'Higher import prices favor home producers.',
+      rationale: 'A tariff is a tax on imports. By making British goods cost more, it helped American factories sell their own.',
       citationRef: 'je6-2',
     },
     {

@@ -54,7 +54,7 @@ export const ND_SECOND_STUDY_DATA: ChapterStudyData = {
         'The New Deal was contested',
       ],
       correctIndex: 3,
-      rationale: 'Debate from two directions.',
+      rationale: 'The Liberty League said the New Deal went too far and threatened property. Others, such as Townsend and Coughlin, said it did too little for ordinary people.',
       citationRef: 'nd6-1',
     },
     {
@@ -68,7 +68,7 @@ export const ND_SECOND_STUDY_DATA: ChapterStudyData = {
         'The power of workers to join any union',
       ],
       correctIndex: 1,
-      rationale: 'Share the wealth.',
+      rationale: 'Long’s Share Our Wealth plan would tax great fortunes and give each family a basic income. Millions of people joined his clubs.',
       citationRef: 'ND08',
     },
     {
@@ -81,7 +81,7 @@ export const ND_SECOND_STUDY_DATA: ChapterStudyData = {
         'The owners of the very largest companies',
       ],
       correctIndex: 1,
-      rationale: 'Gaps by occupation.',
+      rationale: 'The Social Security Act left out farm workers and household servants. Many Black Americans and women held those jobs, so millions got no pension at the start.',
       citationRef: 'nd6-1',
     },
     {
@@ -95,11 +95,11 @@ export const ND_SECOND_STUDY_DATA: ChapterStudyData = {
         'The right to organize',
       ],
       correctIndex: 3,
-      rationale: 'Unions protected.',
+      rationale: 'The Wagner Act of 1935 backed workers’ right to form unions and made employers bargain with them. It limited what employers could do and left strikes legal.',
       citationRef: 'ND09',
     },
     { id: 'nd6-s1', question: 'Which workers were left out of the old age pensions?', quoteId: 'ND09', options: ['Farm and home workers', 'Steel workers', 'City dwellers', 'Company owners'], correctIndex: 0, rationale: 'Social Security left out farm and household workers, which affected many Black and Mexican American families.', citationRef: 'ND09' },
-    { id: 'nd6-s2', question: 'Why was the sit-down strike effective?', quoteId: 'ND09', options: ['The army joined it', 'Workers held the plant itself', 'The company gave in at once', 'Workers wanted no pay'], correctIndex: 1, rationale: 'Production stopped when workers stayed inside.', citationRef: 'ND09' },
+    { id: 'nd6-s2', question: 'Why was the sit-down strike effective?', quoteId: 'ND09', options: ['The army joined it', 'Workers held the plant itself', 'The company gave in at once', 'Workers wanted no pay'], correctIndex: 1, rationale: 'In Flint, Michigan, auto workers stayed inside and refused to leave. Because they held the machines, General Motors couldn’t easily bring in other workers.', citationRef: 'ND09' },
     {
       id: 'nd6-q5',
       question: 'Why was the sit down strike effective?',
@@ -110,7 +110,7 @@ export const ND_SECOND_STUDY_DATA: ChapterStudyData = {
         'No one in the factory wanted to be paid',
       ],
       correctIndex: 0,
-      rationale: 'Production stopped.',
+      rationale: 'The workers in Flint held the machines, so production stopped and replacements couldn’t get in. In early 1937 General Motors agreed to recognize the union.',
       citationRef: 'nd6-2',
     },
     {
@@ -124,7 +124,7 @@ export const ND_SECOND_STUDY_DATA: ChapterStudyData = {
         'A wish to return to the policy of Hoover',
       ],
       correctIndex: 2,
-      rationale: 'A mandate.',
+      rationale: 'Roosevelt beat Alf Landon by 523 electoral votes to 8. Union members, Black voters, white Southerners, farmers and city workers all joined his coalition.',
       citationRef: 'ND10',
     },
     {
@@ -137,7 +137,7 @@ export const ND_SECOND_STUDY_DATA: ChapterStudyData = {
         'Government took on a safety net',
       ],
       correctIndex: 3,
-      rationale: 'A safety net.',
+      rationale: 'Social Security brought pensions for the old and pay for the jobless. After 1935 the federal government had a lasting part in protecting people from hardship.',
       citationRef: 'nd6-1',
     },
   ],

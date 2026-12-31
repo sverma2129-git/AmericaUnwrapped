@@ -61,7 +61,7 @@ export const ND_HUNDRED_DAYS_STUDY_DATA: ChapterStudyData = {
         'Panic itself was holding people back',
       ],
       correctIndex: 3,
-      rationale: 'Confidence mattered.',
+      rationale: 'Frightened people were pulling their money out of banks, and that made the crisis worse. Roosevelt wanted them to see that panic itself was doing harm.',
       citationRef: 'ND06',
     },
     {
@@ -75,10 +75,10 @@ export const ND_HUNDRED_DAYS_STUDY_DATA: ChapterStudyData = {
         'It made the stock market rise to a new record',
       ],
       correctIndex: 2,
-      rationale: 'Pause and inspect.',
+      rationale: 'Closing every bank stopped people from draining them. Inspectors checked the books, sound banks reopened, and many people put their money back.',
       citationRef: 'ND07',
     },
-    { id: 'nd5-s1', question: 'What did deposit insurance do?', quoteId: 'ND07', options: ['Gave families free houses', 'Protected savers if a bank failed', 'Closed all banks', 'Ended bank accounts'], correctIndex: 1, rationale: 'It rebuilt trust in banks.', citationRef: 'ND07' },
+    { id: 'nd5-s1', question: 'What did deposit insurance do?', quoteId: 'ND07', options: ['Gave families free houses', 'Protected savers if a bank failed', 'Closed all banks', 'Ended bank accounts'], correctIndex: 1, rationale: 'The Glass-Steagall Act promised that the government would repay savers, up to a limit, if a bank failed. That gave people less reason to panic and pull their money out.', citationRef: 'ND07' },
     { id: 'nd5-s2', question: 'What marked the first hundred days?', quoteId: 'ND07', options: ['A promise of no action', 'A return to old policy', 'Fast and broad federal action', 'One law that solved everything'], correctIndex: 2, rationale: 'A bank holiday and new agencies began a rush of federal action.', citationRef: 'ND07' },
     {
       id: 'nd5-q3',
@@ -90,7 +90,7 @@ export const ND_HUNDRED_DAYS_STUDY_DATA: ChapterStudyData = {
         'Ended the right of people to open accounts',
       ],
       correctIndex: 1,
-      rationale: 'Trust in banks.',
+      rationale: 'Before 1933, a failed bank could wipe out a family’s savings. Deposit insurance promised to repay savers up to a limit, and it’s still in place today.',
       citationRef: 'nd5-1',
     },
     {
@@ -103,7 +103,7 @@ export const ND_HUNDRED_DAYS_STUDY_DATA: ChapterStudyData = {
         'Shares of stock in the largest companies',
       ],
       correctIndex: 0,
-      rationale: 'Work relief.',
+      rationale: 'The government hired people directly. The Civilian Conservation Corps, for example, paid young men to plant trees, fight fires and build trails.',
       citationRef: 'nd5-1',
     },
     {
@@ -116,7 +116,7 @@ export const ND_HUNDRED_DAYS_STUDY_DATA: ChapterStudyData = {
         'It gave all of its money to factory workers',
       ],
       correctIndex: 0,
-      rationale: 'Unequal effect.',
+      rationale: 'The government paid farmers to grow less so that prices would rise. Landowners took the payments and used less land, and many tenants and sharecroppers lost their places.',
       citationRef: 'nd5-1',
     },
     {
@@ -129,7 +129,7 @@ export const ND_HUNDRED_DAYS_STUDY_DATA: ChapterStudyData = {
         'A chain of camps for veterans of the war',
       ],
       correctIndex: 1,
-      rationale: 'Regional development.',
+      rationale: 'The Tennessee Valley was poor, often flooded and mostly without electricity. The TVA built dams that controlled the floods and produced power.',
       citationRef: 'nd5-1',
     },
     {
@@ -142,7 +142,7 @@ export const ND_HUNDRED_DAYS_STUDY_DATA: ChapterStudyData = {
         'A single law that solved every problem at once',
       ],
       correctIndex: 2,
-      rationale: 'Speed and scope.',
+      rationale: 'In about three months Congress passed laws on banks, relief, farms and industry. They didn’t solve every problem, and the Supreme Court later struck some of them down.',
       citationRef: 'nd5-1',
     },
   ],

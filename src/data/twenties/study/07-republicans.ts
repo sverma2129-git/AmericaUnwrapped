@@ -62,7 +62,7 @@ export const TW_REPUBLICANS_STUDY_DATA: ChapterStudyData = {
         'A call for a larger reform program',
       ],
       correctIndex: 0,
-      rationale: 'Healing over heroics.',
+      rationale: 'Harding asked for healing in place of heroics. After the war and years of reform, that sounded like calm, and he won 61 percent of the popular vote.',
       citationRef: 'TW14',
     },
     {
@@ -75,7 +75,7 @@ export const TW_REPUBLICANS_STUDY_DATA: ChapterStudyData = {
         'A large new program of public relief',
       ],
       correctIndex: 1,
-      rationale: 'Pro business economy.',
+      rationale: 'Treasury Secretary Andrew Mellon cut taxes, with the largest savings going to the wealthy. Congress also set up a formal process for the federal budget.',
       citationRef: 'tw7-1',
     },
     {
@@ -88,7 +88,7 @@ export const TW_REPUBLICANS_STUDY_DATA: ChapterStudyData = {
         'Fraud in the sale of war bonds',
       ],
       correctIndex: 2,
-      rationale: 'Corruption.',
+      rationale: 'Teapot Dome was a government oil reserve in Wyoming. Interior Secretary Albert Fall took bribes to lease public oil land to private companies, and he went to prison.',
       citationRef: 'tw7-1',
     },
     {
@@ -102,7 +102,7 @@ export const TW_REPUBLICANS_STUDY_DATA: ChapterStudyData = {
         'Government should favor business',
       ],
       correctIndex: 3,
-      rationale: 'Pro business view.',
+      rationale: 'Coolidge said that the chief business of the American people was business. He thought government should spend little and interfere little so that companies could grow.',
       citationRef: 'TW15',
     },
     { id: 'tw7-s1', question: 'Which scandal hit Harding’s team?', quoteId: 'TW15', options: ['Teapot Dome', 'The Triangle fire', 'The Scopes trial', 'The Zimmermann telegram'], correctIndex: 0, rationale: 'Officials took bribes for leases of public oil land.', citationRef: 'TW15' },
@@ -117,7 +117,7 @@ export const TW_REPUBLICANS_STUDY_DATA: ChapterStudyData = {
         'He ran on a promise of more dry laws',
       ],
       correctIndex: 2,
-      rationale: 'Religion mattered.',
+      rationale: 'Al Smith was governor of New York, a Catholic and an opponent of Prohibition. Each of those cost him votes in 1928, and some voters attacked his faith openly.',
       citationRef: 'tw7-1',
     },
     {
@@ -126,7 +126,7 @@ export const TW_REPUBLICANS_STUDY_DATA: ChapterStudyData = {
       quoteId: 'TW16',
       options: ['Government growing into business', 'Business growing into the churches', 'Cities growing into farmland', 'Armies growing into colonies'],
       correctIndex: 0,
-      rationale: 'Limited government.',
+      rationale: 'Hoover warned that a bureaucracy always wants to spread its power. He thought private groups should solve most problems, with government helping them work together.',
       citationRef: 'TW16',
     },
     {
@@ -139,7 +139,7 @@ export const TW_REPUBLICANS_STUDY_DATA: ChapterStudyData = {
         'The crash soon tested these ideas',
       ],
       correctIndex: 3,
-      rationale: 'The crisis followed.',
+      rationale: 'Hoover praised limited government in 1928, when times were good. The market crashed in 1929, and people began asking whether private effort was enough.',
       citationRef: 'tw7-1',
     },
   ],

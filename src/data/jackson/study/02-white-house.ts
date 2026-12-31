@@ -88,7 +88,7 @@ export const JA_WHITE_HOUSE_STUDY_DATA: ChapterStudyData = {
         'It forced the Supreme Court to hear the dispute',
       ],
       correctIndex: 0,
-      rationale: 'The quarrel divided Jackson from others.',
+      rationale: 'Cabinet wives refused to visit Margaret Eaton, and Jackson took her side. The quarrel dragged on for months, broke up his cabinet and pushed him further from Calhoun.',
       citationRef: 'ja2-3',
     },
     {
@@ -101,7 +101,7 @@ export const JA_WHITE_HOUSE_STUDY_DATA: ChapterStudyData = {
         'He was married to Margaret Eaton',
       ],
       correctIndex: 1,
-      rationale: 'Loyalty earned him trust.',
+      rationale: 'Van Buren was a widower, so no wife objected when he visited the Eatons. Jackson valued loyalty, and Van Buren soon replaced Calhoun as his chosen partner.',
       citationRef: 'ja2-1',
     },
     {
@@ -114,7 +114,7 @@ export const JA_WHITE_HOUSE_STUDY_DATA: ChapterStudyData = {
         'He let his cabinet decide which bills would pass',
       ],
       correctIndex: 2,
-      rationale: 'He used executive power actively.',
+      rationale: 'Earlier presidents mostly vetoed bills they thought broke the Constitution. Jackson also vetoed bills he thought unwise, and he claimed to speak for the whole people.',
       citationRef: 'ja2-3',
     },
     {
@@ -127,7 +127,7 @@ export const JA_WHITE_HOUSE_STUDY_DATA: ChapterStudyData = {
         'They feared he was taking too much power',
       ],
       correctIndex: 3,
-      rationale: 'The image accused him of tyranny.',
+      rationale: 'Jackson had been elected and never claimed a crown. His vetoes and firings made critics say he acted like the kind of king Americans had fought against.',
       citationRef: 'ja2-3',
     },
     {

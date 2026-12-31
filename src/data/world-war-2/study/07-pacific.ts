@@ -61,7 +61,7 @@ export const WW_PACIFIC_STUDY_DATA: ChapterStudyData = {
         'They kept the navy out of the war',
       ],
       correctIndex: 0,
-      rationale: 'Turning point.',
+      rationale: 'At the Coral Sea and Midway, American carrier planes stopped Japan’s advance. Japan lost carriers and skilled pilots it couldn’t easily replace, but the war went on for three more years.',
       citationRef: 'ww7-2',
     },
     {
@@ -74,7 +74,7 @@ export const WW_PACIFIC_STUDY_DATA: ChapterStudyData = {
         'To avoid using any ships or aircraft',
       ],
       correctIndex: 1,
-      rationale: 'Efficiency.',
+      rationale: 'Attacking every fortified island would have cost too much. Forces skipped the strong ones, cut them off and took others for air bases closer to Japan.',
       citationRef: 'ww7-1',
     },
     {
@@ -87,7 +87,7 @@ export const WW_PACIFIC_STUDY_DATA: ChapterStudyData = {
         'A vote held by the public on new weapons',
       ],
       correctIndex: 2,
-      rationale: 'Race.',
+      rationale: 'German scientists had split the atom by 1939. Einstein signed a letter warning that Germany might build a bomb, and the effort grew into the Manhattan Project.',
       citationRef: 'ww7-1',
     },
     {
@@ -101,7 +101,7 @@ export const WW_PACIFIC_STUDY_DATA: ChapterStudyData = {
         'A new and basic kind of power',
       ],
       correctIndex: 3,
-      rationale: 'New power.',
+      rationale: 'Truman said the bomb harnessed the basic power of the universe. He was telling the public that this was a new kind of weapon and not just a bigger one.',
       citationRef: 'WW13',
     },
     { id: 'ww7-s1', question: 'What started American atomic research?', quoteId: 'WW13', options: ['Fear that Germany might build the bomb first', 'A wish for cheaper power', 'A treaty with Japan', 'A public vote'], correctIndex: 0, rationale: 'The race to build it first drove the effort.', citationRef: 'WW13' },
@@ -116,7 +116,7 @@ export const WW_PACIFIC_STUDY_DATA: ChapterStudyData = {
         'The withdrawal of the navy from the Pacific',
       ],
       correctIndex: 2,
-      rationale: 'Pressures.',
+      rationale: 'Two atomic bombs fell in August 1945, and between them the Soviet Union declared war on Japan. Historians still differ over how much each one counted.',
       citationRef: 'ww7-1',
     },
     {
@@ -130,7 +130,7 @@ export const WW_PACIFIC_STUDY_DATA: ChapterStudyData = {
         'Japan had asked the Allies to use them',
       ],
       correctIndex: 0,
-      rationale: 'Debate.',
+      rationale: 'Some argue that the bombs prevented an invasion that would have killed many more. Others say Japan was near surrender, and most of the people killed were civilians.',
       citationRef: 'WW14',
     },
     {
@@ -143,7 +143,7 @@ export const WW_PACIFIC_STUDY_DATA: ChapterStudyData = {
         'A hard campaign ending with new weapons',
       ],
       correctIndex: 3,
-      rationale: 'Overview.',
+      rationale: 'Fighting on islands such as Iwo Jima and Okinawa killed many thousands on both sides. The war ended soon after the two atomic bombs and the Soviet attack.',
       citationRef: 'ww7-1',
     },
   ],

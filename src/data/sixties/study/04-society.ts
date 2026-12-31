@@ -59,7 +59,7 @@ export const SX_SOCIETY_STUDY_DATA: ChapterStudyData = {
         'End the rights of states to tax',
       ],
       correctIndex: 2,
-      rationale: 'Poverty.',
+      rationale: 'The programs trained workers, helped poor areas and prepared young children for school through Head Start. Poverty fell, though economists disagree about how much was due to them.',
       citationRef: 'sx4-1',
     },
     {
@@ -67,7 +67,7 @@ export const SX_SOCIETY_STUDY_DATA: ChapterStudyData = {
       question: 'Whom did Medicare mainly serve?',
       options: ['Children under five', 'Factory owners', 'Foreign students', 'Older Americans'],
       correctIndex: 3,
-      rationale: 'Age.',
+      rationale: 'Medicare pays medical costs for people over sixty-five. Medicaid, passed at the same time, is the program that helps many of the poor.',
       citationRef: 'sx4-1',
     },
     {
@@ -80,7 +80,7 @@ export const SX_SOCIETY_STUDY_DATA: ChapterStudyData = {
         'Gave each state control of its borders',
       ],
       correctIndex: 2,
-      rationale: 'Quotas.',
+      rationale: 'Since the 1920s, quotas had favored northern and western Europe. The 1965 law gave weight to family ties and skills, and many more people came from Asia and Latin America.',
       citationRef: 'sx4-1',
     },
     {
@@ -89,7 +89,7 @@ export const SX_SOCIETY_STUDY_DATA: ChapterStudyData = {
       quoteId: 'SX06',
       options: ['Equal treatment in court', 'Police freedom to question anyone', 'The right of states to skip trials', 'A ban on lawyers in felony cases'],
       correctIndex: 0,
-      rationale: 'Equality.',
+      rationale: 'Clarence Gideon was tried without a lawyer because he couldn’t pay for one. The Court said a poor defendant in a serious case must be given one, or the trial isn’t fair.',
       citationRef: 'SX06',
     },
     { id: 'sx4-s1', question: 'Which later case required warnings before police questioning?', quoteId: 'SX06', options: ['Miranda v. Arizona', 'Gideon v. Wainwright', 'Brown v. Board', 'Plessy v. Ferguson'], correctIndex: 0, rationale: 'The 1966 case required warnings before questioning.', citationRef: 'SX06' },
@@ -99,7 +99,7 @@ export const SX_SOCIETY_STUDY_DATA: ChapterStudyData = {
       question: 'What did the 1966 case require?',
       options: ['A jury for every traffic stop', 'Free college for each prisoner', 'An end to all police searches', 'Warnings before questioning'],
       correctIndex: 3,
-      rationale: 'Miranda.',
+      rationale: 'In the Miranda case, the Court said police must tell suspects that they can stay silent and have a lawyer. A suspect who doesn’t know that might feel forced to confess.',
       citationRef: 'sx4-4',
     },
     {
@@ -108,7 +108,7 @@ export const SX_SOCIETY_STUDY_DATA: ChapterStudyData = {
       quoteId: 'SX10',
       options: ['A larger welfare program for all', 'A firm conservative stand', 'A truce with the Soviet Union', 'An end to private property'],
       correctIndex: 1,
-      rationale: 'Conservatism.',
+      rationale: 'Goldwater said that extremism in defense of liberty was no vice. He opposed much of the New Deal, lost badly in 1964 and still inspired later conservatives.',
       citationRef: 'SX10',
     },
     {
@@ -121,7 +121,7 @@ export const SX_SOCIETY_STUDY_DATA: ChapterStudyData = {
         'A return to the rules of the 1920s',
       ],
       correctIndex: 1,
-      rationale: 'Scope.',
+      rationale: 'Medicare, school aid, job training and civil rights laws all gave Washington new duties at home. Conservatives such as Goldwater objected to that growth.',
       citationRef: 'sx4-1',
     },
   ],

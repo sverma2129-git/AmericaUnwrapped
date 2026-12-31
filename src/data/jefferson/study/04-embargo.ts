@@ -98,7 +98,7 @@ export const JE_EMBARGO_STUDY_DATA: ChapterStudyData = {
         'Native nations should move west of the river',
       ],
       correctIndex: 0,
-      rationale: 'He called partial sales invalid.',
+      rationale: 'Tecumseh said the land belonged to all Native people in common. Officials liked to deal with one group at a time, and his idea would have made those sales invalid.',
       citationRef: 'JE08',
     },
     { id: 'je4-s1', question: 'What was Tecumseh trying to build?', quoteId: 'JE08', options: ['A union of Native nations to resist land sales', 'A trading company with Britain', 'A new state inside the union', 'A treaty with Governor Harrison'], correctIndex: 0, rationale: 'He organized Native resistance and urged nations to hold land in common.', citationRef: 'JE08' },

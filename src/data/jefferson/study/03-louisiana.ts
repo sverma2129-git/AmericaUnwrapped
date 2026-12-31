@@ -59,7 +59,7 @@ export const JE_LOUISIANA_STUDY_DATA: ChapterStudyData = {
         'The British navy had already captured it for good',
       ],
       correctIndex: 1,
-      rationale: 'River trade ran through the city.',
+      rationale: 'Farmers beyond the Appalachians couldn’t easily haul crops over the mountains. They floated them down the Mississippi to New Orleans, so losing the port cut off their sales.',
       citationRef: 'je3-1',
     },
     {
@@ -99,7 +99,7 @@ export const JE_LOUISIANA_STUDY_DATA: ChapterStudyData = {
         'An end to slavery throughout the territory',
       ],
       correctIndex: 2,
-      rationale: 'Article III promised incorporation and protection.',
+      rationale: 'The treaty said the people of Louisiana would join the Union and get the rights of citizens. It left enslaved people in slavery and never asked the Native nations living there.',
       citationRef: 'JE06',
     },
     { id: 'je3-s1', question: 'Why did Jefferson doubt his power to make this purchase?', quoteId: 'JE06', options: ['The Constitution named no power to buy land', 'The Senate had rejected the treaty', 'France had not agreed to sell', 'Spain still owned the land'], correctIndex: 0, rationale: 'Jefferson read federal power narrowly, but he went ahead.', citationRef: 'JE06' },

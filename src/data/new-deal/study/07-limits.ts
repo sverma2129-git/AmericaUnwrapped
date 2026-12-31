@@ -61,10 +61,10 @@ export const ND_LIMITS_STUDY_DATA: ChapterStudyData = {
         'Foreign war was now the only real problem',
       ],
       correctIndex: 0,
-      rationale: 'Work remained.',
+      rationale: 'In his 1937 address Roosevelt said that one third of the nation was still in need. He meant people who were badly housed, clothed and fed.',
       citationRef: 'ND11',
     },
-    { id: 'nd7-s1', question: 'What helped bring the recession of 1937?', quoteId: 'ND11', options: ['New job programs', 'Sharp cuts in federal spending', 'The end of business taxes', 'A flood in the East'], correctIndex: 1, rationale: 'Less federal spending slowed the economy.', citationRef: 'ND11' },
+    { id: 'nd7-s1', question: 'What helped bring the recession of 1937?', quoteId: 'ND11', options: ['New job programs', 'Sharp cuts in federal spending', 'The end of business taxes', 'A flood in the East'], correctIndex: 1, rationale: 'Hoping to balance the budget, the administration cut spending in 1937. A sharp recession followed, and Roosevelt went back to spending.', citationRef: 'ND11' },
     { id: 'nd7-s2', question: 'What was a lasting change from the New Deal?', quoteId: 'ND11', options: ['Washington took on a larger role in the economy', 'States took all federal money', 'Private firms replaced public agencies', 'Courts planned the economy'], correctIndex: 0, rationale: 'The government’s role in the economy had grown.', citationRef: 'ND11' },
     {
       id: 'nd7-q2',
@@ -76,7 +76,7 @@ export const ND_LIMITS_STUDY_DATA: ChapterStudyData = {
         'The law required no vote in Congress at all',
       ],
       correctIndex: 1,
-      rationale: 'Opposition.',
+      rationale: 'Roosevelt asked to add up to six justices after the Court struck down New Deal laws. Many people, even in his own party, feared it would end the independence of judges.',
       citationRef: 'nd7-1',
     },
     {
@@ -89,7 +89,7 @@ export const ND_LIMITS_STUDY_DATA: ChapterStudyData = {
         'A flood that destroyed every factory in the East',
       ],
       correctIndex: 2,
-      rationale: 'Less spending.',
+      rationale: 'Production had recovered a good deal by 1937, so the administration cut spending. Millions more people lost their jobs in the recession that followed.',
       citationRef: 'nd7-1',
     },
     {
@@ -102,7 +102,7 @@ export const ND_LIMITS_STUDY_DATA: ChapterStudyData = {
         'Set a floor for wages and hours',
       ],
       correctIndex: 3,
-      rationale: 'Standards.',
+      rationale: 'The Fair Labor Standards Act set a national minimum wage and standard hours, with extra pay for overtime. It also limited child labor, though many jobs weren’t covered.',
       citationRef: 'nd7-1',
     },
     {
@@ -116,7 +116,7 @@ export const ND_LIMITS_STUDY_DATA: ChapterStudyData = {
         'The government should stop all of its programs',
       ],
       correctIndex: 2,
-      rationale: 'Still marching.',
+      rationale: 'Bethune called democracy a goal the nation was marching toward. If the country was still marching, it hadn’t arrived, and Black Americans still got less than whites.',
       citationRef: 'ND12',
     },
     {
@@ -129,7 +129,7 @@ export const ND_LIMITS_STUDY_DATA: ChapterStudyData = {
         'Courts took charge of all economic planning',
       ],
       correctIndex: 0,
-      rationale: 'New role.',
+      rationale: 'The federal government now insured bank deposits, watched the stock market and paid old age pensions. Before the 1930s, few people expected it to do those things.',
       citationRef: 'nd7-1',
     },
     {
@@ -142,7 +142,7 @@ export const ND_LIMITS_STUDY_DATA: ChapterStudyData = {
         'It helped many but left others out',
       ],
       correctIndex: 3,
-      rationale: 'Mixed record.',
+      rationale: 'The New Deal brought jobs, pensions and safer banks. It also left out many farm and household workers, and it didn’t end the Depression by itself.',
       citationRef: 'nd7-1',
     },
   ],

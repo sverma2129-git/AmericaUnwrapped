@@ -61,7 +61,7 @@ export const GW_AFTERMATH_STUDY_DATA: ChapterStudyData = {
         'It was confined to a single American city',
       ],
       correctIndex: 0,
-      rationale: 'Deaths were enormous.',
+      rationale: 'About 675,000 Americans died, far more than were lost in combat. Doctors had no vaccine or cure.',
       citationRef: 'GW15',
     },
     {
@@ -74,7 +74,7 @@ export const GW_AFTERMATH_STUDY_DATA: ChapterStudyData = {
         'No jobs were left in the country',
       ],
       correctIndex: 1,
-      rationale: 'Living costs soared.',
+      rationale: 'Prices nearly doubled between 1916 and the end of 1919. Workers had held back during the war and now wanted their pay to catch up.',
       citationRef: 'gw7-1',
     },
     {
@@ -87,7 +87,7 @@ export const GW_AFTERMATH_STUDY_DATA: ChapterStudyData = {
         'The flu returned and closed every school',
       ],
       correctIndex: 2,
-      rationale: 'Riots swept cities.',
+      rationale: 'White mobs attacked Black people in many cities and towns in 1919, and more than 250 people were killed. In Chicago the violence lasted a week.',
       citationRef: 'gw7-1',
     },
     {
@@ -101,7 +101,7 @@ export const GW_AFTERMATH_STUDY_DATA: ChapterStudyData = {
         'Keep fighting for rights at home',
       ],
       correctIndex: 3,
-      rationale: 'Democracy was unfinished at home.',
+      rationale: 'Black veterans had been told they were fighting for democracy. Du Bois wanted them to demand it in their own country.',
       citationRef: 'GW16',
     },
     { id: 'gw7-s1', question: 'What happened in the Red Summer of 1919?', quoteId: 'GW16', options: ['White mobs attacked Black communities', 'Black soldiers seized state capitals', 'The flu closed every school', 'Congress ended segregation'], correctIndex: 0, rationale: 'Riots swept cities, and Black communities were attacked.', citationRef: 'GW16' },
@@ -116,7 +116,7 @@ export const GW_AFTERMATH_STUDY_DATA: ChapterStudyData = {
         'A treaty with the Soviet government',
       ],
       correctIndex: 2,
-      rationale: 'Events stoked fear of radicals.',
+      rationale: 'Communists had taken power in Russia in 1917. When strikes spread and bombs went off here in 1919, many Americans feared the same thing at home.',
       citationRef: 'gw7-1',
     },
     {
@@ -129,7 +129,7 @@ export const GW_AFTERMATH_STUDY_DATA: ChapterStudyData = {
         'A call for more wartime controls',
       ],
       correctIndex: 0,
-      rationale: 'Voters wanted normal life.',
+      rationale: 'Harding promised a return to what he called normalcy. After war, flu, strikes and riots, that sounded good, and he won by a landslide.',
       citationRef: 'gw7-1',
     },
     {
@@ -142,7 +142,7 @@ export const GW_AFTERMATH_STUDY_DATA: ChapterStudyData = {
         'War’s end brought economic and social strain',
       ],
       correctIndex: 3,
-      rationale: 'Demobilization unsettled the country.',
+      rationale: 'War contracts ended, soldiers came home needing work and prices shot up. That strain fed the strikes, and competition for jobs and housing fed the violence.',
       citationRef: 'gw7-1',
     },
   ],

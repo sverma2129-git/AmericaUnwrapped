@@ -61,7 +61,7 @@ export const WW_RIGHTS_STUDY_DATA: ChapterStudyData = {
         'Ownership of most of the defense factories',
       ],
       correctIndex: 2,
-      rationale: 'Mass pressure.',
+      rationale: 'Randolph planned to bring tens of thousands of people to Washington. Roosevelt didn’t want a big protest at home while he was speaking about freedom abroad.',
       citationRef: 'WW07',
     },
     {
@@ -75,10 +75,10 @@ export const WW_RIGHTS_STUDY_DATA: ChapterStudyData = {
         'Job bias in defense work',
       ],
       correctIndex: 3,
-      rationale: 'Fair employment.',
+      rationale: 'Roosevelt’s 1941 order said there would be no discrimination in defense work. It didn’t cover the armed forces, which stayed segregated.',
       citationRef: 'WW08',
     },
-    { id: 'ww4-s1', question: 'How did most Black service members serve?', quoteId: 'WW08', options: ['As officers over mixed units', 'Only as pilots', 'In separate units', 'Only in factories'], correctIndex: 2, rationale: 'Segregation continued in the armed forces.', citationRef: 'WW08' },
+    { id: 'ww4-s1', question: 'How did most Black service members serve?', quoteId: 'WW08', options: ['As officers over mixed units', 'Only as pilots', 'In separate units', 'Only in factories'], correctIndex: 2, rationale: 'About a million Black Americans served, mostly in segregated units. The Tuskegee pilots are well known, but many others were kept to labor and supply work.', citationRef: 'WW08' },
     { id: 'ww4-s2', question: 'What idea linked many of these struggles?', quoteId: 'WW08', options: ['Ending the war without winning', 'Victory abroad and rights at home', 'Leaving the country', 'Support for neutrality'], correctIndex: 1, rationale: 'Many groups called for a double victory, over enemies abroad and bias at home.', citationRef: 'WW08' },
     {
       id: 'ww4-q3',
@@ -90,7 +90,7 @@ export const WW_RIGHTS_STUDY_DATA: ChapterStudyData = {
         'Only in factories inside the home country',
       ],
       correctIndex: 2,
-      rationale: 'Segregation.',
+      rationale: 'The armed forces stayed segregated through the war. Black pilots trained at Tuskegee, but most Black troops served on the ground, often in labor and supply units.',
       citationRef: 'ww4-1',
     },
     {
@@ -103,7 +103,7 @@ export const WW_RIGHTS_STUDY_DATA: ChapterStudyData = {
         'They ran the radio shows heard at home',
       ],
       correctIndex: 0,
-      rationale: 'Secure messages.',
+      rationale: 'Navajo marines sent messages in a code based on their own language. It was fast, and Japan never broke it.',
       citationRef: 'ww4-1',
     },
     {
@@ -116,7 +116,7 @@ export const WW_RIGHTS_STUDY_DATA: ChapterStudyData = {
         'To bring farm labor from Mexico',
       ],
       correctIndex: 3,
-      rationale: 'Labor need.',
+      rationale: 'Farms in the West and Southwest were short of workers during the war. The 1942 agreement brought Mexican workers on short contracts, though promises of fair pay were often broken.',
       citationRef: 'ww4-1',
     },
     {
@@ -129,7 +129,7 @@ export const WW_RIGHTS_STUDY_DATA: ChapterStudyData = {
         'Cities had ended every kind of bias',
       ],
       correctIndex: 1,
-      rationale: 'Tension.',
+      rationale: 'In June 1943 servicemen in Los Angeles attacked young Mexican Americans who wore zoot suits. Police often arrested the victims.',
       citationRef: 'ww4-1',
     },
     {
@@ -142,7 +142,7 @@ export const WW_RIGHTS_STUDY_DATA: ChapterStudyData = {
         'Support for the neutrality laws',
       ],
       correctIndex: 1,
-      rationale: 'Double victory.',
+      rationale: 'Black newspapers called this the Double V, for victory over fascism abroad and over racism at home. People who served expected their own rights in return.',
       citationRef: 'ww4-1',
     },
   ],

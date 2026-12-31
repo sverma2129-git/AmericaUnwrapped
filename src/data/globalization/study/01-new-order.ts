@@ -61,7 +61,7 @@ export const GZ_NEW_ORDER_STUDY_DATA: ChapterStudyData = {
         'A victory for the East German secret police',
       ],
       correctIndex: 2,
-      rationale: 'Collapse.',
+      rationale: 'East Germany had built the wall to keep its people in. When it could no longer stop them from crossing in November 1989, its hold on power was collapsing.',
       citationRef: 'GZ01',
     },
     { id: 'gz1-s1', question: 'What happened to the Soviet Union in 1991?', quoteId: 'GZ01', options: ['It grew larger', 'It broke apart', 'It joined the United States', 'It took over Europe'], correctIndex: 1, rationale: 'The Soviet Union collapsed, ending the Cold War.', citationRef: 'GZ01' },
@@ -71,7 +71,7 @@ export const GZ_NEW_ORDER_STUDY_DATA: ChapterStudyData = {
       question: 'What happened to the Soviet Union in 1991?',
       options: ['It broke apart', 'It grew much larger', 'It joined the United States', 'It took over all of Europe'],
       correctIndex: 0,
-      rationale: 'Collapse.',
+      rationale: 'The economy was failing, and its many peoples wanted to run their own affairs. By December 1991 the Soviet Union had split into separate nations.',
       citationRef: 'gz1-1',
     },
     {
@@ -84,7 +84,7 @@ export const GZ_NEW_ORDER_STUDY_DATA: ChapterStudyData = {
         'A willingness to act abroad alone',
       ],
       correctIndex: 3,
-      rationale: 'Intervention.',
+      rationale: 'Bush sent troops in December 1989 to remove Panama’s ruler, Manuel Noriega. There was no Soviet threat behind it, so force was not only a Cold War tool.',
       citationRef: 'gz1-1',
     },
     {
@@ -97,7 +97,7 @@ export const GZ_NEW_ORDER_STUDY_DATA: ChapterStudyData = {
         'Mexico had refused to pay back its old war loans',
       ],
       correctIndex: 1,
-      rationale: 'Kuwait.',
+      rationale: 'Iraq seized Kuwait in August 1990 and seemed to threaten Saudi Arabia too. Bush built a coalition of thirty-four countries that drove Iraq’s army out.',
       citationRef: 'gz1-1',
     },
     {
@@ -105,7 +105,7 @@ export const GZ_NEW_ORDER_STUDY_DATA: ChapterStudyData = {
       question: 'Whom did the 1990 rights law protect?',
       options: ['Only veterans of the Gulf War', 'People with disabilities', 'Only workers on family farms', 'Only owners of small stores'],
       correctIndex: 1,
-      rationale: 'Scope.',
+      rationale: 'The Americans with Disabilities Act banned discrimination against people with disabilities. It also required reasonable changes to make jobs and public places open to them.',
       citationRef: 'gz1-1',
     },
     {
@@ -113,7 +113,7 @@ export const GZ_NEW_ORDER_STUDY_DATA: ChapterStudyData = {
       question: 'What worry grew at home?',
       options: ['A lack of cars', 'A shortage of land', 'Too many savings', 'Rising debt'],
       correctIndex: 3,
-      rationale: 'Deficit.',
+      rationale: 'The government had run large deficits since the 1980s and owed more each year. Bush agreed to raise some taxes to reduce them, which broke his promise.',
       citationRef: 'gz1-1',
     },
     {
@@ -126,7 +126,7 @@ export const GZ_NEW_ORDER_STUDY_DATA: ChapterStudyData = {
         'No major change of any kind',
       ],
       correctIndex: 0,
-      rationale: 'Mix.',
+      rationale: 'The Cold War ended and the Gulf War was won quickly. At home, debt, a recession and rising unemployment turned voters against Bush.',
       citationRef: 'gz1-1',
     },
   ],

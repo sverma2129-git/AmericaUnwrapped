@@ -60,7 +60,7 @@ export const KW_CULTURE_STUDY_DATA: ChapterStudyData = {
         'Television spread into most homes',
       ],
       correctIndex: 3,
-      rationale: 'TV.',
+      rationale: 'Only 12 percent of homes had a television in 1950. By 1960 more than 87 percent did. Radio lost ground but didn’t disappear.',
       citationRef: 'kw5-2',
     },
     {
@@ -68,7 +68,7 @@ export const KW_CULTURE_STUDY_DATA: ChapterStudyData = {
       question: 'What did many people expect of women?',
       options: ['Lead the armed forces in wartime', 'Run for high office in large numbers', 'Stay home and raise children', 'Move to farms to grow food'],
       correctIndex: 2,
-      rationale: 'Norms.',
+      rationale: 'Magazines and shows praised the homemaker, and wives were told their place was at home. Many women held paid jobs anyway.',
       citationRef: 'kw5-3',
     },
     {
@@ -81,7 +81,7 @@ export const KW_CULTURE_STUDY_DATA: ChapterStudyData = {
         'Church choirs from the northern suburbs',
       ],
       correctIndex: 1,
-      rationale: 'Roots.',
+      rationale: 'Rock and roll grew out of rhythm and blues, which was made mostly by Black artists. It also drew on country music and gospel.',
       citationRef: 'kw5-1',
     },
     {
@@ -94,7 +94,7 @@ export const KW_CULTURE_STUDY_DATA: ChapterStudyData = {
         'Radio stations refused to play any of them',
       ],
       correctIndex: 0,
-      rationale: 'Worry.',
+      rationale: 'Parents worried about the style, the dancing and the music’s Black roots. Many felt that their children were slipping out of their control.',
       citationRef: 'kw5-1',
     },
     {
@@ -108,7 +108,7 @@ export const KW_CULTURE_STUDY_DATA: ChapterStudyData = {
         'It ended all prejudice in the country',
       ],
       correctIndex: 0,
-      rationale: 'Barriers.',
+      rationale: 'Black and white teenagers bought the same records and sometimes danced to the same songs. The authors say the music began to tear down barriers, not that it ended prejudice.',
       citationRef: 'KW10',
     },
     { id: 'kw5-s1', question: 'Which development helped make the change described by the authors possible?', quoteId: 'KW10', options: ['A federal law that required mixed dance halls', 'Young people with money seeking out music on radio and records', 'A decline in the number of homes that owned a radio', 'Record companies ending all sales to teenagers'], correctIndex: 1, rationale: 'Young people had money and time, and many white listeners began seeking out Black music on radio and records.', citationRef: 'KW10' },
@@ -123,7 +123,7 @@ export const KW_CULTURE_STUDY_DATA: ChapterStudyData = {
         'By closing all the banks in large cities',
       ],
       correctIndex: 1,
-      rationale: 'Redlining.',
+      rationale: 'Banks and federal agencies drew red lines around Black areas on maps and held back loans there. Without loans, families couldn’t buy or repair homes and build wealth.',
       citationRef: 'kw5-2',
     },
     {
@@ -136,7 +136,7 @@ export const KW_CULTURE_STUDY_DATA: ChapterStudyData = {
         'A period when youth had no music of their own',
       ],
       correctIndex: 2,
-      rationale: 'Balance.',
+      rationale: 'Many families had new homes, televisions and steady work. Poverty, redlining and segregation kept others out of that comfort.',
       citationRef: 'kw5-3',
     },
   ],

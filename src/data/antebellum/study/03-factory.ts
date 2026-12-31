@@ -59,7 +59,7 @@ export const AB_FACTORY_STUDY_DATA: ChapterStudyData = {
         'Skilled artisans gained more control over production',
       ],
       correctIndex: 1,
-      rationale: 'Work was broken into simple steps.',
+      rationale: 'A shoemaker had once made a whole shoe. In a factory each worker repeated one task on a machine, so skill counted for less and the owner had more control.',
       citationRef: 'ab3-1',
     },
     {
@@ -73,7 +73,7 @@ export const AB_FACTORY_STUDY_DATA: ChapterStudyData = {
         'Their pay was cut',
       ],
       correctIndex: 3,
-      rationale: 'Lower wages set off the walkout.',
+      rationale: 'Owners cut wages while raising the cost of room and board. The women said it was their duty to resist, though the strikes usually failed because owners could find replacements.',
       citationRef: 'AB05',
     },
     { id: 'ab3-s1', question: 'How did mill work differ from earlier craft work?', quoteId: 'AB05', options: ['Workers built whole products from start to finish', 'Jobs became narrow, repeated tasks', 'Workers set their own hours', 'Owners worked beside every worker'], correctIndex: 1, rationale: 'Mills replaced hand craft with wage work in which tasks were broken into simple steps.', citationRef: 'AB05' },
@@ -102,7 +102,7 @@ export const AB_FACTORY_STUDY_DATA: ChapterStudyData = {
         'Black women preferred not to work outside home',
       ],
       correctIndex: 2,
-      rationale: 'She linked ignorance to chains.',
+      rationale: 'Stewart said no chains hurt like the chains of ignorance. She urged Black Americans to get an education, and she blamed prejudice for keeping them out of good jobs.',
       citationRef: 'AB06',
     },
     {
@@ -115,7 +115,7 @@ export const AB_FACTORY_STUDY_DATA: ChapterStudyData = {
         'Wealth was spread unevenly',
       ],
       correctIndex: 3,
-      rationale: 'Elite, middle and wage workers formed.',
+      rationale: 'A few merchants and factory owners became very rich. More and more people owned no farm or shop and lived on wages, so a slump could leave them with nothing.',
       citationRef: 'ab3-4',
     },
     {
@@ -128,7 +128,7 @@ export const AB_FACTORY_STUDY_DATA: ChapterStudyData = {
         'They replaced cotton with wool across the South',
       ],
       correctIndex: 2,
-      rationale: 'Northern cloth depended on southern cotton.',
+      rationale: 'New England mills needed raw cotton, and most of it was grown by enslaved people in the South. Northern owners and workers depended on slavery even where it was banned.',
       citationRef: 'ab3-2',
     },
     {
@@ -141,7 +141,7 @@ export const AB_FACTORY_STUDY_DATA: ChapterStudyData = {
         'it describes a strike of southern planters',
       ],
       correctIndex: 1,
-      rationale: 'Memory can reshape events.',
+      rationale: 'Harriet Robinson had worked in the mills, so she knew them firsthand. She wrote her account decades later, and memory can change details.',
       citationRef: 'ab3-3',
     },
   ],

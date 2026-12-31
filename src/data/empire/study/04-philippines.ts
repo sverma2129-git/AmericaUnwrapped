@@ -59,7 +59,7 @@ export const EM_PHILIPPINES_STUDY_DATA: ChapterStudyData = {
         'China invaded the islands from the north',
       ],
       correctIndex: 2,
-      rationale: 'American control replaced Spanish.',
+      rationale: 'Filipinos had fought Spain for their freedom and set up their own government. Then a treaty handed the islands to the United States without asking them.',
       citationRef: 'em4-1',
     },
     {
@@ -72,7 +72,7 @@ export const EM_PHILIPPINES_STUDY_DATA: ChapterStudyData = {
         'Civilians bore a very large share of deaths',
       ],
       correctIndex: 3,
-      rationale: 'Civilian deaths were far higher.',
+      rationale: 'As many as 250,000 civilians may have died from disease, hunger and violence. About twenty thousand Filipino fighters and more than four thousand Americans died too.',
       citationRef: 'em4-1',
     },
     {
@@ -102,7 +102,7 @@ export const EM_PHILIPPINES_STUDY_DATA: ChapterStudyData = {
         'The army had been disbanded at home',
       ],
       correctIndex: 0,
-      rationale: 'He saw the country as predatory.',
+      rationale: 'James said the country had joined a pack of wolves, meaning the European empires. He was angry because the United States had claimed to be different.',
       citationRef: 'EM07',
     },
     {
@@ -110,7 +110,7 @@ export const EM_PHILIPPINES_STUDY_DATA: ChapterStudyData = {
       question: 'What did civil rule bring?',
       options: ['Immediate independence for all', 'The return of Spanish governors', 'A ban on all American investment', 'Roads, hospitals and schools'],
       correctIndex: 3,
-      rationale: 'Public works came with continued rule.',
+      rationale: 'American officials built roads, improved public health and opened many schools. They also kept the final say, and independence didn’t come until 1946.',
       citationRef: 'em4-1',
     },
     {
@@ -123,7 +123,7 @@ export const EM_PHILIPPINES_STUDY_DATA: ChapterStudyData = {
         'Hay’s notes and the Boxer rising',
       ],
       correctIndex: 1,
-      rationale: 'One praised, one condemned.',
+      rationale: 'Kipling called empire a duty to help other peoples. James said it made the United States a predator like the other empires.',
       citationRef: 'em4-3',
     },
     {
@@ -136,7 +136,7 @@ export const EM_PHILIPPINES_STUDY_DATA: ChapterStudyData = {
         'As a law passed by the Congress',
       ],
       correctIndex: 1,
-      rationale: 'It reveals a mindset.',
+      rationale: 'The poem treats the people being ruled as childlike. It can’t tell you what Filipinos were like, but it shows how many supporters of empire thought.',
       citationRef: 'em4-4',
     },
   ],

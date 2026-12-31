@@ -59,7 +59,7 @@ export const WW_INCARCERATION_STUDY_DATA: ChapterStudyData = {
         'Removal of people from military areas',
       ],
       correctIndex: 3,
-      rationale: 'Army power.',
+      rationale: 'Executive Order 9066 let the army remove people from areas it called military zones. It named no group, but it was used above all against Japanese Americans.',
       citationRef: 'ww5-1',
     },
     {
@@ -72,7 +72,7 @@ export const WW_INCARCERATION_STUDY_DATA: ChapterStudyData = {
         'People who had asked to leave the coast',
       ],
       correctIndex: 2,
-      rationale: 'Citizens.',
+      rationale: 'Two in three of the 120,000 people removed had been born in the United States, which made them citizens. None of them was given a trial.',
       citationRef: 'ww5-1',
     },
     {
@@ -86,7 +86,7 @@ export const WW_INCARCERATION_STUDY_DATA: ChapterStudyData = {
         'The war would not affect anyone at home',
       ],
       correctIndex: 1,
-      rationale: 'Trust in rights.',
+      rationale: 'She recalled thinking that citizens would be protected. She was sent to the Manzanar camp anyway, which shows how rights on paper failed when fear ran high.',
       citationRef: 'WW09',
     },
     {
@@ -99,7 +99,7 @@ export const WW_INCARCERATION_STUDY_DATA: ChapterStudyData = {
         'Japan had not yet attacked any place',
       ],
       correctIndex: 0,
-      rationale: 'Inconsistency.',
+      rationale: 'Hawaii was where the attack happened, and it had a large population of Japanese descent. If they weren’t removed there, it’s hard to argue that removal was needed on the mainland.',
       citationRef: 'ww5-1',
     },
     {
@@ -113,7 +113,7 @@ export const WW_INCARCERATION_STUDY_DATA: ChapterStudyData = {
         'Ordered the camps closed at once',
       ],
       correctIndex: 0,
-      rationale: 'Upheld.',
+      rationale: 'The Court said that limits on one racial group must face strict review. It then accepted the army’s claim of wartime need and upheld the order.',
       citationRef: 'WW16',
     },
     { id: 'ww5-s1', question: 'Which fact weakens the claim that removal was needed for security?', quoteId: 'WW16', options: ['Japanese in Hawaii were not interned', 'No one of Japanese descent lived on the coast', 'The army had no bases near the shore', 'Japan had not yet attacked'], correctIndex: 0, rationale: 'People of Japanese descent in Hawaii were not interned, so the claim was inconsistent.', citationRef: 'WW16' },
@@ -129,7 +129,7 @@ export const WW_INCARCERATION_STUDY_DATA: ChapterStudyData = {
         'The case was not about race at all',
       ],
       correctIndex: 1,
-      rationale: 'Dissent.',
+      rationale: 'Justice Murphy called the ruling a legalization of racism. He argued that the government had shown prejudice about a whole people and no real military need.',
       citationRef: 'WW10',
     },
     {
@@ -142,7 +142,7 @@ export const WW_INCARCERATION_STUDY_DATA: ChapterStudyData = {
         'Only foreigners can lose their liberty',
       ],
       correctIndex: 2,
-      rationale: 'Liberty under strain.',
+      rationale: 'Most of the people held were citizens, and the Supreme Court still allowed it. Fear and prejudice outweighed rights that were written into law.',
       citationRef: 'ww5-1',
     },
   ],

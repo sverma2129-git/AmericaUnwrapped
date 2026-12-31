@@ -59,7 +59,7 @@ export const GW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
         'All trade with Europe came to an end',
       ],
       correctIndex: 2,
-      rationale: 'Federal boards managed supply.',
+      rationale: 'New agencies decided where raw materials went, what factories made and how the railroads ran. That was a sharp break from the usual limits on government.',
       citationRef: 'gw4-1',
     },
     {
@@ -73,7 +73,7 @@ export const GW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
         'By asking people to save by choice',
       ],
       correctIndex: 3,
-      rationale: 'It relied on voluntary rationing.',
+      rationale: 'Herbert Hoover’s Food Administration didn’t order rationing. It used posters and pledge cards to get families to skip meat or wheat on some days.',
       citationRef: 'GW08',
     },
     {
@@ -86,7 +86,7 @@ export const GW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
         'A share in a private weapons company',
       ],
       correctIndex: 2,
-      rationale: 'Buyers lent money.',
+      rationale: 'People who bought a bond were lending the government money, and it paid them back with interest. Taxes were a separate way to pay for the war.',
       citationRef: 'gw4-1',
     },
     {
@@ -95,7 +95,7 @@ export const GW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
       quoteId: 'GW09',
       options: ['Many lost them after the war', 'Only men were allowed to work', 'Women were paid more than men', 'No factory would hire a woman'],
       correctIndex: 0,
-      rationale: 'Gains often did not last.',
+      rationale: 'More than a million women took paid jobs for the first time. They were often paid less than men, and many were pushed out when soldiers came home.',
       citationRef: 'GW09',
     },
     { id: 'gw4-s1', question: 'Which group of workers moved north for jobs in war industries?', quoteId: 'GW09', options: ['Many Black families', 'Most farmers', 'Native nations', 'Former soldiers'], correctIndex: 0, rationale: 'Factories needed workers, and Black migrants found new jobs.', citationRef: 'GW09' },
@@ -105,7 +105,7 @@ export const GW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
       question: 'What drew many Black families north?',
       options: ['Free land on western farms', 'The end of all racial bias', 'A law that required them to move', 'Jobs in war industries'],
       correctIndex: 3,
-      rationale: 'Factories needed workers.',
+      rationale: 'Factories had war orders to fill just as workers stopped arriving from Europe. Black families also wanted to escape low pay, Jim Crow laws and lynching.',
       citationRef: 'gw4-3',
     },
     {
@@ -118,7 +118,7 @@ export const GW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
         'The army ran the city’s factories',
       ],
       correctIndex: 1,
-      rationale: 'Violence followed migrants.',
+      rationale: 'White mobs attacked Black neighborhoods in East Saint Louis, Illinois, in 1917, and 39 Black people died. Newcomers found jobs in the North, but they found racism there too.',
       citationRef: 'gw4-2',
     },
     {
@@ -131,7 +131,7 @@ export const GW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
         'No worker was allowed to join a union',
       ],
       correctIndex: 1,
-      rationale: 'Inflation cut buying power.',
+      rationale: 'Unions grew and won some raises during the war. But prices climbed so fast that the extra pay bought little more than before.',
       citationRef: 'gw4-2',
     },
   ],

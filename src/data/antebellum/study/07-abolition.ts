@@ -60,7 +60,7 @@ export const AB_ABOLITION_STUDY_DATA: ChapterStudyData = {
         'It wanted slavery kept but regulated by law',
       ],
       correctIndex: 0,
-      rationale: 'Abolitionists rejected removing Black people.',
+      rationale: 'Colonization meant sending free Black people to Africa. Abolitionists wanted slavery ended and Black Americans free to stay as equals in the country where they were born.',
       citationRef: 'ab7-1',
     },
     {
@@ -74,7 +74,7 @@ export const AB_ABOLITION_STUDY_DATA: ChapterStudyData = {
         'He doubted that slavery was really wrong',
       ],
       correctIndex: 1,
-      rationale: 'He would not equivocate.',
+      rationale: 'To equivocate is to avoid giving a clear answer. Garrison promised he wouldn’t, and he demanded that slavery end at once with no payment to owners.',
       citationRef: 'AB13',
     },
     { id: 'ab7-s1', question: 'What did abolitionists demand, unlike those who favored colonization?', quoteId: 'AB13', options: ['Freedom and equality here', 'Removal of Black people to Africa', 'Slow change over many decades', 'Laws to regulate slavery'], correctIndex: 0, rationale: 'Abolitionists rejected the idea of removing Black people from the country.', citationRef: 'AB13' },
@@ -89,7 +89,7 @@ export const AB_ABOLITION_STUDY_DATA: ChapterStudyData = {
         'By asking Britain to govern the southern states',
       ],
       correctIndex: 2,
-      rationale: 'They used speeches, stories and petitions.',
+      rationale: 'This was called moral suasion. Speakers, tracts and stories of families broken by sale were meant to convince people that slavery was a sin.',
       citationRef: 'ab7-1',
     },
     {
@@ -102,7 +102,7 @@ export const AB_ABOLITION_STUDY_DATA: ChapterStudyData = {
         'To stop debate on antislavery petitions',
       ],
       correctIndex: 3,
-      rationale: 'Petitions were stirring sectional conflict.',
+      rationale: 'Abolitionists had flooded Congress with petitions. The gag rule of 1836 blocked any discussion of them, which let abolitionists say that slavery threatened free speech too.',
       citationRef: 'ab7-2',
     },
     {
@@ -115,7 +115,7 @@ export const AB_ABOLITION_STUDY_DATA: ChapterStudyData = {
         'It led women to defend the old social order',
       ],
       correctIndex: 2,
-      rationale: 'Exclusion pushed them to organize.',
+      rationale: 'Women raised money and gathered signatures, but they were kept from leading. Mott and Stanton met at an antislavery meeting in London where women couldn’t take full part.',
       citationRef: 'ab7-3',
     },
     {
@@ -124,7 +124,7 @@ export const AB_ABOLITION_STUDY_DATA: ChapterStudyData = {
       quoteId: 'AB14',
       options: ['The Declaration of Independence', 'The South Carolina ordinance', 'The Monroe Doctrine statement', 'The Missouri Compromise text'],
       correctIndex: 0,
-      rationale: 'It rewrote its famous line.',
+      rationale: 'The famous line says that all men are created equal. The Seneca Falls statement added women to it and then listed how men had denied them their rights.',
       citationRef: 'AB14',
     },
     {
@@ -137,7 +137,7 @@ export const AB_ABOLITION_STUDY_DATA: ChapterStudyData = {
         'It states the movement’s aims in its own words',
       ],
       correctIndex: 3,
-      rationale: 'It sets out goals and grievances.',
+      rationale: 'The document names the wrongs women faced in education, property, work and voting. Women didn’t win the vote nationwide until 1920, so it shows what they wanted and not what they had.',
       citationRef: 'ab7-4',
     },
   ],

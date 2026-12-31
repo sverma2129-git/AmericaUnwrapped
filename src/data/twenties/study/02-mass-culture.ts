@@ -60,7 +60,7 @@ export const TW_MASS_CULTURE_STUDY_DATA: ChapterStudyData = {
         'Films were shown only in schools',
       ],
       correctIndex: 1,
-      rationale: 'Attendance was enormous.',
+      rationale: 'By 1929 theaters were selling about ninety million tickets a week. That is far too many for a small or wealthy audience, so films were reaching much of the country.',
       citationRef: 'tw2-1',
     },
     {
@@ -68,7 +68,7 @@ export const TW_MASS_CULTURE_STUDY_DATA: ChapterStudyData = {
       question: 'What was new in 1927 for films?',
       options: ['Sound joined the picture', 'Color was banned by law', 'Films left the theaters', 'Actors were no longer paid'],
       correctIndex: 0,
-      rationale: 'The first talkie.',
+      rationale: 'The Jazz Singer, released in 1927, added recorded sound. Audiences loved it, and silent films nearly vanished within a few years.',
       citationRef: 'tw2-1',
     },
     {
@@ -82,7 +82,7 @@ export const TW_MASS_CULTURE_STUDY_DATA: ChapterStudyData = {
         'Families stopped hearing advertising',
       ],
       correctIndex: 0,
-      rationale: 'It linked the country.',
+      rationale: 'National programs put the same news, music and ball games into homes everywhere. A family in a small county could hear a president or a band from a distant city.',
       citationRef: 'TW03',
     },
     { id: 'tw2-s1', question: 'What did radio help build?', quoteId: 'TW03', options: ['A more national culture', 'A ban on advertising', 'Cut-off regions', 'A rural-only audience'], correctIndex: 0, rationale: 'People far apart heard the same programs and stars.', citationRef: 'TW03' },
@@ -97,7 +97,7 @@ export const TW_MASS_CULTURE_STUDY_DATA: ChapterStudyData = {
         'Stereotypes ended with the new media',
       ],
       correctIndex: 1,
-      rationale: 'Reach magnifies harm.',
+      rationale: 'The show used racist stereotypes of Black people, and millions of listeners heard it. The same reach that spread music and news could spread prejudice too.',
       citationRef: 'tw2-1',
     },
     {
@@ -110,7 +110,7 @@ export const TW_MASS_CULTURE_STUDY_DATA: ChapterStudyData = {
         'Sports were new to the whole world',
       ],
       correctIndex: 2,
-      rationale: 'Media made stars.',
+      rationale: 'Radio, newspapers and newsreels told the whole country about players such as Babe Ruth. People who had never seen him play could still follow him.',
       citationRef: 'tw2-1',
     },
     {
@@ -124,7 +124,7 @@ export const TW_MASS_CULTURE_STUDY_DATA: ChapterStudyData = {
         'It seemed to show one person conquering distance',
       ],
       correctIndex: 3,
-      rationale: 'A solo feat.',
+      rationale: 'Lindbergh flew from New York to Paris alone and without a stop in about thirty three hours. Others had flown before him, so the thrill was one person crossing an ocean.',
       citationRef: 'TW04',
     },
     {
@@ -137,7 +137,7 @@ export const TW_MASS_CULTURE_STUDY_DATA: ChapterStudyData = {
         'They kept regions cut off',
       ],
       correctIndex: 2,
-      rationale: 'Shared shows and stars.',
+      rationale: 'Films, radio and newsreels gave people in different regions the same stars, songs and stories. That made regions less cut off from each other, and advertising paid for much of it.',
       citationRef: 'tw2-1',
     },
   ],

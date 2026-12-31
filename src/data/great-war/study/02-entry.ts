@@ -59,7 +59,7 @@ export const GW_ENTRY_STUDY_DATA: ChapterStudyData = {
         'Mexico would surrender its land to Germany',
       ],
       correctIndex: 1,
-      rationale: 'Speed was the hope.',
+      rationale: 'Germany knew that sinking neutral ships would probably bring the United States into the war. It hoped to starve Britain into surrender before American troops could cross the ocean.',
       citationRef: 'gw2-4',
     },
     {
@@ -68,7 +68,7 @@ export const GW_ENTRY_STUDY_DATA: ChapterStudyData = {
       quoteId: 'GW03',
       options: ['An alliance and lost land', 'A loan to buy American goods', 'A promise to stay out of the war', 'A trade deal with Great Britain'],
       correctIndex: 0,
-      rationale: 'It promised help to regain territory.',
+      rationale: 'Germany promised that Mexico could take back Texas, New Mexico and Arizona if the two fought together. Mexico was in the middle of a revolution and didn’t accept.',
       citationRef: 'GW03',
     },
     {
@@ -81,7 +81,7 @@ export const GW_ENTRY_STUDY_DATA: ChapterStudyData = {
         'It revealed that Congress had planned the war',
       ],
       correctIndex: 0,
-      rationale: 'The threat felt close to home.',
+      rationale: 'The war had seemed far away. Now Germany was offering American states to a neighbor, so the danger felt close to home.',
       citationRef: 'gw2-2',
     },
     {
@@ -95,7 +95,7 @@ export const GW_ENTRY_STUDY_DATA: ChapterStudyData = {
         'To restore the rule of kings',
       ],
       correctIndex: 1,
-      rationale: 'He spoke of democracy.',
+      rationale: 'Wilson said the world must be made safe for democracy. He told Congress that the United States wanted no land and no payment for itself.',
       citationRef: 'GW04',
     },
     {
@@ -109,7 +109,7 @@ export const GW_ENTRY_STUDY_DATA: ChapterStudyData = {
         'War would bring new land to the nation',
       ],
       correctIndex: 2,
-      rationale: 'He ranked principle first.',
+      rationale: 'Wilson admitted that war was a fearful thing. He still ranked defending the right above staying at peace, which isn’t the same as saying peace has no value.',
       citationRef: 'GW05',
     },
     { id: 'gw2-s1', question: 'Which event of January 1917 shifted American opinion?', quoteId: 'GW05', options: ['The Zimmermann telegram', 'The Lusitania sinking', 'The Armistice', 'The draft law'], correctIndex: 0, rationale: 'The telegram seemed to threaten American soil.', citationRef: 'GW05' },
@@ -124,7 +124,7 @@ export const GW_ENTRY_STUDY_DATA: ChapterStudyData = {
         'Some members of Congress voted no',
       ],
       correctIndex: 3,
-      rationale: 'Dissent existed in Congress.',
+      rationale: 'Fifty-six members of Congress voted against the war. One was Jeannette Rankin, the first woman elected to Congress.',
       citationRef: 'gw2-1',
     },
     {
@@ -137,7 +137,7 @@ export const GW_ENTRY_STUDY_DATA: ChapterStudyData = {
         'A quarrel with France over old debts',
       ],
       correctIndex: 2,
-      rationale: 'These two drove opinion.',
+      rationale: 'Submarines had killed Americans at sea, and the Zimmermann telegram seemed to threaten American land. Both came to a head in early 1917.',
       citationRef: 'gw2-1',
     },
   ],

@@ -62,7 +62,7 @@ export const ND_CULTURE_STUDY_DATA: ChapterStudyData = {
         'To avoid ever hearing any news about events',
       ],
       correctIndex: 1,
-      rationale: 'Movies offered relief.',
+      rationale: 'A ticket cost about twenty five cents, and comedies and musicals showed wealth and glamour. For an hour or two, people could think about better times.',
       citationRef: 'ND04',
     },
     { id: 'nd3-s1', question: 'What did the federal arts project do?', quoteId: 'ND04', options: ['Banned art that criticized the president', 'Sold paintings to pay off debt', 'Closed theaters', 'Gave artists paid work'], correctIndex: 3, rationale: 'It created jobs for painters, writers and actors.', citationRef: 'ND04' },
@@ -78,7 +78,7 @@ export const ND_CULTURE_STUDY_DATA: ChapterStudyData = {
         'Care for the community',
       ],
       correctIndex: 3,
-      rationale: 'Community values.',
+      rationale: 'The authors describe a new emphasis on the welfare of the whole. In the 1920s many stories had praised the person who succeeded alone.',
       citationRef: 'ND03',
     },
     {
@@ -91,7 +91,7 @@ export const ND_CULTURE_STUDY_DATA: ChapterStudyData = {
         'Anyone who tried to help the poor in a crisis',
       ],
       correctIndex: 0,
-      rationale: 'Everyman stories.',
+      rationale: 'Capra’s heroes were plain, honest people who stood up to greedy bankers, bosses and politicians. In Mr. Smith Goes to Washington, a young senator fights a corrupt machine.',
       citationRef: 'nd3-1',
     },
     {
@@ -104,7 +104,7 @@ export const ND_CULTURE_STUDY_DATA: ChapterStudyData = {
         'The history of the war between the states',
       ],
       correctIndex: 2,
-      rationale: 'Social witness.',
+      rationale: 'The Grapes of Wrath follows the Joads, who lose their Oklahoma land and head for California. Steinbeck shows their hunger and the power of the large growers.',
       citationRef: 'nd3-2',
     },
     {
@@ -117,7 +117,7 @@ export const ND_CULTURE_STUDY_DATA: ChapterStudyData = {
         'It made distant suffering vivid',
       ],
       correctIndex: 3,
-      rationale: 'Images persuaded.',
+      rationale: 'Dorothea Lange’s picture of a tired mother in a California camp reached readers in distant cities. It helped them care about people they would never meet and built support for aid.',
       citationRef: 'nd3-2',
     },
     {
@@ -130,7 +130,7 @@ export const ND_CULTURE_STUDY_DATA: ChapterStudyData = {
         'Closed every theater to save money for relief',
       ],
       correctIndex: 2,
-      rationale: 'Jobs for creators.',
+      rationale: 'Federal Project Number One hired about forty thousand people in art, theater, music and writing. They painted murals, staged plays and recorded people’s memories.',
       citationRef: 'nd3-3',
     },
     {
@@ -143,7 +143,7 @@ export const ND_CULTURE_STUDY_DATA: ChapterStudyData = {
         'None of them reached a wide public audience',
       ],
       correctIndex: 1,
-      rationale: 'Culture responded.',
+      rationale: 'Capra’s films, Steinbeck’s novel and Lange’s photograph all dealt with hardship or with powerful people who caused it. They also reached large audiences.',
       citationRef: 'nd3-1',
     },
   ],

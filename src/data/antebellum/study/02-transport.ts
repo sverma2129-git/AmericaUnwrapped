@@ -59,7 +59,7 @@ export const AB_TRANSPORT_STUDY_DATA: ChapterStudyData = {
         'It closed New York City’s harbor to foreign ships',
       ],
       correctIndex: 1,
-      rationale: 'Cheaper shipping linked West and East.',
+      rationale: 'The canal linked the Hudson River to the Great Lakes, so western wheat could reach New York City cheaply. Roads already existed, but hauling heavy loads by wagon cost far more.',
       citationRef: 'ab2-1',
     },
     {
@@ -89,7 +89,7 @@ export const AB_TRANSPORT_STUDY_DATA: ChapterStudyData = {
         'It refused to allow any factories to be built',
       ],
       correctIndex: 0,
-      rationale: 'He described rapid increase.',
+      rationale: 'Flagg said the town was quickly growing richer, and he described many shops and mills. Being on the Ohio River helped it trade with the farms around it.',
       citationRef: 'AB04',
     },
     {
@@ -102,7 +102,7 @@ export const AB_TRANSPORT_STUDY_DATA: ChapterStudyData = {
         'They gave up all contact with city markets',
       ],
       correctIndex: 1,
-      rationale: 'Goods, people and news came closer.',
+      rationale: 'Families who had traded mostly with neighbors could now sell crops to distant cities. News, visitors and factory goods reached them more easily too.',
       citationRef: 'ab2-1',
     },
     {
@@ -115,7 +115,7 @@ export const AB_TRANSPORT_STUDY_DATA: ChapterStudyData = {
         'Factories closed as imports took over the market',
       ],
       correctIndex: 2,
-      rationale: 'Transport made wide markets possible.',
+      rationale: 'Canals, steamboats and railroads let people sell to buyers far away. Families began growing crops to sell and buying goods they had once made.',
       citationRef: 'ab2-1',
     },
     {
@@ -128,7 +128,7 @@ export const AB_TRANSPORT_STUDY_DATA: ChapterStudyData = {
         'Federal and state governments',
       ],
       correctIndex: 3,
-      rationale: 'Public money played a large part.',
+      rationale: 'The federal government began the Cumberland Road, and New York State built the Erie Canal. Private companies helped too, but these projects were too costly for them alone.',
       citationRef: 'ab2-1',
     },
     {

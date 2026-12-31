@@ -59,7 +59,7 @@ export const KW_CONTAINMENT_STUDY_DATA: ChapterStudyData = {
         'An argument about who should lead the United Nations',
       ],
       correctIndex: 2,
-      rationale: 'Poland.',
+      rationale: 'Soviet troops controlled Poland and the rest of Eastern Europe after the war. Truman objected, while Soviet leaders wanted friendly governments on their border.',
       citationRef: 'kw1-1',
     },
     {
@@ -72,7 +72,7 @@ export const KW_CONTAINMENT_STUDY_DATA: ChapterStudyData = {
         'Keep American troops out of all foreign affairs',
       ],
       correctIndex: 0,
-      rationale: 'Kennan.',
+      rationale: 'George Kennan urged the country to resist Soviet power wherever it tried to spread and wait for the system to change. That is different from invading the Soviet Union.',
       citationRef: 'kw1-1',
     },
     {
@@ -86,7 +86,7 @@ export const KW_CONTAINMENT_STUDY_DATA: ChapterStudyData = {
         'Support for peoples under pressure',
       ],
       correctIndex: 3,
-      rationale: 'Aid.',
+      rationale: 'In 1947 Truman asked Congress to help Greece and Turkey. He said the United States should support free peoples who were resisting armed minorities or outside pressure.',
       citationRef: 'KW01',
     },
     {
@@ -100,7 +100,7 @@ export const KW_CONTAINMENT_STUDY_DATA: ChapterStudyData = {
         'Congress wanted to end all farm exports',
       ],
       correctIndex: 1,
-      rationale: 'Recovery.',
+      rationale: 'Europe was in ruins, and Communist parties were strong in countries such as France and Italy. Marshall’s plan fought hunger and poverty partly to weaken their appeal.',
       citationRef: 'KW02',
     },
     { id: 'kw1-s1', question: 'Which conditions led to the proposal in this speech?', quoteId: 'KW02', options: ['A boom in Europe that worried American exporters', 'Ruined economies, hunger and strong Communist parties', 'A Soviet invasion of France and Italy by land', 'The outbreak of war between North and South Korea'], correctIndex: 1, rationale: 'Europe was still in ruins, people were hungry and Communist parties were strong in France and Italy.', citationRef: 'KW02' },
@@ -115,7 +115,7 @@ export const KW_CONTAINMENT_STUDY_DATA: ChapterStudyData = {
         'It closed every port in Europe to all trade',
       ],
       correctIndex: 1,
-      rationale: 'Airlift.',
+      rationale: 'The Soviets cut off the land routes into West Berlin in 1948. Truman didn’t want to give up the city or start a war, so planes carried in food and fuel until the blockade ended.',
       citationRef: 'kw1-1',
     },
     {
@@ -128,7 +128,7 @@ export const KW_CONTAINMENT_STUDY_DATA: ChapterStudyData = {
         'A peacetime pledge to defend others',
       ],
       correctIndex: 3,
-      rationale: 'NATO.',
+      rationale: 'NATO members agreed in 1949 to treat an attack on one as an attack on all. Americans had usually avoided promises like that in peacetime.',
       citationRef: 'kw1-1',
     },
     {
@@ -141,7 +141,7 @@ export const KW_CONTAINMENT_STUDY_DATA: ChapterStudyData = {
         'Giving up Western Europe to Communist rule',
       ],
       correctIndex: 0,
-      rationale: 'Containment.',
+      rationale: 'The Truman Doctrine, the Marshall Plan, the airlift and NATO used aid, planes and a promise of defense. Each one tried to stop Soviet influence from spreading.',
       citationRef: 'kw1-1',
     },
   ],

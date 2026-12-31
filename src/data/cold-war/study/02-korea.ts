@@ -53,7 +53,7 @@ export const KW_KOREA_STUDY_DATA: ChapterStudyData = {
         'The removal of all troops from Europe and Asia',
       ],
       correctIndex: 1,
-      rationale: 'Leadership.',
+      rationale: 'NSC 68 came after the Soviet atomic test and the Communist victory in China. It said the country had a duty of world leadership and called for a large buildup of arms.',
       citationRef: 'KW03',
     },
     {
@@ -66,7 +66,7 @@ export const KW_KOREA_STUDY_DATA: ChapterStudyData = {
         'A blockade of all Korean ports by the navy',
       ],
       correctIndex: 0,
-      rationale: 'Invasion.',
+      rationale: 'North Korea invaded in June 1950, and Seoul soon fell. Truman sent American troops as part of a United Nations force.',
       citationRef: 'kw2-1',
     },
     {
@@ -79,7 +79,7 @@ export const KW_KOREA_STUDY_DATA: ChapterStudyData = {
         'American forces left the peninsula for good',
       ],
       correctIndex: 0,
-      rationale: 'Stalemate.',
+      rationale: 'Chinese troops drove the UN forces back in late 1950, and the fighting settled near the old dividing line. A truce came only in 1953, with no peace treaty.',
       citationRef: 'kw2-1',
     },
     {
@@ -92,7 +92,7 @@ export const KW_KOREA_STUDY_DATA: ChapterStudyData = {
         'The army could act without any orders',
       ],
       correctIndex: 1,
-      rationale: 'Civilian control.',
+      rationale: 'MacArthur wanted to strike China and said so in public. Truman removed him in 1951 because elected civilians, not generals, decide matters of war and peace.',
       citationRef: 'kw2-1',
     },
     {
@@ -105,7 +105,7 @@ export const KW_KOREA_STUDY_DATA: ChapterStudyData = {
         'It ended the rivalry between the two powers',
       ],
       correctIndex: 2,
-      rationale: 'Sputnik.',
+      rationale: 'The Soviets launched Sputnik, the first satellite, in 1957. Americans feared they had fallen behind, and Congress soon gave schools money for science, math and languages.',
       citationRef: 'kw2-2',
     },
     {
@@ -119,7 +119,7 @@ export const KW_KOREA_STUDY_DATA: ChapterStudyData = {
         'Too much power for arms interests',
       ],
       correctIndex: 3,
-      rationale: 'Complex.',
+      rationale: 'Eisenhower warned about the military-industrial complex, meaning the military and the companies that sell it arms. He feared their influence and didn’t ask the nation to disarm.',
       citationRef: 'KW04',
     },
     { id: 'kw2-s1', question: 'Which development best explains why the speaker raised this concern?', quoteId: 'KW04', options: ['The country had built a large, permanent arms industry', 'The army had been almost entirely disbanded after 1945', 'Congress had refused to pay for any new weapons', 'Arms makers had moved most factories to Europe'], correctIndex: 0, rationale: 'The Cold War kept military spending high, and many towns and jobs came to depend on it.', citationRef: 'KW04' },
@@ -134,7 +134,7 @@ export const KW_KOREA_STUDY_DATA: ChapterStudyData = {
         'An end to research paid for by government',
       ],
       correctIndex: 2,
-      rationale: 'Buildup.',
+      rationale: 'After earlier wars the country had cut its forces back. Korea and the arms race left it with a large permanent military and an arms industry to supply it.',
       citationRef: 'kw2-4',
     },
   ],

@@ -55,7 +55,7 @@ export const SX_BACKLASH_STUDY_DATA: ChapterStudyData = {
       quoteId: 'SX14',
       options: ['Middle class conventions', 'All forms of music', 'The idea of living in groups', 'Any interest in nature'],
       correctIndex: 0,
-      rationale: 'Norms.',
+      rationale: 'Hippies turned away from the careers, dress and rules their parents valued. Many embraced music, nature and group living, so the other answers describe things they liked.',
       citationRef: 'SX14',
     },
     {
@@ -63,7 +63,7 @@ export const SX_BACKLASH_STUDY_DATA: ChapterStudyData = {
       question: 'What did the 1969 festival show?',
       options: ['The end of rock music', 'The reach of youth culture', 'A sharp fall in interest in concerts', 'Support for the war'],
       correctIndex: 1,
-      rationale: 'Youth.',
+      rationale: 'Nearly 400,000 people came to Woodstock in August 1969. The crowd stayed largely peaceful despite rain and little food, though critics saw drugs and disorder.',
       citationRef: 'sx7-1',
     },
     {
@@ -71,7 +71,7 @@ export const SX_BACKLASH_STUDY_DATA: ChapterStudyData = {
       question: 'What happened at the 1968 convention?',
       options: ['Everyone agreed on the war', 'No candidate was chosen', 'Protesters clashed outside', 'The meeting was canceled'],
       correctIndex: 2,
-      rationale: 'Chicago.',
+      rationale: 'Police beat demonstrators, reporters and bystanders in front of television cameras. Inside, the split party chose Hubert Humphrey, who was tied to Johnson’s war policy.',
       citationRef: 'sx7-2',
     },
     {
@@ -85,10 +85,10 @@ export const SX_BACKLASH_STUDY_DATA: ChapterStudyData = {
         'To appeal to voters who felt ignored',
       ],
       correctIndex: 3,
-      rationale: 'Appeal.',
+      rationale: 'Nixon told people who didn’t march or protest that he heard them. That reached many blue collar workers who had long voted for Democrats.',
       citationRef: 'SX13',
     },
-    { id: 'sx7-s1', question: 'What was the southern strategy?', quoteId: 'SX13', options: ['Moving the capital south', 'Winning over white southerners', 'Ending cotton use', 'Banning southern lawmakers'], correctIndex: 1, rationale: 'Nixon’s campaign sought white southern voters.', citationRef: 'SX13' },
+    { id: 'sx7-s1', question: 'What was the southern strategy?', quoteId: 'SX13', options: ['Moving the capital south', 'Winning over white southerners', 'Ending cotton use', 'Banning southern lawmakers'], correctIndex: 1, rationale: 'Many white southerners were angry at Democrats for passing civil rights laws. Nixon spoke of law and order and opposed busing to win their votes.', citationRef: 'SX13' },
     { id: 'sx7-s2', question: 'Which areas helped Nixon win?', quoteId: 'SX13', options: ['Mining camps', 'Foreign colonies', 'Remote islands', 'Suburbs'], correctIndex: 3, rationale: 'Many suburban voters wanted order and tradition.', citationRef: 'SX13' },
     {
       id: 'sx7-q5',
@@ -100,7 +100,7 @@ export const SX_BACKLASH_STUDY_DATA: ChapterStudyData = {
         'Banning all southern lawmakers',
       ],
       correctIndex: 2,
-      rationale: 'Strategy.',
+      rationale: 'Nixon didn’t defend segregation openly. He used law and order and opposition to busing to win white southerners who were angry about civil rights laws.',
       citationRef: 'sx7-2',
     },
     {
@@ -108,7 +108,7 @@ export const SX_BACKLASH_STUDY_DATA: ChapterStudyData = {
       question: 'Which areas helped Nixon win?',
       options: ['Suburbs', 'Remote islands', 'Foreign colonies', 'Mining camps only'],
       correctIndex: 0,
-      rationale: 'Suburbs.',
+      rationale: 'The suburbs were growing fast. Many voters there were tired of disorder and doubtful about new federal programs, which was Nixon’s message.',
       citationRef: 'sx7-2',
     },
     {
@@ -121,7 +121,7 @@ export const SX_BACKLASH_STUDY_DATA: ChapterStudyData = {
         'A turn toward order and tradition',
       ],
       correctIndex: 3,
-      rationale: 'Turn.',
+      rationale: 'Johnson had won in a landslide only four years earlier. After riots, protests and a divisive war, many of those voters chose a candidate who promised order.',
       citationRef: 'sx7-2',
     },
   ],

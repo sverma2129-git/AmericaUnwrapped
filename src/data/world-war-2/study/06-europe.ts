@@ -61,7 +61,7 @@ export const WW_EUROPE_STUDY_DATA: ChapterStudyData = {
         'A second front to ease pressure',
       ],
       correctIndex: 3,
-      rationale: 'Relief for the east.',
+      rationale: 'The Soviet Union was doing the heaviest fighting against Germany. An Allied landing in western Europe would force Germany to split its armies.',
       citationRef: 'ww6-1',
     },
     {
@@ -75,7 +75,7 @@ export const WW_EUROPE_STUDY_DATA: ChapterStudyData = {
         'The fight was only about new territory',
       ],
       correctIndex: 1,
-      rationale: 'Morale.',
+      rationale: 'Eisenhower called the invasion a great crusade as troops set out on D-Day. He wanted them to see it as a fight for a cause, with the hardest part still to come.',
       citationRef: 'WW11',
     },
     {
@@ -88,7 +88,7 @@ export const WW_EUROPE_STUDY_DATA: ChapterStudyData = {
         'No American troops took part in it',
       ],
       correctIndex: 1,
-      rationale: 'Last offensive.',
+      rationale: 'In December 1944 Germany made a surprise attack that pushed a bulge into the Allied line. The Allies held on and drove it back, and Germany couldn’t replace its losses.',
       citationRef: 'ww6-1',
     },
     {
@@ -102,11 +102,11 @@ export const WW_EUROPE_STUDY_DATA: ChapterStudyData = {
         'The Nazi plan to kill Europe’s Jews',
       ],
       correctIndex: 3,
-      rationale: 'Genocide.',
+      rationale: 'The Nazis murdered about six million Jews, along with many others, including Roma and disabled people. Allied soldiers found the camps as they advanced.',
       citationRef: 'WW12',
     },
     { id: 'ww6-s1', question: 'What did Allied soldiers find in 1945?', quoteId: 'WW12', options: ['Hidden Nazi treasure', 'The Nazi camps', 'A new German navy', 'A peace treaty'], correctIndex: 1, rationale: 'The Allies found the camps as they moved into Germany.', citationRef: 'WW12' },
-    { id: 'ww6-s2', question: 'What ended the war in Europe?', quoteId: 'WW12', options: ['A truce that kept Hitler in power', 'A German vote', 'Germany’s surrender in May 1945', 'The Allies leaving'], correctIndex: 2, rationale: 'Germany surrendered in May 1945.', citationRef: 'WW12' },
+    { id: 'ww6-s2', question: 'What ended the war in Europe?', quoteId: 'WW12', options: ['A truce that kept Hitler in power', 'A German vote', 'Germany’s surrender in May 1945', 'The Allies leaving'], correctIndex: 2, rationale: 'Allied armies closed in from the west and Soviet forces from the east, and Hitler killed himself. Germany surrendered, and May 8 became Victory in Europe Day.', citationRef: 'WW12' },
     {
       id: 'ww6-q5',
       question: 'What did Yalta leave unsettled?',
@@ -117,7 +117,7 @@ export const WW_EUROPE_STUDY_DATA: ChapterStudyData = {
         'The date of the landing in Normandy',
       ],
       correctIndex: 0,
-      rationale: 'Seeds of Cold War.',
+      rationale: 'Soviet troops already held Poland. The leaders accepted a strong Soviet hand there with a promise of free elections, and those elections never really came.',
       citationRef: 'ww6-1',
     },
     {
@@ -130,7 +130,7 @@ export const WW_EUROPE_STUDY_DATA: ChapterStudyData = {
         'The withdrawal of every Allied army',
       ],
       correctIndex: 2,
-      rationale: 'Surrender.',
+      rationale: 'Soviet troops reached Berlin and Hitler killed himself, so there was no truce with him. Germany surrendered in May 1945, while the war with Japan went on.',
       citationRef: 'ww6-1',
     },
     {
@@ -143,7 +143,7 @@ export const WW_EUROPE_STUDY_DATA: ChapterStudyData = {
         'To avoid a partial peace with Germany',
       ],
       correctIndex: 3,
-      rationale: 'Full defeat.',
+      rationale: 'Unconditional surrender meant that Germany couldn’t bargain for terms. The Allies agreed on it at Casablanca in 1943, while Stalin worried about how committed his partners were.',
       citationRef: 'ww6-1',
     },
   ],

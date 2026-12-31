@@ -60,7 +60,7 @@ export const TW_NEW_NEGRO_STUDY_DATA: ChapterStudyData = {
         'An end to all racism there',
       ],
       correctIndex: 2,
-      rationale: 'Schools, votes and jobs.',
+      rationale: 'Black Southerners left Jim Crow laws, low pay and the threat of violence for the hope of schools, votes and work. The North had racism too, but many families still saw a better chance there.',
       citationRef: 'tw4-1',
     },
     {
@@ -73,7 +73,7 @@ export const TW_NEW_NEGRO_STUDY_DATA: ChapterStudyData = {
         'A large Black community gathered there',
       ],
       correctIndex: 3,
-      rationale: 'Numbers and talent.',
+      rationale: 'New York’s Black population doubled in these years, and many people settled in Harlem. That brought writers, musicians and audiences together in one place.',
       citationRef: 'tw4-1',
     },
     {
@@ -86,7 +86,7 @@ export const TW_NEW_NEGRO_STUDY_DATA: ChapterStudyData = {
         'A focus on farm machines',
       ],
       correctIndex: 2,
-      rationale: 'They celebrated identity.',
+      rationale: 'McKay, Hughes and Hurston didn’t agree on how Black life should be shown. They shared a refusal to apologize for it, and they drew on jazz, blues and folk stories.',
       citationRef: 'tw4-1',
     },
     {
@@ -100,11 +100,11 @@ export const TW_NEW_NEGRO_STUDY_DATA: ChapterStudyData = {
         'A plan to end all public schools',
       ],
       correctIndex: 0,
-      rationale: 'A new psychology.',
+      rationale: 'Locke argued that ordinary Black Americans had changed how they saw themselves. They would no longer accept a lowly place or wait for white approval.',
       citationRef: 'TW07',
     },
     { id: 'tw4-s1', question: 'Which neighborhood became the center of this movement?', quoteId: 'TW07', options: ['Harlem', 'Chicago’s Loop', 'Greenwich Village', 'Brooklyn Heights'], correctIndex: 0, rationale: 'Migration built a large Black community in Harlem.', citationRef: 'TW07' },
-    { id: 'tw4-s2', question: 'What pulled many Black Southerners north?', quoteId: 'TW07', options: ['Free land', 'A law ordering them to move', 'Better chances than under Jim Crow', 'An end to all racism'], correctIndex: 2, rationale: 'They sought schools, votes and jobs.', citationRef: 'TW07' },
+    { id: 'tw4-s2', question: 'What pulled many Black Southerners north?', quoteId: 'TW07', options: ['Free land', 'A law ordering them to move', 'Better chances than under Jim Crow', 'An end to all racism'], correctIndex: 2, rationale: 'Over half a million Black Southerners moved north and west in the 1920s, hoping for schools, votes and work. Newcomers still met crowded housing and barriers to good jobs.', citationRef: 'TW07' },
     {
       id: 'tw4-q5',
       question: 'What was Garvey’s goal?',
@@ -116,7 +116,7 @@ export const TW_NEW_NEGRO_STUDY_DATA: ChapterStudyData = {
         'Unity of Black people across the world',
       ],
       correctIndex: 3,
-      rationale: 'Global solidarity.',
+      rationale: 'Garvey said he wanted to unite the Black people of the world into one body. He also urged them to start their own businesses and spoke of a strong, independent Africa.',
       citationRef: 'TW08',
     },
     {
@@ -129,7 +129,7 @@ export const TW_NEW_NEGRO_STUDY_DATA: ChapterStudyData = {
         'Garvey opposed any Black owned business',
       ],
       correctIndex: 1,
-      rationale: 'Rival visions.',
+      rationale: 'Du Bois and the NAACP worked through courts and lawmakers for equal rights at home. Garvey doubted whites would ever grant them, and Du Bois scorned his methods.',
       citationRef: 'tw4-1',
     },
     {
@@ -137,7 +137,7 @@ export const TW_NEW_NEGRO_STUDY_DATA: ChapterStudyData = {
       question: 'Which earlier event helped shape the mood?',
       options: ['The purchase of Alaska from Russia', 'The riots that followed the war', 'The Teller Amendment', 'The Erie Canal'],
       correctIndex: 1,
-      rationale: 'Violence stirred defiance.',
+      rationale: 'White mobs attacked Black communities in several cities in 1919, and many Black people fought back. That defiance fed the idea of a New Negro who wouldn’t accept a lowly place.',
       citationRef: 'tw4-1',
     },
   ],

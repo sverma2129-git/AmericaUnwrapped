@@ -60,7 +60,7 @@ export const TW_NATIVISM_STUDY_DATA: ChapterStudyData = {
         'In newcomers from southern and eastern Europe',
       ],
       correctIndex: 3,
-      rationale: 'New origins worried them.',
+      rationale: 'Many recent immigrants were Catholics and Jews from southern and eastern Europe. Nativists blamed them for low wages, crime and radical politics.',
       citationRef: 'tw5-1',
     },
     {
@@ -74,7 +74,7 @@ export const TW_NATIVISM_STUDY_DATA: ChapterStudyData = {
         'No court ever heard the case',
       ],
       correctIndex: 2,
-      rationale: 'Bias shaped it.',
+      rationale: 'Sacco and Vanzetti were Italian immigrants and anarchists, and no direct evidence tied them to the crime. Critics said they were judged for their politics and origins.',
       citationRef: 'TW11',
     },
     {
@@ -82,7 +82,7 @@ export const TW_NATIVISM_STUDY_DATA: ChapterStudyData = {
       question: 'What did the 1921 law do?',
       options: ['Ended all limits on arrivals', 'Set numerical limits by nation', 'Banned travel out of the country', 'Gave every newcomer free land'],
       correctIndex: 1,
-      rationale: 'First European quotas.',
+      rationale: 'The 1921 law capped each European nation at 3 percent of its people counted in the 1910 census. It cut arrivals sharply but didn’t end them.',
       citationRef: 'tw5-1',
     },
     {
@@ -99,7 +99,7 @@ export const TW_NATIVISM_STUDY_DATA: ChapterStudyData = {
       rationale: 'Few from those places were here in 1890.',
       citationRef: 'TW09',
     },
-    { id: 'tw5-s1', question: 'Which newcomers did nativists fear most?', quoteId: 'TW09', options: ['Settlers from the western states', 'Newcomers from southern and eastern Europe', 'Visitors on short stays', 'Farmers who moved counties'], correctIndex: 1, rationale: 'New origins worried them.', citationRef: 'TW09' },
+    { id: 'tw5-s1', question: 'Which newcomers did nativists fear most?', quoteId: 'TW09', options: ['Settlers from the western states', 'Newcomers from southern and eastern Europe', 'Visitors on short stays', 'Farmers who moved counties'], correctIndex: 1, rationale: 'Nativists saw Catholics and Jews from southern and eastern Europe as a threat. The 1924 law used the 1890 census because few of them had arrived by then.', citationRef: 'TW09' },
     { id: 'tw5-s2', question: 'What did the 1921 law do?', quoteId: 'TW09', options: ['It ended all limits', 'It set numerical limits by nation', 'It banned all travel', 'It gave newcomers land'], correctIndex: 1, rationale: 'It set the first European quotas, and the 1924 law tightened them.', citationRef: 'TW09' },
     {
       id: 'tw5-q5',
@@ -112,7 +112,7 @@ export const TW_NATIVISM_STUDY_DATA: ChapterStudyData = {
         'Only members of the army',
       ],
       correctIndex: 0,
-      rationale: 'Several groups.',
+      rationale: 'The new Klan attacked Black, Catholic and Jewish people, along with immigrants. Its slogan claimed supremacy for native-born white Protestants.',
       citationRef: 'TW10',
     },
     {
@@ -120,7 +120,7 @@ export const TW_NATIVISM_STUDY_DATA: ChapterStudyData = {
       question: 'Why did the Klan decline?',
       options: ['It was outlawed by the Constitution', 'Scandals and public opposition', 'Its members moved to Europe', 'It won all of its aims'],
       correctIndex: 1,
-      rationale: 'Exposure hurt it.',
+      rationale: 'Leaders were caught in violent crimes and theft of funds, which shocked their own supporters. Public criticism grew and membership fell quickly.',
       citationRef: 'tw5-1',
     },
     {
@@ -133,7 +133,7 @@ export const TW_NATIVISM_STUDY_DATA: ChapterStudyData = {
         'Both dealt only with the price of farm goods',
       ],
       correctIndex: 2,
-      rationale: 'A narrow idea of nationhood.',
+      rationale: 'The quotas favored northern and western Europeans, and the Klan claimed the country for native-born white Protestants. Both sorted people by who counted as a real American.',
       citationRef: 'tw5-1',
     },
   ],

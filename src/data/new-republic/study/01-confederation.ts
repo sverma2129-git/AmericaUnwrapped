@@ -141,7 +141,7 @@ export const NR_CONFEDERATION_STUDY_DATA: ChapterStudyData = {
         'let Congress overrule state laws',
       ],
       correctIndex: 0,
-      rationale: 'Each state kept its sovereignty.',
+      rationale: 'The sentence says each state kept its sovereignty, which means the power to govern itself. Congress under the Articles couldn’t even collect taxes.',
       citationRef: 'NR02',
     },
     { id: 'nr1-s1', question: 'Which problem followed from this design?', quoteId: 'NR02', options: ['Congress depended on states that often did not pay', 'The president ruled without any limits', 'The states lost their right to make laws', 'National courts overruled every state law'], correctIndex: 0, rationale: 'Congress could not tax, so it asked the states for money and often did not get it.', citationRef: 'NR02' },

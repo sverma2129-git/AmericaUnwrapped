@@ -58,7 +58,7 @@ export const SX_MOVEMENTS_STUDY_DATA: ChapterStudyData = {
         'They faced bias even in other movements',
       ],
       correctIndex: 3,
-      rationale: 'Bias.',
+      rationale: 'Women in civil rights and student groups were often given lesser tasks while men led and spoke. When they compared stories, they found that many shared the same problems.',
       citationRef: 'sx6-1',
     },
     {
@@ -67,7 +67,7 @@ export const SX_MOVEMENTS_STUDY_DATA: ChapterStudyData = {
       quoteId: 'SX08',
       options: ['A return to older roles at home', 'Full equality for women', 'A ban on women in college', 'Separate laws for each sex'],
       correctIndex: 1,
-      rationale: 'Aim.',
+      rationale: 'The National Organization for Women wanted true equality for all women. It pressed the government to enforce the 1964 law against job bias.',
       citationRef: 'SX08',
     },
     { id: 'sx6-s1', question: 'What happened to the Equal Rights Amendment?', quoteId: 'SX08', options: ['It passed in every state', 'It fell short of ratification', 'It was never sent to the states', 'A court struck it down'], correctIndex: 1, rationale: 'It was sent to the states but fell short.', citationRef: 'SX08' },
@@ -77,7 +77,7 @@ export const SX_MOVEMENTS_STUDY_DATA: ChapterStudyData = {
       question: 'What happened to the amendment?',
       options: ['It passed quickly in every state', 'It fell short of ratification', 'It was never sent to the states', 'It was struck down by a court'],
       correctIndex: 1,
-      rationale: 'ERA.',
+      rationale: 'Congress sent the Equal Rights Amendment to the states in 1972. Opponents led by Phyllis Schlafly organized against it, and it ended three states short.',
       citationRef: 'sx6-4',
     },
     {
@@ -91,7 +91,7 @@ export const SX_MOVEMENTS_STUDY_DATA: ChapterStudyData = {
         'Claims of discovery used against Native people',
       ],
       correctIndex: 3,
-      rationale: 'Irony.',
+      rationale: 'Europeans had claimed Native land by right of discovery. The activists used the same words to claim Alcatraz, which showed how unfair that reasoning was.',
       citationRef: 'SX09',
     },
     {
@@ -99,7 +99,7 @@ export const SX_MOVEMENTS_STUDY_DATA: ChapterStudyData = {
       question: 'How long did the occupation last?',
       options: ['Many months', 'One afternoon', 'A single week', 'Ten years'],
       correctIndex: 0,
-      rationale: 'Duration.',
+      rationale: 'The activists held Alcatraz for nineteen months, from November 1969 into 1971. They didn’t win the island, but they drew wide attention to broken treaties.',
       citationRef: 'sx6-2',
     },
     {
@@ -107,7 +107,7 @@ export const SX_MOVEMENTS_STUDY_DATA: ChapterStudyData = {
       question: 'What sparked wider gay activism?',
       options: ['A law banning all bars', 'A televised speech given by the president', 'Resistance to a police raid', 'A lawsuit about taxes'],
       correctIndex: 2,
-      rationale: 'Stonewall.',
+      rationale: 'Police raided the Stonewall Inn in New York in June 1969, and people fought back for several nights. Small rights groups already existed, but the movement grew quickly afterward.',
       citationRef: 'sx6-2',
     },
     {
@@ -120,7 +120,7 @@ export const SX_MOVEMENTS_STUDY_DATA: ChapterStudyData = {
         'Demands for equal rights and respect',
       ],
       correctIndex: 3,
-      rationale: 'Theme.',
+      rationale: 'Women, Native Americans and gay men and lesbians each named unfair treatment and protested it. They had learned many of their methods from the civil rights movement.',
       citationRef: 'sx6-3',
     },
   ],

@@ -59,7 +59,7 @@ export const GW_DISSENT_STUDY_DATA: ChapterStudyData = {
         'To build public support for the war',
       ],
       correctIndex: 3,
-      rationale: 'It made propaganda.',
+      rationale: 'George Creel’s committee made posters, pamphlets and films and sent out thousands of speakers. The army and the courts did the other jobs listed here.',
       citationRef: 'gw5-1',
     },
     {
@@ -72,7 +72,7 @@ export const GW_DISSENT_STUDY_DATA: ChapterStudyData = {
         'No one cared where a neighbor was born',
       ],
       correctIndex: 2,
-      rationale: 'Suspicion spread to citizens.',
+      rationale: 'Many German Americans had lived in the country for generations. They were still shunned, spied on or attacked, and schools dropped the German language.',
       citationRef: 'gw5-1',
     },
     {
@@ -86,7 +86,7 @@ export const GW_DISSENT_STUDY_DATA: ChapterStudyData = {
         'Owning a book in any language',
       ],
       correctIndex: 1,
-      rationale: 'It reached speech.',
+      rationale: 'The Sedition Act banned abusive language about the government. People could be jailed for what they said, even if they weren’t spies.',
       citationRef: 'GW11',
     },
     {
@@ -113,7 +113,7 @@ export const GW_DISSENT_STUDY_DATA: ChapterStudyData = {
         'He led an armed attack on an army camp',
       ],
       correctIndex: 0,
-      rationale: 'Speech against the draft was punished.',
+      rationale: 'Debs spoke against the war in 1918 and urged men to resist the draft. He got ten years in prison under the Espionage Act for a speech.',
       citationRef: 'gw5-1',
     },
     {
@@ -127,11 +127,11 @@ export const GW_DISSENT_STUDY_DATA: ChapterStudyData = {
         'How long the speech happens to last',
       ],
       correctIndex: 1,
-      rationale: 'Context and danger matter.',
+      rationale: 'Holmes asked whether the words created a clear and present danger. That means the same speech could be legal in peacetime and punished during a war.',
       citationRef: 'GW12',
     },
     { id: 'gw5-s1', question: 'Who was sent to prison for encouraging resistance to the draft?', quoteId: 'GW12', options: ['Eugene Debs', 'Woodrow Wilson', 'Oliver Holmes', 'George Creel'], correctIndex: 0, rationale: 'Debs was punished for speech against the draft.', citationRef: 'GW12' },
-    { id: 'gw5-s2', question: 'Which law of 1918 punished harsh words about the government?', quoteId: 'GW12', options: ['The Sedition Act', 'The Clayton Act', 'The Teller Amendment', 'The Selective Service Act'], correctIndex: 0, rationale: 'The Sedition Act reached speech.', citationRef: 'GW12' },
+    { id: 'gw5-s2', question: 'Which law of 1918 punished harsh words about the government?', quoteId: 'GW12', options: ['The Sedition Act', 'The Clayton Act', 'The Teller Amendment', 'The Selective Service Act'], correctIndex: 0, rationale: 'The Selective Service Act set up the draft in 1917. The Sedition Act came in 1918 and punished what people said about the government.', citationRef: 'GW12' },
     {
       id: 'gw5-q7',
       question: 'Which conclusion is best supported?',
@@ -142,7 +142,7 @@ export const GW_DISSENT_STUDY_DATA: ChapterStudyData = {
         'No one openly opposed the war',
       ],
       correctIndex: 2,
-      rationale: 'Laws and courts limited dissent.',
+      rationale: 'The Espionage and Sedition Acts sent critics such as Debs and Goldman to prison. The Supreme Court upheld a conviction in the Schenck case and didn’t strike the law down.',
       citationRef: 'gw5-2',
     },
   ],

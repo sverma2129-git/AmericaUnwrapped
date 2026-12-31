@@ -59,7 +59,7 @@ export const EM_DEBATE_EMPIRE_STUDY_DATA: ChapterStudyData = {
         'Hawaii, Japan and the coast of China',
       ],
       correctIndex: 1,
-      rationale: 'These passed from Spain.',
+      rationale: 'Spain gave up all three, and the United States paid 20 million dollars for the Philippines. Cuba became independent, and Hawaii had been annexed separately.',
       citationRef: 'em3-1',
     },
     {
@@ -88,7 +88,7 @@ export const EM_DEBATE_EMPIRE_STUDY_DATA: ChapterStudyData = {
         'The league was founded and run by the Spanish government',
       ],
       correctIndex: 0,
-      rationale: 'Motives were mixed.',
+      rationale: 'Many opponents did argue from principle. But some labor leaders feared low wage workers, and some people simply didn’t want more nonwhite people in the country.',
       citationRef: 'em3-1',
     },
     {
@@ -102,7 +102,7 @@ export const EM_DEBATE_EMPIRE_STUDY_DATA: ChapterStudyData = {
         'He wanted the Filipinos to vote at once',
       ],
       correctIndex: 2,
-      rationale: 'He described rejecting other options.',
+      rationale: 'McKinley said he had considered giving the islands back, letting a rival have them or leaving them alone. He claimed that keeping them was the only choice left.',
       citationRef: 'EM06',
     },
     {
@@ -115,7 +115,7 @@ export const EM_DEBATE_EMPIRE_STUDY_DATA: ChapterStudyData = {
         'That Filipinos could not yet govern',
       ],
       correctIndex: 3,
-      rationale: 'He called them unfit.',
+      rationale: 'McKinley called the Filipinos unfit to rule themselves. In fact, they had already formed a government and declared independence.',
       citationRef: 'em3-3',
     },
     {
@@ -128,7 +128,7 @@ export const EM_DEBATE_EMPIRE_STUDY_DATA: ChapterStudyData = {
         'Commerce matters more than any principle',
       ],
       correctIndex: 2,
-      rationale: 'They appealed to consent.',
+      rationale: 'Critics pointed to the idea in the Declaration of Independence that government rests on consent. They said no one could give people liberty by ruling them against their will.',
       citationRef: 'em3-2',
     },
     {
@@ -141,7 +141,7 @@ export const EM_DEBATE_EMPIRE_STUDY_DATA: ChapterStudyData = {
         'it came before the war had begun',
       ],
       correctIndex: 1,
-      rationale: 'Later explanations can reshape motives.',
+      rationale: 'McKinley was explaining a choice he had already made, and the account was recorded some time later. It says little about naval bases or trade, which also mattered.',
       citationRef: 'em3-3',
     },
   ],

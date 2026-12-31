@@ -61,7 +61,7 @@ export const WW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
         'It moved every plant to a single state',
       ],
       correctIndex: 1,
-      rationale: 'Incentives.',
+      rationale: 'The government paid the cost of developing new products and promised firms a profit. That gave car makers a reason to switch to tanks and planes.',
       citationRef: 'ww3-1',
     },
     {
@@ -74,7 +74,7 @@ export const WW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
         'It began in peacetime',
       ],
       correctIndex: 3,
-      rationale: 'A first.',
+      rationale: 'Earlier drafts had come during wars. Congress passed this one in 1940, more than a year before Pearl Harbor.',
       citationRef: 'ww3-1',
     },
     {
@@ -88,7 +88,7 @@ export const WW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
         'To increase the sale of luxury goods abroad',
       ],
       correctIndex: 0,
-      rationale: 'Scarcity.',
+      rationale: 'Factories were making war goods, so meat, sugar, gasoline and tires were short. Ration booklets gave each household a share, whatever it could afford.',
       citationRef: 'WW15',
     },
     {
@@ -101,7 +101,7 @@ export const WW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
         'Ended the use of money during the war',
       ],
       correctIndex: 2,
-      rationale: 'Controls.',
+      rationale: 'Wages were up and goods were scarce, which pushes prices higher. The Office of Price Administration set price ceilings to hold them down.',
       citationRef: 'ww3-1',
     },
     {
@@ -115,7 +115,7 @@ export const WW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
         'Work once thought to be for men',
       ],
       correctIndex: 3,
-      rationale: 'New roles.',
+      rationale: 'With so many men in uniform, factories hired women for jobs men had held. By 1943 women were most of the workers building aircraft, though they often earned less.',
       citationRef: 'WW05',
     },
     { id: 'ww3-s1', question: 'How did war demand affect the economy?', quoteId: 'WW05', options: ['It ended high unemployment', 'It caused a second crash', 'It closed most factories', 'It cut federal spending'], correctIndex: 0, rationale: 'War demand filled factories and ended high unemployment.', citationRef: 'WW05' },
@@ -130,7 +130,7 @@ export const WW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
         'They banned new workers from moving in',
       ],
       correctIndex: 2,
-      rationale: 'Migration.',
+      rationale: 'Workers poured into places with shipyards and aircraft plants. Richmond, California, grew from 20,000 to 100,000 people, which strained housing and schools.',
       citationRef: 'ww3-1',
     },
     {
@@ -143,7 +143,7 @@ export const WW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
         'It cut federal spending to a record low',
       ],
       correctIndex: 1,
-      rationale: 'War demand.',
+      rationale: 'The government ordered huge amounts of weapons and supplies, so factories needed workers. That demand ended the Depression.',
       citationRef: 'ww3-1',
     },
   ],

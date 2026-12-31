@@ -62,7 +62,7 @@ export const TW_NEW_WOMAN_STUDY_DATA: ChapterStudyData = {
         'A sign of joining the army',
       ],
       correctIndex: 1,
-      rationale: 'It was a badge of change.',
+      rationale: 'Older rules expected women to wear long hair and modest dress. Cutting it short was a visible way to claim independence, though most women didn’t live as flappers.',
       citationRef: 'TW06',
     },
     {
@@ -75,7 +75,7 @@ export const TW_NEW_WOMAN_STUDY_DATA: ChapterStudyData = {
         'Their habits defied old moral rules',
       ],
       correctIndex: 3,
-      rationale: 'New manners shocked.',
+      rationale: 'Flappers smoked, drank and dated without a family member watching. Many older Americans saw that as a collapse of morals. Voting rights weren’t the issue.',
       citationRef: 'tw3-1',
     },
     {
@@ -89,7 +89,7 @@ export const TW_NEW_WOMAN_STUDY_DATA: ChapterStudyData = {
         'Suffrage should be taken back',
       ],
       correctIndex: 0,
-      rationale: 'More work remained.',
+      rationale: 'Eastman wrote that women could at last begin. She meant that the vote was won, but unfair laws about property, pay and family life were still in place.',
       citationRef: 'TW05',
     },
     { id: 'tw3-s1', question: 'Which amendment of 1920 gave women the vote?', quoteId: 'TW05', options: ['The 17th', 'The 18th', 'The 19th', 'The 16th'], correctIndex: 2, rationale: 'The 19th Amendment was ratified in 1920, and Eastman saw it as a beginning.', citationRef: 'TW05' },
@@ -104,7 +104,7 @@ export const TW_NEW_WOMAN_STUDY_DATA: ChapterStudyData = {
         'It was never written down by anyone',
       ],
       correctIndex: 2,
-      rationale: 'It stalled.',
+      rationale: 'Alice Paul proposed the Equal Rights Amendment in 1923, and it stalled. Some women opposed it because it might wipe out laws that protected female workers.',
       citationRef: 'tw3-1',
     },
     {
@@ -117,7 +117,7 @@ export const TW_NEW_WOMAN_STUDY_DATA: ChapterStudyData = {
         'Lower pay than men for similar work',
       ],
       correctIndex: 3,
-      rationale: 'Unequal pay.',
+      rationale: 'Women did find work in offices, stores and schools. Most were paid less than men, and the best jobs were largely closed to them.',
       citationRef: 'tw3-1',
     },
     {
@@ -130,7 +130,7 @@ export const TW_NEW_WOMAN_STUDY_DATA: ChapterStudyData = {
         'By leading new religious revivals',
       ],
       correctIndex: 2,
-      rationale: 'They were disillusioned.',
+      rationale: 'The war had shaken these writers’ faith in grand words, and the rush for money seemed empty to them. Sinclair Lewis, for example, mocked small town and middle class life.',
       citationRef: 'tw3-1',
     },
     {
@@ -143,7 +143,7 @@ export const TW_NEW_WOMAN_STUDY_DATA: ChapterStudyData = {
         'Equality was fully won by 1929',
       ],
       correctIndex: 1,
-      rationale: 'Gains and limits.',
+      rationale: 'Women had the vote, more paid jobs and new social freedom. They still faced lower pay and few high offices, and many Black women in the South were kept from voting.',
       citationRef: 'tw3-1',
     },
   ],

@@ -128,7 +128,7 @@ export const NR_ELECTION_1800_STUDY_DATA: ChapterStudyData = {
         'Every adult man and woman was allowed to vote for the first time',
       ],
       correctIndex: 0,
-      rationale: 'The losing side accepted the result.',
+      rationale: 'The Federalists lost, and John Adams gave up the presidency to his rival. Many people had doubted that power could change parties without a fight.',
       citationRef: 'nr7-2',
     },
     {

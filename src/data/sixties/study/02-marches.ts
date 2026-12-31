@@ -60,7 +60,7 @@ export const SX_MARCHES_STUDY_DATA: ChapterStudyData = {
         'Refusing to attend any college classes',
       ],
       correctIndex: 1,
-      rationale: 'Sit-in.',
+      rationale: 'Four students sat down at a Woolworth’s counter that served only white customers and stayed when they were refused. Within two months the tactic had spread to fifty-four cities.',
       citationRef: 'sx2-1',
     },
     {
@@ -69,7 +69,7 @@ export const SX_MARCHES_STUDY_DATA: ChapterStudyData = {
       quoteId: 'SX12',
       options: ['Empowerment beyond one meal', 'A discount on food at the store', 'Jobs as cooks in the same store', 'An end to all college rules'],
       correctIndex: 0,
-      rationale: 'Power.',
+      rationale: 'Baker said the students wanted more than a hamburger. A seat at the counter was only the start, and she saw that they wanted power over their own lives.',
       citationRef: 'SX12',
     },
     { id: 'sx2-s1', question: 'What tactic did the Greensboro students use?', quoteId: 'SX12', options: ['A lawsuit before any protest', 'Sitting in at a segregated counter', 'Running for city office', 'Leaving college'], correctIndex: 1, rationale: 'They sat at a segregated lunch counter and refused to leave.', citationRef: 'SX12' },
@@ -84,7 +84,7 @@ export const SX_MARCHES_STUDY_DATA: ChapterStudyData = {
         'To build new bus lines in cities',
       ],
       correctIndex: 0,
-      rationale: 'Rides.',
+      rationale: 'The Supreme Court had already banned segregation on buses that crossed state lines. The riders wanted to see whether southern stations would obey, and mobs attacked them.',
       citationRef: 'sx2-1',
     },
     {
@@ -97,7 +97,7 @@ export const SX_MARCHES_STUDY_DATA: ChapterStudyData = {
         'No one there opposed the protests at all',
       ],
       correctIndex: 1,
-      rationale: 'Attention.',
+      rationale: 'Police turned fire hoses and dogs on peaceful protesters, including children. Pictures of it went around the world and put pressure on Kennedy to act.',
       citationRef: 'sx2-1',
     },
     {
@@ -110,7 +110,7 @@ export const SX_MARCHES_STUDY_DATA: ChapterStudyData = {
         'A ban on all public gatherings',
       ],
       correctIndex: 2,
-      rationale: 'Pressure.',
+      rationale: 'Kennedy had made promises about civil rights, and progress was slow. Organizers wanted a huge crowd in the capital to press him to keep them.',
       citationRef: 'sx2-1',
     },
     {
@@ -118,7 +118,7 @@ export const SX_MARCHES_STUDY_DATA: ChapterStudyData = {
       question: 'What did many gathered in August 1963 seek?',
       options: ['Lower taxes for big firms', 'A return to the old rules', 'An end to television news', 'Jobs and freedom'],
       correctIndex: 3,
-      rationale: 'March.',
+      rationale: 'The full name was the March on Washington for Jobs and Freedom. The marchers wanted fair work and pay as well as an end to segregation.',
       citationRef: 'sx2-1',
     },
     {
@@ -126,7 +126,7 @@ export const SX_MARCHES_STUDY_DATA: ChapterStudyData = {
       question: 'What do these actions have in common?',
       options: ['Armed revolt against the state', 'Waiting for courts alone to act', 'Nonviolent direct action', 'Leaving the South in large numbers'],
       correctIndex: 2,
-      rationale: 'Method.',
+      rationale: 'The sit-ins, the Freedom Rides, Birmingham and the march all broke or challenged unfair rules in public without using violence. They didn’t wait for courts to act alone.',
       citationRef: 'sx2-1',
     },
   ],

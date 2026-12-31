@@ -59,7 +59,7 @@ export const GW_NEUTRALITY_STUDY_DATA: ChapterStudyData = {
         'A world court required every nation to join',
       ],
       correctIndex: 2,
-      rationale: 'Treaties linked the powers.',
+      rationale: 'The powers had signed pacts to defend one another. When Austria moved against Serbia after the shooting, each pact pulled in another country within weeks.',
       citationRef: 'gw1-1',
     },
     {
@@ -72,7 +72,7 @@ export const GW_NEUTRALITY_STUDY_DATA: ChapterStudyData = {
         'Both sides refused to use any new weapons',
       ],
       correctIndex: 0,
-      rationale: 'Trenches and machine guns stalled armies.',
+      rationale: 'Machine guns, heavy guns and barbed wire made it deadly to cross open ground. Armies dug trenches, and great battles moved the lines only a few miles.',
       citationRef: 'gw1-1',
     },
     {
@@ -85,7 +85,7 @@ export const GW_NEUTRALITY_STUDY_DATA: ChapterStudyData = {
         'Stay out of the war but keep trading',
       ],
       correctIndex: 3,
-      rationale: 'Trade went on.',
+      rationale: 'American goods and loans still went to the nations at war, mostly to Britain and France. That trade slowly gave the country a stake in who won.',
       citationRef: 'gw1-1',
     },
     {
@@ -99,7 +99,7 @@ export const GW_NEUTRALITY_STUDY_DATA: ChapterStudyData = {
         'They ended all trade with Germany',
       ],
       correctIndex: 1,
-      rationale: 'Torpedoes took lives.',
+      rationale: 'The British blockade cost Americans cargo and money. German submarines often fired without warning, and people died.',
       citationRef: 'GW02',
     },
     {
@@ -112,7 +112,7 @@ export const GW_NEUTRALITY_STUDY_DATA: ChapterStudyData = {
         'It carried the president to a peace meeting',
       ],
       correctIndex: 1,
-      rationale: 'The deaths raised anger.',
+      rationale: 'The Lusitania was a British passenger ship, but 128 Americans were among the dead. Wilson protested and stayed out of the war for almost two more years.',
       citationRef: 'gw1-1',
     },
     {
@@ -126,7 +126,7 @@ export const GW_NEUTRALITY_STUDY_DATA: ChapterStudyData = {
         'Many wanted to avoid the war',
       ],
       correctIndex: 3,
-      rationale: 'Peace was popular.',
+      rationale: 'Wilson’s supporters wouldn’t have used the slogan unless keeping out of war was popular. It described the past and didn’t promise what would come next.',
       citationRef: 'GW01',
     },
     { id: 'gw1-s1', question: 'Which event of 1915 raised American anger over submarine attacks?', quoteId: 'GW01', options: ['The sinking of the Lusitania', 'The Zimmermann telegram', 'The Fourteen Points', 'The Treaty of Versailles'], correctIndex: 0, rationale: 'American citizens died when the Lusitania was sunk.', citationRef: 'GW01' },

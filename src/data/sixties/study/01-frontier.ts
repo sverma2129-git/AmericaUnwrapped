@@ -60,7 +60,7 @@ export const SX_FRONTIER_STUDY_DATA: ChapterStudyData = {
         'Debates were banned from the air by the government',
       ],
       correctIndex: 2,
-      rationale: 'TV.',
+      rationale: 'People who heard the debate on the radio tended to think Nixon won. On television Kennedy looked rested while Nixon looked tired, and viewers liked Kennedy better.',
       citationRef: 'sx1-1',
     },
     {
@@ -74,7 +74,7 @@ export const SX_FRONTIER_STUDY_DATA: ChapterStudyData = {
         'To move abroad and help other countries grow',
       ],
       correctIndex: 0,
-      rationale: 'Service.',
+      rationale: 'Kennedy told Americans to ask what they could do for their country. The line was about duty, and the Peace Corps grew out of the same spirit.',
       citationRef: 'SX01',
     },
     { id: 'sx1-s1', question: 'Why did the 1961 landing in Cuba fail?', quoteId: 'SX01', options: ['The exiles were quickly defeated', 'The Soviet army landed first', 'The Cuban people rose to help', 'The navy refused to sail'], correctIndex: 0, rationale: 'The exiles were quickly defeated, and the failure was an early blow to Kennedy.', citationRef: 'SX01' },
@@ -89,7 +89,7 @@ export const SX_FRONTIER_STUDY_DATA: ChapterStudyData = {
         'Resistance from southern lawmakers',
       ],
       correctIndex: 3,
-      rationale: 'Southern Democrats.',
+      rationale: 'Kennedy’s party did control Congress. But Southern Democrats chaired key committees, and they joined Republicans to slow his plans.',
       citationRef: 'sx1-1',
     },
     {
@@ -102,7 +102,7 @@ export const SX_FRONTIER_STUDY_DATA: ChapterStudyData = {
         'The president ordered a full invasion with troops',
       ],
       correctIndex: 1,
-      rationale: 'Bay of Pigs.',
+      rationale: 'Cuban exiles, backed by the CIA, landed at the Bay of Pigs. The uprising they had counted on didn’t happen, and Castro’s forces beat them.',
       citationRef: 'sx1-1',
     },
     {
@@ -115,7 +115,7 @@ export const SX_FRONTIER_STUDY_DATA: ChapterStudyData = {
         'A secret gift of weapons to the Soviet side',
       ],
       correctIndex: 1,
-      rationale: 'Quarantine.',
+      rationale: 'Some advisers wanted an air attack. Kennedy used the navy to stop more weapons from reaching Cuba, which gave the Soviets time to back down without a war.',
       citationRef: 'sx1-1',
     },
     {
@@ -123,7 +123,7 @@ export const SX_FRONTIER_STUDY_DATA: ChapterStudyData = {
       question: 'Who took office after the shooting?',
       options: ['Richard Nixon', 'Dwight Eisenhower', 'Robert Kennedy', 'Lyndon Johnson'],
       correctIndex: 3,
-      rationale: 'Succession.',
+      rationale: 'Johnson was vice president, so he became president the same day. He then used the nation’s grief to push civil rights laws through Congress.',
       citationRef: 'sx1-1',
     },
     {
@@ -136,7 +136,7 @@ export const SX_FRONTIER_STUDY_DATA: ChapterStudyData = {
         'A rapid passage of every reform he proposed',
       ],
       correctIndex: 0,
-      rationale: 'Mix.',
+      rationale: 'These years brought the Bay of Pigs and the missile crisis, and also the Peace Corps and talk of a New Frontier. Many of Kennedy’s plans at home stalled in Congress.',
       citationRef: 'sx1-1',
     },
   ],

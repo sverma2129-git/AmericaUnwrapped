@@ -60,7 +60,7 @@ export const WW_ENTRY_STUDY_DATA: ChapterStudyData = {
         'Sales were banned until the war had ended',
       ],
       correctIndex: 1,
-      rationale: 'Limited risk.',
+      rationale: 'Nations at war could buy American arms only if they paid in cash and used their own ships. That kept American ships and loans out of danger, and it favored Britain.',
       citationRef: 'ww2-1',
     },
     {
@@ -74,7 +74,7 @@ export const WW_ENTRY_STUDY_DATA: ChapterStudyData = {
         'An end to all trade between the great powers',
       ],
       correctIndex: 0,
-      rationale: 'Four freedoms.',
+      rationale: 'Roosevelt named freedom of speech, freedom of worship, freedom from want and freedom from fear. He wanted them for people everywhere, which gave a moral reason to help Britain.',
       citationRef: 'WW06',
     },
     {
@@ -87,7 +87,7 @@ export const WW_ENTRY_STUDY_DATA: ChapterStudyData = {
         'It paid the war debts of every nation in Europe',
       ],
       correctIndex: 0,
-      rationale: 'Deeper commitment.',
+      rationale: 'Britain was running out of money for weapons. Lend-Lease let the United States supply arms without cash up front, which tied it much more closely to the Allied side.',
       citationRef: 'ww2-1',
     },
     {
@@ -101,7 +101,7 @@ export const WW_ENTRY_STUDY_DATA: ChapterStudyData = {
         'Each empire should keep its colonies forever',
       ],
       correctIndex: 1,
-      rationale: 'Self government.',
+      rationale: 'The Atlantic Charter backed the right of all peoples to choose their form of government. It also spoke against seizing land.',
       citationRef: 'WW04',
     },
     {
@@ -114,7 +114,7 @@ export const WW_ENTRY_STUDY_DATA: ChapterStudyData = {
         'It struck only empty fields far from any base',
       ],
       correctIndex: 2,
-      rationale: 'Surprise.',
+      rationale: 'Japanese planes struck Pearl Harbor on December 7, 1941, while talks between the two countries were still going on. More than two thousand Americans died.',
       citationRef: 'ww2-3',
     },
     {
@@ -128,11 +128,11 @@ export const WW_ENTRY_STUDY_DATA: ChapterStudyData = {
         'Recognize a state of war',
       ],
       correctIndex: 3,
-      rationale: 'Declaration.',
+      rationale: 'Roosevelt spoke the day after Pearl Harbor. He asked Congress to declare that a state of war already existed, and Congress declared war on Japan.',
       citationRef: 'WW03',
     },
     { id: 'ww2-s1', question: 'What made the attack on Pearl Harbor a shock?', quoteId: 'WW03', options: ['It came while talks were still going on', 'It was announced a month ahead', 'It came during a declared war', 'It hit only empty fields'], correctIndex: 0, rationale: 'Surprise made the attack a shock to the public.', citationRef: 'WW03' },
-    { id: 'ww2-s2', question: 'Which step before the attack armed allies without full payment?', quoteId: 'WW03', options: ['Cash and Carry', 'Lend-Lease', 'The Washington conference', 'The neutrality laws'], correctIndex: 1, rationale: 'Lend-Lease armed allies without full payment.', citationRef: 'WW03' },
+    { id: 'ww2-s2', question: 'Which step before the attack armed allies without full payment?', quoteId: 'WW03', options: ['Cash and Carry', 'Lend-Lease', 'The Washington conference', 'The neutrality laws'], correctIndex: 1, rationale: 'Lend-Lease passed in 1941, months before Pearl Harbor. Cash and carry came earlier, but it made buyers pay at once.', citationRef: 'WW03' },
     {
       id: 'ww2-q7',
       question: 'What pattern marks 1939 to 1941?',
@@ -143,7 +143,7 @@ export const WW_ENTRY_STUDY_DATA: ChapterStudyData = {
         'A retreat from all ties with Britain',
       ],
       correctIndex: 2,
-      rationale: 'Gradual involvement.',
+      rationale: 'The country moved from strict neutrality to cash and carry, then to Lend-Lease and escorting convoys. Each step helped the Allies more, and all of them came before Pearl Harbor.',
       citationRef: 'ww2-1',
     },
   ],

@@ -59,7 +59,7 @@ export const WW_ISOLATION_STUDY_DATA: ChapterStudyData = {
         'Lend money to every nation that wished to borrow',
       ],
       correctIndex: 2,
-      rationale: 'Arms limits.',
+      rationale: 'In 1921 and 1922 the leading powers agreed to limit their warships. The deal slowed building for a time but had no strong way to enforce the limits.',
       citationRef: 'ww1-1',
     },
     {
@@ -72,7 +72,7 @@ export const WW_ISOLATION_STUDY_DATA: ChapterStudyData = {
         'A lack of any soldiers who had fought before',
       ],
       correctIndex: 0,
-      rationale: 'Hardship bred extremism.',
+      rationale: 'After 1929 people lost jobs, savings and faith in elected governments. Leaders such as Hitler promised order and national glory, and blamed others for the trouble.',
       citationRef: 'ww1-1',
     },
     {
@@ -85,7 +85,7 @@ export const WW_ISOLATION_STUDY_DATA: ChapterStudyData = {
         'Expanded by force in China',
       ],
       correctIndex: 3,
-      rationale: 'Aggression in Asia.',
+      rationale: 'Japan’s leaders wanted land and raw materials. Japan seized Manchuria in 1931 and launched a full invasion of China in 1937.',
       citationRef: 'ww1-1',
     },
     {
@@ -99,7 +99,7 @@ export const WW_ISOLATION_STUDY_DATA: ChapterStudyData = {
         'A belief that trade should end entirely',
       ],
       correctIndex: 1,
-      rationale: 'Caution.',
+      rationale: 'Leery means wary. Memories of the last war were fresh and the Depression felt more urgent, so many Americans didn’t want to be pulled into another fight in Europe.',
       citationRef: 'WW02',
     },
     { id: 'ww1-s1', question: 'What did the neutrality laws forbid?', quoteId: 'WW02', options: ['Arms sales and loans to nations at war', 'All travel abroad', 'New navy ships', 'All trade with Asia'], correctIndex: 0, rationale: 'The laws limited involvement by banning arms sales and loans to nations at war.', citationRef: 'WW02' },
@@ -114,7 +114,7 @@ export const WW_ISOLATION_STUDY_DATA: ChapterStudyData = {
         'Every kind of trade with the nations of Asia',
       ],
       correctIndex: 1,
-      rationale: 'Limits on involvement.',
+      rationale: 'The Neutrality Acts of 1935 to 1937 cut the arms sales and loans that seemed to have pulled the country into the last war. They didn’t ban all trade or travel.',
       citationRef: 'ww1-1',
     },
     {
@@ -127,7 +127,7 @@ export const WW_ISOLATION_STUDY_DATA: ChapterStudyData = {
         'Limits on entry were not raised',
       ],
       correctIndex: 3,
-      rationale: 'A closed door.',
+      rationale: 'The 1924 quota law stayed in force, and Roosevelt didn’t ask Congress to raise its limits. In 1939 the St. Louis, a ship of Jewish refugees, was turned away.',
       citationRef: 'ww1-1',
     },
     {
@@ -140,7 +140,7 @@ export const WW_ISOLATION_STUDY_DATA: ChapterStudyData = {
         'The success of the League of Nations',
       ],
       correctIndex: 0,
-      rationale: 'Memory of 1917.',
+      rationale: 'Many Americans believed that arms makers and bankers had drawn the country into the First World War. The laws tried to cut those ties before the next one.',
       citationRef: 'ww1-1',
     },
   ],

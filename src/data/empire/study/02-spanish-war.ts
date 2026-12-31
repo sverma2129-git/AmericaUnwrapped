@@ -60,7 +60,7 @@ export const EM_SPANISH_WAR_STUDY_DATA: ChapterStudyData = {
         'Offering full self rule to the rebels',
       ],
       correctIndex: 1,
-      rationale: 'Reconcentration caused many deaths.',
+      rationale: 'Spain moved rural Cubans into guarded camps to cut off support for the rebels. Crowding, hunger and disease killed many of them.',
       citationRef: 'em2-1',
     },
     {
@@ -73,7 +73,7 @@ export const EM_SPANISH_WAR_STUDY_DATA: ChapterStudyData = {
         'They won Spain wide sympathy in the United States',
       ],
       correctIndex: 0,
-      rationale: 'Lurid stories fed support for intervention.',
+      rationale: 'Hearst’s Journal and Pulitzer’s World fought for readers with shocking and sometimes invented stories. They didn’t cause the war alone, since there were real abuses in Cuba.',
       citationRef: 'em2-1',
     },
     {
@@ -81,7 +81,7 @@ export const EM_SPANISH_WAR_STUDY_DATA: ChapterStudyData = {
       question: 'What do most historians now say about the Maine?',
       options: ['An accident was likely', 'Spain certainly set a mine under it', 'Cuban rebels sank it on purpose', 'It was never really damaged at all'],
       correctIndex: 0,
-      rationale: 'Evidence points to an onboard cause.',
+      rationale: 'Many historians now think a fire or blast inside the ship was more likely. In 1898 most Americans believed Spain had done it, and that belief is what moved them.',
       citationRef: 'em2-1',
     },
     {
@@ -111,7 +111,7 @@ export const EM_SPANISH_WAR_STUDY_DATA: ChapterStudyData = {
         'War would end all discrimination at once',
       ],
       correctIndex: 2,
-      rationale: 'They asked for protection first.',
+      rationale: 'The writers asked why Black men should fight for a country that denied them equal rights. They wanted freedom and equality before the law first.',
       citationRef: 'EM03',
     },
     {
@@ -124,7 +124,7 @@ export const EM_SPANISH_WAR_STUDY_DATA: ChapterStudyData = {
         'The United States was a military power',
       ],
       correctIndex: 3,
-      rationale: 'Victory raised the nation’s standing.',
+      rationale: 'The United States beat a European power in about ten weeks, with naval victories in both the Philippines and Cuba. European leaders took notice.',
       citationRef: 'em2-1',
     },
     {
@@ -137,7 +137,7 @@ export const EM_SPANISH_WAR_STUDY_DATA: ChapterStudyData = {
         'the lawmakers declared war without holding any debate at all',
       ],
       correctIndex: 2,
-      rationale: 'Causes were mixed.',
+      rationale: 'Newspapers stirred anger, businesses had money in Cuban sugar and many people pitied the Cubans. No one of these explains the war alone.',
       citationRef: 'em2-1',
     },
   ],

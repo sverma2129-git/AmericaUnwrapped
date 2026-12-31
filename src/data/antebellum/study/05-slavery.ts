@@ -59,7 +59,7 @@ export const AB_SLAVERY_STUDY_DATA: ChapterStudyData = {
         'Selling family members away',
       ],
       correctIndex: 3,
-      rationale: 'Sale broke families.',
+      rationale: 'Being sold meant losing parents, children or a husband or wife, often forever. Slaveholders found that this threat could control people even more than whipping.',
       citationRef: 'ab5-1',
     },
     {
@@ -72,7 +72,7 @@ export const AB_SLAVERY_STUDY_DATA: ChapterStudyData = {
         'Families were free from all work on farms',
       ],
       correctIndex: 2,
-      rationale: 'People built bonds anyway.',
+      rationale: 'The law gave enslaved people no right to marry. They formed families anyway, and relatives and neighbors raised children whose parents had been sold away.',
       citationRef: 'ab5-1',
     },
     {
@@ -86,7 +86,7 @@ export const AB_SLAVERY_STUDY_DATA: ChapterStudyData = {
         'It ended once cotton prices rose sharply',
       ],
       correctIndex: 1,
-      rationale: 'She compared it to secrecy.',
+      rationale: 'Jacobs wrote that the secrets of slavery were concealed. The law did nothing to protect enslaved women, and few people would speak openly about the abuse.',
       citationRef: 'AB09',
     },
     {
@@ -100,10 +100,10 @@ export const AB_SLAVERY_STUDY_DATA: ChapterStudyData = {
         'He bought his own freedom that very day',
       ],
       correctIndex: 0,
-      rationale: 'Fighting back changed him.',
+      rationale: 'Douglass fought back against a farmer known for breaking people’s will. He was still enslaved afterward, but he said it gave him back his self respect.',
       citationRef: 'AB10',
     },
-    { id: 'ab5-s1', question: 'What kind of source is Douglass’s narrative?', quoteId: 'AB10', options: ['An account by an enslaver', 'A federal census', 'An enslaved person’s own account', 'A newspaper advertisement'], correctIndex: 2, rationale: 'Narratives like Douglass’s speak from experience.', citationRef: 'AB10' },
+    { id: 'ab5-s1', question: 'What kind of source is Douglass’s narrative?', quoteId: 'AB10', options: ['An account by an enslaver', 'A federal census', 'An enslaved person’s own account', 'A newspaper advertisement'], correctIndex: 2, rationale: 'Douglass had been enslaved in Maryland and wrote about his own life after he escaped. That makes it a firsthand account from someone who lived through slavery.', citationRef: 'AB10' },
     { id: 'ab5-s2', question: 'Which form of everyday resistance did many enslaved people use?', quoteId: 'AB10', options: ['Slowing the pace of work', 'Passing new laws', 'Running for office', 'Signing a treaty'], correctIndex: 0, rationale: 'Small acts such as slowing work undermined control.', citationRef: 'AB10' },
     {
       id: 'ab5-q5',
@@ -115,7 +115,7 @@ export const AB_SLAVERY_STUDY_DATA: ChapterStudyData = {
         'Planters freed large numbers of people',
       ],
       correctIndex: 0,
-      rationale: 'Fear led to harsher rules.',
+      rationale: 'Turner’s revolt killed about sixty five white people and terrified slaveholders. States then limited where Black people could go, whether they could meet and who could learn to read.',
       citationRef: 'ab5-2',
     },
     {
@@ -128,7 +128,7 @@ export const AB_SLAVERY_STUDY_DATA: ChapterStudyData = {
         'Organizing a public meeting in Washington',
       ],
       correctIndex: 1,
-      rationale: 'Small acts undermined control.',
+      rationale: 'Open revolt usually meant death. Working slowly, breaking tools or pretending not to understand an order was safer, and it still cost the owner.',
       citationRef: 'ab5-1',
     },
     {
@@ -141,7 +141,7 @@ export const AB_SLAVERY_STUDY_DATA: ChapterStudyData = {
         'They avoid any argument about slavery',
       ],
       correctIndex: 2,
-      rationale: 'They speak from experience.',
+      rationale: 'Most records of slavery were kept by the people who profited from it. Douglass and others described it from the other side, and they openly argued against it.',
       citationRef: 'ab5-4',
     },
   ],

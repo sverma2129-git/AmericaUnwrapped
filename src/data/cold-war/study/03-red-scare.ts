@@ -59,7 +59,7 @@ export const KW_RED_SCARE_STUDY_DATA: ChapterStudyData = {
         'They were hired by the State Department',
       ],
       correctIndex: 1,
-      rationale: 'Blacklist.',
+      rationale: 'Ten Hollywood witnesses refused to answer the House committee in 1947. They were cited for contempt, and studios kept lists of people they wouldn’t hire.',
       citationRef: 'kw3-1',
     },
     {
@@ -73,7 +73,7 @@ export const KW_RED_SCARE_STUDY_DATA: ChapterStudyData = {
         'Accuse others to save herself',
       ],
       correctIndex: 3,
-      rationale: 'Conscience.',
+      rationale: 'Hellman offered to speak about herself but not about other people. She wrote that she wouldn’t cut her conscience to fit the year’s fashions.',
       citationRef: 'KW07',
     },
     {
@@ -86,7 +86,7 @@ export const KW_RED_SCARE_STUDY_DATA: ChapterStudyData = {
         'Every film worker was proven to be a spy',
       ],
       correctIndex: 0,
-      rationale: 'Fuchs.',
+      rationale: 'Klaus Fuchs, a scientist on the atomic bomb project, did pass nuclear secrets to the Soviets. Real spying existed, but many people were accused without evidence.',
       citationRef: 'kw3-2',
     },
     {
@@ -100,7 +100,7 @@ export const KW_RED_SCARE_STUDY_DATA: ChapterStudyData = {
         'As a problem that had already been solved',
       ],
       correctIndex: 2,
-      rationale: 'Rhetoric.',
+      rationale: 'McCarthy described a final battle between atheist Communism and Christianity. That made doubting him sound like disloyalty to God and country.',
       citationRef: 'KW05',
     },
     {
@@ -114,7 +114,7 @@ export const KW_RED_SCARE_STUDY_DATA: ChapterStudyData = {
         'The right to hold unpopular views',
       ],
       correctIndex: 3,
-      rationale: 'Rights.',
+      rationale: 'Margaret Chase Smith defended the right to criticize, protest and hold unpopular beliefs. She was a Republican, like McCarthy, which made her speech in 1950 braver.',
       citationRef: 'KW06',
     },
     { id: 'kw3-s1', question: 'The speaker was responding most directly to which development?', quoteId: 'KW06', options: ['The Senate’s vote to censure a fellow senator', 'Charges of disloyalty made without solid proof', 'The televised hearings on the United States Army', 'A court ruling that ended all loyalty checks'], correctIndex: 1, rationale: 'She spoke in June 1950, months after McCarthy began making charges. The Army hearings and censure came in 1954.', citationRef: 'KW06' },
@@ -129,7 +129,7 @@ export const KW_RED_SCARE_STUDY_DATA: ChapterStudyData = {
         'The president removed him from the Senate',
       ],
       correctIndex: 2,
-      rationale: 'Hearings.',
+      rationale: 'The Army hearings of 1954 were shown live, and viewers watched McCarthy bully witnesses. His support fell, and the Senate voted to condemn him but didn’t remove him.',
       citationRef: 'kw3-2',
     },
     {
@@ -142,7 +142,7 @@ export const KW_RED_SCARE_STUDY_DATA: ChapterStudyData = {
         'Schools against churches over holidays',
       ],
       correctIndex: 1,
-      rationale: 'Liberty.',
+      rationale: 'Some spying was real, so the government had a reason to look for it. Loyalty checks and blacklists also punished people for their ideas and friendships.',
       citationRef: 'kw3-3',
     },
   ],

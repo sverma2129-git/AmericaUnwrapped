@@ -60,7 +60,7 @@ export const KW_MONTGOMERY_STUDY_DATA: ChapterStudyData = {
         'It caused the army to leave the state at once',
       ],
       correctIndex: 0,
-      rationale: 'Till.',
+      rationale: 'Mamie Till chose an open casket for her son Emmett, and photographs spread across the country. An all white jury let the accused men go free, which added to the anger.',
       citationRef: 'kw7-1',
     },
     {
@@ -74,7 +74,7 @@ export const KW_MONTGOMERY_STUDY_DATA: ChapterStudyData = {
         'A custom that only the courts had noticed',
       ],
       correctIndex: 1,
-      rationale: 'Pattern.',
+      rationale: 'Parks described segregation as a solid pattern and a way of life. It covered schools, waiting rooms and buses, so one driver or one rule wasn’t the point.',
       citationRef: 'KW13',
     },
     { id: 'kw7-s1', question: 'Which system is the writer describing?', quoteId: 'KW13', options: ['A national draft of young men into the army', 'Laws and customs that separated people by race', 'A loyalty program for federal employees', 'The sharing of farm work between neighbors'], correctIndex: 1, rationale: 'Segregation separated schools, waiting rooms and bus seats and reached into daily life.', citationRef: 'KW13' },
@@ -89,7 +89,7 @@ export const KW_MONTGOMERY_STUDY_DATA: ChapterStudyData = {
         'She had spoken at a court hearing',
       ],
       correctIndex: 2,
-      rationale: 'Arrest.',
+      rationale: 'Parks refused to give her seat to a white man on December 1, 1955. She had paid her fare. She was also an experienced NAACP member who knew the risk.',
       citationRef: 'kw7-1',
     },
     {
@@ -102,7 +102,7 @@ export const KW_MONTGOMERY_STUDY_DATA: ChapterStudyData = {
         'Local women and leaders',
       ],
       correctIndex: 3,
-      rationale: 'Grassroots.',
+      rationale: 'The Women’s Political Council, a group of Black women, spread the word within hours. Ministers and activists then formed an association led by Martin Luther King, Jr.',
       citationRef: 'kw7-1',
     },
     {
@@ -116,7 +116,7 @@ export const KW_MONTGOMERY_STUDY_DATA: ChapterStudyData = {
         'Moved away to other southern towns',
       ],
       correctIndex: 2,
-      rationale: 'Walking.',
+      rationale: 'Black residents walked or used car pools for 381 days. Most of the bus company’s riders were Black, so it lost much of its income.',
       citationRef: 'KW14',
     },
     {
@@ -129,7 +129,7 @@ export const KW_MONTGOMERY_STUDY_DATA: ChapterStudyData = {
         'The riders gave up and returned to the back',
       ],
       correctIndex: 0,
-      rationale: 'Victory.',
+      rationale: 'A federal court ruled that the bus segregation law was illegal, and the Supreme Court agreed. The buses were desegregated in December 1956.',
       citationRef: 'kw7-1',
     },
     {
@@ -142,7 +142,7 @@ export const KW_MONTGOMERY_STUDY_DATA: ChapterStudyData = {
         'Ordinary people could force change',
       ],
       correctIndex: 3,
-      rationale: 'Lesson.',
+      rationale: 'Thousands of people, many of them women who rode to work, kept the boycott going for over a year. Their protest worked together with the court case.',
       citationRef: 'kw7-1',
     },
   ],

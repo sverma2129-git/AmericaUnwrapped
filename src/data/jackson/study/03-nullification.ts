@@ -58,7 +58,7 @@ export const JA_NULLIFICATION_STUDY_DATA: ChapterStudyData = {
         'It gave northern states seats in the Senate',
       ],
       correctIndex: 1,
-      rationale: 'They imported more and made less.',
+      rationale: 'The tariff raised the price of imported goods, which protected northern factories. Southerners sold cotton abroad and bought many manufactured goods, so they paid more and gained little.',
       citationRef: 'ja3-1',
     },
     {
@@ -79,7 +79,7 @@ export const JA_NULLIFICATION_STUDY_DATA: ChapterStudyData = {
       question: 'Which condition made tariff anger sharper?',
       options: ['Falling cotton prices', 'A new war with Great Britain', 'A shortage of land', 'A ban on canals'],
       correctIndex: 0,
-      rationale: 'Low prices squeezed planters.',
+      rationale: 'Cotton fell from 31 cents a pound in 1818 to 8 cents in 1831. Too much cotton was a large part of the cause, but many planters blamed the tariff.',
       citationRef: 'ja3-2',
     },
     {
@@ -93,7 +93,7 @@ export const JA_NULLIFICATION_STUDY_DATA: ChapterStudyData = {
         'Asked Congress to raise the tariff rates',
       ],
       correctIndex: 2,
-      rationale: 'It refused to obey the laws.',
+      rationale: 'South Carolina said the tariffs of 1828 and 1832 had no force inside the state. It threatened resistance, but it didn’t leave the Union.',
       citationRef: 'JA05',
     },
     { id: 'ja3-s1', question: 'Which law angered South Carolina and led to this step?', quoteId: 'JA05', options: ['The Removal Act', 'The Stamp Act', 'The high tariff', 'The Force Bill'], correctIndex: 2, rationale: 'A high tariff raised southern costs and favored northern makers.', citationRef: 'JA05' },
@@ -109,7 +109,7 @@ export const JA_NULLIFICATION_STUDY_DATA: ChapterStudyData = {
         'No state may resist federal law by force',
       ],
       correctIndex: 3,
-      rationale: 'He called forcible disunion treason.',
+      rationale: 'Jackson often favored states’ rights, but he held that no state could cancel a federal law. He warned that using arms to break up the Union was treason.',
       citationRef: 'JA06',
     },
     {
@@ -122,7 +122,7 @@ export const JA_NULLIFICATION_STUDY_DATA: ChapterStudyData = {
         'South Carolina leaving the Union for good',
       ],
       correctIndex: 2,
-      rationale: 'Compromise came with the Force Bill.',
+      rationale: 'Clay’s compromise lowered tariffs step by step, and the Force Bill let Jackson use the army to collect them. South Carolina backed down without a fight.',
       citationRef: 'ja3-2',
     },
     {

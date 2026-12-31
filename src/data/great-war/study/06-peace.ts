@@ -56,7 +56,7 @@ export const GW_PEACE_STUDY_DATA: ChapterStudyData = {
       quoteId: 'GW13',
       options: ['Open trade between friends', 'Elections in small countries', 'Ships sailing in peacetime', 'Secret deals between nations'],
       correctIndex: 3,
-      rationale: 'He wanted open diplomacy.',
+      rationale: 'Secret pacts had helped pull nations into the war. Wilson wanted treaties to be made in the open, where people could see what their leaders had promised.',
       citationRef: 'GW13',
     },
     {
@@ -70,7 +70,7 @@ export const GW_PEACE_STUDY_DATA: ChapterStudyData = {
         'Command one world army at will',
       ],
       correctIndex: 1,
-      rationale: 'It was for mutual guarantees.',
+      rationale: 'Members would talk through their quarrels and act together against an attacker. The League had no army of its own to command.',
       citationRef: 'GW14',
     },
     { id: 'gw6-s1', question: 'What did Lodge and his allies fear about the League?', quoteId: 'GW14', options: ['That it would be drawn into wars', 'That it would ban all trade', 'That Germany would lead it', 'That it would raise taxes'], correctIndex: 0, rationale: 'Article X worried them, because it might draw the nation into wars.', citationRef: 'GW14' },
@@ -85,7 +85,7 @@ export const GW_PEACE_STUDY_DATA: ChapterStudyData = {
         'The other leaders wished to rejoin the war',
       ],
       correctIndex: 1,
-      rationale: 'Their aims differed.',
+      rationale: 'France, Britain and Italy had suffered greatly and wanted land, safety and payment. Germany wasn’t allowed to bargain at all.',
       citationRef: 'gw6-2',
     },
     {
@@ -93,7 +93,7 @@ export const GW_PEACE_STUDY_DATA: ChapterStudyData = {
       question: 'How did the treaty depart from his ideals?',
       options: ['It gave Germany new colonies', 'It left out the League entirely', 'It ended all payments by anyone', 'It punished Germany harshly'],
       correctIndex: 3,
-      rationale: 'Blame and reparations were heavy.',
+      rationale: 'Wilson had hoped for a fair peace without revenge. The treaty blamed Germany for the war, took its colonies and made it pay more than 33 billion dollars.',
       citationRef: 'gw6-2',
     },
     {
@@ -106,7 +106,7 @@ export const GW_PEACE_STUDY_DATA: ChapterStudyData = {
         'A new draft law for women',
       ],
       correctIndex: 0,
-      rationale: 'Article X worried them.',
+      rationale: 'Article X pledged members to defend one another. Lodge feared that it could take the country to war without a vote by Congress.',
       citationRef: 'gw6-2',
     },
     {
@@ -127,7 +127,7 @@ export const GW_PEACE_STUDY_DATA: ChapterStudyData = {
         'The United States stayed out of the League',
       ],
       correctIndex: 3,
-      rationale: 'It never joined.',
+      rationale: 'Wilson refused to accept Lodge’s changes, and the Senate voted the treaty down in 1919 and again in 1920. The League went on without the country that had proposed it.',
       citationRef: 'gw6-2',
     },
   ],

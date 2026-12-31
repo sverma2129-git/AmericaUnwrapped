@@ -53,7 +53,7 @@ export const GZ_DISPUTES_STUDY_DATA: ChapterStudyData = {
       question: 'How did the population change?',
       options: ['It grew more diverse', 'It became all from one place', 'It stopped growing entirely', 'It moved wholly to farms'],
       correctIndex: 0,
-      rationale: 'Diversity.',
+      rationale: 'The immigration law of 1965 opened the way for more people from Latin America and Asia. By the early 2000s many more Americans had roots outside Europe.',
       citationRef: 'gz7-1',
     },
     {
@@ -66,7 +66,7 @@ export const GZ_DISPUTES_STUDY_DATA: ChapterStudyData = {
         'A state law that ended every kind of border check',
       ],
       correctIndex: 1,
-      rationale: 'Laws.',
+      rationale: 'Congress had failed to pass a broad reform, so some states acted alone. Arizona’s 2010 law told police to check immigration status in certain stops.',
       citationRef: 'gz7-1',
     },
     {
@@ -80,7 +80,7 @@ export const GZ_DISPUTES_STUDY_DATA: ChapterStudyData = {
         'Families always moved together freely',
       ],
       correctIndex: 2,
-      rationale: 'Impact.',
+      rationale: 'Pedro said he had to leave some of his childhood behind when his mother was deported. One story can’t show how common this was, but it shows what it could cost.',
       citationRef: 'GZ09',
     },
     {
@@ -88,7 +88,7 @@ export const GZ_DISPUTES_STUDY_DATA: ChapterStudyData = {
       question: 'What scientific topic split leaders?',
       options: ['The shape of Earth', 'The use of electricity', 'The age of rivers', 'Climate change'],
       correctIndex: 3,
-      rationale: 'Climate.',
+      rationale: 'Scientists reported that burning coal, oil and gas was warming the planet. Leaders disagreed over the science and over the cost of cutting emissions.',
       citationRef: 'gz7-1',
     },
     {
@@ -101,7 +101,7 @@ export const GZ_DISPUTES_STUDY_DATA: ChapterStudyData = {
         'It left the matter to foreign courts',
       ],
       correctIndex: 2,
-      rationale: 'DOMA.',
+      rationale: 'Under the Defense of Marriage Act, the federal government didn’t count same-sex marriages, even where a state allowed them. Those couples couldn’t get federal benefits.',
       citationRef: 'gz7-1',
     },
     {
@@ -115,7 +115,7 @@ export const GZ_DISPUTES_STUDY_DATA: ChapterStudyData = {
         'Injustice is always obvious to everyone at once',
       ],
       correctIndex: 0,
-      rationale: 'Growth.',
+      rationale: 'Justice Kennedy wrote that people may not see injustice in their own time. His point was that later generations can recognize rights that earlier ones missed.',
       citationRef: 'GZ10',
     },
     { id: 'gz7-s1', question: 'What did the 1996 marriage law do?', quoteId: 'GZ10', options: ['It made such marriages required', 'It refused federal recognition', 'It gave couples benefits', 'It left the matter to foreign courts'], correctIndex: 1, rationale: 'It refused federal recognition, and the Court later widened marriage rights.', citationRef: 'GZ10' },
@@ -125,7 +125,7 @@ export const GZ_DISPUTES_STUDY_DATA: ChapterStudyData = {
       question: 'Which thread links these disputes?',
       options: ['How to mine gold in the West', 'Whether to build more canals', 'Which king should rule the states', 'Who belongs and who has rights'],
       correctIndex: 3,
-      rationale: 'Belonging.',
+      rationale: 'Immigration, deportation and marriage all came down to who counts as a full member of the country. Courts, states and Congress gave different answers.',
       citationRef: 'gz7-1',
     },
   ],

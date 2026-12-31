@@ -60,7 +60,7 @@ export const GW_OVER_THERE_STUDY_DATA: ChapterStudyData = {
         'France had asked only for older men',
       ],
       correctIndex: 1,
-      rationale: 'The army had to grow fast.',
+      rationale: 'The army had about 200,000 men in 1917. The Allies needed millions, and volunteers couldn’t fill the ranks fast enough.',
       citationRef: 'gw3-1',
     },
     {
@@ -68,7 +68,7 @@ export const GW_OVER_THERE_STUDY_DATA: ChapterStudyData = {
       question: 'How were most new soldiers raised?',
       options: ['By hiring troops abroad', 'Only from the state militias', 'By calling up retired officers', 'Through the draft'],
       correctIndex: 3,
-      rationale: 'Draftees far outnumbered volunteers.',
+      rationale: 'About five million men were drafted under the Selective Service Act, and some 1.5 million volunteered. Local boards chose who would serve.',
       citationRef: 'gw3-1',
     },
     {
@@ -82,7 +82,7 @@ export const GW_OVER_THERE_STUDY_DATA: ChapterStudyData = {
         'Congress had excused all farm workers',
       ],
       correctIndex: 0,
-      rationale: 'Many resisted while millions complied.',
+      rationale: 'Almost 350,000 men refused to register, and others asked to be excused for reasons of conscience. They were a minority, since millions of men did register.',
       citationRef: 'GW06',
     },
     {
@@ -95,7 +95,7 @@ export const GW_OVER_THERE_STUDY_DATA: ChapterStudyData = {
         'They ended the war before any battle',
       ],
       correctIndex: 2,
-      rationale: 'Timing was important.',
+      rationale: 'Russia had left the war, so Germany moved troops west to win before the Americans came in force. American troops helped stop that drive near Paris.',
       citationRef: 'gw3-2',
     },
     {
@@ -122,11 +122,11 @@ export const GW_OVER_THERE_STUDY_DATA: ChapterStudyData = {
         'No Allied soldiers were left to fight',
       ],
       correctIndex: 2,
-      rationale: 'Late help can still be important.',
+      rationale: 'France and Britain had done most of the fighting and were worn out. Fresh American soldiers, money and supplies arrived when both sides were nearly spent.',
       citationRef: 'GW07',
     },
     { id: 'gw3-s1', question: 'What did the American drive in the Argonne do?', quoteId: 'GW07', options: ['It ended the war at once', 'It forced a surrender in Paris', 'It helped break German lines', 'It destroyed the German navy'], correctIndex: 2, rationale: 'A large American offensive helped break German lines.', citationRef: 'GW07' },
-    { id: 'gw3-s2', question: 'When did the fighting end?', quoteId: 'GW07', options: ['November 1918', 'April 1917', 'June 1919', 'January 1918'], correctIndex: 0, rationale: 'Fighting ended in November 1918.', citationRef: 'GW07' },
+    { id: 'gw3-s2', question: 'When did the fighting end?', quoteId: 'GW07', options: ['November 1918', 'April 1917', 'June 1919', 'January 1918'], correctIndex: 0, rationale: 'Germany agreed to stop fighting on November 11, 1918. The peace treaty wasn’t signed until June 1919, which is why that date is tempting.', citationRef: 'GW07' },
     {
       id: 'gw3-q7',
       question: 'Which limit should a historian note?',
@@ -137,7 +137,7 @@ export const GW_OVER_THERE_STUDY_DATA: ChapterStudyData = {
         'The draft was ended before troops sailed',
       ],
       correctIndex: 1,
-      rationale: 'Allied losses were far larger.',
+      rationale: 'France, Britain and Russia had been fighting since 1914 and lost far more men. American help mattered, but it came late in a long war.',
       citationRef: 'gw3-2',
     },
   ],
