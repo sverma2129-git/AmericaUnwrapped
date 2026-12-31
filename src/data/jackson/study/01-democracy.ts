@@ -7,7 +7,11 @@ export const JA_DEMOCRACY_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How voting rules changed.', 'Who was excluded.', 'Why Jackson won.'],
   briefing: {
     summary: 'More white men could vote as property rules fell. Many Black men lost that right. New parties reached voters, and Jackson won in 1828 after an ugly campaign.',
-    examTakeaways: ['Voting widened for white men.', 'Race now limited voting more sharply.', 'Parties became organized national machines.'],
+    examTakeaways: [
+      'States dropped property rules, so most white men could vote by 1840.',
+      'Many northern states took the vote away from Black men or kept them out with special rules.',
+      'Van Buren and Jackson’s friends built a national party with local clubs, newspapers and rallies.',
+    ],
     keyTerms: [
       {
         id: 'ja-universal-manhood',

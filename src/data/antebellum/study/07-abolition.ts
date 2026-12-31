@@ -7,7 +7,11 @@ export const AB_ABOLITION_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What abolitionists wanted.', 'Why they were attacked.', 'How women organized.'],
   briefing: {
     summary: 'Abolitionists demanded immediate freedom and met violence and the gag rule. Women activists met at Seneca Falls and claimed equal rights.',
-    examTakeaways: ['They wanted freedom now.', 'Many people fought them.', 'Their fight led women to act.'],
+    examTakeaways: [
+      'William Lloyd Garrison and other abolitionists demanded that slavery end at once.',
+      'Mobs attacked abolitionists, and Congress refused to discuss their petitions.',
+      'Women who were kept from leading in the movement went on to meet at Seneca Falls in 1848.',
+    ],
     keyTerms: [
       {
         id: 'ab-abolition',

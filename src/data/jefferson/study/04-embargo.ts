@@ -7,7 +7,11 @@ export const JE_EMBARGO_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Why impressment mattered.', 'Why the embargo failed.', 'Who Tecumseh was.'],
   briefing: {
     summary: 'Britain seized sailors and ships. The embargo hurt Americans more than Europe. Tecumseh organized Native resistance. War Hawks pushed Congress to declare war in 1812.',
-    examTakeaways: ['Neutral trade was a cause of war.', 'The embargo backfired.', 'Western conflict also drove the war.'],
+    examTakeaways: [
+      'Britain and France seized American ships, and Britain forced sailors into its navy.',
+      'The Embargo Act cut exports from 108 million dollars to 22 million in a year and hurt Americans most.',
+      'Fighting with Tecumseh’s allies in the West made settlers angry at Britain too.',
+    ],
     keyTerms: [
       {
         id: 'je-impressment',

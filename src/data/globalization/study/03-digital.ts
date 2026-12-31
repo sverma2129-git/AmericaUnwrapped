@@ -7,7 +7,11 @@ export const GZ_DIGITAL_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How the internet spread.', 'Why Clinton was impeached.', 'Why 2000 was disputed.'],
   briefing: {
     summary: 'The internet and a budget surplus came with terror at home, impeachment and a very close vote.',
-    examTakeaways: ['Computers changed life.', 'Clinton kept his job.', 'The 2000 vote was close.'],
+    examTakeaways: [
+      'Computers and the internet changed how people worked, talked and found information.',
+      'The House impeached Clinton in 1998, but the Senate did not remove him.',
+      'Bush won in 2000 after a fight over Florida, though Gore got more votes nationwide.',
+    ],
     keyTerms: [
       {
         id: 'gz-internet',

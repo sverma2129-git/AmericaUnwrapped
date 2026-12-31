@@ -7,7 +7,11 @@ export const KW_CULTURE_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How television spread.', 'Where rock came from.', 'Who was left out.'],
   briefing: {
     summary: 'Television and rock and roll shaped a shared culture, but poverty and bias remained.',
-    examTakeaways: ['Screens spread fast.', 'Music crossed lines.', 'Many were left out.'],
+    examTakeaways: [
+      'About one home in ten had a television in 1950, and nearly nine in ten had one by 1960.',
+      'Rock and roll grew from Black music, and young people of all races listened to it.',
+      'Redlining kept many Black families from getting loans to buy homes.',
+    ],
     keyTerms: [
       {
         id: 'kw-conformity',

@@ -7,7 +7,11 @@ export const TW_REPUBLICANS_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What Harding promised.', 'What the scandals were.', 'What Coolidge and Hoover believed.'],
   briefing: {
     summary: 'Republicans ruled with tax cuts and light regulation. Scandal hit Harding’s team, and Hoover won as good times held.',
-    examTakeaways: ['Business came first.', 'Scandal hurt trust.', 'Confidence ran high.'],
+    examTakeaways: [
+      'Republican presidents cut taxes, kept tariffs high and worked closely with business.',
+      'In the Teapot Dome scandal, a cabinet member took bribes to lease public oil land.',
+      'Hoover won in 1928 believing that private groups could solve most problems.',
+    ],
     keyTerms: [
       {
         id: 'tw-normalcy-term',

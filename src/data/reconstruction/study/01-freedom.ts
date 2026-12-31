@@ -9,15 +9,15 @@ export const FREEDOM_STUDY_DATA: ChapterStudyData = {
     summary:
       'Freed people looked for family, opened schools and asked for land. Juneteenth marks the day the news reached Texas. The Freedmen’s Bureau gave food, care and help with contracts. The 13th Amendment ended slavery in December 1865.',
     examTakeaways: [
-      'The goals: family, education, land and pay.',
-      'The help: the Freedmen’s Bureau, set up in 1865.',
-      'The law: the 13th Amendment ended slavery but gave no land or vote.',
+      'The goals: freed people looked for family, went to school and wanted land and fair pay.',
+      'The help: the Freedmen’s Bureau gave out food, ran hospitals and helped start schools.',
+      'The law: the 13th Amendment ended slavery in 1865 but gave no land and no vote.',
     ],
     keyTerms: [
-      { id: 'rc-juneteenth', term: 'Juneteenth', definition: 'June 19, when enslaved people in Texas learned they were free in 1865.', significance: 'It is now a national holiday.', examTip: 'It came after the Emancipation Proclamation, when the army could enforce it.' },
-      { id: 'rc-bureau', term: 'Freedmen’s Bureau', imageId: 'freedmens-bureau-print', definition: 'A federal agency that helped freed people and poor refugees.', significance: 'It gave food, care, schools and help with contracts.', examTip: 'Use it as an example of new federal power.' },
-      { id: 'rc-field-order', term: 'Special Field Order No. 15', definition: 'Sherman’s order setting aside coastal land for freed families.', significance: 'It raised hopes for forty acres.', examTip: 'Note that Johnson reversed it.' },
-      { id: 'rc-thirteenth', term: '13th Amendment', definition: 'The change to the Constitution that ended slavery.', significance: 'It covered the whole country.', examTip: 'It allowed forced labor as punishment for a crime.' },
+      { id: 'rc-juneteenth', term: 'Juneteenth', definition: 'June 19, the day in 1865 when an order told enslaved people in Texas that they were free.', significance: 'It’s now a national holiday.', examTip: 'Use it to show that freedom came only when the army arrived to enforce it.' },
+      { id: 'rc-bureau', term: 'Freedmen’s Bureau', imageId: 'freedmens-bureau-print', definition: 'A federal agency that helped freed people and poor refugees after the war.', significance: 'It gave out food, ran hospitals, helped start schools and checked work contracts.', examTip: 'Use it as an example of new federal power. Add that it was too small for its job.' },
+      { id: 'rc-field-order', term: 'Special Field Order No. 15', definition: 'Sherman’s January 1865 order that set aside coastal land for freed families.', significance: 'Each family was to have up to forty acres, so many people expected to own land.', examTip: 'Give the ending: Johnson took back most of the land that fall.' },
+      { id: 'rc-thirteenth', term: '13th Amendment', definition: 'The 1865 change to the Constitution that ended slavery everywhere in the country.', significance: 'It made permanent what the Emancipation Proclamation had begun.', examTip: 'Note that it allowed forced labor as punishment for a crime.' },
     ],
   },
   quiz: [
@@ -32,9 +32,9 @@ export const FREEDOM_STUDY_DATA: ChapterStudyData = {
     { id: 'rc1-q7', question: 'Jourdon Anderson wrote the words above in 1865. Which development do they best reflect?', quoteId: 'RC03', options: ['Freed people’s drive to build schools and learn', 'Planters’ efforts to keep their workers', 'The North’s plan to move freed families out to the West', 'The Black Codes’ limits on Black workers'], correctIndex: 0, rationale: 'Education was one of the first things freed families sought.', citationRef: 'rc1-4' },
   ],
   flashcards: [
-    { id: 'rc1-fc1', term: 'Freedpeople', imageId: 'freedwomen-sewing', definition: 'People who had been freed from slavery.', significance: 'About four million in the South.' },
-    { id: 'rc1-fc2', term: 'General Order No. 3', definition: 'The order announcing freedom in Texas.', significance: 'It is the source of Juneteenth.' },
-    { id: 'rc1-fc3', term: 'Jourdon Anderson', definition: 'A freed man who wrote to his old owner in 1865.', significance: 'He asked for back pay and schooling for his children.' },
-    { id: 'rc1-fc4', term: 'Forty acres', definition: 'The size of plot promised in Sherman’s order.', significance: 'It became a symbol of a broken promise.' },
+    { id: 'rc1-fc1', term: 'Freedpeople', imageId: 'freedwomen-sewing', definition: 'People who had been freed from slavery.', significance: 'There were about four million of them in the South after the war.' },
+    { id: 'rc1-fc2', term: 'General Order No. 3', definition: 'The June 1865 order that announced freedom in Texas.', significance: 'Juneteenth marks the day it was read.' },
+    { id: 'rc1-fc3', term: 'Jourdon Anderson', definition: 'A freed man in Ohio whose former owner asked him to come back to work.', significance: 'Anderson answered by asking for the wages he was owed for his years in slavery.' },
+    { id: 'rc1-fc4', term: 'Forty acres', definition: 'The most land a freed family could get under Sherman’s order.', significance: 'The words came to stand for a promise the government broke.' },
   ],
 };

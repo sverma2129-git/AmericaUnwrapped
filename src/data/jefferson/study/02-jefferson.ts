@@ -7,7 +7,11 @@ export const JE_JEFFERSON_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Jefferson’s goals.', 'What Marbury v. Madison decided.', 'The limits of his ideals.'],
   briefing: {
     summary: 'Jefferson cut taxes and the army and spoke of unity. In Marbury v. Madison the Supreme Court claimed the power to judge laws. White men gained more say, but slavery went on.',
-    examTakeaways: ['Power passed peacefully in 1801.', 'Judicial review came from Marbury.', 'Jefferson’s ideals had sharp limits.'],
+    examTakeaways: [
+      'In 1801 power passed from one party to its rival without violence for the first time.',
+      'In Marbury v. Madison, the Supreme Court claimed the power to strike down laws.',
+      'Jefferson spoke of liberty while he held people in slavery.',
+    ],
     keyTerms: [
       {
         id: 'je-revolution-of-1800',

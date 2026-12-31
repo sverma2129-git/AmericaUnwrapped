@@ -9,15 +9,15 @@ export const VOTING_STUDY_DATA: ChapterStudyData = {
     summary:
       'Black men voted from 1867 and about 2,000 held office by 1877. Hiram Revels was the first Black senator. The 15th Amendment barred denying the vote because of race. It left out women, and the suffrage movement split in 1869.',
     examTakeaways: [
-      'The change: Black men voted and held office.',
-      'The limit: the 15th Amendment did not ban taxes or tests.',
-      'The split: women’s rights leaders disagreed in 1869.',
+      'The change: Black men voted, helped write state constitutions and served in Congress.',
+      'The limit: the 15th Amendment did not ban poll taxes or reading tests, which states used later.',
+      'The split: women’s rights leaders divided in 1869 over an amendment that left women out.',
     ],
     keyTerms: [
-      { id: 'rc-fifteenth', term: '15th Amendment', imageId: 'fifteenth-amendment-print', definition: 'It bars denying the vote because of race.', significance: 'It protected Black men’s vote on paper.', examTip: 'It did not give women the vote.' },
-      { id: 'rc-revels', term: 'Hiram Revels', imageId: 'black-congressmen-1872', definition: 'The first African American senator.', significance: 'He took office in 1870.', examTip: 'Use him as evidence of new political roles.' },
-      { id: 'rc-nwsa', term: 'National Woman Suffrage Association', definition: 'The group led by Stanton and Anthony.', significance: 'It opposed the 15th Amendment.', examTip: 'Contrast it with Lucy Stone’s group.' },
-      { id: 'rc-harper', term: 'Frances Ellen Watkins Harper', imageId: 'frances-harper', definition: 'A Black poet, speaker and reformer.', significance: 'She joined claims of race and sex.', examTip: 'Quote her on rights and wrongs.' },
+      { id: 'rc-fifteenth', term: '15th Amendment', imageId: 'fifteenth-amendment-print', definition: 'The 1870 amendment that says states can’t deny the vote because of race.', significance: 'Black men across the country now had the right to vote on paper.', examTip: 'Know the gaps: it left out women and didn’t ban poll taxes or literacy tests.' },
+      { id: 'rc-revels', term: 'Hiram Revels', imageId: 'black-congressmen-1872', definition: 'The first African American senator, from Mississippi.', significance: 'Revels took office in 1870, and more than a thousand Black men held state offices in these years.', examTip: 'Use Revels as evidence that Reconstruction changed who held power.' },
+      { id: 'rc-nwsa', term: 'National Woman Suffrage Association', definition: 'A women’s group led by Elizabeth Cady Stanton and Susan B. Anthony, formed in 1869.', significance: 'It opposed the 15th Amendment because the amendment left women out.', examTip: 'Contrast it with Lucy Stone’s group, which supported the amendment.' },
+      { id: 'rc-harper', term: 'Frances Ellen Watkins Harper', imageId: 'frances-harper', definition: 'A Black poet and speaker who worked for the rights of both Black people and women.', significance: 'Harper told white women that Black women faced wrongs they didn’t understand.', examTip: 'Use Harper to show that the fight over the vote was about race and sex together.' },
     ],
   },
   quiz: [
@@ -32,9 +32,9 @@ export const VOTING_STUDY_DATA: ChapterStudyData = {
     { id: 'rc4-q7', question: 'Why did the 15th Amendment split the women’s movement?', options: ['Leaders split over backing a vote for Black men first', 'Most women opposed voting rights for anyone', 'Lucy Stone wanted women to win the vote before Black men did', 'Congress had already given women the vote'], correctIndex: 0, rationale: 'Stone’s group backed the amendment. Stanton and Anthony fought it.', citationRef: 'rc4-3' },
   ],
   flashcards: [
-    { id: 'rc4-fc1', term: 'Suffrage', definition: 'The right to vote.', significance: 'It was at the center of Reconstruction.' },
-    { id: 'rc4-fc2', term: 'State constitutional conventions', definition: 'Meetings that wrote new state constitutions.', significance: 'Black delegates took part.' },
-    { id: 'rc4-fc3', term: 'Lucy Stone', definition: 'A suffrage leader who backed the 15th Amendment.', significance: 'She helped found a second suffrage group.' },
-    { id: 'rc4-fc4', term: 'Poll tax', definition: 'A fee required in order to vote.', significance: 'It was later used to keep people from voting.' },
+    { id: 'rc4-fc1', term: 'Suffrage', definition: 'The right to vote.', significance: 'Black men won it during Reconstruction, and women had to wait until 1920.' },
+    { id: 'rc4-fc2', term: 'State constitutional conventions', definition: 'Meetings that wrote new plans of government for Southern states.', significance: 'Black delegates took part in 1868, and the new constitutions set up public schools.' },
+    { id: 'rc4-fc3', term: 'Lucy Stone', definition: 'A women’s rights leader who supported the 15th Amendment.', significance: 'Stone helped found a second suffrage group after the movement split in 1869.' },
+    { id: 'rc4-fc4', term: 'Poll tax', definition: 'A fee a person must pay in order to vote.', significance: 'The 15th Amendment didn’t ban it, and Southern states later used it against Black voters.' },
   ],
 };

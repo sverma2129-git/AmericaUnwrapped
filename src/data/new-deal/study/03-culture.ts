@@ -7,7 +7,11 @@ export const ND_CULTURE_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What films offered.', 'What writers and photographers showed.', 'How government funded art.'],
   briefing: {
     summary: 'Movies gave hope, writers and photographers showed pain, and federal projects paid artists.',
-    examTakeaways: ['Films offered hope.', 'Art showed real pain.', 'The government paid artists.'],
+    examTakeaways: [
+      'Cheap movies let people escape for a while, and Frank Capra’s heroes stood up to greed.',
+      'John Steinbeck and Dorothea Lange showed how poor migrant families really lived.',
+      'A New Deal program hired about forty thousand artists, actors, musicians and writers.',
+    ],
     keyTerms: [
       {
         id: 'nd-escapism',

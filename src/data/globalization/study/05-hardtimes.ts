@@ -7,7 +7,11 @@ export const GZ_HARDTIMES_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What the tax cut did.', 'What Katrina exposed.', 'What caused the crash.'],
   briefing: {
     summary: 'Tax cuts and testing came first, then a flood and a crash that forced a bank rescue.',
-    examTakeaways: ['Taxes were cut.', 'Katrina flooded a city.', 'A deep recession hit.'],
+    examTakeaways: [
+      'Bush’s tax cuts and war spending turned a budget surplus back into deficits.',
+      'When Katrina struck in 2005, levees failed and the slow response hurt poor and Black residents most.',
+      'Risky home loans helped cause the crash of 2008, and millions lost jobs, homes or savings.',
+    ],
     keyTerms: [
       {
         id: 'gz-nclb-term',

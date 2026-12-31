@@ -7,7 +7,11 @@ export const JA_WHITE_HOUSE_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What rotation in office was.', 'How the Eaton affair mattered.', 'Why critics saw a king.'],
   briefing: {
     summary: 'Jackson replaced many officials, a practice called the spoils system. A scandal split his cabinet. He used the veto freely, and critics called him a king.',
-    examTakeaways: ['Jackson tied government jobs to loyalty.', 'The presidency grew stronger.', 'Opposition grew with it.'],
+    examTakeaways: [
+      'Jackson replaced almost half of the appointed officials, and most new jobs went to his supporters.',
+      'He used the veto to stop bills he disliked and said that he spoke for all the people.',
+      'Critics drew him as a king, and their shared anger later helped form the Whig Party.',
+    ],
     keyTerms: [
       {
         id: 'ja-spoils-system',

@@ -9,15 +9,15 @@ export const LABOR_STUDY_DATA: ChapterStudyData = {
     summary:
       'Johnson returned most set-aside land to former owners. Many families became sharecroppers and paid for the use of land with part of the crop. Crop liens often left them in debt. Poor white farmers entered the system too.',
     examTakeaways: [
-      'The land: most stayed with planters.',
-      'The system: sharecropping traded labor for part of the crop.',
-      'The trap: crop liens carried debt from year to year.',
+      'The land: Johnson gave it back to planters, so most freed people owned none.',
+      'The system: sharecroppers farmed a planter’s land and paid with part of the crop.',
+      'The trap: farmers borrowed against the next crop and could stay in debt for years.',
     ],
     keyTerms: [
-      { id: 'rc-sharecropping', term: 'Sharecropping', imageId: 'cotton-pickers', definition: 'Farming another person’s land for a part of the crop.', significance: 'It replaced gang labor in much of the South.', examTip: 'Note that it included poor white families.' },
-      { id: 'rc-crop-lien', term: 'Crop lien', imageId: 'picking-cotton-photo', definition: 'A claim on a coming crop in return for supplies.', significance: 'It often led to lasting debt.', examTip: 'Use it to explain why farmers could not leave.' },
-      { id: 'rc-planter', term: 'Planter', definition: 'An owner of a large farm.', significance: 'Planters kept most Southern land.', examTip: 'This is a key continuity.' },
-      { id: 'rc-gang-labor', term: 'Gang labor', definition: 'Working in groups under close control, as under slavery.', significance: 'Freed people refused it.', examTip: 'It explains why share farming appealed.' },
+      { id: 'rc-sharecropping', term: 'Sharecropping', imageId: 'cotton-pickers', definition: 'Farming someone else’s land and paying for it with part of the crop.', significance: 'It gave families more control over their days than slavery had, but rarely land of their own.', examTip: 'Note that many poor white farmers entered the system too.' },
+      { id: 'rc-crop-lien', term: 'Crop lien', imageId: 'picking-cotton-photo', definition: 'A loan of seed, food and tools that a farmer pays back with the coming crop.', significance: 'If the crop was too small, the debt carried over and kept the family tied to the land.', examTip: 'Use it to explain why so many farmers couldn’t leave or get ahead.' },
+      { id: 'rc-planter', term: 'Planter', definition: 'The owner of a large farm worked by other people.', significance: 'They lost the people they had enslaved, but they kept most of the South’s land.', examTip: 'Use this as a continuity: the same group stayed rich before and after the war.' },
+      { id: 'rc-gang-labor', term: 'Gang labor', definition: 'Working in groups under close watch, as people had under slavery.', significance: 'Freed people refused to do it, so planters had to try something else.', examTip: 'Use it to explain why planters split their land into family plots.' },
     ],
   },
   quiz: [
@@ -32,9 +32,9 @@ export const LABOR_STUDY_DATA: ChapterStudyData = {
     { id: 'rc5-s2', question: 'Who besides freed people became sharecroppers?', quoteId: 'RC15', options: ['Northern factory owners', 'Union veterans', 'Poor white farmers', 'Former planters'], correctIndex: 2, rationale: 'Poor white farmers entered the system too.', citationRef: 'RC15' },
   ],
   flashcards: [
-    { id: 'rc5-fc1', term: 'Share contract', definition: 'An agreement to farm for a portion of the harvest.', significance: 'It set what a family would keep.' },
-    { id: 'rc5-fc2', term: 'Furnishing merchant', definition: 'A store owner who lent supplies against the crop.', significance: 'Merchants gained control over farmers.' },
-    { id: 'rc5-fc3', term: 'Tenant farmer', definition: 'A farmer who rents land from another.', significance: 'Sharecropping was one form of tenancy.' },
-    { id: 'rc5-fc4', term: 'Cotton', imageId: 'cotton-pickers', definition: 'The South’s main cash crop.', significance: 'It stayed central after slavery.' },
+    { id: 'rc5-fc1', term: 'Share contract', definition: 'An agreement to farm land for part of the harvest.', significance: 'A family that brought only its labor got about a third of the crop.' },
+    { id: 'rc5-fc2', term: 'Furnishing merchant', definition: 'A store owner who lent supplies to farmers against their crop.', significance: 'Many farmers ended up in debt to one year after year.' },
+    { id: 'rc5-fc3', term: 'Tenant farmer', definition: 'A person who farms land that belongs to someone else.', significance: 'Sharecropping was one kind of this, with the rent paid in crops.' },
+    { id: 'rc5-fc4', term: 'Cotton', imageId: 'cotton-pickers', definition: 'The South’s main crop to sell, before and after the war.', significance: 'Merchants and landlords lent against it, and new growers abroad now competed with it.' },
   ],
 };

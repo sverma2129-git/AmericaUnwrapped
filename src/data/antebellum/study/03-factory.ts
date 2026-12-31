@@ -7,7 +7,11 @@ export const AB_FACTORY_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How work changed.', 'Why workers struck.', 'Who was shut out.'],
   briefing: {
     summary: 'Mills replaced hand craft with wage work. Lowell women struck over pay cuts. Classes formed, and racism closed doors to Black women.',
-    examTakeaways: ['Factories made work repetitive.', 'Young women entered wage labor.', 'Gains were uneven.'],
+    examTakeaways: [
+      'Factories split jobs into simple steps, so workers were easier to replace.',
+      'Young farm women earned wages at Lowell but lived under strict company rules.',
+      'Mill women went on strike when owners cut their pay, though they usually lost.',
+    ],
     keyTerms: [
       {
         id: 'ab-putting-out',

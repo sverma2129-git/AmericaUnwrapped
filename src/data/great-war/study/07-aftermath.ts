@@ -7,7 +7,11 @@ export const GW_AFTERMATH_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What the flu did.', 'Why cities erupted.', 'What the Red Scare was.'],
   briefing: {
     summary: 'Flu, high prices, strikes, riots and fear of radicals shook the country. Voters chose a promise of calm in 1920.',
-    examTakeaways: ['Peace was not calm.', 'Race and labor conflict surged.', 'Voters wanted normal life.'],
+    examTakeaways: [
+      'A deadly flu killed about 675,000 Americans as the war was ending.',
+      'In 1919 white mobs attacked Black people in many cities, and more than four million workers went on strike.',
+      'Harding won easily in 1920 by promising a return to normal life.',
+    ],
     keyTerms: [
       {
         id: 'gw-flu-1918',

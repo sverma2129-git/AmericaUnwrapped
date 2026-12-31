@@ -7,7 +7,11 @@ export const TW_BOOM_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How mass production worked.', 'What credit did.', 'Who was left out.'],
   briefing: {
     summary: 'Cheap cars, credit and ads made a consumer boom. Farmers and many workers were left out.',
-    examTakeaways: ['Mass production cut prices.', 'Credit fed buying.', 'Gains were uneven.'],
+    examTakeaways: [
+      'Assembly lines cut the price of a Model T from 850 dollars in 1908 to 300 dollars in 1924.',
+      'Buying on credit let families take goods home early, but it left many of them in debt.',
+      'Farmers, many minorities and union workers did not share in the good times.',
+    ],
     keyTerms: [
       {
         id: 'tw-assembly-line',

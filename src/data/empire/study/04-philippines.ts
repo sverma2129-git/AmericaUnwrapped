@@ -7,7 +7,11 @@ export const EM_PHILIPPINES_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Why war broke out.', 'How deadly it was.', 'How Americans judged it.'],
   briefing: {
     summary: 'Filipinos fought American rule for three years. Many of them died. Then the new rulers set up a civil state, and some at home spoke out against the war.',
-    examTakeaways: ['Filipinos wanted to be free.', 'The war cost many lives.', 'Americans did not agree.'],
+    examTakeaways: [
+      'Filipinos fought first Spain and then the United States for their independence.',
+      'As many as 250,000 civilians may have died from disease, hunger and violence.',
+      'Critics at home said the country was acting like the empires it used to condemn.',
+    ],
     keyTerms: [
       {
         id: 'em-aguinaldo',

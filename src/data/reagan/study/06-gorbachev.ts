@@ -13,15 +13,15 @@ export const GORBACHEV_STUDY_DATA: ChapterStudyData = {
     summary:
       'Relations were at their worst in 1983. Gorbachev became Soviet leader in March 1985 and wanted to reform his country, which meant spending less on the military. He met Reagan in Geneva in 1985 and in Reykjavik in 1986, where they discussed abolishing all nuclear weapons.',
     examTakeaways: [
-      'Gorbachev’s reforms made him want arms talks.',
-      'Reagan was willing to negotiate with him.',
-      'Reykjavik showed how far the talks could go.',
+      'Gorbachev wanted to fix a weak economy, so he needed to spend less on weapons.',
+      'Reagan had called the Soviet Union evil, but he was willing to meet and make deals.',
+      'At Reykjavik in 1986, the two leaders even talked about getting rid of all nuclear weapons.',
     ],
     keyTerms: [
-      { id: 'gorbachev', term: 'Mikhail Gorbachev', imageId: 'reagan-gorbachev-geneva-1985', definition: 'Leader of the Soviet Union from March 1985.', significance: 'His reforms changed the Cold War.', examTip: 'Use him as a cause of the thaw.' },
-      { id: 'perestroika', term: 'Perestroika', definition: 'Gorbachev’s plan to restructure the Soviet economy.', significance: 'It required lower military spending.', examTip: 'Pair it with glasnost, meaning openness.' },
-      { id: 'summit', term: 'Summit', definition: 'A meeting between the leaders of two countries.', significance: 'Reagan and Gorbachev held four.', examTip: 'Name Geneva and Reykjavik.' },
-      { id: 'reykjavik', term: 'Reykjavik summit', imageId: 'reagan-gorbachev-reykjavik-1986', definition: 'An October 1986 meeting in Iceland.', significance: 'The leaders discussed abolishing all nuclear weapons.', examTip: 'No treaty was signed there.' },
+      { id: 'gorbachev', term: 'Mikhail Gorbachev', imageId: 'reagan-gorbachev-geneva-1985', definition: 'The leader of the Soviet Union from March 1985.', significance: 'He needed to cut military spending to fix a weak economy, so he was ready to talk.', examTip: 'Give Gorbachev credit along with Reagan when you explain how the Cold War ended.' },
+      { id: 'perestroika', term: 'Perestroika', definition: 'Gorbachev’s plan to rebuild the weak Soviet economy.', significance: 'It meant spending less on the army, which made him want arms talks.', examTip: 'Pair it with glasnost, his policy of more openness in government.' },
+      { id: 'summit', term: 'Summit', definition: 'A meeting between the leaders of two countries.', significance: 'Reagan and Gorbachev held four, and they slowly came to trust each other.', examTip: 'Name Geneva in 1985 and Reykjavik in 1986.' },
+      { id: 'reykjavik', term: 'Reykjavik summit', imageId: 'reagan-gorbachev-reykjavik-1986', definition: 'An October 1986 meeting between Reagan and Gorbachev in Iceland.', significance: 'They talked about getting rid of all nuclear weapons, which no one had expected.', examTip: 'No treaty was signed there, but it helped lead to the INF Treaty in 1987.' },
     ],
   },
   quiz: [
@@ -96,9 +96,9 @@ export const GORBACHEV_STUDY_DATA: ChapterStudyData = {
     { id: 'r6-q7', question: 'These historians work for the U.S. State Department. Why is it notable that they credit Gorbachev with the first moves?', quoteId: 'RG43', options: ['The State Department is required to praise Soviet leaders', 'It shows the Soviets wrote this history', 'An official U.S. source gives the rival leader credit', 'It proves Reagan opposed every summit'], correctIndex: 2, rationale: 'An American government office has reasons to credit its own president. When it gives Gorbachev the initiative anyway, that judgment carries extra weight.', citationRef: 'RG43' },
   ],
   flashcards: [
-    { id: 'r6-fc1', term: 'Mikhail Gorbachev', imageId: 'reagan-gorbachev-geneva-1985', definition: 'Soviet leader from 1985.', significance: 'Reformer and negotiator.' },
-    { id: 'r6-fc2', term: 'Perestroika', definition: 'Restructuring of the Soviet economy.', significance: 'It drove his need for arms talks.' },
-    { id: 'r6-fc3', term: 'Geneva summit', definition: 'First meeting, November 1985.', significance: 'It started the relationship.' },
-    { id: 'r6-fc4', term: 'Reykjavik summit', imageId: 'reagan-gorbachev-reykjavik-1986', definition: 'Meeting in Iceland, October 1986.', significance: 'Talk of ending nuclear weapons.' },
+    { id: 'r6-fc1', term: 'Mikhail Gorbachev', imageId: 'reagan-gorbachev-geneva-1985', definition: 'The Soviet leader from 1985, who tried to reform his country.', significance: 'Gorbachev met with Reagan four times and signed a major arms treaty.' },
+    { id: 'r6-fc2', term: 'Perestroika', definition: 'The rebuilding of the Soviet economy.', significance: 'It gave Gorbachev a reason to spend less on weapons.' },
+    { id: 'r6-fc3', term: 'Geneva summit', definition: 'The first meeting between Reagan and Gorbachev, in November 1985.', significance: 'It settled little, but the two leaders began to know each other.' },
+    { id: 'r6-fc4', term: 'Reykjavik summit', imageId: 'reagan-gorbachev-reykjavik-1986', definition: 'A meeting in Iceland in October 1986.', significance: 'The two leaders discussed getting rid of all nuclear weapons but signed nothing.' },
   ],
 };

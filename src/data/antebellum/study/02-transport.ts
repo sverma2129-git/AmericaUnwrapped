@@ -7,7 +7,11 @@ export const AB_TRANSPORT_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What changed in travel.', 'Who paid.', 'What followed.'],
   briefing: {
     summary: 'Roads, canals, steamboats and railroads cut travel costs. Farms and factories sold to distant buyers, and a market economy grew.',
-    examTakeaways: ['Transport made wide markets possible.', 'Government money mattered.', 'The West grew quickly.'],
+    examTakeaways: [
+      'Canals, steamboats and railroads let farmers and factories sell to faraway buyers.',
+      'Governments helped pay for the Cumberland Road, the Erie Canal and other projects.',
+      'The closest links ran between the East and the West, and the South stood more apart.',
+    ],
     keyTerms: [
       {
         id: 'ab-erie',

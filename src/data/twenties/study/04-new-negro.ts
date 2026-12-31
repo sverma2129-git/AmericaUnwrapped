@@ -7,7 +7,11 @@ export const TW_NEW_NEGRO_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Why people moved.', 'What Harlem produced.', 'How leaders differed.'],
   briefing: {
     summary: 'Migration built Harlem. Writers and leaders claimed pride, while they disagreed about the path forward.',
-    examTakeaways: ['Many Black people moved north.', 'Art and writing showed pride.', 'Leaders did not agree on the best path.'],
+    examTakeaways: [
+      'Over half a million Black Southerners moved north and west in the 1920s.',
+      'Harlem’s writers and musicians showed Black life with pride and did not apologize for it.',
+      'Garvey called for Black-owned business and unity, while the NAACP fought for equal rights in court.',
+    ],
     keyTerms: [
       {
         id: 'tw-harlem-ren',

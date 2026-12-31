@@ -7,7 +7,11 @@ export const ND_HARD_TIMES_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What jobless families faced.', 'What caused the Dust Bowl.', 'Why hardship was unequal.'],
   briefing: {
     summary: 'Jobs, homes and farms were lost. Dust storms drove migration, and some groups suffered far more.',
-    examTakeaways: ['Many lost work and homes.', 'Dust drove families west.', 'Some groups were hit harder.'],
+    examTakeaways: [
+      'Millions of people lost their jobs, their savings and often their homes.',
+      'Drought and plowed-up grassland caused the Dust Bowl, and many families left for California.',
+      'About half of Black workers had no job by 1932, and officials pushed many Mexicans to leave.',
+    ],
     keyTerms: [
       {
         id: 'nd-dust-bowl',

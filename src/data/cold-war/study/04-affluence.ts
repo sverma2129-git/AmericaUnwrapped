@@ -7,7 +7,11 @@ export const KW_AFFLUENCE_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What the GI Bill did.', 'Why suburbs grew.', 'Who was left out.'],
   briefing: {
     summary: 'Aid and building fed suburbs and a baby boom, though rules kept some from sharing.',
-    examTakeaways: ['Veterans gained school and loans.', 'Suburbs and births grew.', 'Gains were not equal.'],
+    examTakeaways: [
+      'The GI Bill paid for school and helped with home loans, and it built a larger middle class.',
+      'Cheap houses, cars and new highways helped the suburbs grow during the baby boom.',
+      'Black veterans were often shut out of colleges and home loans.',
+    ],
     keyTerms: [
       {
         id: 'kw-gi-bill',

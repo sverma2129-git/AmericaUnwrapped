@@ -7,7 +7,11 @@ export const SX_MOVEMENTS_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What women sought.', 'What Alcatraz meant.', 'What Stonewall sparked.'],
   briefing: {
     summary: 'Women, Native people and gay men and women all pushed to be treated as equals. They won some fights and lost some.',
-    examTakeaways: ['Women organized for equality.', 'Native activists claimed land.', 'Gay rights grew after a raid.'],
+    examTakeaways: [
+      'The National Organization for Women used courts and lawmakers to fight unfair treatment.',
+      'Native activists held Alcatraz for nineteen months to draw attention to broken treaties.',
+      'The Stonewall uprising of 1969 turned small gay rights groups into a much larger movement.',
+    ],
     keyTerms: [
       {
         id: 'sx-now-term',

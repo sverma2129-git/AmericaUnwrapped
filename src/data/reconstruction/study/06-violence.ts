@@ -9,15 +9,15 @@ export const VIOLENCE_STUDY_DATA: ChapterStudyData = {
     summary:
       'The Klan used terror against voters and officeholders. The Enforcement Acts let Grant use the army, and the Klan was weakened. In 1873, many Black men were killed at Colfax. In 1876, the Court limited federal power over private attackers.',
     examTakeaways: [
-      'The aim: terror to stop Black voting.',
-      'The response: the Enforcement Acts and the army.',
-      'The limit: United States v. Cruikshank.',
+      'The aim: the Klan used terror to stop Black people from voting and holding office.',
+      'The response: the Enforcement Acts let Grant send the army against the Klan in South Carolina.',
+      'The limit: in United States v. Cruikshank, the Supreme Court left most attacks to state courts.',
     ],
     keyTerms: [
-      { id: 'rc-klan', term: 'Ku Klux Klan', imageId: 'klan-nast-1874', definition: 'A secret group that used terror against Black people and Republicans.', significance: 'It aimed to end Black political power.', examTip: 'Describe its political goal.' },
-      { id: 'rc-enforcement', term: 'Enforcement Acts', imageId: 'grant-portrait', definition: 'Laws of 1870 and 1871 against political violence.', significance: 'They let the president use the army.', examTip: 'They worked for a time.' },
-      { id: 'rc-colfax', term: 'Colfax Massacre', definition: 'The 1873 killing of many Black men in Louisiana.', significance: 'It was the deadliest such attack of the era.', examTip: 'Pair it with Cruikshank.' },
-      { id: 'rc-cruikshank', term: 'United States v. Cruikshank', definition: 'An 1876 ruling that limited federal power.', significance: 'Private attackers were left to state courts.', examTip: 'Use it to show how courts weakened rights.' },
+      { id: 'rc-klan', term: 'Ku Klux Klan', imageId: 'klan-nast-1874', definition: 'A secret group, formed in Tennessee after the war, that used terror against Black people and Republicans.', significance: 'It whipped teachers, burned schools and killed voters and leaders.', examTip: 'State its goal: to stop Black people from voting and holding power.' },
+      { id: 'rc-enforcement', term: 'Enforcement Acts', imageId: 'grant-portrait', definition: 'Laws of 1870 and 1871 that made it a crime to deny Black citizens their rights.', significance: 'Grant used them to send the army against the Klan in South Carolina.', examTip: 'Say that they worked for a time. Other armed groups soon took the Klan’s place.' },
+      { id: 'rc-colfax', term: 'Colfax Massacre', definition: 'An 1873 attack in Louisiana in which a white force killed at least 60 Black men.', significance: 'It was the deadliest political attack of Reconstruction, and it began with a disputed election.', examTip: 'Pair it with Cruikshank, the court case that came out of it.' },
+      { id: 'rc-cruikshank', term: 'United States v. Cruikshank', definition: 'An 1876 Supreme Court ruling that the 14th Amendment limits states, not private people.', significance: 'It left attacks on Black citizens to state courts, which often did nothing.', examTip: 'Use it to show how courts helped end Reconstruction.' },
     ],
   },
   quiz: [
@@ -31,9 +31,9 @@ export const VIOLENCE_STUDY_DATA: ChapterStudyData = {
     { id: 'rc6-q6', question: 'What was Thomas Nast’s purpose in this 1874 cartoon?', imageId: 'klan-nast-1874', options: ['To push the North to protect Black Southerners', 'To show that Reconstruction had succeeded', 'To defend the White League and its use of force at the polls', 'To call for an end to Black voting'], correctIndex: 0, rationale: 'Nast drew for Harper’s Weekly, a Republican magazine. He wanted Northern readers to see that violence was undoing freedom.', citationRef: 'rc6-1' },
   ],
   flashcards: [
-    { id: 'rc6-fc1', term: 'Ku Klux Klan Act', definition: 'The 1871 law against groups that denied people their rights.', significance: 'Grant used it in South Carolina.' },
-    { id: 'rc6-fc2', term: 'Habeas corpus', definition: 'The right to have a court check why you are being held.', significance: 'The 1871 law let the president suspend it.' },
-    { id: 'rc6-fc3', term: 'Ulysses S. Grant', imageId: 'grant-portrait', definition: 'President from 1869 to 1877.', significance: 'He fought the Klan but did not always step in.' },
-    { id: 'rc6-fc4', term: 'Disfranchise', definition: 'To take away the right to vote.', significance: 'Violence and new rules did this to many.' },
+    { id: 'rc6-fc1', term: 'Ku Klux Klan Act', definition: 'An 1871 law that let the president use the army against the Klan.', significance: 'Grant used it in South Carolina that fall, and the Klan was badly weakened.' },
+    { id: 'rc6-fc2', term: 'Habeas corpus', definition: 'The right to have a judge decide whether you are being held legally.', significance: 'The 1871 law let the president suspend it in order to arrest Klan members.' },
+    { id: 'rc6-fc3', term: 'Ulysses S. Grant', imageId: 'grant-portrait', definition: 'The Union general who was president from 1869 to 1877.', significance: 'Grant used the army against the Klan but didn’t always answer later calls for help.' },
+    { id: 'rc6-fc4', term: 'Disfranchise', definition: 'To take away a person’s right to vote.', significance: 'Southern states did this to Black men with violence, taxes and tests.' },
   ],
 };

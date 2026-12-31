@@ -7,7 +7,11 @@ export const JA_REMOVAL_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Why removal happened.', 'What the Court said.', 'What the Trail of Tears was.'],
   briefing: {
     summary: 'Congress passed removal in 1830. The Court upheld Cherokee rights in 1832, yet the army forced them west in 1838, and many died.',
-    examTakeaways: ['Land hunger drove removal.', 'A court ruling did not protect the Cherokee.', 'Removal affected many nations.'],
+    examTakeaways: [
+      'White settlers wanted Native land for cotton, and gold was found on Cherokee land in Georgia.',
+      'The Supreme Court sided with the Cherokee in 1832, but Jackson did not enforce the ruling.',
+      'More than sixty thousand Native people from many nations were forced west before the Civil War.',
+    ],
     keyTerms: [
       {
         id: 'ja-removal-act',

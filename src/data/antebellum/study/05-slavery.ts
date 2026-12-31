@@ -7,7 +7,11 @@ export const AB_SLAVERY_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How control worked.', 'How community formed.', 'How people resisted.'],
   briefing: {
     summary: 'Millions lived under violence and the fear of sale. They built families and faith, resisted daily and sometimes rose in revolt.',
-    examTakeaways: ['Sale threatened every family.', 'Culture and faith sustained people.', 'Resistance took many forms.'],
+    examTakeaways: [
+      'Owners could sell a husband, wife or child at any time, and they used that threat to keep control.',
+      'Families, faith, stories and songs helped enslaved people build a culture of their own.',
+      'People resisted by slowing work, running away and, in Nat Turner’s case, rising in revolt.',
+    ],
     keyTerms: [
       {
         id: 'ab-narrative',

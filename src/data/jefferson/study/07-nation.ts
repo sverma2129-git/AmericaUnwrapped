@@ -7,7 +7,11 @@ export const JE_NATION_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How Florida was gained.', 'What the compromise did.', 'Why 1824 mattered.'],
   briefing: {
     summary: 'Spain ceded Florida. The Missouri Compromise balanced slave and free states and drew a line. Monroe warned Europe off. A disputed election in 1824 led to new parties.',
-    examTakeaways: ['Slavery split Congress by section.', 'The Monroe Doctrine warned Europe.', 'The 1824 election reshaped politics.'],
+    examTakeaways: [
+      'The fight over Missouri split Congress by region, and the 1820 compromise only delayed the problem.',
+      'In 1823 Monroe warned Europe not to set up new colonies in the Americas.',
+      'Jackson’s supporters called the 1824 election a corrupt bargain and built a new party around him.',
+    ],
     keyTerms: [
       {
         id: 'je-adams-onis',

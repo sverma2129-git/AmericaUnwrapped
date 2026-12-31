@@ -9,15 +9,15 @@ export const EMANCIPATION_STUDY_DATA: ChapterStudyData = {
     summary:
       'Enslaved people fled to Union lines from 1861. In 1863, the Emancipation Proclamation declared people in rebel areas free. It did not end all slavery. About 179,000 Black men served in the army. They won equal pay in 1864.',
     examTakeaways: [
-      'The order: it covered areas in rebellion, not the loyal border states.',
-      'The change: freedom became a goal of the war.',
-      'The service: Black soldiers made up about a tenth of the Union army.',
+      'The order: it freed people in areas still in rebellion, but not in the loyal border states.',
+      'The change: freedom became a goal of the war, and Black men could join the army.',
+      'The service: about 179,000 Black men served, and they were paid less than white soldiers until 1864.',
     ],
     keyTerms: [
-      { id: 'contraband', term: 'Contraband of war', imageId: 'freedom-seekers-1862', definition: 'The army’s name for people who escaped to Union lines.', significance: 'It let officers refuse to return them.', examTip: 'Note that the term treated people as property.' },
-      { id: 'emancipation', term: 'Emancipation Proclamation', imageId: 'emancipation-reading', definition: 'Lincoln’s 1863 order declaring people in rebel areas free.', significance: 'It made freedom a war aim.', examTip: 'It did not end all slavery.' },
-      { id: 'usct', term: 'United States Colored Troops', imageId: 'colored-infantry-1864', definition: 'The army’s Black regiments, organized from 1863.', significance: 'They added many soldiers to the Union.', examTip: 'Mention unequal pay until 1864.' },
-      { id: 'fifty-fourth', term: '54th Massachusetts', definition: 'A well-known Black regiment.', significance: 'It attacked Fort Wagner in 1863.', examTip: 'Use it as evidence of service.' },
+      { id: 'contraband', term: 'Contraband of war', imageId: 'freedom-seekers-1862', definition: 'The army’s name for people who escaped slavery and reached Union lines.', significance: 'It let officers refuse to send them back, and thousands more followed.', examTip: 'Point out that the word still treated people as property.' },
+      { id: 'emancipation', term: 'Emancipation Proclamation', imageId: 'emancipation-reading', definition: 'Lincoln’s order of January 1, 1863, which declared people in rebel areas free.', significance: 'It made freedom a goal of the war and let Black men join the army.', examTip: 'Know its limits: it left out the loyal border states, and the 13th Amendment ended slavery.' },
+      { id: 'usct', term: 'United States Colored Troops', imageId: 'colored-infantry-1864', definition: 'The Union army’s Black regiments, organized from 1863.', significance: 'About 179,000 Black men served, and nearly 40,000 of them died.', examTip: 'Mention unequal pay, which Congress ended in June 1864 after soldiers protested.' },
+      { id: 'fifty-fourth', term: '54th Massachusetts', definition: 'A well-known Black regiment that led the attack on Fort Wagner in July 1863.', significance: 'Its courage helped answer people who said Black men would not fight.', examTip: 'Use it as evidence that Black soldiers fought for freedom and citizenship.' },
     ],
   },
   quiz: [
@@ -32,9 +32,9 @@ export const EMANCIPATION_STUDY_DATA: ChapterStudyData = {
     { id: 'cw5-q7', question: 'This 1862 photograph shows people who escaped slavery to Union lines in Virginia. How did escapes like theirs affect the war?', imageId: 'freedom-seekers-1862', options: ['They led the Confederacy to free its enslaved people at once', 'They had little effect until the war ended', 'They pushed the Union toward making freedom a war aim', 'They caused the Union to close its lines to refugees'], correctIndex: 2, rationale: 'Each escape weakened the South and forced Union leaders to decide what freedom meant.', citationRef: 'cw5-1' },
   ],
   flashcards: [
-    { id: 'cw5-fc1', term: 'Emancipation', definition: 'Being set free from slavery.', significance: 'It became a war aim in 1863.' },
-    { id: 'cw5-fc2', term: 'Benjamin Butler', definition: 'The general who kept escaped people at Fortress Monroe.', significance: 'His choice spread across the army.' },
-    { id: 'cw5-fc3', term: 'Colored Troops', imageId: 'colored-infantry-1864', definition: 'Black regiments in the Union army.', significance: 'About 179,000 men served.' },
-    { id: 'cw5-fc4', term: 'Border states', definition: 'Loyal slave states.', significance: 'The proclamation did not cover them.' },
+    { id: 'cw5-fc1', term: 'Emancipation', definition: 'Being set free from slavery.', significance: 'It became a goal of the war in 1863.' },
+    { id: 'cw5-fc2', term: 'Benjamin Butler', definition: 'The Union general who refused to send back people who escaped to Fortress Monroe.', significance: 'Other officers followed Butler’s choice, and thousands of people reached freedom.' },
+    { id: 'cw5-fc3', term: 'Colored Troops', imageId: 'colored-infantry-1864', definition: 'Black regiments in the Union army.', significance: 'About one Union soldier in ten was Black.' },
+    { id: 'cw5-fc4', term: 'Border states', definition: 'Slave states that stayed loyal to the Union.', significance: 'Lincoln’s proclamation did not free people held there.' },
   ],
 };

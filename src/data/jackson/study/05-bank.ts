@@ -7,7 +7,11 @@ export const JA_BANK_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Why Jackson opposed the bank.', 'What the veto said.', 'What followed the veto.'],
   briefing: {
     summary: 'Jackson vetoed the bank’s charter, moved federal money to state banks and required coin for land. The bank lost and credit became unstable.',
-    examTakeaways: ['Jackson cast the bank as a tool of the rich.', 'He expanded presidential power.', 'Money became less stable.'],
+    examTakeaways: [
+      'Jackson vetoed the bank’s new charter and said it made the rich richer.',
+      'He moved federal money into state banks before the national bank’s charter ran out.',
+      'State banks lent freely, and then his order to pay for land in coin drained money from banks.',
+    ],
     keyTerms: [
       {
         id: 'ja-bank-veto',

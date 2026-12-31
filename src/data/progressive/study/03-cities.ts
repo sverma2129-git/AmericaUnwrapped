@@ -8,9 +8,9 @@ export const PE_CITIES_STUDY_DATA: ChapterStudyData = {
   briefing: {
     summary: 'The 1911 Triangle fire killed 146 workers. Galveston started commission government after 1900. Wisconsin voters chose a direct primary in 1904. South Dakota adopted the initiative and referendum in 1898. The 17th Amendment was ratified in 1913.',
     examTakeaways: [
-      'The spark: disasters like the Triangle fire.',
-      'The cities: commissions and managers.',
-      'The voters: primaries, initiatives and the 17th Amendment.',
+      'The spark: the Triangle fire killed 146 workers in 1911 and built support for safety laws.',
+      'The cities: commissions and hired managers took power away from party bosses.',
+      'The voters: primaries, initiatives and the 17th Amendment gave people a more direct say.',
     ],
     keyTerms: [
       {

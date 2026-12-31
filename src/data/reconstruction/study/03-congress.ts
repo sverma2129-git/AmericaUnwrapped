@@ -9,16 +9,16 @@ export const CONGRESS_STUDY_DATA: ChapterStudyData = {
     summary:
       'After attacks on Black communities in 1866, Congress wrote the 14th Amendment. It gave citizenship and equal protection. The 1867 Reconstruction Acts set up army districts and required Black male voting. Johnson was impeached and survived by one vote.',
     examTakeaways: [
-      'The amendment: citizenship and equal protection.',
-      'The acts: five army districts and new state constitutions.',
-      'The trial: Johnson stayed in office by one vote.',
+      'The amendment: the 14th made people born here citizens and promised equal protection.',
+      'The acts: Congress put the South under the army and made states let Black men vote.',
+      'The trial: the House impeached Johnson in 1868, and the Senate fell one vote short of removing him.',
     ],
     keyTerms: [
-      { id: 'rc-fourteenth', term: '14th Amendment', definition: 'The amendment granting citizenship and equal protection.', significance: 'It limits what states may do.', examTip: 'Link it to Dred Scott.' },
-      { id: 'rc-radicals', term: 'Radical Republicans', imageId: 'thaddeus-stevens', definition: 'Republicans who wanted deep change in the South.', significance: 'They pushed for Black voting.', examTip: 'Thaddeus Stevens is a good example.' },
-      { id: 'rc-recon-acts', term: 'Reconstruction Acts', definition: '1867 laws that put the South under army districts.', significance: 'They required Black male voting.', examTip: 'Call this Congressional Reconstruction.' },
+      { id: 'rc-fourteenth', term: '14th Amendment', definition: 'The amendment that made people born here citizens and promised equal protection of the laws.', significance: 'It limits what states may do to people, and courts still use it today.', examTip: 'Link it back to Dred Scott, which it undid, and forward to Brown v. Board of Education.' },
+      { id: 'rc-radicals', term: 'Radical Republicans', imageId: 'thaddeus-stevens', definition: 'Republicans in Congress who wanted equal rights for freed people.', significance: 'They were a minority in their party, but they led the plan that Congress passed.', examTip: 'Name Thaddeus Stevens in the House or Charles Sumner in the Senate.' },
+      { id: 'rc-recon-acts', term: 'Reconstruction Acts', definition: 'Laws of 1867 that put the South under five army districts.', significance: 'A state had to let Black men vote and approve the 14th Amendment before it could return.', examTip: 'This is often called Congressional or Radical Reconstruction. Contrast it with Johnson’s plan.' },
       { id: 'rc-alaska', term: 'Alaska Purchase', definition: 'Secretary of State William Seward’s 1867 deal to buy Alaska from Russia for $7.2 million.', significance: 'Critics mocked it as Seward’s Folly or Seward’s Icebox until gold was found in the Klondike in 1896.', examTip: 'It came under Johnson, not Grant, and added nearly 600,000 square miles.' },
-      { id: 'rc-impeach', term: 'Impeachment', imageId: 'impeachment-trial-1868', definition: 'The House charging an official with wrongdoing.', significance: 'Johnson was the first president to face it.', examTip: 'The House impeaches; the Senate holds the trial.' },
+      { id: 'rc-impeach', term: 'Impeachment', imageId: 'impeachment-trial-1868', definition: 'When the House formally charges an official with wrongdoing.', significance: 'In 1868 Johnson became the first president to face it, and he stayed in office by one vote.', examTip: 'Keep the steps apart: the House charges, and the Senate holds the trial.' },
     ],
   },
   quiz: [
@@ -34,9 +34,9 @@ export const CONGRESS_STUDY_DATA: ChapterStudyData = {
     { id: 'rc3-q8', question: 'What changed many critics’ minds about the Alaska Purchase?', options: ['The discovery of gold in the Klondike in 1896', 'A Russian offer to buy the land back for more', 'The building of a railroad from Seattle to Alaska', 'A war with Britain over the Canadian border'], correctIndex: 0, rationale: 'Opponents called the deal Seward’s Folly or Seward’s Icebox until the 1896 gold strike showed the land was worth far more than the $7.2 million paid.', citationRef: 'RC25' },
   ],
   flashcards: [
-    { id: 'rc3-fc1', term: 'Equal protection', definition: 'The rule that states must treat people equally under law.', significance: 'It became the basis for later civil rights cases.' },
-    { id: 'rc3-fc2', term: 'Thaddeus Stevens', imageId: 'thaddeus-stevens', definition: 'A Radical Republican leader in the House.', significance: 'He pushed the Reconstruction Acts.' },
-    { id: 'rc3-fc3', term: 'Tenure of Office Act', definition: 'A law limiting whom the president could fire.', significance: 'Breaking it led to impeachment.' },
-    { id: 'rc3-fc4', term: 'Edwin Stanton', definition: 'The secretary of war Johnson fired.', significance: 'His firing set off the crisis.' },
+    { id: 'rc3-fc1', term: 'Equal protection', definition: 'The rule that a state must treat people equally under the law.', significance: 'The Supreme Court used it in 1954 to rule against segregated schools.' },
+    { id: 'rc3-fc2', term: 'Thaddeus Stevens', imageId: 'thaddeus-stevens', definition: 'A Radical Republican leader in the House.', significance: 'Stevens pushed for equal rights and for the Reconstruction Acts.' },
+    { id: 'rc3-fc3', term: 'Tenure of Office Act', definition: 'A law that stopped the president from firing certain officials without the Senate’s approval.', significance: 'Johnson broke it by firing Edwin Stanton, and the House impeached him.' },
+    { id: 'rc3-fc4', term: 'Edwin Stanton', definition: 'The secretary of war, who sided with the Radical Republicans.', significance: 'Johnson fired Stanton in 1868, which led to the impeachment.' },
   ],
 };

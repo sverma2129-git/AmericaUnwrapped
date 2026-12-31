@@ -7,7 +7,11 @@ export const EM_DEBATE_EMPIRE_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What the treaty did.', 'Why people disagreed.', 'How McKinley justified it.'],
   briefing: {
     summary: 'The treaty brought distant territories. A league opposed empire, while McKinley said he saw no other choice.',
-    examTakeaways: ['The nation became a colonial power.', 'Critics invoked consent.', 'Leaders claimed duty.'],
+    examTakeaways: [
+      'The 1898 treaty gave the United States Puerto Rico, Guam and the Philippines.',
+      'Critics said that ruling people without their consent broke the promise of the Declaration.',
+      'McKinley said Americans had a duty to teach and uplift Filipinos, who had already set up a government.',
+    ],
     keyTerms: [
       {
         id: 'em-treaty-paris-1898',

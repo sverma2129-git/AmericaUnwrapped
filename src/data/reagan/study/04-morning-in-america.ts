@@ -13,15 +13,15 @@ export const MORNING_STUDY_DATA: ChapterStudyData = {
     summary:
       'Reagan named Sandra Day O’Connor to the Supreme Court in 1981. In 1984 he won 525 electoral votes. In 1986 he signed a tough drug law and an immigration law that punished unlawful hiring and offered legal status to many. AIDS spread, and critics said the government acted too slowly.',
     examTakeaways: [
-      '1984: Reagan won 49 states with a hopeful message.',
-      'Immigration: the 1986 law combined penalties on employers with legalization.',
-      'AIDS: critics said the response came late.',
+      'The election: Reagan won 49 states in 1984 as the economy recovered.',
+      'The immigration law: a 1986 act punished some employers and let nearly three million people become legal.',
+      'The AIDS crisis: the government did little at first, so gay Americans organized their own help.',
     ],
     keyTerms: [
-      { id: 'oconnor', term: 'Sandra Day O’Connor', imageId: 'oconnor-reagan-1981', definition: 'The first woman justice on the Supreme Court, confirmed in 1981.', significance: 'Reagan kept a campaign promise.', examTip: 'Use it as an example of change in the courts.' },
-      { id: 'just-say-no', term: 'Just Say No', imageId: 'just-say-no-rally-1986', definition: 'Nancy Reagan’s campaign against drug use.', significance: 'It was the public face of the war on drugs.', examTip: 'Pair it with the 1986 drug law.' },
-      { id: 'irca', term: 'Immigration Reform and Control Act', imageId: 'irca-signing-1986', definition: 'A 1986 law with penalties for employers and legal status for many immigrants.', significance: 'It was a major change in immigration policy.', examTip: 'Compare it with the 1965 act.' },
-      { id: 'aids', term: 'AIDS', definition: 'A disease first reported in 1981 that attacks the immune system.', significance: 'It killed many Americans in the 1980s and led to new activism.', examTip: 'Use it to discuss limits of the era’s confidence.' },
+      { id: 'oconnor', term: 'Sandra Day O’Connor', imageId: 'oconnor-reagan-1981', definition: 'The first woman to serve on the Supreme Court, confirmed in 1981.', significance: 'The Senate approved O’Connor 99 to 0, and Reagan kept a campaign promise.', examTip: 'Balance it with the rest of Reagan’s judges, who were almost all white men.' },
+      { id: 'just-say-no', term: 'Just Say No', imageId: 'just-say-no-rally-1986', definition: 'Nancy Reagan’s campaign to get young people to refuse drugs.', significance: 'It was the public face of a drug war that also brought tougher prison terms.', examTip: 'Pair it with the 1986 Anti-Drug Abuse Act.' },
+      { id: 'irca', term: 'Immigration Reform and Control Act', imageId: 'irca-signing-1986', definition: 'A 1986 law that punished employers for hiring workers without legal status and let many immigrants become legal.', significance: 'Nearly three million people gained legal status, but unauthorized immigration went on.', examTip: 'Compare it with the 1965 law, which changed who could come.' },
+      { id: 'aids', term: 'AIDS', definition: 'A disease, first reported in 1981, that attacks the body’s defenses against illness.', significance: 'The government was slow to act, so gay Americans organized their own help.', examTip: 'Use it to show who was left out of the cheerful mood of the 1980s.' },
     ],
   },
   quiz: [
@@ -80,9 +80,9 @@ export const MORNING_STUDY_DATA: ChapterStudyData = {
     { id: 'r4-q7', question: 'According to the second passage, which part of the law mattered most, and what happened in practice?', quoteId: 'RG21', pairQuoteId: 'RG22', options: ['Legal status; almost all of the applicants were turned away', 'Punishing employers; new unauthorized immigration went on', 'A border wall; it was finished by 1990', 'Visa quotas; they ended all immigration'], correctIndex: 1, rationale: 'Reagan called employer sanctions the keystone of the law. Nearly three million people gained legal status, but the law did not stop new unauthorized immigration.', citationRef: 'RG22' },
   ],
   flashcards: [
-    { id: 'r4-fc1', term: 'Sandra Day O’Connor', imageId: 'oconnor-reagan-1981', definition: 'First woman on the Supreme Court.', significance: 'Confirmed in 1981.' },
-    { id: 'r4-fc2', term: 'Election of 1984', imageId: 'reagan-mondale-call-1984', definition: 'Reagan beat Walter Mondale, 525 to 13.', significance: 'A landslide.' },
-    { id: 'r4-fc3', term: 'Immigration Reform and Control Act', imageId: 'irca-signing-1986', definition: 'Employer penalties and legal status.', significance: 'A major 1986 law.' },
-    { id: 'r4-fc4', term: 'AIDS', definition: 'A disease first reported in 1981.', significance: 'Critics said action came too slowly.' },
+    { id: 'r4-fc1', term: 'Sandra Day O’Connor', imageId: 'oconnor-reagan-1981', definition: 'The first woman on the Supreme Court.', significance: 'The Senate confirmed O’Connor in 1981 by a vote of 99 to 0.' },
+    { id: 'r4-fc2', term: 'Election of 1984', imageId: 'reagan-mondale-call-1984', definition: 'Reagan’s win over Walter Mondale, with 525 electoral votes to 13.', significance: 'Mondale won only Minnesota and the District of Columbia.' },
+    { id: 'r4-fc3', term: 'Immigration Reform and Control Act', imageId: 'irca-signing-1986', definition: 'A 1986 law with penalties for employers and a path to legal status.', significance: 'Nearly three million immigrants gained legal status through it.' },
+    { id: 'r4-fc4', term: 'AIDS', definition: 'A disease first reported in 1981 that weakens the body’s defenses.', significance: 'Critics said the government acted too slowly because most early victims were gay men.' },
   ],
 };

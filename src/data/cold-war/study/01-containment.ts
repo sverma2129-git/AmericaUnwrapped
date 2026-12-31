@@ -7,7 +7,11 @@ export const KW_CONTAINMENT_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What containment meant.', 'What the aid plans did.', 'How the alliance formed.'],
   briefing: {
     summary: 'After 1945 the United States used aid, an airlift and an alliance to contain Soviet power.',
-    examTakeaways: ['Allies became rivals.', 'Aid was a weapon against misery.', 'An alliance bound the West.'],
+    examTakeaways: [
+      'The United States and the Soviet Union became rivals once Germany was beaten.',
+      'The Truman Doctrine and Marshall Plan used money and aid to stop Communism from spreading.',
+      'In 1949 the United States joined NATO and promised to help defend western Europe.',
+    ],
     keyTerms: [
       {
         id: 'kw-containment',

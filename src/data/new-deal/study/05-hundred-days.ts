@@ -7,7 +7,11 @@ export const ND_HUNDRED_DAYS_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What the bank holiday did.', 'What work programs offered.', 'What farm and power laws did.'],
   briefing: {
     summary: 'A bank holiday and new agencies began a rush of federal action. Some groups gained less.',
-    examTakeaways: ['Banks were steadied first.', 'Jobs programs hired many.', 'Some farmers were hurt.'],
+    examTakeaways: [
+      'Roosevelt closed the banks, had them checked and then promised to insure people’s savings.',
+      'The government hired people directly to plant trees, build trails and do other public work.',
+      'Paying farmers to grow less raised prices, but many tenants and sharecroppers lost their places.',
+    ],
     keyTerms: [
       {
         id: 'nd-bank-holiday',

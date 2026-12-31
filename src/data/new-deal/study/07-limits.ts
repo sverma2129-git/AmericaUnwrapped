@@ -7,7 +7,11 @@ export const ND_LIMITS_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Why the court plan failed.', 'What caused the 1937 slump.', 'What lasted.'],
   briefing: {
     summary: 'A court fight and new slump showed limits. Yet the government’s role in the economy had grown.',
-    examTakeaways: ['The court plan failed.', 'Recovery was uneven.', 'Washington’s role grew.'],
+    examTakeaways: [
+      'Roosevelt’s plan to add Supreme Court justices failed and cost him support in Congress.',
+      'Spending cuts in 1937 brought a new recession, and full recovery came only with the war.',
+      'Americans now expected Washington to protect savings, pensions and jobs.',
+    ],
     keyTerms: [
       {
         id: 'nd-court-packing',

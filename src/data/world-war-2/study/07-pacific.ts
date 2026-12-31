@@ -7,7 +7,11 @@ export const WW_PACIFIC_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What Midway did.', 'How island hopping worked.', 'Why the bomb is debated.'],
   briefing: {
     summary: 'Island hopping brought the Allies near Japan, and two atomic bombs preceded surrender.',
-    examTakeaways: ['Midway turned the tide.', 'Island hopping saved time.', 'The bomb choice is debated.'],
+    examTakeaways: [
+      'At Midway in 1942, Japan lost carriers and pilots it could not easily replace.',
+      'American forces skipped strong islands and took others for air bases closer to Japan.',
+      'People still debate whether dropping two atomic bombs was needed to end the war.',
+    ],
     keyTerms: [
       {
         id: 'ww-midway-term',

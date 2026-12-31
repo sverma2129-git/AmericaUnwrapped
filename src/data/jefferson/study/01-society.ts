@@ -7,7 +7,11 @@ export const JE_SOCIETY_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How slow travel shaped the country.', 'How mills and the cotton gin changed work.', 'Why revivals spread.'],
   briefing: {
     summary: 'Travel was slow around 1800. Steamboats and mills started to change that. The cotton gin spread cotton and slavery. Revivals filled new churches, including independent Black churches.',
-    examTakeaways: ['Better transport started to link the regions.', 'Cotton made slavery grow.', 'Revivals made religion more popular and more open.'],
+    examTakeaways: [
+      'Steamboats let people ship goods upstream as well as down and began to link the regions.',
+      'After the cotton gin, the number of enslaved people more than doubled by 1820.',
+      'Revival preachers taught that people could choose to be saved, and new churches grew fast.',
+    ],
     keyTerms: [
       {
         id: 'je-cotton-gin',

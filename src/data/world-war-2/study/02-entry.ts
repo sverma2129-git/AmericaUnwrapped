@@ -7,7 +7,11 @@ export const WW_ENTRY_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How aid grew.', 'What war aims were set.', 'What happened at Pearl Harbor.'],
   briefing: {
     summary: 'Aid to Britain grew step by step, and the attack on Pearl Harbor brought the country into war.',
-    examTakeaways: ['Aid grew before war.', 'Leaders stated war aims.', 'The attack brought war.'],
+    examTakeaways: [
+      'American help for Britain grew from cash sales in 1939 to Lend-Lease in 1941.',
+      'The Four Freedoms and the Atlantic Charter said what the fight was for.',
+      'Japan attacked Pearl Harbor on December 7, 1941, and Congress declared war the next day.',
+    ],
     keyTerms: [
       {
         id: 'ww-cash-carry',

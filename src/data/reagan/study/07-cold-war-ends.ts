@@ -13,15 +13,15 @@ export const COLD_WAR_ENDS_STUDY_DATA: ChapterStudyData = {
     summary:
       'In June 1987, Reagan asked Gorbachev to tear down the Berlin Wall. In December they signed the INF Treaty, which removed a class of missiles. The wall opened in November 1989, after Reagan had left office. The Soviet flag came down for the last time on December 25, 1991.',
     examTakeaways: [
-      'The INF Treaty removed a whole class of nuclear missiles.',
-      'The Berlin Wall opened in 1989, under President Bush.',
-      'Historians argue over how much American pressure or Soviet change caused the end.',
+      'The INF Treaty of 1987 got rid of a whole class of nuclear missiles in Europe.',
+      'The Berlin Wall opened in November 1989, after Reagan had left office.',
+      'American pressure helped end the Cold War, but the deepest causes lay inside the Soviet bloc.',
     ],
     keyTerms: [
-      { id: 'inf', term: 'INF Treaty', imageId: 'inf-treaty-signing-1987', definition: 'A 1987 treaty that eliminated intermediate-range nuclear missiles.', significance: 'It was a real cut in weapons.', examTip: 'Contrast it with earlier limits like SALT.' },
-      { id: 'brandenburg', term: 'Brandenburg Gate speech', imageId: 'reagan-brandenburg-1987', definition: 'Reagan’s June 1987 speech in West Berlin.', significance: 'It called on Gorbachev to tear down the wall.', examTip: 'Note that the wall fell two years later.' },
-      { id: 'berlin-wall', term: 'Berlin Wall', definition: 'A barrier that divided East and West Berlin from 1961 to 1989.', significance: 'Its opening symbolized the end of the divided Europe.', examTip: 'Give the year 1989 and do not credit one person alone.' },
-      { id: 'soviet-collapse', term: 'End of the Soviet Union', definition: 'The breakup of the Soviet Union in 1991.', significance: 'The Cold War was over.', examTip: 'Link it to reforms and independence movements.' },
+      { id: 'inf', term: 'INF Treaty', imageId: 'inf-treaty-signing-1987', definition: 'A 1987 agreement that got rid of a whole class of nuclear missiles in Europe.', significance: 'It cut weapons that already existed, which earlier deals had not done.', examTip: 'Contrast it with SALT in the 1970s, which only set limits.' },
+      { id: 'brandenburg', term: 'Brandenburg Gate speech', imageId: 'reagan-brandenburg-1987', definition: 'Reagan’s June 1987 speech in West Berlin, in front of the wall.', significance: 'Reagan called on Gorbachev to tear the wall down.', examTip: 'Note the dates: the wall opened in November 1989, after Reagan had left office.' },
+      { id: 'berlin-wall', term: 'Berlin Wall', definition: 'The barrier that divided East and West Berlin from 1961 to 1989.', significance: 'Its opening showed that Communist rule in Eastern Europe was falling apart.', examTip: 'Don’t credit one person. Crowds, Gorbachev and changes across Eastern Europe all mattered.' },
+      { id: 'soviet-collapse', term: 'End of the Soviet Union', definition: 'The breakup of the Soviet Union into separate countries in December 1991.', significance: 'It ended the Cold War after more than forty years.', examTip: 'Name causes inside the country, such as a weak economy and republics that wanted to leave.' },
     ],
   },
   quiz: [
@@ -71,9 +71,9 @@ export const COLD_WAR_ENDS_STUDY_DATA: ChapterStudyData = {
     { id: 'r7-s2', question: 'Who was president when the wall opened in 1989?', quoteId: 'RG36', options: ['Ronald Reagan', 'Jimmy Carter', 'Gerald Ford', 'George H. W. Bush'], correctIndex: 3, rationale: 'The wall opened under President Bush, after changes inside the Soviet bloc.', citationRef: 'RG36' },
   ],
   flashcards: [
-    { id: 'r7-fc1', term: 'Brandenburg Gate speech', imageId: 'reagan-brandenburg-1987', definition: 'Reagan’s 1987 challenge at the wall.', significance: 'A famous Cold War moment.' },
-    { id: 'r7-fc2', term: 'INF Treaty', imageId: 'inf-treaty-signing-1987', definition: 'A 1987 arms treaty.', significance: 'It removed a class of missiles.' },
-    { id: 'r7-fc3', term: 'Fall of the Berlin Wall', definition: 'The wall opened on November 9, 1989.', significance: 'Europe’s divide began to end.' },
-    { id: 'r7-fc4', term: 'Soviet collapse', definition: 'The Soviet Union ended in December 1991.', significance: 'The Cold War was over.' },
+    { id: 'r7-fc1', term: 'Brandenburg Gate speech', imageId: 'reagan-brandenburg-1987', definition: 'Reagan’s 1987 speech at the Berlin Wall.', significance: 'In it Reagan asked Gorbachev to tear down the wall.' },
+    { id: 'r7-fc2', term: 'INF Treaty', imageId: 'inf-treaty-signing-1987', definition: 'A 1987 agreement between Reagan and Gorbachev on nuclear missiles.', significance: 'It removed a whole class of them from Europe.' },
+    { id: 'r7-fc3', term: 'Fall of the Berlin Wall', definition: 'The night of November 9, 1989, when guards opened the border in Berlin.', significance: 'People could cross freely for the first time in 28 years.' },
+    { id: 'r7-fc4', term: 'Soviet collapse', definition: 'The end of the Soviet Union in December 1991.', significance: 'Its republics became separate countries, and the Cold War was over.' },
   ],
 };

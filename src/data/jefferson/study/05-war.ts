@@ -7,7 +7,11 @@ export const JE_WAR_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['The course of the war.', 'Why New England protested.', 'What the peace did.'],
   briefing: {
     summary: 'The United States lost early land battles, saw Washington burned and won at New Orleans. The Treaty of Ghent restored old borders. Native resistance broke and the Federalists faded.',
-    examTakeaways: ['The war ended with no border change.', 'National pride grew.', 'Native nations paid a heavy price.'],
+    examTakeaways: [
+      'The Treaty of Ghent left the borders where they had been before the war.',
+      'Jackson’s victory at New Orleans helped Americans remember the war with pride.',
+      'Tecumseh’s alliance fell apart, and the Creeks were forced to give up fourteen million acres.',
+    ],
     keyTerms: [
       {
         id: 'je-old-ironsides',

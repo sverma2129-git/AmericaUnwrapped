@@ -9,15 +9,15 @@ export const EXPANSION_STUDY_DATA: ChapterStudyData = {
     summary:
       'Texas joined the Union in 1845. A fight over its border led to war with Mexico in 1846. The 1848 treaty gave the United States California and much of the Southwest. North and South then argued over slavery in the new land.',
     examTakeaways: [
-      'The idea: Manifest Destiny held that the country should spread west.',
-      'The result: Mexico gave up more than half its land in 1848.',
-      'The problem: the new land reopened the fight over slavery.',
+      'The idea: Manifest Destiny held that the country was meant to spread across the continent.',
+      'The result: Mexico gave up more than half its land in 1848 for 15 million dollars.',
+      'The problem: the new land reopened the fight over whether slavery could spread west.',
     ],
     keyTerms: [
-      { id: 'manifest-destiny', term: 'Manifest Destiny', definition: 'The belief that the United States was meant to spread across the continent.', significance: 'It built support for taking new land.', examTip: 'Use it as a cause of expansion.' },
-      { id: 'wilmot', term: 'Wilmot Proviso', definition: 'A plan to ban slavery in land won from Mexico.', significance: 'It split Congress by section, not just by party.', examTip: 'It never became law.' },
-      { id: 'guadalupe', term: 'Treaty of Guadalupe Hidalgo', definition: 'The 1848 treaty that ended the war with Mexico.', significance: 'It added a huge area to the United States.', examTip: 'Link it to the Compromise of 1850.' },
-      { id: 'disputed-border', term: 'Disputed border', definition: 'The land between the Nueces River and the Rio Grande.', significance: 'The war’s first fighting happened there.', examTip: 'Use it to question Polk’s claim.' },
+      { id: 'manifest-destiny', term: 'Manifest Destiny', definition: 'The belief that the United States was meant to spread across the continent.', significance: 'It helped Polk win support for taking Texas, Oregon and California.', examTip: 'Use it as a cause of the war with Mexico. The phrase dates from 1845.' },
+      { id: 'wilmot', term: 'Wilmot Proviso', definition: 'A plan to ban slavery in any land won from Mexico.', significance: 'Southern senators blocked it, but the vote split Congress by region and not just by party.', examTip: 'It never became law. Use it to show that the war reopened the fight over slavery.' },
+      { id: 'guadalupe', term: 'Treaty of Guadalupe Hidalgo', definition: 'The 1848 treaty that ended the war with Mexico.', significance: 'Mexico gave up 55 percent of its territory, and the United States paid 15 million dollars.', examTip: 'Link the new land to the Compromise of 1850, which tried to settle slavery there.' },
+      { id: 'disputed-border', term: 'Disputed border', definition: 'The land between the Nueces River and the Rio Grande, claimed by both Texas and Mexico.', significance: 'Polk sent troops there in 1846, and the first fighting gave him a reason to ask for war.', examTip: 'Use it to question Polk’s claim that American blood was shed on American soil.' },
     ],
   },
   quiz: [
@@ -32,9 +32,9 @@ export const EXPANSION_STUDY_DATA: ChapterStudyData = {
     { id: 'cw1-q7', question: 'A New York printmaker made this picture of the Battle of Buena Vista in 1847. How does it show the war?', imageId: 'buena-vista-1847', options: ['As a war to free enslaved people', 'As a costly defeat to mourn', 'As a proud national victory', 'As a crime against Mexico'], correctIndex: 2, rationale: 'It shows the Mexican army running. Prints like it sold the war at home as a string of victories, though some Americans opposed it.', citationRef: 'CW02' },
   ],
   flashcards: [
-    { id: 'cw1-fc1', term: 'James K. Polk', imageId: 'polk-portrait', definition: 'President from 1845 to 1849.', significance: 'He led the country into war with Mexico.' },
-    { id: 'cw1-fc2', term: 'Manifest Destiny', definition: 'The belief that the country should spread west.', significance: 'It helped justify expansion.' },
-    { id: 'cw1-fc3', term: 'Wilmot Proviso', definition: 'A plan to ban slavery in land from Mexico.', significance: 'It failed but sharpened the split.' },
-    { id: 'cw1-fc4', term: 'Treaty of Guadalupe Hidalgo', definition: 'The 1848 peace treaty.', significance: 'It added California and the Southwest.' },
+    { id: 'cw1-fc1', term: 'James K. Polk', imageId: 'polk-portrait', definition: 'The president from 1845 to 1849, who promised to take Texas, Oregon and California.', significance: 'Polk led the country into war with Mexico.' },
+    { id: 'cw1-fc2', term: 'Manifest Destiny', definition: 'The belief that the country was meant to spread across the continent.', significance: 'People used it to explain why taking new land was right.' },
+    { id: 'cw1-fc3', term: 'Wilmot Proviso', definition: 'A plan to ban slavery in land won from Mexico.', significance: 'It failed in the Senate, but it made the split between North and South sharper.' },
+    { id: 'cw1-fc4', term: 'Treaty of Guadalupe Hidalgo', definition: 'The 1848 treaty that ended the war with Mexico.', significance: 'It gave the United States California and most of the Southwest.' },
   ],
 };

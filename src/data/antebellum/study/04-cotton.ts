@@ -7,7 +7,11 @@ export const AB_COTTON_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Why cotton spread.', 'Who held people.', 'How slavery was defended.'],
   briefing: {
     summary: 'The cotton gin and world demand made cotton king. A small elite gained most, the slave trade grew and defenders called slavery good.',
-    examTakeaways: ['Cotton and slavery grew together.', 'Most white families held no one.', 'Defenses of slavery grew bolder.'],
+    examTakeaways: [
+      'The cotton gin made cotton profitable, and planters forced more enslaved people to grow it.',
+      'Two thirds of white households in the South held no one in slavery, but many still supported it.',
+      'Leaders who once called slavery a necessary evil began to claim that it was good.',
+    ],
     keyTerms: [
       {
         id: 'ab-cotton-gin',

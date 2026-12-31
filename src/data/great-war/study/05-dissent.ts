@@ -7,7 +7,11 @@ export const GW_DISSENT_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How the war was sold.', 'What the laws banned.', 'What the Court decided.'],
   briefing: {
     summary: 'Publicity built support while laws punished critics. The Supreme Court upheld a conviction and set out a danger test.',
-    examTakeaways: ['Publicity shaped opinion.', 'Laws limited speech.', 'The Court allowed it.'],
+    examTakeaways: [
+      'The Committee on Public Information used posters, films and speakers to sell the war.',
+      'The Espionage and Sedition Acts sent people to prison for speaking against the war.',
+      'In 1919 the Supreme Court said speech could be punished if it created a clear and present danger.',
+    ],
     keyTerms: [
       {
         id: 'gw-cpi',

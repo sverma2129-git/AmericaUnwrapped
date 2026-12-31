@@ -7,7 +7,11 @@ export const GZ_NEW_ORDER_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Why the wall fell.', 'Why the Gulf War began.', 'What worried voters.'],
   briefing: {
     summary: 'The wall fell, the Soviets broke apart and American troops won a fast war, but voters worried about money.',
-    examTakeaways: ['The Cold War ended.', 'Allies freed Kuwait.', 'Money worries grew.'],
+    examTakeaways: [
+      'The Berlin Wall opened in 1989, and the Soviet Union broke apart in 1991.',
+      'A coalition of thirty-four countries drove Iraq out of Kuwait in 1991.',
+      'Budget deficits, a tax increase and a recession hurt President Bush before the 1992 election.',
+    ],
     keyTerms: [
       {
         id: 'gz-berlin-wall',

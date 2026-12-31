@@ -7,7 +7,11 @@ export const ND_SECOND_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Who attacked the New Deal.', 'What passed in 1935.', 'Why 1936 was a landslide.'],
   briefing: {
     summary: 'Critics pressed the president. Social Security and labor rights followed, and voters backed him.',
-    examTakeaways: ['Critics came from two sides.', 'A safety net was built.', 'Unions gained power.'],
+    examTakeaways: [
+      'Some critics said the New Deal went too far, while Huey Long and others said it did too little.',
+      'Social Security gave pensions to the old and pay to the jobless, but left out farm workers and servants.',
+      'The Wagner Act protected unions, and in 1937 auto workers won recognition from General Motors.',
+    ],
     keyTerms: [
       {
         id: 'nd-share-wealth',

@@ -12,9 +12,9 @@ export const PE_ROOSEVELT_STUDY_DATA: ChapterStudyData = {
   briefing: {
     summary: 'Roosevelt stepped into the 1902 coal strike. His government broke up Northern Securities in 1904. After The Jungle, he signed the Food and Drugs Act in 1906. He protected about 230 million acres. Muir and Pinchot split over Hetch Hetchy.',
     examTakeaways: [
-      'The fairness: a square deal for all sides.',
-      'The rules: trusts, railroads and food.',
-      'The land: conservation and preservation.',
+      'The fairness: Roosevelt made coal owners settle a strike and called the result a square deal.',
+      'The rules: Roosevelt sued to break up some trusts, and new laws limited railroad rates and made food safer.',
+      'The land: Pinchot wanted nature used wisely, while Muir wanted wild places left alone.',
     ],
     keyTerms: [
       {

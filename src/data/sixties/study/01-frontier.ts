@@ -7,7 +7,11 @@ export const SX_FRONTIER_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How television mattered.', 'What happened in Cuba.', 'Why reform was slow.'],
   briefing: {
     summary: 'Kennedy called for service, faced two crises over Cuba and was killed in 1963.',
-    examTakeaways: ['Television mattered.', 'Cuba brought danger.', 'Reform was slow.'],
+    examTakeaways: [
+      'Kennedy won a very close election in 1960, helped by how well he looked on television.',
+      'The Cuban Missile Crisis of 1962 brought the world close to nuclear war.',
+      'Congress blocked many of Kennedy’s plans, and he moved carefully on civil rights.',
+    ],
     keyTerms: [
       {
         id: 'sx-new-frontier',

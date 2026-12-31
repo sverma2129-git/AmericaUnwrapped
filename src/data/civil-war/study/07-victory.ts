@@ -9,16 +9,16 @@ export const VICTORY_STUDY_DATA: ChapterStudyData = {
     summary:
       'Sherman took Atlanta in 1864, and Lincoln won again. Lee surrendered in April 1865. Booth killed Lincoln days later. The 13th Amendment ended slavery in December. At least 620,000 soldiers had died.',
     examTakeaways: [
-      'The method: Union armies struck soldiers and supplies together.',
-      'The peace: Grant let Lee’s soldiers go home.',
-      'The change: the 13th Amendment ended slavery across the country.',
+      'The method: Grant and Sherman wrecked farms, railroads and supplies as well as armies.',
+      'The peace: Lee surrendered in April 1865, and Grant let his soldiers go home.',
+      'The change: the 13th Amendment ended slavery across the country in December 1865.',
     ],
     keyTerms: [
-      { id: 'march', term: 'March to the Sea', imageId: 'sherman-railroad-1864', definition: 'Sherman’s march from Atlanta to the coast.', significance: 'It wrecked supplies the South needed.', examTip: 'Use it as an example of hard war.' },
-      { id: 'second-inaugural', term: 'Second Inaugural Address', imageId: 'second-inaugural-1865', definition: 'Lincoln’s March 1865 speech.', significance: 'It named slavery as the cause of the war.', examTip: 'Compare it with his 1862 letter to Greeley.' },
-      { id: 'appomattox', term: 'Appomattox', definition: 'Where Lee surrendered to Grant.', significance: 'It led to the end of the war.', examTip: 'Other armies surrendered later.' },
+      { id: 'march', term: 'March to the Sea', imageId: 'sherman-railroad-1864', definition: 'Sherman’s 1864 march through Georgia from Atlanta to Savannah.', significance: 'His army wrecked railroads and supplies to break the South’s ability to fight.', examTip: 'Use it as an example of hard war, which targeted supplies as well as soldiers.' },
+      { id: 'second-inaugural', term: 'Second Inaugural Address', imageId: 'second-inaugural-1865', definition: 'Lincoln’s speech of March 1865, near the end of the war.', significance: 'Lincoln named slavery as the cause of the war and asked for charity toward all.', examTip: 'Compare it with his 1862 letter to Horace Greeley, which put saving the Union first.' },
+      { id: 'appomattox', term: 'Appomattox', definition: 'The Virginia village where Lee surrendered to Grant on April 9, 1865.', significance: 'Grant let Lee’s men go home if they promised not to fight again.', examTip: 'Remember that other Confederate armies gave up over the following weeks.' },
       { id: 'copperheads', term: 'Copperheads', definition: 'Northern Democrats who opposed the war and wanted peace with the South at once.', significance: 'They gained strength when the war went badly, then lost ground after Atlanta fell in 1864.', examTip: 'Republicans gave them the name. Contrast them with War Democrats, who backed Lincoln.' },
-      { id: 'thirteenth', term: '13th Amendment', definition: 'The change to the Constitution that ended slavery.', significance: 'It covered the whole country.', examTip: 'Note the exception for punishment of crime.' },
+      { id: 'thirteenth', term: '13th Amendment', definition: 'The 1865 change to the Constitution that ended slavery in the whole country.', significance: 'It finished what the Emancipation Proclamation had begun.', examTip: 'Note the exception for punishment of crime, which states later used to force prisoners to work.' },
     ],
   },
   quiz: [
@@ -35,9 +35,9 @@ export const VICTORY_STUDY_DATA: ChapterStudyData = {
     { id: 'cw7-q9', question: 'Why did the fall of Atlanta matter for the 1864 election?', options: ['It raised Northern hopes and weakened calls for an early peace', 'It forced McClellan to drop out of the race for president in October', 'It ended the fighting, so soldiers could go home to vote', 'It let Lincoln promise immediate peace talks with the South'], correctIndex: 0, rationale: 'Antiwar Democrats, called Copperheads, wanted peace at once. After Atlanta fell, Northerners saw the war could be won, and Lincoln carried all but three states.', citationRef: 'cw7-9' },
   ],
   flashcards: [
-    { id: 'cw7-fc1', term: 'William T. Sherman', definition: 'The Union general who took Atlanta.', significance: 'He led the March to the Sea.' },
-    { id: 'cw7-fc2', term: 'Appomattox', imageId: 'appomattox-surrender-print', definition: 'The site of Lee’s surrender.', significance: 'April 9, 1865.' },
-    { id: 'cw7-fc3', term: 'John Wilkes Booth', definition: 'Lincoln’s assassin.', significance: 'He struck five days after the surrender.' },
-    { id: 'cw7-fc4', term: '13th Amendment', definition: 'The amendment ending slavery.', significance: 'Ratified in December 1865.' },
+    { id: 'cw7-fc1', term: 'William T. Sherman', definition: 'The Union general who captured Atlanta in September 1864.', significance: 'The victory helped Lincoln win a second term, and then Sherman marched to the sea.' },
+    { id: 'cw7-fc2', term: 'Appomattox', imageId: 'appomattox-surrender-print', definition: 'The village in Virginia where Lee surrendered on April 9, 1865.', significance: 'It marked the end for the Confederacy’s main army.' },
+    { id: 'cw7-fc3', term: 'John Wilkes Booth', definition: 'The actor who shot Lincoln at Ford’s Theatre.', significance: 'Booth struck five days after Lee’s surrender, so Lincoln never led the peace.' },
+    { id: 'cw7-fc4', term: '13th Amendment', definition: 'The amendment that ended slavery.', significance: 'The states ratified it in December 1865.' },
   ],
 };

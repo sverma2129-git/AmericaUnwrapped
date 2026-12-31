@@ -7,7 +7,11 @@ export const JE_LOUISIANA_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Why the purchase happened.', 'How it tested Jefferson’s ideas.', 'What the expedition did.'],
   briefing: {
     summary: 'Jefferson bought Louisiana to secure New Orleans and ended up doubling the country, although he doubted his power. Lewis and Clark explored to the Pacific across Native homelands.',
-    examTakeaways: ['The port of New Orleans drove the deal.', 'Jefferson stretched federal power.', 'Expansion happened on Native land.'],
+    examTakeaways: [
+      'Western farmers needed the port of New Orleans to sell their crops.',
+      'Jefferson bought Louisiana in 1803, though the Constitution said nothing about buying land.',
+      'France sold land where many Native nations lived, and none of them had agreed to it.',
+    ],
     keyTerms: [
       {
         id: 'je-louisiana-purchase',

@@ -7,7 +7,11 @@ export const SX_SOCIETY_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What the programs did.', 'What the courts ruled.', 'Who objected.'],
   briefing: {
     summary: 'New laws fought poverty and paid for health and schools, while critics built a conservative answer.',
-    examTakeaways: ['New programs fought poverty.', 'Courts widened rights.', 'Critics organized.'],
+    examTakeaways: [
+      'Johnson’s Great Society created Medicare, Medicaid, Head Start and aid to schools.',
+      'The Supreme Court said that poor people facing serious charges must get a lawyer and suspects must be told their rights.',
+      'Barry Goldwater lost badly in 1964, but his campaign trained many young conservatives.',
+    ],
     keyTerms: [
       {
         id: 'sx-great-society',

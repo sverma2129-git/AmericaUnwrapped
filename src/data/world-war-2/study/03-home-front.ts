@@ -7,7 +7,11 @@ export const WW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How industry mobilized.', 'How civilians paid.', 'What changed for women.'],
   briefing: {
     summary: 'War demand filled factories, families rationed and bought bonds, and many women took new jobs.',
-    examTakeaways: ['Factories made war goods.', 'Families shared and saved.', 'Women took new jobs.'],
+    examTakeaways: [
+      'Car plants built tanks and planes, and the flood of war orders ended the Depression.',
+      'Families lived with rationing, bought war bonds and paid income tax out of each paycheck.',
+      'By 1943 women made up most of the workers building aircraft, though they often earned less than men.',
+    ],
     keyTerms: [
       {
         id: 'ww-mobilization',

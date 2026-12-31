@@ -9,17 +9,17 @@ export const SECESSION_STUDY_DATA: ChapterStudyData = {
     summary:
       'Lincoln warned in 1858 that a divided house could not stand. John Brown’s 1859 raid frightened the South. Lincoln won in 1860. Seven states then left, and their own words pointed to slavery. Lincoln refused to accept secession.',
     examTakeaways: [
-      'The trigger: a Republican won in 1860.',
-      'The reason: secession statements named slavery.',
-      'The standoff: Lincoln would not accept that states could leave.',
+      'The trigger: Lincoln won in 1860 with no electoral votes from the South.',
+      'The reason: South Carolina and Mississippi wrote that they were leaving to protect slavery.',
+      'The standoff: Lincoln would not accept that states could leave, and the war began at Fort Sumter.',
     ],
     keyTerms: [
-      { id: 'secession', term: 'Secession', definition: 'A state leaving the Union.', significance: 'Seven states left before Lincoln took office.', examTip: 'Four more left after the war began.' },
-      { id: 'harpers-ferry', term: 'Harpers Ferry raid', imageId: 'john-brown-1859', definition: 'John Brown’s 1859 attack on a federal arsenal.', significance: 'It deepened fear and distrust.', examTip: 'Use it as a cause, not as the start of the war.' },
-      { id: 'confederacy', term: 'Confederate States', definition: 'The government formed by the seceding states.', significance: 'Jefferson Davis was its president.', examTip: 'Its vice president was Alexander Stephens.' },
+      { id: 'secession', term: 'Secession', definition: 'A state leaving the Union.', significance: 'Seven states left before Lincoln took office, and their own statements gave slavery as the reason.', examTip: 'South Carolina went first in December 1860. Four more states left after Fort Sumter.' },
+      { id: 'harpers-ferry', term: 'Harpers Ferry raid', imageId: 'john-brown-1859', definition: 'John Brown’s 1859 attack on a federal arsenal in Virginia, meant to start an uprising.', significance: 'Many Northerners mourned Brown as a martyr, and Southerners feared more attacks.', examTip: 'Use it as a cause of the war, not as its start. The war began at Fort Sumter in 1861.' },
+      { id: 'confederacy', term: 'Confederate States', definition: 'The government formed by the states that left the Union.', significance: 'Its constitution protected slavery, and Jefferson Davis was its president.', examTip: 'Quote its vice president, Alexander Stephens, on slavery if you need evidence about its purpose.' },
       { id: 'lincoln-douglas', term: 'Lincoln-Douglas debates', definition: 'Seven 1858 debates between Lincoln and Stephen Douglas in the race for a Senate seat from Illinois.', significance: 'Douglas kept his seat, but Lincoln became known across the country.', examTip: 'Their main subject was the spread of slavery into the territories.' },
       { id: 'freeport-doctrine', term: 'Freeport Doctrine', definition: 'Douglas’s claim that settlers could keep slavery out of a territory by refusing to pass the local laws it needed.', significance: 'It angered Southern Democrats and helped split the party.', examTip: 'Explain it as a way around the Dred Scott ruling.' },
-      { id: 'house-divided', term: 'House Divided speech', definition: 'Lincoln’s 1858 warning about the split over slavery.', significance: 'It made his view widely known.', examTip: 'He gave it while running for the Senate.' },
+      { id: 'house-divided', term: 'House Divided speech', definition: 'Lincoln’s 1858 warning that the country could not stay half slave and half free forever.', significance: 'It made Lincoln’s view of slavery known well beyond Illinois.', examTip: 'Lincoln gave it while running for the Senate against Stephen Douglas, not for president.' },
     ],
   },
   quiz: [
@@ -36,9 +36,9 @@ export const SECESSION_STUDY_DATA: ChapterStudyData = {
     { id: 'cw3-q9', question: 'How did the 1858 debates shape the election of 1860?', options: ['They split the Democrats and made Lincoln known across the country', 'They united the Democrats behind Douglas for president', 'They led the Republicans to drop their stand against slavery’s spread', 'They convinced the Supreme Court to reverse the Dred Scott ruling'], correctIndex: 0, rationale: 'Douglas won the Senate seat, but his Freeport answer cost him Southern support, and Lincoln became a national figure. Both effects mattered in 1860.', citationRef: 'cw3-7' },
   ],
   flashcards: [
-    { id: 'cw3-fc1', term: 'John Brown', imageId: 'john-brown-1859', definition: 'An abolitionist who raided Harpers Ferry.', significance: 'He was hanged in 1859.' },
-    { id: 'cw3-fc2', term: 'Election of 1860', definition: 'Lincoln’s victory over a divided field.', significance: 'It set off secession.' },
-    { id: 'cw3-fc3', term: 'Secession', definition: 'Leaving the Union.', significance: 'South Carolina went first.' },
-    { id: 'cw3-fc4', term: 'Cornerstone Speech', definition: 'Stephens’s 1861 speech about the new government.', significance: 'It rested the Confederacy on racial inequality.' },
+    { id: 'cw3-fc1', term: 'John Brown', imageId: 'john-brown-1859', definition: 'An abolitionist who raided the arsenal at Harpers Ferry in 1859.', significance: 'Brown was hanged, and the raid made North and South trust each other even less.' },
+    { id: 'cw3-fc2', term: 'Election of 1860', definition: 'Lincoln’s victory over three other candidates, with no electoral votes from the South.', significance: 'Southern leaders saw that Northern votes alone could choose a president, and states began to leave.' },
+    { id: 'cw3-fc3', term: 'Secession', definition: 'A state’s act of leaving the Union.', significance: 'South Carolina went first, and ten more states followed.' },
+    { id: 'cw3-fc4', term: 'Cornerstone Speech', definition: 'An 1861 speech by the Confederacy’s vice president, Alexander Stephens.', significance: 'Stephens said the new government rested on the idea that Black people were not equal to whites.' },
   ],
 };

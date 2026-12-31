@@ -7,7 +7,11 @@ export const WW_ISOLATION_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What the arms talks did.', 'How dictators rose.', 'What the laws banned.'],
   briefing: {
     summary: 'Regret over the last war led to neutrality laws while dictators grew strong.',
-    examTakeaways: ['Many wished to stay out.', 'Dictators rose in hard times.', 'Neutrality laws cut ties.'],
+    examTakeaways: [
+      'Memories of the last war and the Depression made most Americans want to stay out.',
+      'Hitler, Mussolini and Japan’s military leaders used hard times and national pride to gain power and land.',
+      'The Neutrality Acts banned arms sales and loans to nations at war.',
+    ],
     keyTerms: [
       {
         id: 'ww-isolationism',

@@ -7,7 +7,11 @@ export const AB_PEOPLE_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Why people came.', 'Where they settled.', 'Why nativists reacted.'],
   briefing: {
     summary: 'Millions of immigrants, many Irish and German, arrived from 1820 to 1860. Cities grew, and a nativist backlash formed against Catholics.',
-    examTakeaways: ['Famine and opportunity drove migration.', 'Irish and Germans often settled differently.', 'Nativism became a party in the 1850s.'],
+    examTakeaways: [
+      'More than five million immigrants came between 1820 and 1860, pushed by hardship and pulled by jobs.',
+      'Most Irish arrivals were poor and stayed in port cities, while many Germans bought farms inland.',
+      'The Know Nothings turned fear of immigrants and Catholics into a political party.',
+    ],
     keyTerms: [
       {
         id: 'ab-immigrant',

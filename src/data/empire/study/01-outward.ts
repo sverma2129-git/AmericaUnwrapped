@@ -7,7 +7,11 @@ export const EM_OUTWARD_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What motives pushed expansion.', 'What Mahan urged.', 'How Hawaii was taken.'],
   briefing: {
     summary: 'Markets, naval strategy and a sense of mission drew Americans abroad. A coup and annexation brought Hawaii into the nation.',
-    examTakeaways: ['Several motives drove expansion.', 'Mahan pushed naval power.', 'Hawaii was annexed in 1898.'],
+    examTakeaways: [
+      'New markets, naval bases, religion and ideas about race all pushed the country overseas.',
+      'Alfred Mahan argued that a great nation needs a strong navy, foreign bases and a canal.',
+      'American planters overthrew Hawaii’s queen in 1893, and Congress annexed the islands in 1898.',
+    ],
     keyTerms: [
       {
         id: 'em-imperialism',

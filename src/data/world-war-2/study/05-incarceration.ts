@@ -7,7 +7,11 @@ export const WW_INCARCERATION_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What the order did.', 'Who was removed.', 'What the Court said.'],
   briefing: {
     summary: 'About 120,000 people were removed to camps, and the Court upheld it over strong dissent.',
-    examTakeaways: ['Most removed were citizens.', 'Fear and bias drove it.', 'The Court allowed it.'],
+    examTakeaways: [
+      'The army forced about 120,000 people of Japanese descent into camps, and two in three were citizens.',
+      'Fear, old prejudice and business rivalry drove the policy, not evidence of disloyalty.',
+      'In 1944 the Supreme Court upheld the removal, but three justices disagreed.',
+    ],
     keyTerms: [
       {
         id: 'ww-eo9066',

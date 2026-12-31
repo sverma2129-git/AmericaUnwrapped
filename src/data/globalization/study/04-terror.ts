@@ -7,7 +7,11 @@ export const GZ_TERROR_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What happened in 2001.', 'What new laws did.', 'Why two wars began.'],
   briefing: {
     summary: 'Men used planes to attack the country. The government then gave police more power. It also sent troops to war.',
-    examTakeaways: ['Terror struck in 2001.', 'Security powers grew.', 'Two wars followed.'],
+    examTakeaways: [
+      'Al-Qaeda killed thousands of people in the United States on September 11, 2001.',
+      'The Patriot Act let the government watch emails and calls more widely, which worried many people.',
+      'The United States fought long wars in Afghanistan and Iraq, and no stockpiles of banned weapons were found in Iraq.',
+    ],
     keyTerms: [
       {
         id: 'gz-al-qaeda',

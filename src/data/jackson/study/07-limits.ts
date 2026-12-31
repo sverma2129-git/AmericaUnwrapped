@@ -7,7 +7,11 @@ export const JA_LIMITS_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How race limited votes.', 'What Tocqueville warned.', 'Why Rhode Island fought.'],
   briefing: {
     summary: 'As white men gained votes, many Black men lost them. Black Philadelphians protested. Tocqueville warned of majority tyranny, and Rhode Island reformers took up arms.',
-    examTakeaways: ['Race replaced property as a test.', 'Majority rule carried risks.', 'Voting rights were still contested.'],
+    examTakeaways: [
+      'New laws made race, not property, the test for voting, and Pennsylvania barred Black men in 1838.',
+      'Tocqueville warned that a majority could crush the rights of people who had nowhere to turn.',
+      'In Rhode Island, men without land rose up in the Dorr Rebellion to win the vote.',
+    ],
     keyTerms: [
       {
         id: 'ja-tyranny-majority',

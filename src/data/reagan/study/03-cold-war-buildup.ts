@@ -13,15 +13,15 @@ export const BUILDUP_STUDY_DATA: ChapterStudyData = {
     summary:
       'In March 1983, Reagan called the Soviet Union an evil empire and asked for a missile defense. Soviet leaders found it threatening. By the fall, arms talks had broken down. On October 23, a bomb at a Marine barracks in Beirut killed 241 Americans. Days later, U.S. forces invaded Grenada.',
     examTakeaways: [
-      'Rhetoric: Reagan broke with the careful tone of détente.',
-      'Missile defense: the Strategic Defense Initiative worried the Soviets.',
-      'Use of force: Grenada was a quick invasion. Beirut was a costly loss.',
+      'The words: Reagan called the Soviet Union an evil empire and spent far more on defense.',
+      'The missile plan: he wanted a shield against nuclear missiles, and Soviet leaders saw it as a threat.',
+      'The use of force: Grenada was a quick win, but a bomb in Beirut killed 241 Americans.',
     ],
     keyTerms: [
-      { id: 'evil-empire', term: 'Evil empire', definition: 'Reagan’s phrase for the Soviet Union, used in a 1983 speech to church leaders.', significance: 'It signaled a tougher line than détente.', examTip: 'Use it to show a change in tone.' },
-      { id: 'sdi', term: 'Strategic Defense Initiative', imageId: 'reagan-sdi-speech-1987', definition: 'A research program to stop enemy missiles, often called Star Wars.', significance: 'The Soviets saw it as a threat.', examTip: 'Link it to arms talks and Gorbachev.' },
-      { id: 'beirut', term: 'Beirut barracks bombing', imageId: 'beirut-barracks-1983', definition: 'A 1983 truck bomb that killed 241 American service members in Lebanon.', significance: 'It showed the risk of sending troops into a civil war.', examTip: 'Do not confuse it with the Iran hostage crisis.' },
-      { id: 'grenada', term: 'Invasion of Grenada', imageId: 'grenada-ch53-1983', definition: 'A 1983 U.S. military action on a Caribbean island.', significance: 'Reagan said neighbors asked for help and Americans were at risk.', examTip: 'Compare it with the Beirut mission.' },
+      { id: 'evil-empire', term: 'Evil empire', definition: 'Reagan’s name for the Soviet Union in a 1983 speech to church leaders.', significance: 'It dropped the careful tone of the 1970s, when the two sides had tried to ease tensions.', examTip: 'Use it to show change. By 1988 Reagan said the words belonged to another era.' },
+      { id: 'sdi', term: 'Strategic Defense Initiative', imageId: 'reagan-sdi-speech-1987', definition: 'A research program to stop enemy missiles in flight, often called Star Wars.', significance: 'Soviet leaders found it threatening, though many people doubted that it could work.', examTip: 'Link it to the arms talks that began with Gorbachev in 1985.' },
+      { id: 'beirut', term: 'Beirut barracks bombing', imageId: 'beirut-barracks-1983', definition: 'A 1983 truck bombing that killed 241 American service members in Lebanon.', significance: 'Reagan pulled the Marines out a few months later.', examTip: 'Don’t confuse it with the Iran hostage crisis, which ended in 1981.' },
+      { id: 'grenada', term: 'Invasion of Grenada', imageId: 'grenada-ch53-1983', definition: 'The 1983 American attack on a small Caribbean island where a group with ties to Cuba had taken power.', significance: 'Reagan said he was protecting American students and nearby countries.', examTip: 'Compare it with Beirut in the same week. One was a quick win, and the other was a costly loss.' },
     ],
   },
   quiz: [
@@ -96,9 +96,9 @@ export const BUILDUP_STUDY_DATA: ChapterStudyData = {
     { id: 'r3-q7', question: 'Reagan chose a meeting of evangelical church leaders for the words above. How did the audience shape the speech?', quoteId: 'RG12', options: ['He spoke in technical terms about missile counts', 'He framed the Cold War as a moral struggle', 'He avoided any mention of the Soviet Union', 'He promised to cut the defense budget'], correctIndex: 1, rationale: 'Speaking to religious leaders, Reagan cast the Soviet Union as an evil empire. Moral language fit the audience and made a freeze look like neutrality between good and evil.', citationRef: 'RG12' },
   ],
   flashcards: [
-    { id: 'r3-fc1', term: 'Evil empire', definition: 'Reagan’s 1983 phrase for the Soviet Union.', significance: 'A harder tone than détente.' },
-    { id: 'r3-fc2', term: 'SDI', imageId: 'reagan-sdi-speech-1987', definition: 'A research plan for defense against missiles.', significance: 'Critics called it Star Wars.' },
-    { id: 'r3-fc3', term: 'Beirut, 1983', imageId: 'beirut-barracks-1983', definition: 'A bomb killed 241 American service members.', significance: 'One of the worst losses of the Reagan years.' },
-    { id: 'r3-fc4', term: 'Grenada', imageId: 'grenada-ch53-1983', definition: 'A U.S. invasion of a Caribbean island in 1983.', significance: 'Reagan said it protected Americans and neighbors.' },
+    { id: 'r3-fc1', term: 'Evil empire', definition: 'Reagan’s 1983 name for the Soviet Union.', significance: 'It showed a much harder tone than presidents had used in the 1970s.' },
+    { id: 'r3-fc2', term: 'SDI', imageId: 'reagan-sdi-speech-1987', definition: 'A plan to build a defense against nuclear missiles.', significance: 'Critics called it Star Wars because it seemed like science fiction.' },
+    { id: 'r3-fc3', term: 'Beirut, 1983', imageId: 'beirut-barracks-1983', definition: 'The place and year a truck bomb hit a Marine barracks in Lebanon.', significance: 'It killed 241 American service members who had been sent as peacekeepers.' },
+    { id: 'r3-fc4', term: 'Grenada', imageId: 'grenada-ch53-1983', definition: 'A Caribbean island that American forces invaded in 1983.', significance: 'The fighting ended in less than a week, and most Americans cheered.' },
   ],
 };

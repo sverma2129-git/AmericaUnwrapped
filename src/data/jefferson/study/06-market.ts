@@ -7,7 +7,11 @@ export const JE_MARKET_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['The American System.', 'The Panic of 1819.', 'Key Marshall Court rulings.'],
   briefing: {
     summary: 'Congress chartered a bank and passed a tariff. A panic followed in 1819. The Marshall Court upheld federal power, and canals and roads linked regions.',
-    examTakeaways: ['National economic plans grew after the war.', 'The Court favored federal power.', 'Transport cut costs.'],
+    examTakeaways: [
+      'Clay’s American System called for a national bank, a protective tariff and better roads and canals.',
+      'The Marshall Court said states could not tax the national bank or block trade between states.',
+      'The Erie Canal made it much cheaper to move goods between the West and New York City.',
+    ],
     keyTerms: [
       {
         id: 'je-american-system',

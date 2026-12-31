@@ -8,9 +8,9 @@ export const PE_ELECTION_STUDY_DATA: ChapterStudyData = {
   briefing: {
     summary: 'Taft brought 99 antitrust cases but angered progressives over tariffs and Pinchot. Roosevelt laid out the New Nationalism in 1910 and formed the Progressive Party in 1912. Wilson ran on the New Freedom and won with 41.9 percent.',
     examTakeaways: [
-      'The split: Taft and Roosevelt.',
-      'The choice: New Nationalism or New Freedom.',
-      'The result: Wilson wins a four-way race.',
+      'The split: Roosevelt left the Republicans to run against Taft, his old friend.',
+      'The choice: Roosevelt wanted to control big companies, and Wilson wanted to break them up.',
+      'The result: Wilson won with 41.9 percent, because Taft and Roosevelt divided the Republican vote.',
     ],
     keyTerms: [
       {
@@ -57,7 +57,7 @@ export const PE_ELECTION_STUDY_DATA: ChapterStudyData = {
     { id: 'pe6-q10', question: 'Why should a historian read both passages as campaign arguments?', quoteId: 'PE12', pairQuoteId: 'PE13', options: ['Both were written long after 1912', 'Each was trying to win the same voters', 'Both come from private family letters', 'Neither man had held any public office'], correctIndex: 1, rationale: 'Roosevelt spoke as he broke with Taft, and Wilson’s book collects his 1912 campaign speeches.', citationRef: 'PE13' },
   ],
   flashcards: [
-    { id: 'pe6-fc1', term: 'William Howard Taft', definition: 'The president from 1909 to 1913, chosen by Roosevelt to follow him.', significance: 'Taft broke up more trusts than Roosevelt but lost the support of progressives.' },
+    { id: 'pe6-fc1', term: 'William Howard Taft', definition: 'The president from 1909 to 1913, chosen by Roosevelt to follow him.', significance: 'Taft brought more antitrust cases than Roosevelt but lost the support of progressives.' },
     { id: 'pe6-fc2', term: 'Eugene Debs', definition: 'The Socialist Party’s candidate for president in 1912.', significance: 'Debs won 6 percent of the vote, which shows how many people wanted big changes.' },
     { id: 'pe6-fc3', term: 'Payne-Aldrich Tariff', definition: 'A 1909 law that cut tariffs only a little.', significance: 'Taft signed it, and progressives felt he had let them down.' },
     { id: 'pe6-fc4', term: 'Osawatomie speech', definition: 'The 1910 talk in Kansas where Roosevelt laid out his New Nationalism.', significance: 'Roosevelt said the purpose of government is the welfare of the people.' },

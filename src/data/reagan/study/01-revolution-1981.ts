@@ -13,15 +13,15 @@ export const REVOLUTION_STUDY_DATA: ChapterStudyData = {
     summary:
       'Reagan took office on January 20, 1981 and said government was the problem. He asked Congress for lower spending and lower tax rates. He was shot on March 30 and survived. In August he fired striking air traffic controllers and signed the Economic Recovery Tax Act, which cut the top income tax rate from 70 percent to 50 percent.',
     examTakeaways: [
-      'The message: Reagan argued that government was part of the country’s problem.',
-      'The tax cut: the top rate fell from 70 percent to 50 percent.',
-      'The strike: Reagan fired more than 11,000 air traffic controllers.',
+      'The message: Reagan said that government was the problem and not the solution.',
+      'The tax cut: the 1981 law cut the top income tax rate from 70 percent to 50 percent.',
+      'The strike: Reagan fired more than 11,000 air traffic controllers who would not go back to work.',
     ],
     keyTerms: [
-      { id: 'supply-side', term: 'Supply-side economics', definition: 'The idea that lower tax rates encourage work and investment, so the economy grows.', significance: 'It was the argument for the 1981 tax cut.', examTip: 'Link it to Reaganomics and to the later growth of the debt.' },
-      { id: 'erta', term: 'Economic Recovery Tax Act (1981)', imageId: 'reagan-erta-signing-1981', definition: 'The law that cut income tax rates, taking the top rate from 70 percent to 50 percent.', significance: 'It was the largest part of Reagan’s first-year plan.', examTip: 'Use it as evidence of a shift toward lower taxes.' },
-      { id: 'patco', term: 'PATCO strike', definition: 'An August 1981 walkout by federal air traffic controllers. Reagan fired more than 11,000 of them.', significance: 'It showed a tough stand against a union.', examTip: 'Use it to discuss the weakening of organized labor.' },
-      { id: 'conservatism', term: 'New conservatism', definition: 'A movement for lower taxes, less regulation, traditional values and a strong defense.', significance: 'Reagan brought it into the White House.', examTip: 'Connect it to the New Right of the 1970s.' },
+      { id: 'supply-side', term: 'Supply-side economics', definition: 'The idea that lower tax rates lead people to work and invest more, so the economy grows.', significance: 'Reagan used it to argue for the 1981 tax cut.', examTip: 'Link it to the debt. Supporters said growth would pay for the cuts, but the debt grew fast.' },
+      { id: 'erta', term: 'Economic Recovery Tax Act (1981)', imageId: 'reagan-erta-signing-1981', definition: 'The 1981 law that cut the top income tax rate from 70 percent to 50 percent.', significance: 'It was the center of Reagan’s first-year plan.', examTip: 'Use it as evidence of a turn toward lower taxes, and pair it with the 1986 tax law.' },
+      { id: 'patco', term: 'PATCO strike', definition: 'A 1981 walkout by federal air traffic controllers, who were not allowed to strike.', significance: 'Reagan fired more than 11,000 of them, which warned other unions.', examTip: 'Use it to discuss how organized labor grew weaker in the 1980s.' },
+      { id: 'conservatism', term: 'New conservatism', definition: 'A movement for lower taxes, fewer rules on business, traditional values and a strong military.', significance: 'Reagan’s win in 1980 brought it into the White House.', examTip: 'Trace it back to Barry Goldwater in 1964 and the New Right of the 1970s.' },
     ],
   },
   quiz: [
@@ -108,9 +108,9 @@ export const REVOLUTION_STUDY_DATA: ChapterStudyData = {
     { id: 'r1-q7', question: 'Reagan fired more than 11,000 controllers two days after the warning above. What message did that send beyond the airports?', quoteId: 'RG04', options: ['That federal workers would get raises soon', 'That this president would not back down', 'That he planned to end air travel for a time', 'That unions would help write his budget'], correctIndex: 1, rationale: 'The controllers were federal workers, and Reagan carried out his threat. Unions, Congress and foreign leaders could see that he would not back down.', citationRef: 'RG04' },
   ],
   flashcards: [
-    { id: 'r1-fc1', term: 'Economic Recovery Tax Act', imageId: 'reagan-erta-signing-1981', definition: 'The 1981 law that cut income tax rates.', significance: 'The top rate fell from 70 to 50 percent.' },
-    { id: 'r1-fc2', term: 'PATCO', definition: 'The union of air traffic controllers that struck in August 1981.', significance: 'Reagan fired the strikers.' },
-    { id: 'r1-fc3', term: 'John Hinckley', definition: 'The man who shot at Reagan on March 30, 1981.', significance: 'Press secretary James Brady was badly wounded.' },
-    { id: 'r1-fc4', term: 'Supply-side economics', definition: 'The idea that lower tax rates help the economy grow.', significance: 'It was behind Reagan’s plan.' },
+    { id: 'r1-fc1', term: 'Economic Recovery Tax Act', imageId: 'reagan-erta-signing-1981', definition: 'The 1981 law that cut income tax rates.', significance: 'The top rate fell from 70 percent to 50 percent.' },
+    { id: 'r1-fc2', term: 'PATCO', definition: 'The union of air traffic controllers that went on strike in August 1981.', significance: 'Reagan gave its members 48 hours to return and then fired more than 11,000.' },
+    { id: 'r1-fc3', term: 'John Hinckley', definition: 'The man who shot Reagan on March 30, 1981.', significance: 'Reagan recovered, but press secretary James Brady was badly wounded.' },
+    { id: 'r1-fc4', term: 'Supply-side economics', definition: 'The idea that lower tax rates help the economy grow.', significance: 'It was the main argument for Reagan’s 1981 tax cut.' },
   ],
 };

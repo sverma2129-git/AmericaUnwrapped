@@ -7,7 +7,11 @@ export const TW_NATIVISM_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What the laws did.', 'What happened to Sacco and Vanzetti.', 'Why the Klan grew and fell.'],
   briefing: {
     summary: 'Nativist fears produced quota laws and fed a new Klan. A disputed trial showed how bias could enter the courts.',
-    examTakeaways: ['Quotas favored some nations.', 'Bias touched the courts.', 'The Klan rose and fell.'],
+    examTakeaways: [
+      'The 1924 quota law favored northern and western Europe and shut out almost all Asians.',
+      'Sacco and Vanzetti were executed in 1927 after a trial shaped by fear of immigrants and radicals.',
+      'The new Klan won offices in several states, then shrank after its leaders were caught in scandals.',
+    ],
     keyTerms: [
       {
         id: 'tw-nativism',

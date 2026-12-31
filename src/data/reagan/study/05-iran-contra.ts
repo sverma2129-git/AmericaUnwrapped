@@ -13,15 +13,15 @@ export const IRAN_CONTRA_STUDY_DATA: ChapterStudyData = {
     summary:
       'Congress barred support for military operations in Nicaragua. In 1985 and 1986, officials sold weapons to Iran to free hostages, and some money went to the contras. The story broke in November 1986. Reagan admitted in March 1987 that arms had been traded for hostages. An independent counsel charged 14 people, and Bush pardoned six in 1992.',
     examTakeaways: [
-      'The law: the Boland Amendment barred military support in Nicaragua.',
-      'The scheme: weapons to Iran, with some money sent to the contras.',
-      'The result: charges and convictions, followed by six pardons.',
+      'The law: Congress barred military help for the contras, who were fighting Nicaragua’s government.',
+      'The scheme: officials secretly sold weapons to Iran and sent some of the money to the contras.',
+      'The result: fourteen people were charged, and President Bush later pardoned six.',
     ],
     keyTerms: [
-      { id: 'contras', term: 'Contras', definition: 'Rebels fighting the left-wing government of Nicaragua.', significance: 'The Reagan administration backed them.', examTip: 'Link them to Cold War goals in Central America.' },
-      { id: 'boland', term: 'Boland Amendment', definition: 'A law barring intelligence agencies and the Defense Department from supporting military operations in Nicaragua.', significance: 'The money sent to the contras got around it.', examTip: 'Use it as a check by Congress.' },
-      { id: 'tower', term: 'Tower Commission', imageId: 'tower-report-1987', definition: 'A board Reagan set up to look into the affair, led by John Tower.', significance: 'It reported in February 1987.', examTip: 'Do not confuse it with the congressional hearings.' },
-      { id: 'walsh', term: 'Independent counsel', definition: 'A lawyer appointed to investigate officials outside the usual chain of command.', significance: 'Walsh charged 14 people.', examTip: 'Compare with the Watergate special prosecutor.' },
+      { id: 'contras', term: 'Contras', definition: 'Rebels who fought the left-wing government of Nicaragua.', significance: 'Reagan backed them, even though many of their methods were brutal.', examTip: 'Link them to the Cold War goal of stopping Communism in Central America.' },
+      { id: 'boland', term: 'Boland Amendment', definition: 'A law that stopped spy agencies and the Defense Department from helping the rebels in Nicaragua.', significance: 'Officials got around it by using money from secret arms sales to Iran.', examTip: 'Use it as an example of Congress trying to check the president.' },
+      { id: 'tower', term: 'Tower Commission', imageId: 'tower-report-1987', definition: 'A board that Reagan set up to study the arms sales to Iran.', significance: 'It reported in February 1987, and Reagan then admitted he had traded arms for hostages.', examTip: 'Don’t confuse it with the televised hearings Congress held that summer.' },
+      { id: 'walsh', term: 'Independent counsel', definition: 'A lawyer appointed from outside to investigate government officials.', significance: 'Lawrence Walsh charged 14 people in the Iran-contra affair, and President Bush later pardoned six.', examTip: 'Compare this job with the special prosecutor in Watergate.' },
     ],
   },
   quiz: [
@@ -83,9 +83,9 @@ export const IRAN_CONTRA_STUDY_DATA: ChapterStudyData = {
     { id: 'r5-q7', question: 'In the second statement Reagan says his heart still tells him he did not trade arms for hostages. What was he trying to do with that wording?', quoteId: 'RG26', pairQuoteId: 'RG27', options: ['To deny every charge the investigators had made against him', 'To admit the facts while keeping his good intentions', 'To blame Congress for the scandal', 'To announce new arms sales to Iran'], correctIndex: 1, rationale: 'Reagan accepted what the evidence showed but said his intentions had been good. The wording admits the deal while defending his character.', citationRef: 'RG27' },
   ],
   flashcards: [
-    { id: 'r5-fc1', term: 'Contras', definition: 'Rebels in Nicaragua.', significance: 'Money from the arms sales went to them.' },
-    { id: 'r5-fc2', term: 'Boland Amendment', definition: 'A 1984 limit on support for military operations in Nicaragua.', significance: 'It was broken by the scheme.' },
-    { id: 'r5-fc3', term: 'Oliver North', definition: 'A Marine officer on the White House staff.', significance: 'He testified at the 1987 hearings.' },
-    { id: 'r5-fc4', term: 'Tower Commission', imageId: 'tower-report-1987', definition: 'The board that reviewed the affair.', significance: 'It reported in February 1987.' },
+    { id: 'r5-fc1', term: 'Contras', definition: 'Rebels fighting the government of Nicaragua.', significance: 'They received money from the secret sale of weapons to Iran.' },
+    { id: 'r5-fc2', term: 'Boland Amendment', definition: 'A 1984 limit on American support for the war in Nicaragua.', significance: 'The secret plan to fund the rebels broke it.' },
+    { id: 'r5-fc3', term: 'Oliver North', definition: 'A Marine officer on the White House staff who helped send money to the rebels.', significance: 'Millions watched North testify at the 1987 hearings.' },
+    { id: 'r5-fc4', term: 'Tower Commission', imageId: 'tower-report-1987', definition: 'The board that reviewed the Iran-contra affair for Reagan.', significance: 'It gave its report in February 1987.' },
   ],
 };

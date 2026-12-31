@@ -7,7 +7,11 @@ export const TW_NEW_WOMAN_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Who the flappers were.', 'What women did with the vote.', 'What writers criticized.'],
   briefing: {
     summary: 'Flappers and working women broke old rules. Law and pay changed slowly, and some writers rejected middle class life.',
-    examTakeaways: ['New styles showed new freedom.', 'Equal pay and rights came slowly.', 'Some writers mocked the way people lived.'],
+    examTakeaways: [
+      'Flappers broke old rules about dress and dating, though most women did not live that way.',
+      'Women won the vote in 1920 but still faced unfair laws and lower pay.',
+      'Lost Generation writers such as Fitzgerald and Hemingway doubted the rush for money.',
+    ],
     keyTerms: [
       {
         id: 'tw-flapper',
@@ -38,7 +42,7 @@ export const TW_NEW_WOMAN_STUDY_DATA: ChapterStudyData = {
         imageId: 'hemingway',
         definition: 'American writers who lost faith in old ideals after the First World War.',
         significance: 'They criticized the war’s grand words and the rush for money that followed.',
-        examTip: 'Name a writer, such as Sinclair Lewis, and say what that writer attacked.',
+        examTip: 'Name a writer, such as F. Scott Fitzgerald or Ernest Hemingway, and say what troubled them.',
       },
       {
         id: 'tw-feminism',

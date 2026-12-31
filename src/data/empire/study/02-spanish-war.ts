@@ -7,7 +7,11 @@ export const EM_SPANISH_WAR_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What caused the war.', 'What Congress promised.', 'Who fought.'],
   briefing: {
     summary: 'A Cuban revolt, sensational news and the loss of the Maine led to war. It lasted about ten weeks and made the nation a world power.',
-    examTakeaways: ['Several causes led to war.', 'Congress disclaimed Cuba.', 'Victory came fast.'],
+    examTakeaways: [
+      'Spain’s cruelty in Cuba, business interests, newspapers and the loss of the Maine all led to war.',
+      'In the Teller Amendment, Congress promised not to take over Cuba.',
+      'The war lasted about ten weeks and left the United States holding Spanish islands.',
+    ],
     keyTerms: [
       {
         id: 'em-yellow-journalism',

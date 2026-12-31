@@ -7,7 +7,11 @@ export const PE_WOMEN_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What women’s clubs did.', 'Why prohibition passed.', 'How women won the vote.'],
   briefing: {
     summary: 'Women formed clubs and the WCTU. The Anti-Saloon League helped pass the 18th Amendment in 1919. Six western states let women vote by 1911. Picketers were jailed in 1917. The 19th Amendment was ratified in 1920.',
-    examTakeaways: ['The groups: clubs and the WCTU.', 'The ban: the 18th Amendment.', 'The vote: the 19th Amendment.'],
+    examTakeaways: [
+      'The groups: women’s clubs and the WCTU gave women a way to push for reform before they could vote.',
+      'The ban: the 18th Amendment made it illegal to make or sell alcohol starting in 1920.',
+      'The vote: the 19th Amendment gave women the vote in 1920, but most Black women in the South still could not.',
+    ],
     keyTerms: [
       {
         id: 'pe-wctu',

@@ -8,9 +8,9 @@ export const PE_COLORLINE_STUDY_DATA: ChapterStudyData = {
   briefing: {
     summary: 'Southern states used poll taxes, literacy tests and white primaries to stop Black men from voting. Washington urged economic progress first. Du Bois demanded full rights in 1903 and led the Niagara Movement in 1905. The NAACP was founded in 1909.',
     examTakeaways: [
-      'The loss: disfranchisement called reform.',
-      'The debate: Washington or Du Bois.',
-      'The response: the Niagara Movement and the NAACP.',
+      'The loss: poll taxes and literacy tests took the vote from Black men, and many white progressives called it reform.',
+      'The debate: Washington urged job skills and patience, while Du Bois demanded equal rights now.',
+      'The response: the NAACP, founded in 1909, fought unfair laws in court.',
     ],
     keyTerms: [
       {

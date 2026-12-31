@@ -7,7 +7,11 @@ export const JA_WHIGS_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Why Whigs formed.', 'What caused the panic.', 'How 1840 was won.'],
   briefing: {
     summary: 'The Whigs formed against Jackson. The Panic of 1837 hurt Van Buren. The Whigs won in 1840 with Harrison and a log cabin campaign.',
-    examTakeaways: ['Two national parties now competed.', 'Hard times shaped voting.', 'Campaigns turned into spectacle.'],
+    examTakeaways: [
+      'Whigs wanted the government to support roads, tariffs and a bank, while Democrats wanted it to do less.',
+      'The Panic of 1837 brought years of hard times, and voters blamed Van Buren.',
+      'In 1840 the Whigs won with rallies, songs and a log cabin image.',
+    ],
     keyTerms: [
       {
         id: 'ja-whig-party',

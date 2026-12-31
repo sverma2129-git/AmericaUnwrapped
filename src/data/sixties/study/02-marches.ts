@@ -7,7 +7,11 @@ export const SX_MARCHES_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What sit-ins did.', 'What riders tested.', 'What the march sought.'],
   briefing: {
     summary: 'Sit-ins, freedom rides and huge marches pushed leaders to act on civil rights.',
-    examTakeaways: ['Students led new tactics.', 'Protests drew attention.', 'Pressure built for laws.'],
+    examTakeaways: [
+      'Students started sit-ins in 1960 and helped lead a movement that did not wait for the courts.',
+      'People around the world saw police in Birmingham turn hoses and dogs on peaceful marchers.',
+      'The March on Washington in 1963 pressed the government for civil rights laws and jobs.',
+    ],
     keyTerms: [
       {
         id: 'sx-sit-in',

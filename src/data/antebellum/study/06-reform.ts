@@ -7,7 +7,11 @@ export const AB_REFORM_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What the revival taught.', 'What reforms followed.', 'Why communities formed.'],
   briefing: {
     summary: 'A religious awakening stressed free choice. It fed temperance, care for the ill and new communities, while writers praised the individual.',
-    examTakeaways: ['Revival led many to reform.', 'Many fought against drink.', 'Writers praised the self.'],
+    examTakeaways: [
+      'Revival preachers taught that people could change, and many converts set out to fix society.',
+      'Temperance reformers fought drinking because they tied it to poverty and violence at home.',
+      'Dorothea Dix’s reports on people chained in jails led states to build better hospitals.',
+    ],
     keyTerms: [
       {
         id: 'ab-second-awakening',

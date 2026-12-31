@@ -7,7 +7,11 @@ export const GW_OVER_THERE_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How the draft worked.', 'Who refused.', 'How the war ended.'],
   briefing: {
     summary: 'A draft built an army of millions. American troops helped stop Germany and drive it back. Fighting ended in November 1918.',
-    examTakeaways: ['The draft raised most soldiers.', 'Some refused to serve.', 'Fresh troops mattered.'],
+    examTakeaways: [
+      'The draft brought in about five million men, far more than the 1.5 million who volunteered.',
+      'Almost 350,000 men refused to register, and others objected because of faith or conscience.',
+      'Fresh American troops helped stop Germany’s attacks and push its army back in 1918.',
+    ],
     keyTerms: [
       {
         id: 'gw-selective-service',

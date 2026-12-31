@@ -8,9 +8,9 @@ export const PE_WILSON_STUDY_DATA: ChapterStudyData = {
   briefing: {
     summary: 'The 16th Amendment allowed an income tax in 1913, and the Underwood tariff added one. The Federal Reserve Act created twelve reserve banks. The FTC and Clayton Act limited business in 1914. Wilson also let his officials segregate federal offices.',
     examTakeaways: [
-      'The money: an income tax and lower tariffs.',
-      'The banks: the Federal Reserve.',
-      'The limits: segregated federal offices.',
+      'The money: Wilson cut tariffs and replaced the lost money with an income tax.',
+      'The banks: the Federal Reserve gave the country a central bank to help steady the economy.',
+      'The limits: Wilson let his cabinet segregate federal offices, and many Black workers were demoted or fired.',
     ],
     keyTerms: [
       {

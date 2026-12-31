@@ -7,7 +7,11 @@ export const TW_CULTURE_WAR_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What prohibition did.', 'What fundamentalism was.', 'What happened at Dayton.'],
   briefing: {
     summary: 'Prohibition bred crime, and the Scopes trial pitted faith against science. City and country often split.',
-    examTakeaways: ['Bans can backfire.', 'Faith and science clashed.', 'City and country differed.'],
+    examTakeaways: [
+      'Prohibition was hard to enforce, and gangs grew rich by selling illegal liquor.',
+      'In the Scopes trial of 1925, belief in the Bible clashed with the teaching of evolution.',
+      'The fights over liquor and evolution often set small towns against big cities.',
+    ],
     keyTerms: [
       {
         id: 'tw-prohibition',

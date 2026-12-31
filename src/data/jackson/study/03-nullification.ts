@@ -7,7 +7,11 @@ export const JA_NULLIFICATION_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Why the tariff divided regions.', 'What nullification meant.', 'How it was settled.'],
   briefing: {
     summary: 'A high tariff angered the South. South Carolina declared it void. Jackson rejected nullification, and a lower tariff with a Force Bill ended the crisis.',
-    examTakeaways: ['Tariffs divided North and South.', 'Jackson defended federal supremacy.', 'The dispute was settled but not solved.'],
+    examTakeaways: [
+      'Northern factories gained from the tariff, while southern planters paid more for goods.',
+      'Jackson warned South Carolina that no state could cancel a federal law.',
+      'A compromise tariff ended the crisis in 1833, but not the argument over leaving the Union.',
+    ],
     keyTerms: [
       {
         id: 'ja-nullification',

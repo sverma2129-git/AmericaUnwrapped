@@ -7,7 +7,11 @@ export const KW_KOREA_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How the war went.', 'Why arms grew.', 'What Eisenhower warned.'],
   briefing: {
     summary: 'War in Korea and the arms race built a large peacetime military, which a president warned against.',
-    examTakeaways: ['The war ended in stalemate.', 'Arms and science grew.', 'A president warned of the cost.'],
+    examTakeaways: [
+      'The Korean War ended in 1953 with a truce near the old dividing line and no peace treaty.',
+      'Both sides built hydrogen bombs, and Sputnik pushed Congress to pay for science teaching.',
+      'Eisenhower warned that the military and the arms makers could gain too much power.',
+    ],
     keyTerms: [
       { id: 'kw-nsc68', term: 'NSC-68', definition: 'A secret 1950 report that urged a huge buildup of American arms.', significance: 'It turned containment into a worldwide military effort, and Korea helped sell the idea.', examTip: 'Pair it with the events of 1949: the Soviet atomic test and the Communist victory in China.' },
       {

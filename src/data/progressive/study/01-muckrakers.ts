@@ -8,9 +8,9 @@ export const PE_MUCKRAKERS_STUDY_DATA: ChapterStudyData = {
   briefing: {
     summary: 'Muckrakers exposed corruption and poverty in magazines. Ministers preached the social gospel. Jane Addams opened Hull House in Chicago in 1889. In 1904 reformers formed the National Child Labor Committee, and Lewis Hine photographed child workers.',
     examTakeaways: [
-      'The reporters: muckrakers exposed problems.',
-      'The ministers: the social gospel urged action.',
-      'The neighbors: settlement houses served the poor.',
+      'The reporters: muckrakers such as Ida Tarbell exposed unfair business and crooked city governments.',
+      'The ministers: the social gospel said that Christians must fix society as well as save souls.',
+      'The neighbors: settlement houses such as Hull House offered classes, child care and other help.',
     ],
     keyTerms: [
       {

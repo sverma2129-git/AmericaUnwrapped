@@ -7,7 +7,11 @@ export const GZ_CHANGE_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Why 2008 was historic.', 'What the laws did.', 'Who opposed them.'],
   briefing: {
     summary: 'Obama won in 2008, passed a stimulus and a health law, and faced a conservative pushback.',
-    examTakeaways: ['Obama made history.', 'Big laws passed.', 'A new movement pushed back.'],
+    examTakeaways: [
+      'In 2008 Barack Obama became the first Black American to be elected president.',
+      'His main laws put money into a weak economy and helped more people get health insurance.',
+      'The Tea Party wanted a smaller government and helped Republicans win the House in 2010.',
+    ],
     keyTerms: [
       {
         id: 'gz-aca-term',

@@ -9,17 +9,17 @@ export const WAR_BEGINS_STUDY_DATA: ChapterStudyData = {
     summary:
       'The Confederacy fired on Fort Sumter in April 1861. Lincoln called for troops, and more states left. The South won at Bull Run. Shiloh and Antietam brought terrible losses in 1862. Lincoln said saving the Union came first.',
     examTakeaways: [
-      'The start: Confederate guns opened fire on Fort Sumter.',
-      'The balance: the North had more people and industry.',
-      'The aim: at first, the Union fought to restore the country.',
+      'The start: Confederate guns opened fire on Fort Sumter on April 12, 1861.',
+      'The balance: the North had more people, factories and railroads, but the South only had to hold out.',
+      'The aim: at first, the Union fought to restore the country and not to end slavery.',
     ],
     keyTerms: [
-      { id: 'fort-sumter', term: 'Fort Sumter', imageId: 'fort-sumter-1861', definition: 'A federal fort in Charleston harbor.', significance: 'The war began there.', examTip: 'The date is April 1861.' },
-      { id: 'bull-run', term: 'First Battle of Bull Run', definition: 'The first major battle, in Virginia.', significance: 'A Confederate win ended hopes of a short war.', examTip: 'Also called First Manassas.' },
-      { id: 'antietam', term: 'Antietam', definition: 'A September 1862 battle in Maryland.', significance: 'It ended Lee’s invasion.', examTip: 'Lincoln used it as the moment to announce emancipation.' },
+      { id: 'fort-sumter', term: 'Fort Sumter', imageId: 'fort-sumter-1861', definition: 'A federal fort in the harbor at Charleston, South Carolina.', significance: 'Confederate guns fired on it on April 12, 1861, and the war began.', examTip: 'Add the result: Lincoln called for troops, and four more states left the Union.' },
+      { id: 'bull-run', term: 'First Battle of Bull Run', definition: 'The first major battle of the war, fought in Virginia in July 1861.', significance: 'The Confederates won, and both sides saw that the war would be long.', examTip: 'It’s also called First Manassas, so watch for both names.' },
+      { id: 'antietam', term: 'Antietam', definition: 'A September 1862 battle in Maryland that ended Lee’s first invasion of the North.', significance: 'About 22,700 men were killed, wounded or missing, the worst single day in American history.', examTip: 'Give the result: it gave Lincoln the victory he needed to announce emancipation.' },
       { id: 'king-cotton', term: 'King Cotton', definition: 'The Southern belief that the world needed its cotton so badly that Britain and France would back the Confederacy.', significance: 'The bet failed. Britain stayed neutral and found cotton in India and Egypt.', examTip: 'Use it to explain Confederate foreign policy and why it fell short.' },
       { id: 'trent-affair', term: 'Trent affair', definition: 'The 1861 crisis after a Union captain seized two Confederate envoys from a British ship.', significance: 'Lincoln’s government freed the envoys, and Britain stayed neutral.', examTip: 'Pair it with King Cotton to explain why Europe stayed out of the war.' },
-      { id: 'border-states', term: 'Border states', definition: 'Slave states that stayed in the Union.', significance: 'Lincoln needed to keep them loyal.', examTip: 'Use them to explain his caution.' },
+      { id: 'border-states', term: 'Border states', definition: 'Delaware, Maryland, Missouri and Kentucky, slave states that stayed in the Union.', significance: 'Lincoln feared that losing them, above all Kentucky, could lose the war.', examTip: 'Use them to explain why Lincoln moved slowly against slavery.' },
     ],
   },
   quiz: [
@@ -34,9 +34,9 @@ export const WAR_BEGINS_STUDY_DATA: ChapterStudyData = {
     { id: 'cw4-q7', question: 'Senator James Hammond spoke these words in 1858. What did he assume?', quoteId: 'CW39', options: ['The North would soon build more cotton mills than Britain had', 'Cotton farming would soon spread into Kansas and the far western lands', 'Other nations needed Southern cotton too much to oppose the South', 'Southern planters would soon switch from cotton to wheat crops'], correctIndex: 2, rationale: 'Hammond thought Britain and other powers could not do without Southern cotton. The Confederacy built its foreign policy on that belief, and it proved wrong.', citationRef: 'CW39' },
   ],
   flashcards: [
-    { id: 'cw4-fc1', term: 'Fort Sumter', imageId: 'fort-sumter-1861', definition: 'Where the first shots were fired.', significance: 'It began the war.' },
-    { id: 'cw4-fc2', term: 'Jefferson Davis', definition: 'The Confederate president.', significance: 'He led the South through the war.' },
-    { id: 'cw4-fc3', term: 'Shiloh', definition: 'An April 1862 battle in Tennessee.', significance: 'Its losses shocked both sides.' },
-    { id: 'cw4-fc4', term: 'Casualties', definition: 'Killed, wounded, captured and missing.', significance: 'The word does not mean deaths alone.' },
+    { id: 'cw4-fc1', term: 'Fort Sumter', imageId: 'fort-sumter-1861', definition: 'The fort in Charleston harbor where the first shots of the war were fired.', significance: 'Its garrison surrendered the next day, and Lincoln called for 75,000 troops.' },
+    { id: 'cw4-fc2', term: 'Jefferson Davis', definition: 'The president of the Confederacy.', significance: 'Davis led a government that was formed to protect slavery.' },
+    { id: 'cw4-fc3', term: 'Shiloh', definition: 'An April 1862 battle in Tennessee.', significance: 'It had more casualties than all of the country’s earlier wars combined.' },
+    { id: 'cw4-fc4', term: 'Casualties', definition: 'Soldiers who are killed, wounded, captured or missing.', significance: 'The word covers more than deaths, so read battle numbers with care.' },
   ],
 };

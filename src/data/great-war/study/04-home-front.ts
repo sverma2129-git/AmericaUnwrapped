@@ -7,7 +7,11 @@ export const GW_HOME_FRONT_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What the boards did.', 'Who got new jobs.', 'What happened to migrants.'],
   briefing: {
     summary: 'Federal boards ran much of the economy. Bonds paid for war. New jobs drew women and Black migrants, who still faced barriers.',
-    examTakeaways: ['Government grew.', 'New jobs opened.', 'Old barriers stayed.'],
+    examTakeaways: [
+      'New federal agencies ran factories, railroads and food supplies during the war.',
+      'Women and Black Southerners moved into jobs that war and fewer immigrants had opened.',
+      'Black newcomers in the North still met bad housing, unfair treatment and mob violence.',
+    ],
     keyTerms: [
       {
         id: 'gw-wib',

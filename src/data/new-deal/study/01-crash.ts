@@ -7,7 +7,11 @@ export const ND_CRASH_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How margin worked.', 'What happened in 1929.', 'What else went wrong.'],
   briefing: {
     summary: 'A crash in 1929 exposed debt, weak banks and lost trade. Together they caused a long slump.',
-    examTakeaways: ['The crash was a shock.', 'It was not the only cause.', 'Weak banks spread the harm.'],
+    examTakeaways: [
+      'On October 29, 1929, more than 14 billion dollars in stock value vanished in one day.',
+      'The crash set off the Depression, but debt, weak farms and uneven incomes were deeper causes.',
+      'Over five thousand banks closed by 1933, and many savers lost everything.',
+    ],
     keyTerms: [
       {
         id: 'nd-margin',

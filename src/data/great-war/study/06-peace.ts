@@ -7,7 +7,11 @@ export const GW_PEACE_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What Wilson proposed.', 'What the treaty did.', 'Why it failed at home.'],
   briefing: {
     summary: 'Wilson’s Fourteen Points called for a fair peace and a League. The treaty was harsh, and the Senate would not approve it.',
-    examTakeaways: ['Wilson set bold aims.', 'The Allies wanted more.', 'The Senate said no.'],
+    examTakeaways: [
+      'Wilson’s Fourteen Points called for open treaties, free seas and a League of Nations.',
+      'The Treaty of Versailles blamed Germany and made it pay more than 33 billion dollars.',
+      'The Senate rejected the treaty, so the United States never joined the League.',
+    ],
     keyTerms: [
       {
         id: 'gw-fourteen-points',

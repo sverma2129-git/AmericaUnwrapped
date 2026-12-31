@@ -7,7 +7,11 @@ export const KW_MONTGOMERY_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['Why Till mattered.', 'How the boycott worked.', 'How it ended.'],
   briefing: {
     summary: 'After Till’s murder and Parks’s arrest, a long boycott and court rulings desegregated the buses.',
-    examTakeaways: ['Violence drew attention.', 'Organizing kept it going.', 'Courts sealed the win.'],
+    examTakeaways: [
+      'The murder of Emmett Till in 1955 shocked the country and moved many young people to act.',
+      'Black residents of Montgomery stayed off the buses for 381 days, led by local people and churches.',
+      'The boycott and a court ruling together ended segregation on the city’s buses in 1956.',
+    ],
     keyTerms: [
       {
         id: 'kw-till-term',

@@ -7,7 +7,11 @@ export const EM_ASIA_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What the Open Door asked.', 'What happened with the Boxers.', 'How Roosevelt showed strength.'],
   briefing: {
     summary: 'The Open Door notes sought equal trade in China. Troops fought the Boxers. Roosevelt made peace and sent the fleet.',
-    examTakeaways: ['Trade drove Asia policy.', 'Force backed diplomacy.', 'Japan became a rival.'],
+    examTakeaways: [
+      'The Open Door notes asked for equal trade rights in China, because the United States had no zone there.',
+      'American troops helped crush the Boxers in 1900, and a fleet of battleships later toured the world.',
+      'Roosevelt helped end the war between Russia and Japan in 1905, and Japan was now a Pacific power.',
+    ],
     keyTerms: [
       {
         id: 'em-open-door',

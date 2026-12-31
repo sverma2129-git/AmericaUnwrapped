@@ -7,7 +7,11 @@ export const SX_VOTING_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What the 1964 law banned.', 'Why Freedom Summer mattered.', 'What the 1965 law did.'],
   briefing: {
     summary: 'Protest and violence led to two laws that banned bias and protected the vote.',
-    examTakeaways: ['A 1964 law banned bias.', 'Activists faced violence.', 'A 1965 law protected voting.'],
+    examTakeaways: [
+      'The Civil Rights Act of 1964 banned discrimination in public places and in hiring.',
+      'People who worked for voting rights in Mississippi and Selma were beaten, and some were killed.',
+      'The Voting Rights Act of 1965 banned literacy tests, and a quarter of a million Black Americans registered.',
+    ],
     keyTerms: [
       {
         id: 'sx-cra',

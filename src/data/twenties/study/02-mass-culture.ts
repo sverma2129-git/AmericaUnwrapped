@@ -7,7 +7,11 @@ export const TW_MASS_CULTURE_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What films and radio did.', 'What they spread.', 'Why stars mattered.'],
   briefing: {
     summary: 'Films, radio and sports gave the country shared stars. Some programs spread stereotypes.',
-    examTakeaways: ['Media crossed regions.', 'Heroes mattered.', 'Bias spread too.'],
+    examTakeaways: [
+      'Movies and radio gave people in every region the same stars, songs and news.',
+      'Newspapers and newsreels turned Charles Lindbergh and Babe Ruth into national heroes.',
+      'Shows such as Amos n Andy spread racist stereotypes to millions of listeners.',
+    ],
     keyTerms: [
       {
         id: 'tw-talkie',

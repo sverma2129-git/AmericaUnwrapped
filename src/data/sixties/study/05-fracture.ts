@@ -7,7 +7,11 @@ export const SX_FRACTURE_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What students wanted.', 'What the report found.', 'What 1968 brought.'],
   briefing: {
     summary: 'Protest, riots and killings made the late sixties a time of deep division.',
-    examTakeaways: ['Students challenged rules.', 'Riots exposed division.', 'Leaders were killed.'],
+    examTakeaways: [
+      'Students protested racism, campus rules and the war in Vietnam.',
+      'Riots broke out in many cities, and the Kerner Commission blamed racism and poor living conditions.',
+      'In 1968 Martin Luther King, Jr., and Robert Kennedy were both shot and killed.',
+    ],
     keyTerms: [
       {
         id: 'sx-new-left',

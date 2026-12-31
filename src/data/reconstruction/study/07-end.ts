@@ -9,18 +9,18 @@ export const END_STUDY_DATA: ChapterStudyData = {
     summary:
       'Depression and scandal weakened the Republicans, and the Court narrowed new rights. The 1876 election was disputed. Hayes won through a commission and removed troops in 1877. Black rights were stripped away, but the amendments remained.',
     examTakeaways: [
-      'The causes: Southern resistance and fading Northern will.',
-      'The turn: the disputed 1876 election and 1877.',
-      'The legacy: the 14th and 15th Amendments lasted.',
+      'The causes: violence in the South and a depression that turned Northern attention elsewhere.',
+      'The turn: a deal over the disputed 1876 election made Hayes president, and troops pulled back in 1877.',
+      'The legacy: the 14th and 15th Amendments stayed in the Constitution for later movements to use.',
     ],
     keyTerms: [
-      { id: 'rc-panic', term: 'Panic of 1873', definition: 'A financial crash that began a long depression.', significance: 'It turned Northern attention to the economy.', examTip: 'Use it to explain fading support.' },
+      { id: 'rc-panic', term: 'Panic of 1873', definition: 'A financial crash in 1873 that began a depression lasting six years.', significance: 'Many Northern voters now cared more about jobs than about the South.', examTip: 'Use it to explain why support for Reconstruction faded.' },
       { id: 'rc-bloody-shirt', term: 'Waving the bloody shirt', definition: 'A Republican campaign style that reminded voters of the Civil War’s dead and tied Democrats to the Confederacy.', significance: 'It helped Grant win in 1868 and stayed a Republican tool for years.', examTip: 'Use it to explain why many Northern voters stayed loyal to the Republicans after the war.' },
       { id: 'rc-credit-mobilier', term: 'Crédit Mobilier scandal', definition: 'The scandal, exposed in 1872, in which railroad builders overcharged the government and paid members of Congress in cash and stock.', significance: 'With Black Friday and the Whiskey Ring, it gave Grant’s presidency a name for corruption.', examTip: 'Grant himself did not profit. Blame fell on the people around him.' },
       { id: 'rc-greenbacks', term: 'Greenbacks', definition: 'Paper money the government printed during the Civil War.', significance: 'People who wanted more money in circulation fought those who wanted money backed by gold.', examTip: 'Grant sided with gold and signed the Specie Resumption Act in 1875.' },
-      { id: 'rc-slaughter', term: 'Slaughter-House Cases', definition: '1873 rulings that read part of the 14th Amendment narrowly.', significance: 'Most civil rights were left to states.', examTip: 'Pair with Cruikshank.' },
-      { id: 'rc-1877', term: 'Compromise of 1877', imageId: 'electoral-commission-1877', definition: 'The name often given to the deal that settled the 1876 election.', significance: 'Hayes became president and troops pulled back.', examTip: 'Historians debate how much of a deal there was.' },
-      { id: 'rc-hayes', term: 'Rutherford B. Hayes', imageId: 'hayes-inauguration-1877', definition: 'President from 1877 to 1881.', significance: 'He removed the troops.', examTip: 'His hopes for equal rights did not come true.' },
+      { id: 'rc-slaughter', term: 'Slaughter-House Cases', definition: 'Supreme Court rulings of 1873 that read part of the 14th Amendment very narrowly.', significance: 'They left most civil rights for the states to protect.', examTip: 'Pair them with Cruikshank to show the Court weakening the amendment.' },
+      { id: 'rc-1877', term: 'Compromise of 1877', imageId: 'electoral-commission-1877', definition: 'The deal that is said to have settled the disputed election of 1876.', significance: 'Hayes became president, and the last federal troops guarding Republican governments pulled back.', examTip: 'Use it as the end of Reconstruction. Historians debate how much of a deal there was.' },
+      { id: 'rc-hayes', term: 'Rutherford B. Hayes', imageId: 'hayes-inauguration-1877', definition: 'The president from 1877 to 1881, who won a disputed election.', significance: 'Hayes removed the troops that protected Republican governments in Louisiana and South Carolina.', examTip: 'Southern Democrats promised Hayes they would respect Black rights, and they broke that promise.' },
     ],
   },
   quiz: [
@@ -38,9 +38,9 @@ export const END_STUDY_DATA: ChapterStudyData = {
     { id: 'rc7-q10', question: 'What did Grant’s veto of the inflation bill and the Specie Resumption Act show?', options: ['He wanted the government to coin silver as well as gold', 'He hoped to end the depression by printing more greenbacks', 'He favored money backed by gold over more paper money', 'He planned to pay off the war debt by taxing Southern cotton'], correctIndex: 2, rationale: 'Grant was a hard-money man. His choices kept the country on a gold-backed currency for the rest of the century and made the Republicans the party of sound money.', citationRef: 'rc7-7' },
   ],
   flashcards: [
-    { id: 'rc7-fc1', term: 'Samuel Tilden', definition: 'The Democratic candidate in 1876.', significance: 'He won the popular vote and lost the office.' },
-    { id: 'rc7-fc2', term: 'Electoral Commission', imageId: 'electoral-commission-1877', definition: 'The group that decided the disputed votes.', significance: 'It gave Hayes the presidency.' },
-    { id: 'rc7-fc3', term: 'Redemption', definition: 'White Democrats’ name for taking back control of Southern states.', significance: 'It ended Republican rule there.' },
-    { id: 'rc7-fc4', term: 'Jim Crow', definition: 'The system of segregation that grew after Reconstruction.', significance: 'It lasted into the 1960s.' },
+    { id: 'rc7-fc1', term: 'Samuel Tilden', definition: 'The Democrat who ran for president in 1876.', significance: 'Tilden got about 250,000 more votes than Hayes but lost the electoral count.' },
+    { id: 'rc7-fc2', term: 'Electoral Commission', imageId: 'electoral-commission-1877', definition: 'The group Congress set up to decide the disputed votes of 1876.', significance: 'It voted 8 to 7, along party lines, for Hayes.' },
+    { id: 'rc7-fc3', term: 'Redemption', definition: 'White Democrats’ word for taking back control of Southern states.', significance: 'The word made it sound holy, but it often came through violence and fraud.' },
+    { id: 'rc7-fc4', term: 'Jim Crow', definition: 'The laws and customs that kept Black and white Southerners apart after Reconstruction.', significance: 'The system lasted into the 1960s.' },
   ],
 };

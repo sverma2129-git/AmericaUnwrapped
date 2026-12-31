@@ -7,7 +7,11 @@ export const GZ_DISPUTES_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How the nation changed.', 'What deportation meant.', 'What the 2015 ruling said.'],
   briefing: {
     summary: 'A more diverse nation fought over immigration and climate, while the Court widened marriage rights.',
-    examTakeaways: ['Diversity grew.', 'Immigration split leaders.', 'Couples won the right to marry.'],
+    examTakeaways: [
+      'The immigration law of 1965 helped make the country much more diverse.',
+      'Congress failed to pass a broad immigration law, and states such as Arizona passed their own.',
+      'In 2015 the Supreme Court ruled that same-sex couples could marry in every state.',
+    ],
     keyTerms: [
       {
         id: 'gz-undocumented',

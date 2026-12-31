@@ -9,15 +9,15 @@ export const JOHNSON_STUDY_DATA: ChapterStudyData = {
     summary:
       'Johnson let Southern states return quickly and pardoned thousands. The new governments passed Black Codes that limited work and movement. Congress passed a civil rights bill. Johnson vetoed it, and Congress overrode him in 1866.',
     examTakeaways: [
-      'The plan: easy pardons and a fast return.',
-      'The reaction: Black Codes tied workers to employers.',
-      'The clash: Congress overrode Johnson’s veto.',
+      'The plan: Johnson pardoned thousands of former Confederates and let states run their own affairs.',
+      'The reaction: southern states passed Black Codes that tied Black workers to white employers.',
+      'The clash: in 1866 Congress passed a civil rights law over Johnson’s veto.',
     ],
     keyTerms: [
-      { id: 'rc-presidential', term: 'Presidential Reconstruction', imageId: 'andrew-johnson-portrait', definition: 'Johnson’s plan to restore Southern states on easy terms.', significance: 'It put many old leaders back in power.', examTip: 'Contrast it with the plan Congress passed in 1867.' },
-      { id: 'rc-black-codes', term: 'Black Codes', imageId: 'selling-a-freedman-1867', definition: 'Southern laws of 1865 and 1866 that limited Black freedom.', significance: 'They pushed Congress to act.', examTip: 'Give one rule, such as losing pay for quitting.' },
-      { id: 'rc-civil-rights-66', term: 'Civil Rights Act of 1866', definition: 'A law making people born in the country citizens.', significance: 'It passed over a veto.', examTip: 'American Indians were left out.' },
-      { id: 'rc-override', term: 'Override', definition: 'Passing a bill again with two thirds of each house after a veto.', significance: 'It let Congress beat the president.', examTip: 'Use 1866 as the example.' },
+      { id: 'rc-presidential', term: 'Presidential Reconstruction', imageId: 'andrew-johnson-portrait', definition: 'Johnson’s plan to bring Southern states back quickly on easy terms.', significance: 'It put many former Confederate leaders back in charge of their states.', examTip: 'Contrast it with the 1867 plan from Congress, which required votes for Black men.' },
+      { id: 'rc-black-codes', term: 'Black Codes', imageId: 'selling-a-freedman-1867', definition: 'Southern laws of 1865 and 1866 that limited what freed people could do.', significance: 'They made Congress think that slavery was coming back in a new form.', examTip: 'Give one rule, such as losing a year’s pay for quitting a job.' },
+      { id: 'rc-civil-rights-66', term: 'Civil Rights Act of 1866', definition: 'An 1866 law that made everyone born in the country a citizen, except American Indians.', significance: 'Johnson vetoed it, and Congress passed it anyway.', examTip: 'Link it to the 14th Amendment, which put the same idea into the Constitution.' },
+      { id: 'rc-override', term: 'Override', definition: 'A vote of two thirds in each house of Congress that passes a bill after a veto.', significance: 'In 1866 it showed that Congress, not Johnson, would lead Reconstruction.', examTip: 'Use the Civil Rights Act of 1866 as your example.' },
       { id: 'rc-ten-percent', term: 'Ten Percent Plan', definition: 'Lincoln’s 1863 offer: a state could form a new government once one in ten of its prewar voters swore loyalty.', significance: 'It showed Lincoln wanted a quick, mild return.', examTip: 'Contrast it with the Wade-Davis Bill, which Congress passed in 1864.' },
       { id: 'rc-wade-davis', term: 'Wade-Davis Bill', definition: 'An 1864 plan from Congress that required a majority of white citizens to swear loyalty first.', significance: 'Lincoln’s pocket veto started the fight over who would lead Reconstruction.', examTip: 'A pocket veto means the president let a bill die after Congress adjourned.' },
     ],
@@ -35,9 +35,9 @@ export const JOHNSON_STUDY_DATA: ChapterStudyData = {
     { id: 'rc2-q8', question: 'How did the Wade-Davis Bill differ from Lincoln’s Ten Percent Plan?', options: ['It let states return as soon as they asked', 'It required a majority of white citizens to swear loyalty', 'It gave land to every freed family in the South', 'It let former Confederate leaders keep their seats in Congress'], correctIndex: 1, rationale: 'Lincoln asked for one in ten of a state’s prewar voters. Congress wanted a majority of white citizens, and Lincoln pocket vetoed its bill.', citationRef: 'rc2-5' },
   ],
   flashcards: [
-    { id: 'rc2-fc1', term: 'Andrew Johnson', imageId: 'andrew-johnson-portrait', definition: 'The president after Lincoln.', significance: 'He clashed with Congress over the South.' },
-    { id: 'rc2-fc2', term: 'Pardon', definition: 'Official forgiveness for an offense.', significance: 'Johnson gave thousands.' },
-    { id: 'rc2-fc3', term: 'Veto', definition: 'The president’s refusal to sign a bill.', significance: 'Congress can override it.' },
-    { id: 'rc2-fc4', term: 'Vagrancy rules', definition: 'Laws punishing people with no proof of work or home.', significance: 'They were used to force Black people to work.' },
+    { id: 'rc2-fc1', term: 'Andrew Johnson', imageId: 'andrew-johnson-portrait', definition: 'The Tennessee Democrat who became president when Lincoln was killed.', significance: 'Johnson fought Congress over how to treat the South and freed people.' },
+    { id: 'rc2-fc2', term: 'Pardon', definition: 'Official forgiveness for a crime.', significance: 'Johnson gave thousands to former Confederates, which put many back in power.' },
+    { id: 'rc2-fc3', term: 'Veto', definition: 'A president’s refusal to sign a bill into law.', significance: 'Congress can still pass the bill with two thirds of each house.' },
+    { id: 'rc2-fc4', term: 'Vagrancy rules', definition: 'Laws that let police arrest people who couldn’t prove they had a home or a job.', significance: 'Southern states used them to force Black people to work for whites.' },
   ],
 };

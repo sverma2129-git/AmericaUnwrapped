@@ -7,7 +7,11 @@ export const KW_COURTS_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What early cases won.', 'What Brown decided.', 'Why troops went to Little Rock.'],
   briefing: {
     summary: 'Judges ruled against split schools. It took army troops to make some states obey.',
-    examTakeaways: ['Lawyers won key cases.', 'Brown struck a rule.', 'Resistance needed force.'],
+    examTakeaways: [
+      'NAACP lawyers won a string of smaller cases before they took on segregated schools.',
+      'In 1954 Brown v. Board of Education ruled that separate schools are unequal by nature.',
+      'In 1957 Eisenhower sent troops to Little Rock to protect nine Black students.',
+    ],
     keyTerms: [
       {
         id: 'kw-brown-term',

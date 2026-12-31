@@ -7,7 +7,11 @@ export const EM_DOLLARS_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What dollar diplomacy was.', 'What Wilson did.', 'What stayed the same.'],
   briefing: {
     summary: 'Taft used loans and Wilson spoke of morals, but both sent troops. American power reached across the hemisphere.',
-    examTakeaways: ['Money and force went together.', 'Wilson intervened often.', 'Policy kept its direction.'],
+    examTakeaways: [
+      'Taft tried to use loans in place of troops, but he sent marines to Nicaragua anyway.',
+      'Wilson promised a foreign policy based on what was right, yet sent troops to Haiti and Mexico.',
+      'All three presidents assumed the United States could control events in nearby countries.',
+    ],
     keyTerms: [
       {
         id: 'em-dollar-diplomacy',

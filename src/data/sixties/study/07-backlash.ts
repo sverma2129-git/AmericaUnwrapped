@@ -7,7 +7,11 @@ export const SX_BACKLASH_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What hippies rejected.', 'What Nixon promised.', 'Who voted for him.'],
   briefing: {
     summary: 'Some young people broke old rules. Many voters did not like it, and they chose Nixon.',
-    examTakeaways: ['Youth rejected old ways.', 'Voters wanted order.', 'Nixon won the suburbs.'],
+    examTakeaways: [
+      'Hippies turned away from their parents’ values, and their music and styles spread widely.',
+      'Many voters were tired of riots and protests and wanted order.',
+      'Nixon won in 1968 by appealing to suburbs, white Southerners and people who did not protest.',
+    ],
     keyTerms: [
       {
         id: 'sx-counterculture',

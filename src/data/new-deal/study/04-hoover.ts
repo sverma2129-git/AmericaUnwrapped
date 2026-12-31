@@ -7,7 +7,11 @@ export const ND_HOOVER_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What Hoover tried.', 'What happened to the veterans.', 'Why he lost.'],
   briefing: {
     summary: 'Hoover relied on pledges and loans. Force against veterans hurt him, and Roosevelt won easily.',
-    examTakeaways: ['Hoover trusted private help.', 'He later lent to banks.', 'Voters chose a new path.'],
+    examTakeaways: [
+      'Hoover asked businesses and charities to help by choice, but the need was too great.',
+      'In 1932 he set up an agency to lend to banks, yet gave no direct aid to hungry families.',
+      'Voters chose Roosevelt in 1932, and he carried all but six states.',
+    ],
     keyTerms: [
       {
         id: 'nd-voluntarism',

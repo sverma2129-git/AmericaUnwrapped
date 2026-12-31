@@ -7,7 +7,11 @@ export const EM_BIG_STICK_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What Platt did.', 'How Panama was made.', 'What the corollary claimed.'],
   briefing: {
     summary: 'Cuba had to accept limits. Warships helped Panama split from its ruler. Then Roosevelt said the United States could act as police in the area.',
-    examTakeaways: ['Power shaped neighbors.', 'The canal was a strategic prize.', 'The Monroe Doctrine grew.'],
+    examTakeaways: [
+      'The Platt Amendment left Cuba independent in name but gave the United States a say in its affairs.',
+      'The United States backed Panama’s revolt in 1903 so that it could build the canal.',
+      'The Roosevelt Corollary turned a warning to Europe into a claim that America could step in.',
+    ],
     keyTerms: [
       {
         id: 'em-platt',

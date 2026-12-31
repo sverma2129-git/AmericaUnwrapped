@@ -7,7 +7,11 @@ export const GZ_CLINTON_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How Clinton won.', 'What the pact did.', 'How welfare changed.'],
   briefing: {
     summary: 'Clinton won as a centrist, signed a trade pact and agreed to limits on welfare.',
-    examTakeaways: ['Clinton ran to the center.', 'Trade barriers fell.', 'Welfare got limits.'],
+    examTakeaways: [
+      'Clinton ran as a New Democrat who mixed help for working families with limits on spending.',
+      'NAFTA lowered trade barriers with Canada and Mexico, and some towns lost factory jobs.',
+      'The 1996 welfare law set time limits on aid and required most adults to work.',
+    ],
     keyTerms: [
       {
         id: 'gz-new-democrat',

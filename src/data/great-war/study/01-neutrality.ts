@@ -7,7 +7,11 @@ export const GW_NEUTRALITY_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How the war began.', 'What submarines did.', 'Why Wilson held back.'],
   briefing: {
     summary: 'War spread across Europe in 1914. The United States stayed out but kept trading. Submarine attacks made that hard.',
-    examTakeaways: ['Alliances widened the war.', 'Trade went on.', 'Submarines killed Americans.'],
+    examTakeaways: [
+      'A web of alliances turned one killing in 1914 into a war across Europe.',
+      'The United States stayed neutral, but most of its trade and loans went to the Allies.',
+      'German submarines killed Americans, including 128 on the Lusitania in 1915.',
+    ],
     keyTerms: [
       {
         id: 'gw-neutrality',

@@ -7,7 +7,11 @@ export const WW_EUROPE_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How the Allies advanced.', 'What the camps revealed.', 'What Yalta decided.'],
   briefing: {
     summary: 'The Allies landed in France, found the camps and forced Germany to surrender in 1945.',
-    examTakeaways: ['Two fronts crushed Germany.', 'The camps showed horror.', 'Yalta left hard questions.'],
+    examTakeaways: [
+      'D-Day opened a second front in 1944, so Germany had to fight in both the west and the east.',
+      'The Nazis murdered about six million Jews, along with Roma, disabled people and many others.',
+      'At Yalta, Stalin promised free elections in Poland, but they never truly came.',
+    ],
     keyTerms: [
       {
         id: 'ww-d-day',

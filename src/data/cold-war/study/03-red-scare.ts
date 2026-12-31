@@ -7,7 +7,11 @@ export const KW_RED_SCARE_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What the hearings did.', 'Why charges spread.', 'Who objected.'],
   briefing: {
     summary: 'Fear led to hearings and reckless charges, until the Senate condemned the loudest accuser.',
-    examTakeaways: ['Hearings cost many their jobs.', 'Some spies were real.', 'Critics defended free speech.'],
+    examTakeaways: [
+      'Hearings and blacklists cost many people their jobs, often without proof of any crime.',
+      'Some Soviet spying was real, which made wild charges easier to believe.',
+      'Joseph McCarthy lost his power in 1954 after Americans watched him bully people on television.',
+    ],
     keyTerms: [
       {
         id: 'kw-huac',

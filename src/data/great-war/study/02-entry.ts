@@ -7,7 +7,11 @@ export const GW_ENTRY_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['What Germany decided.', 'What the telegram said.', 'How Wilson made his case.'],
   briefing: {
     summary: 'Submarine attacks and a secret offer to Mexico turned opinion. Wilson asked for war to protect democracy, and Congress agreed.',
-    examTakeaways: ['Germany took a risk.', 'The telegram angered the public.', 'Wilson spoke of ideals.'],
+    examTakeaways: [
+      'Germany went back to sinking ships without limit. It bet that it could win before Americans arrived.',
+      'The Zimmermann telegram offered Mexico land in the Southwest and made Americans furious.',
+      'Wilson asked for war to make the world safe for democracy. Fifty-six members of Congress voted no.',
+    ],
     keyTerms: [
       {
         id: 'gw-zimmermann-term',

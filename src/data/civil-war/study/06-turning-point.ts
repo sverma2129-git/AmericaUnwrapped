@@ -9,15 +9,15 @@ export const TURNING_POINT_STUDY_DATA: ChapterStudyData = {
     summary:
       'In July 1863, the Union won at Gettysburg and took Vicksburg. The draft set off riots in New York. Women took on new work and cared for the wounded. In November, Lincoln gave the Gettysburg Address.',
     examTakeaways: [
-      'The east: Gettysburg ended Lee’s push into the North.',
-      'The west: Vicksburg gave the Union the Mississippi River.',
-      'The meaning: Lincoln tied the war to liberty and equality.',
+      'The east: Lee lost at Gettysburg in July 1863 and never invaded the North again.',
+      'The west: Vicksburg fell a day later, which gave the Union the whole Mississippi River.',
+      'The meaning: at Gettysburg, Lincoln tied the war to liberty and equality.',
     ],
     keyTerms: [
-      { id: 'gettysburg', term: 'Gettysburg', imageId: 'gettysburg-dead-1863', definition: 'A three-day battle in Pennsylvania in July 1863.', significance: 'It was the bloodiest single battle of the war.', examTip: 'Pair it with Vicksburg.' },
-      { id: 'vicksburg', term: 'Vicksburg', definition: 'A river city taken after a 47-day siege.', significance: 'Its fall split the Confederacy.', examTip: 'Grant led the siege.' },
-      { id: 'draft', term: 'Draft', imageId: 'draft-riot-1863', definition: 'A system that calls people to serve in the army.', significance: 'The $300 choice caused anger.', examTip: 'Link it to the New York riots.' },
-      { id: 'address', term: 'Gettysburg Address', definition: 'Lincoln’s short speech at a soldiers’ cemetery.', significance: 'It linked the war to equality.', examTip: 'Connect it to the Declaration of Independence.' },
+      { id: 'gettysburg', term: 'Gettysburg', imageId: 'gettysburg-dead-1863', definition: 'A battle in Pennsylvania in July 1863 that lasted three days.', significance: 'Lee lost and never invaded the North again. It was the bloodiest battle of the war.', examTip: 'Pair it with Vicksburg, which fell to Grant on July 4, 1863.' },
+      { id: 'vicksburg', term: 'Vicksburg', definition: 'A city on the Mississippi River that Grant captured after a 47-day siege.', significance: 'The Union now held the whole river, and the Confederacy was cut in two.', examTip: 'Pair it with Gettysburg in the same week to explain the turning point of the war.' },
+      { id: 'draft', term: 'Draft', imageId: 'draft-riot-1863', definition: 'A system that makes people serve in the army.', significance: 'A man could pay 300 dollars to send someone in his place, which made poorer men angry.', examTip: 'Link it to the New York riots of July 1863, when mobs attacked Black residents.' },
+      { id: 'address', term: 'Gettysburg Address', definition: 'Lincoln’s short speech at a soldiers’ cemetery in November 1863.', significance: 'Lincoln said the war was a test of a nation based on liberty and equality.', examTip: 'Connect it to the Declaration of Independence, which Lincoln quoted.' },
     ],
   },
   quiz: [
@@ -32,9 +32,9 @@ export const TURNING_POINT_STUDY_DATA: ChapterStudyData = {
     { id: 'cw6-q7', question: 'This engraving shows the New York draft riots of July 1863. What do the riots most directly show?', imageId: 'draft-riot-1863', options: ['Strong Northern support for emancipation', 'Anger at the draft mixed with racism in the North', 'Confederate raiders had reached New York City by sea', 'Most Northerners were eager to join the army'], correctIndex: 1, rationale: 'White mobs angry about the draft attacked Black New Yorkers and burned the Colored Orphan Asylum.', citationRef: 'cw6-3' },
   ],
   flashcards: [
-    { id: 'cw6-fc1', term: 'Ulysses S. Grant', definition: 'The Union general who took Vicksburg.', significance: 'He later led all Union armies.' },
-    { id: 'cw6-fc2', term: 'Draft riots', imageId: 'draft-riot-1863', definition: 'Violence in New York in July 1863.', significance: 'Black residents were attacked.' },
-    { id: 'cw6-fc3', term: 'Clara Barton', definition: 'A relief worker and nurse.', significance: 'She later led the American Red Cross.' },
-    { id: 'cw6-fc4', term: 'Homestead Act', definition: 'An 1862 law offering western land to settlers.', significance: 'It shaped western settlement.' },
+    { id: 'cw6-fc1', term: 'Ulysses S. Grant', definition: 'The Union general who took Vicksburg.', significance: 'Lincoln later put Grant in charge of all Union armies.' },
+    { id: 'cw6-fc2', term: 'Draft riots', imageId: 'draft-riot-1863', definition: 'Days of mob violence in New York City in July 1863, set off by the draft.', significance: 'Mobs lynched at least eleven Black New Yorkers and burned an orphanage.' },
+    { id: 'cw6-fc3', term: 'Clara Barton', definition: 'A nurse who carried supplies to battlefields and cared for the wounded.', significance: 'Barton later founded the American Red Cross.' },
+    { id: 'cw6-fc4', term: 'Homestead Act', definition: 'An 1862 law that offered free western land to settlers.', significance: 'Congress could pass it because Southern members had left.' },
   ],
 };

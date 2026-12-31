@@ -7,7 +7,11 @@ export const WW_RIGHTS_STUDY_DATA: ChapterStudyData = {
   whatYouWillLearn: ['How an order was won.', 'Who served and how.', 'Where bias remained.'],
   briefing: {
     summary: 'Pressure won a fair jobs order, and many groups served, but bias and segregation continued.',
-    examTakeaways: ['Pressure won a new order.', 'Many groups served.', 'Bias did not end.'],
+    examTakeaways: [
+      'A. Philip Randolph planned a huge march, and it pushed Roosevelt to ban unfair hiring in defense work.',
+      'Black, Native and Mexican American people served or worked for the war, often without equal treatment.',
+      'The army stayed segregated. In Los Angeles in 1943, servicemen attacked young Mexican Americans.',
+    ],
     keyTerms: [
       {
         id: 'ww-double-v',
