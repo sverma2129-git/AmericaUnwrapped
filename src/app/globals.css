@@ -213,9 +213,10 @@ h2.font-display {
   letter-spacing: -0.01em;
 }
 
-/* A new flashcard slides into place. */
+/* A new flashcard slides into place. On small screens it rises instead,
+   because a sideways start would push past the edge and widen the page. */
 @keyframes card-in {
-  from { opacity: 0; translate: 1.5rem 0; }
+  from { opacity: 0; translate: var(--card-from, 1.5rem 0); }
 }
 
 /* Page header photos drift closer while their titles rise. */
@@ -250,7 +251,7 @@ h2.font-display {
 @keyframes photo-reveal { from { opacity: 0.1; scale: 0.92; } }
 
 /* The President's desk: memos are dealt onto the desk and the signature stamp lands. */
-@keyframes desk-deal { from { opacity: 0; translate: 3rem -1.5rem; } }
+@keyframes desk-deal { from { opacity: 0; translate: var(--deal-from, 3rem -1.5rem); } }
 @keyframes desk-stamp { from { opacity: 0; scale: 2.6; } }
 
 .desk-stamp { rotate: -10deg; }
@@ -264,6 +265,10 @@ h2.font-display {
    leave the same way. Browsers without these features open them instantly. */
 @media (prefers-reduced-motion: no-preference) {
   .card-in { animation: card-in 240ms ease-out; }
+  @media (width < 64rem) {
+    .card-in { --card-from: 0 1rem; }
+    .desk-deal { --deal-from: 0 -1.5rem; }
+  }
 
   dialog {
     opacity: 0;
