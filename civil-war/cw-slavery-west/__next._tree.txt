@@ -4,6 +4,6 @@
 :HL["/AmericaUnwrapped/_next/static/media/cf9a11b6772b9533-s.p.1elj1f4z6aq4a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/AmericaUnwrapped/images/civil-war/fugitive-slave-law-1850.jpg","image",{"fetchPriority":"high"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":{"n":"slug","t":"d","k":"cw-slavery-west","s":["study-guide"]},"h":96,"c":"$Q3"}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"cw-slavery-west","s":["fort-sumter","study-guide"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"civil-war","h":64,"c":"$Q2"}]]
-0:{"b":"knECTwS-aoMZcKoHBTXIV","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"8Nw47uRKAHQRbkxpliOB7","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
