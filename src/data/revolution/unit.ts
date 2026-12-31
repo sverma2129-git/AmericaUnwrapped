@@ -18,6 +18,13 @@ export const REVOLUTION_UNIT: UnitContent = {
   card: 'revolution',
   photo: UNIT_HERO,
   chapters: REVOLUTION_CHAPTERS,
+  simulation: {
+    href: '/revolution/trenton',
+    title: 'You’re the general. What now?',
+    detail: 'Washington’s decisions in the winter of 1776, from the retreat to Trenton.',
+    imageId: 'washington-delaware',
+    label: 'Winter 1776',
+  },
   parts: REVOLUTION_PARTS,
   study: REVOLUTION_STUDY_DATA,
   timeline: REVOLUTION_TIMELINE,
