@@ -102,13 +102,19 @@ export default function UnitPage({ unit }: { unit: UnitContent }) {
                 href={chapterHref(firstChapter)}
                 className="rounded-sm bg-brand px-6 py-3 text-base font-semibold text-white hover:bg-brand-hover"
               >
-                Read the story
+                Read the chapters
               </Link>
               <Link
                 href={studyHref}
                 className="rounded-sm border border-white/80 px-6 py-3 text-base font-semibold text-white hover:bg-white/10"
               >
-                Study for your test
+                Study guide
+              </Link>
+              <Link
+                href={`${studyHref}#quiz`}
+                className="rounded-sm border border-white/80 px-6 py-3 text-base font-semibold text-white hover:bg-white/10"
+              >
+                Practice quiz
               </Link>
               {unit.testReview && (
                 <Link

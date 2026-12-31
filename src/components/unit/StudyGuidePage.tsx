@@ -2,8 +2,9 @@ import React from 'react';
 import CopyLinkButton from '@/components/common/CopyLinkButton';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import UnitModes from './UnitModes';
 import { PRESIDENT_LABELS, type UnitContent } from '@/types/unit';
-import { chapterHref, getChapter, unitHref } from '@/data/units';
+import { chapterHref, getChapter, studyGuideHref, unitHref } from '@/data/units';
 import { buildGlossaryEntries, collectQuizItems } from '@/lib/study';
 import Figure from '@/components/common/Figure';
 import { StudyFocusProvider } from '@/components/study/guide/StudyFocus';
@@ -102,13 +103,15 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
               <li aria-current="page" className="text-ink">
                 Study guide
               </li>
-              <li className="ml-auto">
-                <Link href={chapterHref(unit.chapters[0])} className="font-semibold text-brand hover:text-brand-hover">
-                  Read the chapters
-                </Link>
-              </li>
             </ol>
           </nav>
+          <UnitModes
+            className="mt-4"
+            current="guide"
+            readHref={chapterHref(unit.chapters[0])}
+            guideHref={studyGuideHref(unit.id)}
+            quizHref={`${studyGuideHref(unit.id)}#quiz`}
+          />
           {unit.testReview && (
             <p className="mt-3 text-base">
               <Link

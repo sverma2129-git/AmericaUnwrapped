@@ -56,6 +56,9 @@ export default function ChapterNavBar({ chapter: currentChapter, place }: { chap
           <Link href={place.studyHref} className="text-brand hover:text-brand-hover">
             Study guide
           </Link>
+          <Link href={`${place.studyHref}#quiz`} className="hidden text-brand hover:text-brand-hover sm:inline">
+            Practice quiz
+          </Link>
           {prev && (
             <Link href={prev.href} className="hidden text-ink-muted hover:text-brand sm:inline" aria-label={`Previous: Chapter ${prev.number}, ${prev.title}`}>
               Previous
