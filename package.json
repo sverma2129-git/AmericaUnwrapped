@@ -11,6 +11,7 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
+    "visits": "node --no-warnings --experimental-strip-types scripts/visits.mjs",
     "validate": "vitest run src/data"
   },
   "dependencies": {

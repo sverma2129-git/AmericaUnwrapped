@@ -55,7 +55,7 @@ export default function TeachersPage() {
             : `${UNITS.length} units, each with a study guide, for U.S. History and AP U.S. History classes.`}
         </p>
         <p className="mt-4 max-w-[62ch] text-base text-ink-muted">
-          Free. No ads, accounts or tracking.
+          Free. No ads, accounts or cookies.
         </p>
       </header>
 
