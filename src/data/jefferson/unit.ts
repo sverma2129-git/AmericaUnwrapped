@@ -1,3 +1,4 @@
+import { SLAVERY_2024, WOMEN_2026 } from '@/data/pastDbqs';
 import type { UnitContent } from '@/types/unit';
 import { JEFFERSON_CHAPTERS, JEFFERSON_PARTS } from './chapters';
 import { JEFFERSON_STUDY_DATA } from './studyData';
@@ -56,7 +57,7 @@ export const JEFFERSON_UNIT: UnitContent = {
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
     apExam: AP_EXAM,
-    pastExamQuestions: [],
+    pastExamQuestions: [SLAVERY_2024, WOMEN_2026],
     pastExamHeading: 'The Jeffersonian era on past AP exams',
   },
   contentNote: 'This unit describes slavery and war against Native nations.',

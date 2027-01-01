@@ -1,3 +1,4 @@
+import { ECONOMY_2025 } from '@/data/pastDbqs';
 import type { UnitContent } from '@/types/unit';
 import { GILDED_CHAPTERS, GILDED_PARTS } from './chapters';
 import { GILDED_STUDY_DATA } from './studyData';
@@ -39,7 +40,7 @@ export const GILDED_UNIT: UnitContent = {
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
     apExam: AP_EXAM,
-    pastExamQuestions: [],
+    pastExamQuestions: [ECONOMY_2025],
     pastExamHeading: 'The Gilded Age on past AP exams',
   },
   contentNote: 'This unit describes lynching and racist violence and quotes laws and speakers who used the language and prejudices of their time.',

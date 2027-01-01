@@ -1,3 +1,4 @@
+import { GOVERNMENT_2025 } from '@/data/pastDbqs';
 import type { UnitContent } from '@/types/unit';
 import { COLD_WAR_CHAPTERS, COLD_WAR_PARTS } from './chapters';
 import { COLD_WAR_STUDY_DATA } from './studyData';
@@ -56,7 +57,7 @@ export const COLD_WAR_UNIT: UnitContent = {
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
     apExam: AP_EXAM,
-    pastExamQuestions: [],
+    pastExamQuestions: [GOVERNMENT_2025],
     pastExamHeading: 'The early Cold War on past AP exams',
   },
   contentNote: 'This unit describes racist violence, including the murder of a child.',

@@ -1,3 +1,4 @@
+import { SLAVERY_2024, WOMEN_2026 } from '@/data/pastDbqs';
 import type { UnitContent } from '@/types/unit';
 import { JACKSON_CHAPTERS, JACKSON_PARTS } from './chapters';
 import { JACKSON_STUDY_DATA } from './studyData';
@@ -56,7 +57,7 @@ export const JACKSON_UNIT: UnitContent = {
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
     apExam: AP_EXAM,
-    pastExamQuestions: [],
+    pastExamQuestions: [SLAVERY_2024, WOMEN_2026],
     pastExamHeading: 'Jacksonian America on past AP exams',
   },
   contentNote: 'This unit describes forced removal of Native nations, slavery and racial exclusion.',

@@ -1,3 +1,4 @@
+import { GOVERNMENT_2025 } from '@/data/pastDbqs';
 import type { UnitContent } from '@/types/unit';
 import { SIXTIES_CHAPTERS, SIXTIES_PARTS } from './chapters';
 import { SIXTIES_STUDY_DATA } from './studyData';
@@ -63,7 +64,7 @@ export const SIXTIES_UNIT: UnitContent = {
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
     apExam: AP_EXAM,
-    pastExamQuestions: [],
+    pastExamQuestions: [GOVERNMENT_2025],
     pastExamHeading: 'The 1960s on past AP exams',
   },
   contentNote: 'This unit describes racist violence, assassination and drug use.',

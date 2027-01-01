@@ -1,3 +1,4 @@
+import { ECONOMY_2025 } from '@/data/pastDbqs';
 import type { UnitContent } from '@/types/unit';
 import { PROGRESSIVE_CHAPTERS, PROGRESSIVE_PARTS } from './chapters';
 import { PROGRESSIVE_STUDY_DATA } from './studyData';
@@ -40,7 +41,7 @@ export const PROGRESSIVE_UNIT: UnitContent = {
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
     apExam: AP_EXAM,
-    pastExamQuestions: [],
+    pastExamQuestions: [ECONOMY_2025],
     pastExamHeading: 'The Progressive Era on past AP exams',
   },
   contentNote: 'This unit describes a deadly factory fire, racist violence and laws that took away Black voting rights.',

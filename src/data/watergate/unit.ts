@@ -1,3 +1,4 @@
+import { GOVERNMENT_2025 } from '@/data/pastDbqs';
 import type { UnitContent } from '@/types/unit';
 import { WATERGATE_CHAPTERS, WATERGATE_PARTS } from './chapters';
 import { WATERGATE_STUDY_DATA } from './studyData';
@@ -81,7 +82,7 @@ export const WATERGATE_UNIT: UnitContent = {
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
     apExam: AP_EXAM,
-    pastExamQuestions: [],
+    pastExamQuestions: [GOVERNMENT_2025],
     pastExamHeading: 'Watergate on past AP exams',
   },
   featured: {

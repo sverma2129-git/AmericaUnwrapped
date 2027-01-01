@@ -1,3 +1,4 @@
+import { ECONOMY_2025 } from '@/data/pastDbqs';
 import type { UnitContent } from '@/types/unit';
 import { WEST_CHAPTERS, WEST_PARTS } from './chapters';
 import { WEST_STUDY_DATA } from './studyData';
@@ -39,7 +40,7 @@ export const WEST_UNIT: UnitContent = {
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
     apExam: AP_EXAM,
-    pastExamQuestions: [],
+    pastExamQuestions: [ECONOMY_2025],
     pastExamHeading: 'The West on past AP exams',
   },
   contentNote: 'This unit describes massacres and racist violence and quotes laws and speakers who used the prejudices of their time.',

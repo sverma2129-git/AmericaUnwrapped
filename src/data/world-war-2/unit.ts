@@ -1,3 +1,4 @@
+import { THREATS_2024 } from '@/data/pastDbqs';
 import type { UnitContent } from '@/types/unit';
 import { WORLD_WAR_2_CHAPTERS, WORLD_WAR_2_PARTS } from './chapters';
 import { WORLD_WAR_2_STUDY_DATA } from './studyData';
@@ -56,7 +57,7 @@ export const WORLD_WAR_2_UNIT: UnitContent = {
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
     apExam: AP_EXAM,
-    pastExamQuestions: [],
+    pastExamQuestions: [THREATS_2024],
     pastExamHeading: 'World War II on past AP exams',
   },
   contentNote: 'This unit describes genocide, atomic bombing, forced removal and racist language from the period.',

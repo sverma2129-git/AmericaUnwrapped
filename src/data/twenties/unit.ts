@@ -1,3 +1,4 @@
+import { THREATS_2024 } from '@/data/pastDbqs';
 import type { UnitContent } from '@/types/unit';
 import { TWENTIES_CHAPTERS, TWENTIES_PARTS } from './chapters';
 import { TWENTIES_STUDY_DATA } from './studyData';
@@ -56,7 +57,7 @@ export const TWENTIES_UNIT: UnitContent = {
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
     apExam: AP_EXAM,
-    pastExamQuestions: [],
+    pastExamQuestions: [THREATS_2024],
     pastExamHeading: 'The 1920s on past AP exams',
   },
   contentNote: 'This unit describes racist groups, stereotypes and the execution of two men.',

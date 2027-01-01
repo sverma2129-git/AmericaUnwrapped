@@ -1,3 +1,4 @@
+import { GOVERNMENT_2025 } from '@/data/pastDbqs';
 import type { UnitContent } from '@/types/unit';
 import { NEW_DEAL_CHAPTERS, NEW_DEAL_PARTS } from './chapters';
 import { NEW_DEAL_STUDY_DATA } from './studyData';
@@ -56,7 +57,7 @@ export const NEW_DEAL_UNIT: UnitContent = {
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
     apExam: AP_EXAM,
-    pastExamQuestions: [],
+    pastExamQuestions: [GOVERNMENT_2025],
     pastExamHeading: 'The Great Depression and New Deal on past AP exams',
   },
   contentNote: 'This unit describes hunger, racist injustice and police violence.',

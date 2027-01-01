@@ -1,3 +1,4 @@
+import { THREATS_2024 } from '@/data/pastDbqs';
 import type { UnitContent } from '@/types/unit';
 import { GREAT_WAR_CHAPTERS, GREAT_WAR_PARTS } from './chapters';
 import { GREAT_WAR_STUDY_DATA } from './studyData';
@@ -50,7 +51,7 @@ export const GREAT_WAR_UNIT: UnitContent = {
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
     apExam: AP_EXAM,
-    pastExamQuestions: [],
+    pastExamQuestions: [THREATS_2024],
     pastExamHeading: 'World War I on past AP exams',
   },
   contentNote: 'This unit describes war deaths, disease, racist violence and limits on free speech.',

@@ -1,3 +1,4 @@
+import { SLAVERY_2024, WOMEN_2026 } from '@/data/pastDbqs';
 import type { UnitContent } from '@/types/unit';
 import { ANTEBELLUM_CHAPTERS, ANTEBELLUM_PARTS } from './chapters';
 import { ANTEBELLUM_STUDY_DATA } from './studyData';
@@ -56,7 +57,7 @@ export const ANTEBELLUM_UNIT: UnitContent = {
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
     apExam: AP_EXAM,
-    pastExamQuestions: [],
+    pastExamQuestions: [SLAVERY_2024, WOMEN_2026],
     pastExamHeading: 'Markets, slavery and reform on past AP exams',
   },
   contentNote: 'This unit describes slavery, sexual violence against enslaved women and anti-immigrant hostility.',

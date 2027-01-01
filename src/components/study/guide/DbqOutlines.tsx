@@ -91,7 +91,7 @@ export default function DbqOutlines({
       <aside className="self-start rounded-sm bg-parchment p-5 sm:p-6">
         <h3 className="font-display text-lg font-bold text-navy">{heading}</h3>
         <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-          Described in our own words. Your teacher can get the originals from AP Classroom.
+          Described in our own words. A past question may cover more years than this unit.
         </p>
         <ul className="mt-4 space-y-4">
           {pastQuestions.map((q) => (
@@ -100,6 +100,16 @@ export default function DbqOutlines({
                 {q.exam}: {q.question}
               </p>
               <p className="mt-1 text-sm leading-relaxed text-ink-muted">{q.summary}</p>
+              {q.url && (
+                <a
+                  href={q.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-1 inline-block py-1 text-sm font-semibold text-brand underline decoration-brand-rule underline-offset-2 hover:decoration-brand"
+                >
+                  Open the {q.exam} booklet (PDF)
+                </a>
+              )}
             </li>
           ))}
         </ul>

@@ -46,6 +46,8 @@ export interface PastExamQuestion {
   exam: string;
   question: string;
   summary: string;
+  /** The released booklet, when it is public. */
+  url?: string;
 }
 
 /** A question the unit test keeps asking, with the chapters that teach it. */

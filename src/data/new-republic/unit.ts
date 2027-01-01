@@ -1,3 +1,4 @@
+import { SLAVERY_2024, WOMEN_2026 } from '@/data/pastDbqs';
 import type { UnitContent } from '@/types/unit';
 import { NEW_REPUBLIC_CHAPTERS, NEW_REPUBLIC_PARTS } from './chapters';
 import { NEW_REPUBLIC_STUDY_DATA } from './studyData';
@@ -65,7 +66,7 @@ export const NEW_REPUBLIC_UNIT: UnitContent = {
     writingPractice: WRITING_PRACTICE,
     dbqPrompts: DBQ_PROMPTS,
     apExam: AP_EXAM,
-    pastExamQuestions: [],
+    pastExamQuestions: [SLAVERY_2024, WOMEN_2026],
     pastExamHeading: 'The new republic on past AP exams',
   },
   contentNote: 'This unit describes slavery, the execution of enslaved rebels and war against Native nations.',
