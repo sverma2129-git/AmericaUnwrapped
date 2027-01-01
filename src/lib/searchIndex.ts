@@ -1,5 +1,5 @@
 import { PRESIDENT_LABELS, type UnitContent } from '@/types/unit';
-import { UNITS, chapterCount, chapterHref, studyGuideHref, unitHref } from '@/data/units';
+import { UNITS, apPracticeHref, chapterCount, chapterHref, studyGuideHref, unitHref } from '@/data/units';
 import { buildGlossaryEntries, splitPresidencyName, visualText } from '@/lib/study';
 import type { SearchEntry } from '@/lib/search';
 
@@ -43,7 +43,8 @@ function unitPages(unit: UnitContent): SearchEntry[] {
     { t: 'Practice quiz', k: `${unit.shortTitle} study guide`, u: `${study}#quiz`, s: 'Answer practice questions, then read why. A quick review of ten questions, or all of them.' },
     { t: 'Flashcards', k: `${unit.shortTitle} study guide`, u: `${study}#flashcards`, s: 'Flip cards and sort them into Got it and Still learning.' },
     { t: 'Glossary', k: `${unit.shortTitle} study guide`, u: `${study}#glossary`, s: 'Every key term in the unit, with definitions.' },
-    { t: 'Writing practice', k: `${unit.shortTitle} study guide`, u: `${study}#essays`, s: 'Short paragraph answers with samples, plus longer prompts for AP classes. Essay, DBQ.' },
+    { t: 'Writing practice', k: `${unit.shortTitle} study guide`, u: `${study}#essays`, s: 'Short paragraph answers with samples.' },
+    { t: 'AP exam practice', k: `${unit.shortTitle} unit`, u: apPracticeHref(unit.id), s: 'Source-based multiple choice, short answers, a long essay and document-based questions. Essay, DBQ, SAQ, LEQ.' },
     { t: `${(guide.leaders ?? PRESIDENT_LABELS).label} and turning points`, k: `${unit.shortTitle} study guide`, u: `${study}#presidents`, s: `${guide.presidentsDetail} ${presidents}.` },
   ];
 }

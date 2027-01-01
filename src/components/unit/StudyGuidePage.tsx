@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import UnitModes from './UnitModes';
 import { PRESIDENT_LABELS, type UnitContent } from '@/types/unit';
-import { chapterHref, getChapter, studyGuideHref, unitHref } from '@/data/units';
+import { apPracticeHref, chapterHref, getChapter, studyGuideHref, unitHref } from '@/data/units';
 import { buildGlossaryEntries, collectQuizItems } from '@/lib/study';
 import Figure from '@/components/common/Figure';
 import { StudyFocusProvider } from '@/components/study/guide/StudyFocus';
@@ -14,11 +14,9 @@ import PresidentsExplorer from '@/components/study/guide/PresidentsExplorer';
 import TurningPointsTimeline from '@/components/study/guide/TurningPointsTimeline';
 import FlashcardStudy from '@/components/study/guide/FlashcardStudy';
 import PracticeQuiz from '@/components/study/guide/PracticeQuiz';
-import DbqOutlines from '@/components/study/guide/DbqOutlines';
 import WritingPractice from '@/components/study/guide/WritingPractice';
 import Glossary from '@/components/study/guide/Glossary';
 import { canonical, socialMeta } from '@/lib/social';
-import { LeqTask, SaqTask } from '@/components/vietnam/layered/CourseTasks';
 import PhotoHero from '@/components/common/PhotoHero';
 
 export function studyGuideMetadata(unit: UnitContent): Metadata {
@@ -42,7 +40,6 @@ const sectionsFor = (unit: UnitContent) => [
   { id: 'turning-points', label: 'Turning points' },
   { id: 'flashcards', label: 'Flashcards' },
   { id: 'quiz', label: 'Practice quiz' },
-  ...(unit.guide.apExam ? [{ id: 'ap-exam', label: 'AP exam practice' }] : []),
   { id: 'essays', label: 'Writing' },
   { id: 'glossary', label: 'Glossary' },
 ];
@@ -81,7 +78,7 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
     turningPoints: guide.turningPoints.length,
     terms: glossary.length,
     questions: quizItems.length,
-    essays: guide.writingPractice.length + guide.dbqPrompts.length,
+    essays: guide.writingPractice.length,
   };
 
   return (
@@ -111,6 +108,7 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
             readHref={chapterHref(unit.chapters[0])}
             guideHref={studyGuideHref(unit.id)}
             quizHref={`${studyGuideHref(unit.id)}#quiz`}
+            apHref={apPracticeHref(unit.id)}
           />
           {unit.testReview && (
             <p className="mt-3 text-base">
@@ -123,7 +121,7 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
             </p>
           )}
           <p className="mt-3 text-sm text-ink-muted">
-            For AP classes, this is part of AP U.S. History Unit {unit.ap.unit} ({unit.ap.years}).{' '}
+            This study guide is for your class test. For AP classes, this unit is part of AP U.S. History Unit {unit.ap.unit} ({unit.ap.years}).{' '}
             <Link href="/ap" className="underline decoration-rule-strong underline-offset-4 hover:text-brand hover:decoration-brand">
               See how our units match the AP units
             </Link>
@@ -205,33 +203,17 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
           </div>
         </section>
 
-        {guide.apExam && (
-          <section id="ap-exam" aria-labelledby="ap-exam-title" className="pt-16 sm:pt-24">
-            <SectionHeader id="ap-exam" title="AP exam practice">
-              The free-response section changed for the May 2027 exam. Each short-answer question now starts with a
-              source: a historian&rsquo;s argument, then a primary source, then a picture or map. The long essay covers
-              about half the course. These follow that format.
-            </SectionHeader>
-            <div className="mt-10 space-y-14">
-              {guide.apExam.saqs.map((task, i) => (
-                <SaqTask key={i} task={task} />
-              ))}
-              <LeqTask task={guide.apExam.leq} wide />
-            </div>
-          </section>
-        )}
-
         <section id="essays" aria-labelledby="essays-title" className="pt-16 sm:pt-24">
           <SectionHeader id="essays" title="Writing practice" />
           <div className="mt-8">
             <WritingPractice prompts={guide.writingPractice.map((w) => ({ ...w, chapter: chapterLink(w.chapterId) }))} />
-            <h3 className="mb-6 mt-14 font-display text-xl font-bold text-navy">For AP classes</h3>
-            <DbqOutlines
-              heading={guide.pastExamHeading}
-              prompts={guide.dbqPrompts}
-              pastQuestions={guide.pastExamQuestions}
-              pastQuestionsUrl={guide.pastExamQuestionsUrl}
-            />
+            <p className="mt-10 max-w-[62ch] text-base text-ink-muted">
+              Taking the AP exam? Short answers, the long essay and document-based questions are on the{' '}
+              <Link href={apPracticeHref(unit.id)} className="font-semibold text-brand underline decoration-brand-rule underline-offset-4 hover:decoration-brand">
+                AP exam practice page
+              </Link>
+              .
+            </p>
           </div>
         </section>
 

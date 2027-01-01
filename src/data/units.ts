@@ -26,7 +26,7 @@ import { JACKSON_UNIT } from '@/data/jackson/unit';
 import { JEFFERSON_UNIT } from '@/data/jefferson/unit';
 import { NEW_REPUBLIC_UNIT } from '@/data/new-republic/unit';
 import { STUDY_DATA } from '@/data/site/study';
-import { chapterCount, chapterHref, studyGuideHref, unitHref } from '@/lib/unitPaths';
+import { apPracticeHref, chapterCount, chapterHref, studyGuideHref, unitHref } from '@/lib/unitPaths';
 
 /** Every live unit, in the order of the history they cover. */
 export const UNITS: UnitContent[] = [COLONIES_UNIT, PROVINCIAL_UNIT, REVOLUTION_UNIT, NEW_REPUBLIC_UNIT, JEFFERSON_UNIT, JACKSON_UNIT, ANTEBELLUM_UNIT, CIVIL_WAR_UNIT, RECONSTRUCTION_UNIT, WEST_UNIT, GILDED_UNIT, EMPIRE_UNIT, PROGRESSIVE_UNIT, GREAT_WAR_UNIT, TWENTIES_UNIT, NEW_DEAL_UNIT, WORLD_WAR_2_UNIT, COLD_WAR_UNIT, SIXTIES_UNIT, VIETNAM_UNIT, WATERGATE_UNIT, REAGAN_UNIT, GLOBALIZATION_UNIT];
@@ -147,4 +147,4 @@ export function unitNav(): UnitNav[] {
   }));
 }
 
-export { chapterCount, chapterHref, studyGuideHref, unitHref };
+export { apPracticeHref, chapterCount, chapterHref, studyGuideHref, unitHref };

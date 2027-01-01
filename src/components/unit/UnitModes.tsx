@@ -1,22 +1,25 @@
 import React from 'react';
 import Link from 'next/link';
 
-export type UnitMode = 'read' | 'guide' | 'quiz';
+export type UnitMode = 'read' | 'guide' | 'quiz' | 'ap';
 
 /**
- * The three ways to use a unit, under the same names on every page: read the
- * chapters, use the study guide, take the practice quiz. The current one is marked.
+ * The ways to use a unit, under the same names on every page: read the chapters,
+ * use the study guide and practice quiz for a class test, or practice for the AP
+ * exam. The current one is marked.
  */
 export default function UnitModes({
   readHref,
   guideHref,
   quizHref,
+  apHref,
   current,
   className = '',
 }: {
   readHref: string;
   guideHref: string;
   quizHref: string;
+  apHref: string;
   current?: UnitMode;
   className?: string;
 }) {
@@ -24,6 +27,7 @@ export default function UnitModes({
     { mode: 'read', label: 'Read the chapters', href: readHref },
     { mode: 'guide', label: 'Study guide', href: guideHref },
     { mode: 'quiz', label: 'Practice quiz', href: quizHref },
+    { mode: 'ap', label: 'AP exam practice', href: apHref },
   ];
   return (
     <nav aria-label="Ways to study this unit" className={className}>

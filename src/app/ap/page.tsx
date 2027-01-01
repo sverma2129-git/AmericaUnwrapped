@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { UNITS, studyGuideHref, unitHref } from '@/data/units';
+import { UNITS, apPracticeHref, unitHref } from '@/data/units';
 import { canonical, socialMeta } from '@/lib/social';
 
 const DESCRIPTION =
@@ -114,8 +114,8 @@ export default function ApPage() {
             to set it up. The document-based question still gives you a set of sources to use in an argument.
           </p>
           <p>
-            Every study guide has a practice set in this format, and the documents for each DBQ prompt are in its writing
-            section. For the official rules and scoring, see the{' '}
+            Every unit has an AP exam practice page in this format, with its document-based questions. The study guides are
+            for class tests. For the official rules and scoring, see the{' '}
             <a
               href="https://apcentral.collegeboard.org/courses/ap-united-states-history"
               target="_blank"
@@ -130,7 +130,7 @@ export default function ApPage() {
         <ul className="mt-6 grid gap-x-8 gap-y-2 sm:grid-cols-2">
           {UNITS.map((u) => (
             <li key={u.id}>
-              <Link href={`${studyGuideHref(u.id)}#ap-exam`} className={textLink}>
+              <Link href={apPracticeHref(u.id)} className={textLink}>
                 {u.shortTitle} practice set
               </Link>
             </li>

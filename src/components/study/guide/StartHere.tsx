@@ -43,7 +43,7 @@ export default function StartHere({ counts, leadersTitle = 'The presidents' }: {
     },
     {
       need: 'Practice writing',
-      what: `${counts.essays} writing prompts, from one paragraph to AP essays`,
+      what: `${counts.essays} short written answers, with samples`,
       href: '#essays',
     },
     { need: 'Look something up', what: 'Search every term in the unit', href: '#glossary' },

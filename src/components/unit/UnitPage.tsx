@@ -8,7 +8,7 @@ import DocumentFacsimile from '@/components/common/DocumentFacsimile';
 import { imageSrc } from '@/components/common/Figure';
 import ContentsGrid from '@/components/vietnam/ContentsGrid';
 import { IMAGE_REGISTRY } from '@/data/site/images';
-import { chapterHref, getChapter, studyGuideHref, unitParts } from '@/data/units';
+import { apPracticeHref, chapterHref, getChapter, studyGuideHref, unitParts } from '@/data/units';
 import { canonical, socialMeta } from '@/lib/social';
 
 export function unitMetadata(unit: UnitContent): Metadata {
@@ -50,8 +50,8 @@ export default function UnitPage({ unit }: { unit: UnitContent }) {
     },
     {
       title: 'Writing practice',
-      count: `${guide.writingPractice.length + guide.dbqPrompts.length} prompts`,
-      detail: 'Short paragraph answers with samples, plus longer prompts for AP classes.',
+      count: `${guide.writingPractice.length} prompts`,
+      detail: 'Short paragraph answers with samples.',
       action: 'Practice writing',
       href: `${studyHref}#essays`,
     },
@@ -116,6 +116,12 @@ export default function UnitPage({ unit }: { unit: UnitContent }) {
               >
                 Practice quiz
               </Link>
+              <Link
+                href={apPracticeHref(unit.id)}
+                className="rounded-sm border border-white/80 px-6 py-3 text-base font-semibold text-white hover:bg-white/10"
+              >
+                AP exam practice
+              </Link>
               {unit.testReview && (
                 <Link
                   href={`/${unit.id}/test-review`}
@@ -178,7 +184,7 @@ export default function UnitPage({ unit }: { unit: UnitContent }) {
         <div className="border-t-2 border-ink pt-5">
           <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2">
             <h2 id="study-title" className="font-display text-2xl font-bold text-navy">
-              Studying for a test?
+              Studying for a class test?
             </h2>
           </div>
         </div>
@@ -196,6 +202,12 @@ export default function UnitPage({ unit }: { unit: UnitContent }) {
             </li>
           ))}
         </ul>
+        <p className="mt-6 max-w-[62ch] text-base text-ink">
+          Taking the AP exam?{' '}
+          <Link href={apPracticeHref(unit.id)} className={textLink}>
+            Practice source questions, short answers and essays
+          </Link>
+        </p>
         <p className="mt-4 text-sm">
           <Link href="/teachers" className={textLink}>
             For teachers
