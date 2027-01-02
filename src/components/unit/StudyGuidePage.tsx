@@ -25,10 +25,10 @@ export function studyGuideMetadata(unit: UnitContent): Metadata {
   const title = `${unit.shortTitle} study guide`;
   return {
     title,
-    description: `Review the ${unit.shortTitle} unit from ${unit.from} to ${unit.to}: the ${(unit.guide.leaders ?? PRESIDENT_LABELS).label.toLowerCase()}, the turning points, ${terms} flashcards, a ${questions}-question practice quiz with explanations, writing practice and a searchable glossary.`,
+    description: `Review the ${unit.shortTitle.replace(/^The /, '')} unit from ${unit.from} to ${unit.to}: the ${(unit.guide.leaders ?? PRESIDENT_LABELS).label.toLowerCase()}, the turning points, ${terms} flashcards, a ${questions}-question practice quiz with explanations, writing practice and a searchable glossary.`,
     ...socialMeta(
       title,
-      `A ${questions}-question practice quiz with explanations, flashcards, the turning points and writing practice for the ${unit.shortTitle} unit test. Free, no account.`,
+      `A ${questions}-question practice quiz with explanations, flashcards, the turning points and writing practice for the ${unit.shortTitle.replace(/^The /, '')} unit test. Free, no account.`,
       unit.guide.card,
     ),
     ...canonical(`/${unit.id}/study-guide`),

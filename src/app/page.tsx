@@ -15,7 +15,7 @@ const DESCRIPTION =
 export const metadata = {
   title: { absolute: 'AP U.S. History study guides and practice quizzes | America Unwrapped' },
   description: DESCRIPTION,
-  ...socialMeta('America Unwrapped', DESCRIPTION, 'home'),
+  ...socialMeta('America Unwrapped', DESCRIPTION, 'home-photo'),
   ...canonical('/'),
 };
 

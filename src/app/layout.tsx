@@ -18,15 +18,15 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_ORIGIN),
   ...socialMeta(
     'America Unwrapped',
-    'Free U.S. history for high school students, told through the original records: the Vietnam War in 12 chapters, with a study guide for the unit test.',
-    'home',
+    'Free AP U.S. History review for every unit from 1491 to today, with practice quizzes, flashcards and study guides.',
+    'home-photo',
   ),
   title: {
     template: '%s | America Unwrapped',
     default: 'America Unwrapped',
   },
   description:
-    'American history for high school students, told through the documents: the Vietnam War in 12 chapters, with a study guide for the unit test.',
+    'Free AP U.S. History review for every unit from 1491 to today, with practice quizzes, flashcards and study guides.',
 };
 
 export default function RootLayout({

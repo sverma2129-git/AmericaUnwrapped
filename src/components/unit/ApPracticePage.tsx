@@ -18,7 +18,7 @@ const heading = 'font-display text-2xl font-bold tracking-tight text-navy';
 
 export function apPracticeMetadata(unit: UnitContent): Metadata {
   const title = `${unit.shortTitle} AP exam practice`;
-  const description = `AP U.S. History practice for the ${unit.shortTitle} unit: source-based multiple choice, short-answer questions, a long essay and document-based questions. Written independently.`;
+  const description = `AP U.S. History practice for the ${unit.shortTitle.replace(/^The /, '')} unit: source-based multiple choice, short-answer questions, a long essay and document-based questions. Written independently.`;
   return {
     title,
     description,

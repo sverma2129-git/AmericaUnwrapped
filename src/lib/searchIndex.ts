@@ -38,7 +38,7 @@ function unitPages(unit: UnitContent): SearchEntry[] {
       t: `${unit.shortTitle} study guide`,
       k: 'Page',
       u: study,
-      s: `Practice quiz, flashcards, glossary, writing practice, ${(guide.leaders ?? PRESIDENT_LABELS).label.toLowerCase()} and turning points for the ${unit.shortTitle} unit test.`,
+      s: `Practice quiz, flashcards, glossary, writing practice, ${(guide.leaders ?? PRESIDENT_LABELS).label.toLowerCase()} and turning points for the ${unit.shortTitle.replace(/^The /, '')} unit test.`,
     },
     { t: 'Practice quiz', k: `${unit.shortTitle} study guide`, u: `${study}#quiz`, s: 'Answer practice questions, then read why. A quick review of ten questions, or all of them.' },
     { t: 'Flashcards', k: `${unit.shortTitle} study guide`, u: `${study}#flashcards`, s: 'Flip cards and sort them into Got it and Still learning.' },
