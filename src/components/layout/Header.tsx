@@ -4,20 +4,23 @@ import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import type { UnitNav } from '@/data/units';
-import { chapterHref } from '@/lib/unitPaths';
+import { apPracticeHref, chapterHref } from '@/lib/unitPaths';
 import SearchButton from './SearchButton';
 import TextSizeButton from './TextSizeButton';
 
-// Inside a unit the header carries its chapters and study guide; on the rest
-// of the site it links to the units.
-const SITE_NAV = [
-  { label: 'For teachers', href: '/teachers' },
-  { label: 'About', href: '/about' },
-];
+// Every page carries the same links: the units, AP exam practice, the teachers'
+// page and About. A unit's pages add its chapters and study guide, and point
+// "AP exam" at that unit.
+interface NavItem {
+  label: string;
+  href: string;
+  /** The narrowest screen that has room for the link in the top bar. */
+  show: string;
+}
 
 /** The unit a page belongs to, from its address. */
 function unitAt(pathname: string, units: UnitNav[]): UnitNav | undefined {
-  return units.find((u) => pathname === u.href || pathname.startsWith(`${u.href}/`));
+  return units.find((u) => pathname === u.href || pathname.startsWith(`${u.href}/`) || pathname === apPracticeHref(u.id));
 }
 
 /**
@@ -57,13 +60,14 @@ export default function Header({ units }: { units: UnitNav[] }) {
   }, [open]);
 
   const unit = unitAt(pathname, units);
-  const nav = unit
-    ? [
-        { label: 'Study guide', href: unit.studyHref },
-        { label: 'About', href: '/about' },
-      ]
-    : SITE_NAV;
-  const inChapters = Boolean(unit) && !pathname.startsWith(unit!.studyHref);
+  const apHref = unit ? apPracticeHref(unit.id) : '/ap';
+  const nav: NavItem[] = [
+    ...(unit ? [{ label: 'Study guide', href: unit.studyHref, show: 'hidden md:inline-flex' }] : []),
+    { label: 'AP exam', href: apHref, show: 'hidden sm:inline-flex' },
+    { label: 'For teachers', href: '/teachers', show: unit ? 'hidden lg:inline-flex' : 'hidden md:inline-flex' },
+    { label: 'About', href: '/about', show: 'hidden md:inline-flex' },
+  ];
+  const inChapters = Boolean(unit) && !pathname.startsWith(unit!.studyHref) && pathname !== apHref;
   // With one unit the header names it; with more, it points to the list of units.
   const onlyUnit = units.length === 1 ? units[0] : undefined;
   const linkClass = (active: boolean) =>
@@ -71,21 +75,20 @@ export default function Header({ units }: { units: UnitNav[] }) {
 
   return (
     <header ref={headerRef} className="sticky top-0 z-40 border-b border-rule bg-paper">
-      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:gap-6 sm:px-6 lg:px-8">
-        <div className="flex min-w-0 items-baseline gap-2">
-          <Link href="/" className="header-fit shrink-0 whitespace-nowrap font-display text-base font-bold text-navy hover:text-brand sm:text-lg">
+      <div className="mx-auto flex min-h-14 max-w-6xl flex-wrap items-center justify-between gap-x-2 px-4 sm:gap-x-6 sm:px-6 lg:px-8">
+        <div className="flex shrink-0 items-baseline">
+          <Link href="/" className="header-fit shrink-0 whitespace-nowrap font-display text-base font-bold text-navy hover:text-brand max-[399px]:text-sm sm:text-lg">
             America Unwrapped
           </Link>
-          {unit && (
-            <Link href={unit.href} className="hidden whitespace-nowrap text-sm font-medium text-ink-muted hover:text-brand md:inline">
-              <span aria-hidden="true" className="mr-2 text-rule-strong">/</span>
-              {unit.title}
-            </Link>
-          )}
         </div>
 
-        <div className="flex shrink-0 items-center gap-2 sm:gap-6">
-        <nav aria-label="Main" className="flex items-center gap-3 sm:gap-7">
+        <div className="ml-auto flex shrink-0 items-center gap-2 sm:gap-3 xl:gap-6">
+        <nav aria-label="Main" className="flex items-center gap-3 sm:gap-5 xl:gap-6">
+          {unit && (
+            <Link href="/#units-title" className={`${linkClass(false)} hidden lg:inline-flex`}>
+              Units
+            </Link>
+          )}
           {unit ? (
           <button
             ref={buttonRef}
@@ -112,7 +115,7 @@ export default function Header({ units }: { units: UnitNav[] }) {
                 key={item.href}
                 href={item.href}
                 aria-current={active ? 'page' : undefined}
-                className={`${linkClass(active)} hidden md:inline-flex`}
+                className={`${linkClass(active)} ${item.show}`}
               >
                 {item.label}
               </Link>
@@ -129,11 +132,22 @@ export default function Header({ units }: { units: UnitNav[] }) {
       {unit && (
       <div id="site-contents" hidden={!open} className="border-t border-rule bg-paper">
         <div className="mx-auto max-w-6xl px-4 pb-8 pt-6 sm:px-6 lg:px-8">
-          <p className="mb-5 sm:hidden">
-            <Link href={unit.studyHref} className="font-display text-base font-bold text-brand underline decoration-brand-rule underline-offset-4">
-              Study guide: quiz, flashcards, timeline
-            </Link>
-          </p>
+          {/* The links the top bar has no room for on this screen. */}
+          <ul className="mb-5 flex flex-wrap gap-x-6 gap-y-1 lg:hidden">
+            {[
+              { label: 'Units', href: '/#units-title' },
+              { label: 'Study guide', href: unit.studyHref },
+              { label: 'AP exam practice', href: apHref },
+              { label: 'For teachers', href: '/teachers' },
+              { label: 'About', href: '/about' },
+            ].map((item) => (
+              <li key={item.label}>
+                <Link href={item.href} className="inline-block py-1 text-sm font-semibold text-brand underline decoration-brand-rule underline-offset-4 hover:decoration-brand">
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
           <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
             <p className="font-display text-base font-bold text-navy">
               {unit.title}, {unit.years}
@@ -168,9 +182,6 @@ export default function Header({ units }: { units: UnitNav[] }) {
               </section>
             ))}
           </div>
-          <p className="mt-6 text-sm text-ink-muted sm:hidden">
-            <Link href="/about" className="underline decoration-rule-strong underline-offset-4">About this site</Link>
-          </p>
         </div>
       </div>
       )}

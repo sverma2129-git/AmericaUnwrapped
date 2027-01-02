@@ -87,7 +87,7 @@ export default function SearchButton() {
           <circle cx="8.5" cy="8.5" r="5.5" />
           <path d="M13 13l4 4" />
         </svg>
-        <span className="hidden sm:inline">Search</span>
+        <span className="hidden xl:inline">Search</span>
       </button>
 
       <dialog
