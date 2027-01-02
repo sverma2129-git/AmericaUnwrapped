@@ -66,7 +66,7 @@ export default function ChapterContent({ chapter, study, place }: ChapterContent
     <article className="pb-20">
       {/* Title */}
       <PhotoHero photo={hero} kicker={`Chapter ${chapter.number}, ${chapter.timeframe}`}>
-        <h1 className="font-display text-3xl font-extrabold tracking-tight text-white">{chapter.title}</h1>
+        <h1 className="font-display text-2xl font-extrabold tracking-tight text-white sm:text-3xl">{chapter.title}</h1>
         <p className="mt-3 max-w-[40ch] font-serif text-xl leading-snug text-white">{study?.bigQuestion ?? chapter.subtitle}</p>
       </PhotoHero>
       <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 lg:grid lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start lg:gap-x-14 lg:px-8">

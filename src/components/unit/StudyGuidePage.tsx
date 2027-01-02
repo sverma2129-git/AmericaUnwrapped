@@ -127,12 +127,12 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
             </Link>
           </p>
 
-          <div className="mt-6 grid gap-10 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-14">
+          <div className={`mt-6 grid gap-10 ${guide.figureId ? 'lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-14' : ''}`}>
             <div>
               <h2 className="mt-4 font-display text-lg font-bold text-navy">What the test keeps asking</h2>
-              <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+              <ul className="mt-3 gap-x-12 sm:columns-2">
                 {guide.bigIdeas.map((idea) => (
-                  <li key={idea.question} className="rounded-sm bg-parchment px-4 py-3">
+                  <li key={idea.question} className="break-inside-avoid border-t border-rule py-3">
                     <p className="font-display font-semibold text-ink">{idea.question}</p>
                     <p className="mt-0.5 text-sm text-ink-muted">
                       {idea.topics.map((t, i) => (
@@ -165,7 +165,7 @@ export default function StudyGuidePage({ unit }: { unit: UnitContent }) {
         <SectionBar sections={sectionsFor(unit)} />
 
         {/* Understand */}
-        <section id="presidents" aria-labelledby="presidents-title" className="pt-14 sm:pt-20">
+        <section id="presidents" aria-labelledby="presidents-title" className="pt-16 sm:pt-24">
           <SectionHeader id="presidents" title={(guide.leaders ?? PRESIDENT_LABELS).title} />
           <div className="mt-8">
             <PresidentsExplorer presidencies={guide.presidencies} from={unit.from} to={unit.to} labels={guide.leaders} />

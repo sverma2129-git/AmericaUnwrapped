@@ -88,7 +88,7 @@ export default function ApPracticePage({ unit }: { unit: UnitContent }) {
         </header>
 
         {sources.length > 0 && (
-          <section id="multiple-choice" aria-labelledby="multiple-choice-title" className="scroll-mt-24 pt-14 sm:pt-20">
+          <section id="multiple-choice" aria-labelledby="multiple-choice-title" className="scroll-mt-24 pt-16 sm:pt-24">
             <h2 id="multiple-choice-title" className={heading}>
               Multiple choice
             </h2>

@@ -53,7 +53,7 @@ export default function ChapterNavBar({ chapter: currentChapter, place }: { chap
           </span>
         </p>
         <div className="flex shrink-0 items-center gap-5 font-medium">
-          <Link href={place.studyHref} className="text-brand hover:text-brand-hover">
+          <Link href={place.studyHref} className="hidden text-brand hover:text-brand-hover sm:inline">
             Study guide
           </Link>
           <Link href={`${place.studyHref}#quiz`} className="hidden text-brand hover:text-brand-hover sm:inline">

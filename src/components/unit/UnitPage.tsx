@@ -208,11 +208,6 @@ export default function UnitPage({ unit }: { unit: UnitContent }) {
             Practice source questions, short answers and essays
           </Link>
         </p>
-        <p className="mt-4 text-sm">
-          <Link href="/teachers" className={textLink}>
-            For teachers
-          </Link>
-        </p>
       </section>
 
       {unit.featured && featured?.featuredDocument && (

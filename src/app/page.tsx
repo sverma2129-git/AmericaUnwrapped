@@ -90,8 +90,8 @@ export default function HomePage() {
 
       {/* The exam question is the first thing on the page, set over a dark band like a sheet on a desk. */}
       <section className="bg-band text-band-ink">
-        <div className="mx-auto grid max-w-6xl gap-12 px-4 pt-14 sm:px-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] lg:gap-14 lg:px-8 lg:pt-20">
-          <div className="pb-14 lg:pb-24">
+        <div className="mx-auto grid max-w-6xl gap-12 px-4 pt-14 sm:px-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] lg:gap-14 lg:px-8">
+          <div className="pb-14 lg:pb-16">
             <h1 className="font-serif text-[clamp(2.75rem,6.4vw,4.25rem)] font-semibold leading-[1.02] tracking-tight text-band-ink">Study for AP U.S. History</h1>
             <p className="mt-8 max-w-[34ch] text-xl leading-relaxed text-band-ink/85">
               One practice quiz for every unit, with source questions like the exam&rsquo;s. Free, and no account.

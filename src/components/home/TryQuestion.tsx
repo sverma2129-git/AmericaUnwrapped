@@ -41,7 +41,7 @@ export default function TryQuestion({ samples }: { samples: SampleQuestion[] }) 
     >
       <fieldset className="px-6 pb-2 pt-7 sm:px-8">
         <legend className="sr-only">Sample question from {q.unitTitle}</legend>
-        {q.figure && <div className="mb-4 [&_img]:max-h-64 [&_img]:w-auto [&_img]:max-w-full">{q.figure}</div>}
+        {q.figure && <div className="mb-4 [&_img]:mx-auto [&_img]:max-h-52 [&_img]:w-auto [&_img]:max-w-full">{q.figure}</div>}
         <p className="mt-0 font-serif text-2xl font-semibold leading-snug text-ink">{q.question}</p>
         <p className="mt-2 text-sm text-ink-muted">From {q.unitTitle}</p>
         <div className="mt-5 grid gap-1">

@@ -33,7 +33,7 @@ export default function PhotoHero({
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/10" />
         <div className="relative flex min-h-[58vh] flex-col justify-end">
-          <div className={`hero-rise mx-auto w-full px-4 pb-7 pt-24 sm:px-6 ${width}`}>
+          <div className={`hero-rise mx-auto w-full px-4 pb-7 pt-24 sm:px-6 [&_h1]:text-balance ${width}`}>
             {kicker && <p className="mb-1 font-display text-lg font-bold text-white">{kicker}</p>}
             {children}
           </div>
